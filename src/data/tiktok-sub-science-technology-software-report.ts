@@ -14,10 +14,10 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "learning piano through apps and virtual keyboards",
@@ -55,6 +55,13 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "TR", "ZA"],
     },
     {
+      topic: "Pinterest Wrapped and app features",
+      growthMultiplier: 2285,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "TN", "EG", "MX", "SA"],
+    },
+    {
       topic: "TikTok profile and community customization",
       growthMultiplier: 709,
       trust: "high",
@@ -62,32 +69,25 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "NG", "ZA"],
     },
     {
+      topic: "software download and installation tutorials",
+      growthMultiplier: 671,
+      trust: "high",
+      videoNum: 156,
+      topCountries: ["ID", "MY", "EG", "NG"],
+    },
+    {
       topic: "why short videos stop getting views",
       growthMultiplier: 496,
       trust: "high",
-      videoNum: null,
+      videoNum: 1185,
       topCountries: ["KE", "TZ", "ZA", "NG", "AL"],
     },
     {
       topic: "TikTok banner creation tutorials",
       growthMultiplier: 301,
       trust: "high",
-      videoNum: 265,
+      videoNum: null,
       topCountries: ["US", "PH", "GB", "NG", "PK"],
-    },
-    {
-      topic: "copy-paste ChatGPT prompts",
-      growthMultiplier: 156,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "US", "BD", "NG", "NP"],
-    },
-    {
-      topic: "height differences between men and women",
-      growthMultiplier: 79,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "TR", "ZA"],
     },
   ],
   methodologyNote:

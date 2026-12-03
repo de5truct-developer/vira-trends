@@ -14,10 +14,10 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "Candy themed viral meme origins",
@@ -48,6 +48,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "ID", "MY"],
     },
     {
+      topic: "swiss cheese wolverine",
+      growthMultiplier: 41,
+      trust: "high",
+      videoNum: 453,
+      topCountries: ["US", "CA", "AU", "PH", "GB"],
+    },
+    {
       topic: "natto definition and taste profile",
       growthMultiplier: 38,
       trust: "high",
@@ -62,6 +69,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "NG", "GB", "ZA"],
     },
     {
+      topic: "kevin's famous chili",
+      growthMultiplier: 27,
+      trust: "high",
+      videoNum: 188,
+      topCountries: ["PH", "ID", "MY", "GB", "DE"],
+    },
+    {
       topic: "original candy and sweet treat content",
       growthMultiplier: 27,
       trust: "high",
@@ -69,25 +83,11 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "MX", "PH", "PL"],
     },
     {
-      topic: "kevin's famous chili",
-      growthMultiplier: 25,
+      topic: "delores hotdog",
+      growthMultiplier: 20,
       trust: "high",
-      videoNum: 188,
-      topCountries: ["PH", "ID", "MY", "GB", "DE"],
-    },
-    {
-      topic: "moka almond chocolate",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "CA"],
-    },
-    {
-      topic: "cosca term meaning and definition",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "AU"],
+      videoNum: 2017,
+      topCountries: ["US", "GB", "PH", "DE", "MY"],
     },
   ],
   methodologyNote:

@@ -14,16 +14,16 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "Christmas gift and shopping ideas",
       growthMultiplier: 174,
       trust: "high",
-      videoNum: 563,
+      videoNum: 406,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
@@ -44,7 +44,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas gift lists and ideas",
       growthMultiplier: 74,
       trust: "high",
-      videoNum: 641,
+      videoNum: 650,
       topCountries: ["US", "GB", "CA", "IE", "AU"],
     },
     {
@@ -58,8 +58,15 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "holiday present recommendations",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: 196,
+      videoNum: null,
       topCountries: ["US", "CA", "AU", "PH", "NZ"],
+    },
+    {
+      topic: "gift exchange ideas christmas",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CA", "US", "NZ", "AU"],
     },
     {
       topic: "Santa gift ideas and Christmas experiences",
@@ -81,13 +88,6 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "DE", "ID"],
-    },
-    {
-      topic: "holiday gift ideas for relatives",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "NZ"],
     },
   ],
   methodologyNote:

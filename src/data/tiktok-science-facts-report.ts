@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "electronic musical instruments and gear",
@@ -26,10 +26,26 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "pigeon nursery rhyme videos",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 972,
+      growthMultiplier: 961,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "ID", "MX"],
+    },
+    {
+      topic: "pterosaurs and pterodactyl facts",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 322,
+      trust: "high",
+      videoNum: 708,
+      topCountries: ["US", "GB", "PH", "DE", "NL"],
+    },
+    {
+      topic: "Shark eyes",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 271,
+      trust: "high",
+      videoNum: 916,
+      topCountries: ["US", "GB", "CA", "AU", "ZA"],
     },
     {
       topic: "meme character audio clips",
@@ -56,6 +72,14 @@ export const scienceFactsReport: TikTokReport = {
       topCountries: ["US", "PH", "ID", "MY", "BR"],
     },
     {
+      topic: "skin ulcer causes and symptoms",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 189,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "CA", "PL"],
+    },
+    {
       topic: "cherokee lizard original",
       subcategory: "Biology Knowledge",
       growthMultiplier: 170,
@@ -66,34 +90,10 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "duendes in real life",
       subcategory: "Unresolved Mysteries",
-      growthMultiplier: 130,
+      growthMultiplier: 166,
       trust: "high",
       videoNum: 1027,
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
-    },
-    {
-      topic: "imágenes reales de olas gigantes",
-      subcategory: "Geology Knowledge",
-      growthMultiplier: 126,
-      trust: "high",
-      videoNum: 695,
-      topCountries: ["US", "PH", "CA", "GB", "AU"],
-    },
-    {
-      topic: "what happens on april 13 2029",
-      subcategory: "Prophecies",
-      growthMultiplier: 107,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "MP", "VI"],
-    },
-    {
-      topic: "axolotl development and changes in appearance",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 49,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "PH", "GB"],
     },
   ],
   methodologyNote:

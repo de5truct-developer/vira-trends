@@ -14,10 +14,10 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "cat sounds for attracting cats",
@@ -62,6 +62,13 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "TW", "MM", "MY"],
     },
     {
+      topic: "Mother's Day bouquet gift ideas",
+      growthMultiplier: 72,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "TW", "MY"],
+    },
+    {
       topic: "Puma Speedcat shoes and variants",
       growthMultiplier: 63,
       trust: "high",
@@ -72,7 +79,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       topic: "cat litter boxes and alternatives",
       growthMultiplier: 60,
       trust: "high",
-      videoNum: 1021,
+      videoNum: 1020,
       topCountries: ["US", "MY", "SG", "AU", "PH"],
     },
     {
@@ -81,13 +88,6 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "PH", "ZA", "GH"],
-    },
-    {
-      topic: "Veterinary care and professional specialties",
-      growthMultiplier: 32,
-      trust: "high",
-      videoNum: 1140,
-      topCountries: ["US", "BR", "ID", "ET", "SA"],
     },
   ],
   methodologyNote:

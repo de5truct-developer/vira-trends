@@ -14,10 +14,10 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "public figures' current lives and whereabouts",
@@ -42,10 +42,17 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "single bedroom apartment tours and listings",
-      growthMultiplier: 24,
+      growthMultiplier: 22,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "NG", "CA", "JM", "VN"],
+    },
+    {
+      topic: "creator home locations and comparisons",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: 1096,
+      topCountries: ["ID", "MY", "SG", "SA"],
     },
     {
       topic: "New Jersey apartment listings",
@@ -58,15 +65,22 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       topic: "USA house and apartment rentals",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: 953,
+      videoNum: 962,
       topCountries: ["NG", "GB", "CA", "BR"],
     },
     {
       topic: "residential rental listings and property details",
-      growthMultiplier: 12,
+      growthMultiplier: 11,
       trust: "high",
       videoNum: 525,
       topCountries: ["US", "PR", "VI", "GU"],
+    },
+    {
+      topic: "why house prices rose so fast",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DE", "CA", "GB", "KH"],
     },
     {
       topic: "Bayou homes and residential settings",
@@ -74,20 +88,6 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "MX", "AU", "GH"],
-    },
-    {
-      topic: "apartment and loft tour videos",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 834,
-      topCountries: ["US", "PH", "ID", "CA", "NG"],
-    },
-    {
-      topic: "biltmore house",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 607,
-      topCountries: ["US", "MX", "CA", "AU", "PH"],
     },
   ],
   methodologyNote:

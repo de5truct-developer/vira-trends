@@ -14,10 +14,10 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "returning to school stories",
@@ -30,7 +30,7 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       topic: "resuming school life after breaks",
       growthMultiplier: 60,
       trust: "high",
-      videoNum: null,
+      videoNum: 249,
       topCountries: ["US", "DE", "BR", "PH", "VE"],
     },
     {
@@ -39,6 +39,20 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 587,
       topCountries: ["PH", "US", "ID", "GB", "DE"],
+    },
+    {
+      topic: "where did john summit go to college",
+      growthMultiplier: 46,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "CA", "NZ", "SG"],
+    },
+    {
+      topic: "grwm  for school",
+      growthMultiplier: 37,
+      trust: "high",
+      videoNum: 1736,
+      topCountries: ["US", "PH", "BR", "ID"],
     },
     {
       topic: "christmas door for classroom",
@@ -70,24 +84,10 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "benjamin franklin high school video",
-      growthMultiplier: 17,
+      growthMultiplier: 16,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "CA", "NL"],
-    },
-    {
-      topic: "Christmas gifts for physician assistant students",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
-    },
-    {
-      topic: "school popularity and student fame",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "ID", "CA"],
     },
   ],
   methodologyNote:

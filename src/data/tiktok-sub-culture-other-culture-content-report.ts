@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "traditional folklore stories and legends",
@@ -34,10 +34,17 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "CO", "PE"],
     },
     {
+      topic: "poetry about loyalty and faithfulness",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 471,
+      topCountries: ["YE", "SA", "IQ", "EG"],
+    },
+    {
       topic: "mystery story with local beliefs",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 749,
       topCountries: ["ID", "MY", "BD", "US"],
     },
     {
@@ -46,6 +53,20 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1167,
       topCountries: ["IQ", "TR", "SA", "EG"],
+    },
+    {
+      topic: "Pakistan people",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 46164,
+      topCountries: ["PH", "PK", "NG", "ID", "US"],
+    },
+    {
+      topic: "mephala true form",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH", "ID"],
     },
     {
       topic: "illuminate explained",

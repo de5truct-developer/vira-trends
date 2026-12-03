@@ -14,18 +14,11 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
-    {
-      topic: "family-friendly beach resort stays",
-      growthMultiplier: 4248,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MY", "PR", "GU"],
-    },
     {
       topic: "family friendly beach resort stays",
       growthMultiplier: 4230,
@@ -34,10 +27,17 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MD", "PR", "GU"],
     },
     {
+      topic: "family-friendly beach resort stays",
+      growthMultiplier: 4135,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MY", "PR", "GU"],
+    },
+    {
       topic: "family-friendly beach resort accommodations",
       growthMultiplier: 3814,
       trust: "high",
-      videoNum: 482,
+      videoNum: 229,
       topCountries: ["US", "TH", "AU", "SG", "ZA"],
     },
     {
@@ -58,7 +58,7 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topic: "Sterling Point cast and characters",
       growthMultiplier: 314,
       trust: "high",
-      videoNum: 192,
+      videoNum: 11946,
       topCountries: ["US", "BR", "PH", "TR", "ID"],
     },
     {
@@ -69,6 +69,13 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "VI"],
     },
     {
+      topic: "Cameron Robbins cruise disappearance case",
+      growthMultiplier: 255,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "MY"],
+    },
+    {
       topic: "hotel location elevation and terrain",
       growthMultiplier: 253,
       trust: "high",
@@ -76,24 +83,17 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "AS", "GU"],
     },
     {
-      topic: "Cameron Robbins cruise disappearance case",
-      growthMultiplier: 251,
+      topic: "cruise passenger disappearance news",
+      growthMultiplier: 252,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "MY"],
-    },
-    {
-      topic: "part 2 hotel",
-      growthMultiplier: 127,
-      trust: "high",
-      videoNum: 421,
-      topCountries: ["US", "PK", "PH", "ZA", "KE"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "family-friendly beach resort stays",
+    topic: "family friendly beach resort stays",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

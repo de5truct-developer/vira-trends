@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -48,11 +48,25 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "KR", "PE", "CO", "CL"],
     },
     {
-      topic: "dance choreography for viral songs",
+      topic: "New York dance performances",
       growthMultiplier: 12,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "MX", "KW", "IQ"],
+    },
+    {
+      topic: "dance choreography for viral songs",
+      growthMultiplier: 11,
       trust: "high",
       videoNum: 284,
       topCountries: ["BR", "PH", "AR", "ID", "PE"],
+    },
+    {
+      topic: "BTS idol performances and reactions",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: 418,
+      topCountries: ["ID", "PH", "BR", "MX", "MY"],
     },
     {
       topic: "Christmas themed dance trends",
@@ -63,7 +77,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "1980s disco dance styles",
-      growthMultiplier: 8,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: 398,
       topCountries: ["MX", "CL", "CO", "AR", "EC"],
@@ -74,20 +88,6 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PK", "BR", "TH", "CA"],
-    },
-    {
-      topic: "Christmas song dance tutorials and trends",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 485,
-      topCountries: ["PH", "US", "ID", "CA", "AU"],
-    },
-    {
-      topic: "viral Christmas dance trends",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 265,
-      topCountries: ["PH", "US", "ID", "CA", "AU"],
     },
   ],
   methodologyNote:

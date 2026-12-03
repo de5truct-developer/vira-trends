@@ -14,10 +14,10 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "Denver airport flights and airlines",
@@ -55,6 +55,13 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "VI"],
     },
     {
+      topic: "janakpur to ayodhya train",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NP", "AE", "JP", "IN"],
+    },
+    {
       topic: "Denver airport flights and hotels",
       growthMultiplier: 9,
       trust: "high",
@@ -69,21 +76,14 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "ZA", "CA"],
     },
     {
+      topic: "AVIATION",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 27288,
+      topCountries: ["US", "PH", "ID", "NG", "MY"],
+    },
+    {
       topic: "Denver International Airport information and rumors",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "GB", "AU"],
-    },
-    {
-      topic: "international airport videos and notable features",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "GB", "AU"],
-    },
-    {
-      topic: "international airport tours and traveler experiences",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,

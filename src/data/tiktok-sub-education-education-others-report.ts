@@ -14,10 +14,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "storytelling and aesthetic story videos",
@@ -25,13 +25,6 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "EC", "GT", "MM"],
-    },
-    {
-      topic: "academic self-worth and reassurance",
-      growthMultiplier: 53,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "EC", "US"],
     },
     {
       topic: "Annual calendars for gifting and planning",
@@ -48,6 +41,27 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "GB", "PH", "PL"],
     },
     {
+      topic: "academic self-worth and reassurance",
+      growthMultiplier: 41,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "CO", "EC", "US"],
+    },
+    {
+      topic: "strong study motivation content",
+      growthMultiplier: 37,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["IQ", "EG", "DZ", "SA"],
+    },
+    {
+      topic: "Formación gratuita en línea con certificación",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PE", "US", "EC", "VE", "MX"],
+    },
+    {
       topic: "definition and examples of hyperbole",
       growthMultiplier: 13,
       trust: "high",
@@ -55,17 +69,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "GB", "ZA", "CA"],
     },
     {
-      topic: "teacher appreciation gift box ideas",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "US", "MY"],
-    },
-    {
       topic: "book annotation methods",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 716,
+      videoNum: 723,
       topCountries: ["US", "PH", "CA", "TH", "ID"],
     },
     {
@@ -76,18 +83,11 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "GB", "DE", "AU"],
     },
     {
-      topic: "short drama storytelling and apps",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 1015,
-      topCountries: ["US", "PK", "NP", "NG"],
-    },
-    {
-      topic: "creative diary decoration ideas",
-      growthMultiplier: 5,
+      topic: "teacher appreciation gift box ideas",
+      growthMultiplier: 9,
       trust: "high",
       videoNum: null,
-      topCountries: ["RU", "KE", "UA", "KZ"],
+      topCountries: ["ID", "PH", "US", "MY"],
     },
   ],
   methodologyNote:

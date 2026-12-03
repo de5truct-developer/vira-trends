@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceTechnologyReport: TikTokReport = {
   category: "Science and Technology",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "Frutiger Aero aesthetic content",
       subcategory: "Technical",
       growthMultiplier: 12252,
       trust: "high",
-      videoNum: null,
+      videoNum: 1077,
       topCountries: ["US", "GB", "PH", "PL", "DE"],
     },
     {
@@ -64,11 +64,27 @@ export const scienceTechnologyReport: TikTokReport = {
       topCountries: ["US", "PH", "ID", "TR", "ZA"],
     },
     {
+      topic: "Xbox console models and features",
+      subcategory: "Digital",
+      growthMultiplier: 2857,
+      trust: "high",
+      videoNum: 301,
+      topCountries: ["US", "MX", "ID", "BR", "DZ"],
+    },
+    {
+      topic: "Pinterest Wrapped and app features",
+      subcategory: "Software",
+      growthMultiplier: 2285,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "TN", "EG", "MX", "SA"],
+    },
+    {
       topic: "foldable iPhone Duo reviews and features",
       subcategory: "Digital",
       growthMultiplier: 1900,
       trust: "high",
-      videoNum: 301,
+      videoNum: 6339,
       topCountries: ["US", "ID", "MX", "VN", "BR"],
     },
     {
@@ -78,22 +94,6 @@ export const scienceTechnologyReport: TikTokReport = {
       trust: "high",
       videoNum: 360,
       topCountries: ["US", "PH", "GB", "NG", "ZA"],
-    },
-    {
-      topic: "why short videos stop getting views",
-      subcategory: "Software",
-      growthMultiplier: 496,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["KE", "TZ", "ZA", "NG", "AL"],
-    },
-    {
-      topic: "Chinese streamer chair reviews",
-      subcategory: "Internet",
-      growthMultiplier: 444,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
   ],
   methodologyNote:

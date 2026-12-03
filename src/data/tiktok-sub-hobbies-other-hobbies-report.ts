@@ -14,16 +14,16 @@ export const hobbiesOtherHobbiesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "stickers and sticker collections",
       growthMultiplier: 1945,
       trust: "high",
-      videoNum: 136,
+      videoNum: null,
       topCountries: ["US", "MX", "FR", "GB", "CO"],
     },
     {
@@ -48,14 +48,14 @@ export const hobbiesOtherHobbiesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MM", "GB", "NG", "GH"],
     },
     {
-      topic: "analog clocks and wristwatch styles",
+      topic: "analog clocks and wristwatches",
       growthMultiplier: 324,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MM", "GB", "NG", "GH"],
     },
     {
-      topic: "analog clocks and wristwatches",
+      topic: "analog clocks and wristwatch styles",
       growthMultiplier: 324,
       trust: "high",
       videoNum: null,
@@ -72,7 +72,7 @@ export const hobbiesOtherHobbiesSubReport: TikTokSubcategoryReport = {
       topic: "streak api aesthetic captions and ideas",
       growthMultiplier: 287,
       trust: "high",
-      videoNum: 845,
+      videoNum: 665,
       topCountries: ["ID", "TL", "MY", "EG"],
     },
     {

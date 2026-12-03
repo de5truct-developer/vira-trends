@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const myCountryReport: TikTokCountryReport = {
   country: "Malaysia",
   countryCode: "MY",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "anime character personality archetypes explained",
@@ -23,15 +23,6 @@ export const myCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "MY", "CA"],
-    },
-    {
-      topic: "Odysseus identity reveal scene",
-      category: "Culture",
-      subcategory: "History",
-      growthMultiplier: 110,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
       topic: "Greek epic hero dialogue and revelations",
@@ -48,6 +39,15 @@ export const myCountryReport: TikTokCountryReport = {
       subcategory: "History",
       growthMultiplier: 110,
       trust: "high",
+      videoNum: 778,
+      topCountries: ["US", "PH", "GB", "MY", "AU"],
+    },
+    {
+      topic: "Odysseus identity reveal scene",
+      category: "Culture",
+      subcategory: "History",
+      growthMultiplier: 110,
+      trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
@@ -59,6 +59,15 @@ export const myCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "BR"],
+    },
+    {
+      topic: "dry dock",
+      category: "Household",
+      subcategory: "Home Life",
+      growthMultiplier: 106,
+      trust: "high",
+      videoNum: 579,
+      topCountries: ["US", "ID", "PH", "MY", "ZA"],
     },
     {
       topic: "meme character audio clips",
@@ -95,15 +104,6 @@ export const myCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MY", "GB", "DE"],
-    },
-    {
-      topic: "performance car models, generations, and comparisons",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 52,
-      trust: "high",
-      videoNum: 1259,
-      topCountries: ["US", "PH", "ID", "ZA", "MY"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const tourismReport: TikTokReport = {
   category: "Tourism",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "Comparación de parques y castillos Disney",
@@ -32,14 +32,6 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "PH", "MX", "ID", "AU"],
     },
     {
-      topic: "family-friendly beach resort stays",
-      subcategory: "Tourism Service",
-      growthMultiplier: 4248,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MY", "PR", "GU"],
-    },
-    {
       topic: "family friendly beach resort stays",
       subcategory: "Tourism Service",
       growthMultiplier: 4230,
@@ -48,17 +40,25 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "MD", "PR", "GU"],
     },
     {
+      topic: "family-friendly beach resort stays",
+      subcategory: "Tourism Service",
+      growthMultiplier: 4135,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MY", "PR", "GU"],
+    },
+    {
       topic: "family-friendly beach resort accommodations",
       subcategory: "Tourism Service",
       growthMultiplier: 3814,
       trust: "high",
-      videoNum: 482,
+      videoNum: 229,
       topCountries: ["US", "TH", "AU", "SG", "ZA"],
     },
     {
       topic: "notable bridges around the world",
       subcategory: "Tourism Sites",
-      growthMultiplier: 2845,
+      growthMultiplier: 2832,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PT", "GB", "RO", "DE"],

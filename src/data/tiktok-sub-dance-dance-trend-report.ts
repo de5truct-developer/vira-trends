@@ -14,10 +14,10 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "Esmiringhoy Dance Challenge",
@@ -55,10 +55,10 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "MX", "AU", "CA"],
     },
     {
-      topic: "Renault vehicle models and pickups",
-      growthMultiplier: 220,
+      topic: "Renegade 2020",
+      growthMultiplier: 239,
       trust: "high",
-      videoNum: 368,
+      videoNum: 414,
       topCountries: ["US", "BR", "MX", "AU", "CA"],
     },
     {
@@ -72,8 +72,15 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topic: "easy two-person dance routines",
       growthMultiplier: 189,
       trust: "high",
-      videoNum: null,
+      videoNum: 324,
       topCountries: ["US", "GB", "CA", "AU", "SE"],
+    },
+    {
+      topic: "2020 Jeep Renegade model information",
+      growthMultiplier: 188,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "MX", "AU", "CA"],
     },
     {
       topic: "hip hop artist connections",
@@ -81,13 +88,6 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "MM", "BB", "ZA"],
-    },
-    {
-      topic: "solo TikTok dance ideas",
-      growthMultiplier: 116,
-      trust: "high",
-      videoNum: 1055,
-      topCountries: ["MX", "CO", "AR", "VE", "PE"],
     },
   ],
   methodologyNote:

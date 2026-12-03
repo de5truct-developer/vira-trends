@@ -14,10 +14,10 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "Chicago parks and nearby attractions",
@@ -28,7 +28,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "deep ellum",
-      growthMultiplier: 737,
+      growthMultiplier: 788,
       trust: "high",
       videoNum: 586,
       topCountries: ["US", "GB", "MX", "CA", "DE"],
@@ -37,14 +37,14 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topic: "Louisiana travel destinations and attractions",
       growthMultiplier: 502,
       trust: "high",
-      videoNum: 2719,
+      videoNum: 2681,
       topCountries: ["US", "GB", "DE", "ES", "NL"],
     },
     {
       topic: "millstone meaning and uses",
       growthMultiplier: 97,
       trust: "high",
-      videoNum: 879,
+      videoNum: null,
       topCountries: ["US", "PH", "DE", "CA", "TR"],
     },
     {
@@ -76,18 +76,18 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MX", "BR", "PH", "MY"],
     },
     {
+      topic: "Armenia country information",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BD", "PK", "NP", "AE", "QA"],
+    },
+    {
       topic: "London travel vlogs and videos",
-      growthMultiplier: 15,
+      growthMultiplier: 14,
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "BD", "ID", "SO"],
-    },
-    {
-      topic: "theeyesofghana",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GH", "GB", "CA", "ZA"],
     },
   ],
   methodologyNote:

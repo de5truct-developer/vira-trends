@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "dream job discovery and ideas",
@@ -40,20 +40,20 @@ export const workplaceReport: TikTokReport = {
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
-      topic: "mechanic story continuation episodes",
-      subcategory: "Other-Workplace",
-      growthMultiplier: 581,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VE", "ES", "MX", "PE"],
-    },
-    {
       topic: "actuary career information",
       subcategory: "Working Industry Market",
       growthMultiplier: 550,
       trust: "high",
       videoNum: 1637,
       topCountries: ["US", "PH", "GB", "CA", "NL"],
+    },
+    {
+      topic: "mechanic story continuation episodes",
+      subcategory: "Other-Workplace",
+      growthMultiplier: 541,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VE", "ES", "MX", "PE"],
     },
     {
       topic: "discovering ideal careers and dream jobs",
@@ -72,6 +72,14 @@ export const workplaceReport: TikTokReport = {
       topCountries: ["US", "AU", "CA", "PR"],
     },
     {
+      topic: "Emirates cabin crew careers",
+      subcategory: "Special Work Types",
+      growthMultiplier: 335,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH", "MY"],
+    },
+    {
       topic: "data industry job opportunities",
       subcategory: "Recruitment Information",
       growthMultiplier: 287,
@@ -86,14 +94,6 @@ export const workplaceReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "MX", "CA"],
-    },
-    {
-      topic: "dream career exploration and aspirations",
-      subcategory: "Working Industry Market",
-      growthMultiplier: 239,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "US", "CO", "PE"],
     },
   ],
   methodologyNote:

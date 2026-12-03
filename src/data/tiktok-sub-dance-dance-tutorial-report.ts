@@ -14,10 +14,10 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "step by step pop choreography tutorials",
@@ -55,6 +55,13 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "VI"],
     },
     {
+      topic: "viral dance tutorial steps",
+      growthMultiplier: 265,
+      trust: "high",
+      videoNum: 559,
+      topCountries: ["ES", "IT", "AR", "CO", "ID"],
+    },
+    {
       topic: "dance tutorial choreography lessons",
       growthMultiplier: 196,
       trust: "high",
@@ -65,8 +72,15 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       topic: "easy trending dance tutorials for 2026",
       growthMultiplier: 139,
       trust: "high",
-      videoNum: 332,
+      videoNum: 160,
       topCountries: ["US", "SE", "NL", "GB", "PH"],
+    },
+    {
+      topic: "rock and roll dance styles",
+      growthMultiplier: 43,
+      trust: "high",
+      videoNum: 421,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
     },
     {
       topic: "housewife dance trend tutorial",
@@ -74,20 +88,6 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 136,
       topCountries: ["DE", "GB", "PL", "NL", "FR"],
-    },
-    {
-      topic: "Babydoll dance videos and choreography",
-      growthMultiplier: 19,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "AU", "CA"],
-    },
-    {
-      topic: "easy solo dance routines to learn",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 100,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
   ],
   methodologyNote:

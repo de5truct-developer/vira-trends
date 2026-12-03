@@ -14,16 +14,16 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "ASMR content for falling asleep",
       growthMultiplier: 7698,
       trust: "high",
-      videoNum: null,
+      videoNum: 674,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
     },
     {
@@ -37,8 +37,15 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topic: "Suara ASMR untuk ketenangan dan relaksasi",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 914,
+      videoNum: null,
       topCountries: ["US", "JP", "MX", "BR"],
+    },
+    {
+      topic: "asmr vids",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 10295,
+      topCountries: ["US", "PH", "NG", "AU"],
     },
     {
       topic: "soothing ASMR for sleep and relaxation",
@@ -46,6 +53,13 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 479,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
+    },
+    {
+      topic: "asmr real or fake makeup",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MX", "MY", "PH"],
     },
     {
       topic: "asmr virginia cleaning",

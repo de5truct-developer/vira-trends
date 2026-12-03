@@ -14,10 +14,10 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "lotus nail style and salons",
@@ -28,10 +28,17 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "celebrity reality show format explained",
-      growthMultiplier: 74,
+      growthMultiplier: 123,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "GT", "PE", "EC"],
+    },
+    {
+      topic: "self-service photo studio trends",
+      growthMultiplier: 39,
+      trust: "high",
+      videoNum: 2024,
+      topCountries: ["ID", "PH", "US", "MY", "VN"],
     },
     {
       topic: "photoshoot concepts and inspiration",
@@ -58,7 +65,7 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topic: "Chicago tattoo artists and studios",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: null,
+      videoNum: 663,
       topCountries: ["US", "NG", "GB", "PK", "AU"],
     },
     {
@@ -69,25 +76,18 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MY", "PH", "ZA", "PK"],
     },
     {
+      topic: "celebrity-branded residential real estate projects",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NP", "PK", "AE", "ID", "US"],
+    },
+    {
       topic: "romantic birthday surprise room decorations",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 1012,
       topCountries: ["US", "PH", "TH", "ID", "PK"],
-    },
-    {
-      topic: "Local beauty services worth trying",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EC", "VE", "CO", "US", "PE"],
-    },
-    {
-      topic: "Top barber recommendations and haircut inspiration",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1240,
-      topCountries: ["US", "NG", "ZA", "CA", "GH"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "dream job discovery and ideas",
@@ -62,11 +62,25 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "ZA", "CA", "KE"],
     },
     {
+      topic: "remote financial services",
+      growthMultiplier: 34,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH", "GB"],
+    },
+    {
       topic: "U.S. employment opportunities and job search guidance",
-      growthMultiplier: 14,
+      growthMultiplier: 13,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "EG", "MY"],
+    },
+    {
+      topic: "corporate jobs and careers",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "KE", "PH", "NG"],
     },
     {
       topic: "career dreams and aspirations",
@@ -74,20 +88,6 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "GT", "CA"],
-    },
-    {
-      topic: "2026 job search and careers",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BR", "MZ", "AO", "PK"],
-    },
-    {
-      topic: "architecture careers and job paths",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "KH", "CA", "GB"],
     },
   ],
   methodologyNote:

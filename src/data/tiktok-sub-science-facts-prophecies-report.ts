@@ -14,18 +14,11 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
-  windowStart: "2026-10-19",
+  computedAt: "2026-12-02T15:48:03Z",
+  windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
-    {
-      topic: "what happens on april 13 2029",
-      growthMultiplier: 107,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "MP", "VI"],
-    },
     {
       topic: "predictions and expectations for 2028",
       growthMultiplier: 18,
@@ -35,7 +28,7 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "2026 predictions",
-      growthMultiplier: 11,
+      growthMultiplier: 14,
       trust: "high",
       videoNum: 2153,
       topCountries: ["GB", "US", "IE", "MM", "DE"],
@@ -55,11 +48,32 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "NG", "GH", "MW"],
     },
     {
+      topic: "February 2026",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1251,
+      topCountries: ["US", "ID", "PH", "GB", "FR"],
+    },
+    {
+      topic: "things happening in 2026",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 2338,
+      topCountries: ["US", "ZA", "PH", "CA"],
+    },
+    {
       topic: "nasa confirm 3 days darkness 2026",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 184,
       topCountries: ["US", "PH", "KZ", "MX", "NG"],
+    },
+    {
+      topic: "the 2026 theory",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "CA", "AU", "ZA"],
     },
     {
       topic: "August 2026 date speculation trends",
@@ -69,31 +83,17 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "ZA", "AU"],
     },
     {
-      topic: "economist prediction 2027",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "BR", "CO", "VE"],
-    },
-    {
       topic: "calendario 2026 the economist",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["BR", "PE", "CO", "US", "MX"],
     },
-    {
-      topic: "the economist prediction 2027",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 374,
-      topCountries: ["US", "MX", "BR", "CO", "PE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "what happens on april 13 2029",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "predictions and expectations for 2028",
+    audience: "unknown 25-34, South Africa (dominant segment, snapshot at collection date)",
   },
 };

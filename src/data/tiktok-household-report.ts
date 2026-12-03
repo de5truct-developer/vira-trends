@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const householdReport: TikTokReport = {
   category: "Household",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "streaming and gaming chair styles",
@@ -50,13 +50,21 @@ export const householdReport: TikTokReport = {
     {
       topic: "Scandinavian kitchen furnishings and accessories",
       subcategory: "House Decoration",
+      growthMultiplier: 1232,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "SE", "NO", "DK"],
+    },
+    {
+      topic: "Nordic inspired kitchen design ideas",
+      subcategory: "House Decoration",
       growthMultiplier: 1188,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "SE", "NO", "DK"],
     },
     {
-      topic: "Christmas room decorating ideas and DIY projects",
+      topic: "Christmas room and bedroom decor ideas",
       subcategory: "House Decoration",
       growthMultiplier: 1054,
       trust: "high",
@@ -68,8 +76,16 @@ export const householdReport: TikTokReport = {
       subcategory: "House Decoration",
       growthMultiplier: 1046,
       trust: "high",
-      videoNum: 667,
+      videoNum: 644,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
+    },
+    {
+      topic: "Christmas room decorating ideas and DIY projects",
+      subcategory: "House Decoration",
+      growthMultiplier: 1024,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "ZA", "NZ"],
     },
     {
       topic: "lakefront house design inspiration",
@@ -78,22 +94,6 @@ export const householdReport: TikTokReport = {
       trust: "high",
       videoNum: 439,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
-    },
-    {
-      topic: "IKEA kitchen design and accessories",
-      subcategory: "House Decoration",
-      growthMultiplier: 862,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "SE", "CA", "NO", "DK"],
-    },
-    {
-      topic: "chairs used by Chinese livestreamers",
-      subcategory: "Home Life",
-      growthMultiplier: 836,
-      trust: "high",
-      videoNum: 631,
-      topCountries: ["PH", "US", "CA", "AU"],
     },
   ],
   methodologyNote:

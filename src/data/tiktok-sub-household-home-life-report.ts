@@ -14,10 +14,10 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "streaming and gaming chair styles",
@@ -69,25 +69,25 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
-      topic: "suspended seating for elevated work",
+      topic: "chair products and chair models",
+      growthMultiplier: 378,
+      trust: "high",
+      videoNum: 779,
+      topCountries: ["US", "GB", "NL", "DE", "SE"],
+    },
+    {
+      topic: "bosun chair",
       growthMultiplier: 377,
       trust: "high",
-      videoNum: null,
+      videoNum: 1098,
       topCountries: ["US", "GB", "NL", "DE", "SE"],
     },
     {
       topic: "nautical seating and chair types",
-      growthMultiplier: 364,
+      growthMultiplier: 377,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "NL", "DE", "SE"],
-    },
-    {
-      topic: "Japanese soaps and bath products",
-      growthMultiplier: 335,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "ZA", "GB", "SE"],
     },
   ],
   methodologyNote:

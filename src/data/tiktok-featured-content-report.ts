@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-01T12:38:06Z",
+  computedAt: "2026-12-02T15:48:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   topics: [
     {
       topic: "original song or audio source",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 15691,
+      growthMultiplier: 14943,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
@@ -28,7 +28,7 @@ export const featuredContentReport: TikTokReport = {
       subcategory: "ASMR",
       growthMultiplier: 7698,
       trust: "high",
-      videoNum: null,
+      videoNum: 674,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
     },
     {
@@ -44,7 +44,7 @@ export const featuredContentReport: TikTokReport = {
       subcategory: "Audio/BGM",
       growthMultiplier: 2200,
       trust: "high",
-      videoNum: 789,
+      videoNum: 792,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
     },
     {
@@ -54,6 +54,14 @@ export const featuredContentReport: TikTokReport = {
       trust: "high",
       videoNum: 300,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
+    },
+    {
+      topic: "expression of something not working",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 572,
+      trust: "high",
+      videoNum: 164,
+      topCountries: ["US", "ID", "PH", "MY", "GB"],
     },
     {
       topic: "significado y uso de bare minimum",
@@ -86,14 +94,6 @@ export const featuredContentReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "ZA"],
-    },
-    {
-      topic: "followersreelsfypシ゚viralシypシ゚viralシalシcrd_org_respet",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 203,
-      trust: "high",
-      videoNum: 48616,
-      topCountries: ["BD", "MM", "ET", "LK"],
     },
   ],
   methodologyNote:
