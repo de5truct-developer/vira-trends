@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBoxingReport: YoutubeNicheReport = {
   niche: "Boxing",
   region: "global",
-  dataAsOf: "2026-12-03",
-  updatedAt: "2026-12-03",
+  dataAsOf: "2026-12-04",
+  updatedAt: "2026-12-04",
   channels: [
     {
       channelName: "Jake Paul Biz",
@@ -23,7 +23,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 611000,
       subsGained30d: 9000,
       growthPct: 1.5,
-      viewsGained30d: 1551721,
+      viewsGained30d: 1554471,
       channelCreatedAt: "2019-05-22",
     },
     {
@@ -33,7 +33,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 980000,
       subsGained30d: 2000,
       growthPct: 0.2,
-      viewsGained30d: 4770004,
+      viewsGained30d: 4712633,
       channelCreatedAt: "2016-05-13",
     },
     {
@@ -43,7 +43,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 114000,
       subsGained30d: 0,
       growthPct: 0.0,
-      viewsGained30d: 733708,
+      viewsGained30d: 734128,
       channelCreatedAt: "2025-11-15",
     },
     {
@@ -53,17 +53,17 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 1010000,
       subsGained30d: 0,
       growthPct: 0.0,
-      viewsGained30d: 1165537,
+      viewsGained30d: 1092262,
       channelCreatedAt: "2012-02-03",
     },
     {
       channelName: "ТИЛЭКС",
       channelUrl: "https://www.youtube.com/channel/UC5nx4a3ZRjl0qXDMhMdKq6g",
-      topic: "Entertainment, Boxing",
+      topic: "Boxing, Entertainment",
       subscribers: 483000,
       subsGained30d: 0,
       growthPct: 0.0,
-      viewsGained30d: 82149,
+      viewsGained30d: 78394,
       channelCreatedAt: "2016-01-26",
     },
     {
@@ -73,7 +73,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 94700,
       subsGained30d: 0,
       growthPct: 0.0,
-      viewsGained30d: 112702,
+      viewsGained30d: 110605,
       channelCreatedAt: "2022-06-22",
     },
   ],
