@@ -14,10 +14,10 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Candy themed viral meme origins",
@@ -39,6 +39,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["JP", "BR", "KR", "ID"],
+    },
+    {
+      topic: "Prime player comparisons and profiles",
+      growthMultiplier: 65,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MX", "MY", "TH", "ZA"],
     },
     {
       topic: "Vegetable shortening composition and properties",
@@ -81,13 +88,6 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "MX", "PH", "PL"],
-    },
-    {
-      topic: "delores hotdog",
-      growthMultiplier: 20,
-      trust: "high",
-      videoNum: 2017,
-      topCountries: ["US", "GB", "PH", "DE", "MY"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "ambiguity meaning",
@@ -56,6 +56,14 @@ export const relationshipsReport: TikTokReport = {
       topCountries: ["US", "CA", "LK", "AU", "PH"],
     },
     {
+      topic: "My mentality",
+      subcategory: "Psychology",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 3393,
+      topCountries: ["BR", "ID", "MX", "PH", "MY"],
+    },
+    {
       topic: "abdul and his wife",
       subcategory: "Other Relationship Contents",
       growthMultiplier: 8,
@@ -86,14 +94,6 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 245,
       topCountries: ["US", "CA", "AU", "KE", "ZA"],
-    },
-    {
-      topic: "festive gift ideas for close friends",
-      subcategory: "Gifts/Presents",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
   ],
   methodologyNote:

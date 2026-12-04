@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "hailey bieber interview",
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 750,
       trust: "high",
-      videoNum: 14414,
+      videoNum: 462,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -76,7 +76,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 146,
       trust: "high",
-      videoNum: 628,
+      videoNum: 637,
       topCountries: ["DE", "PL", "GB", "IT", "NL"],
     },
     {

@@ -14,10 +14,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Xbox console models and features",
@@ -30,14 +30,14 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       topic: "foldable iPhone Duo reviews and features",
       growthMultiplier: 1900,
       trust: "high",
-      videoNum: 6339,
+      videoNum: 301,
       topCountries: ["US", "ID", "MX", "VN", "BR"],
     },
     {
       topic: "MacBook Air models and specifications",
       growthMultiplier: 257,
       trust: "high",
-      videoNum: 517,
+      videoNum: 534,
       topCountries: ["US", "ID", "VN", "TH", "PH"],
     },
     {

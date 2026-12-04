@@ -14,17 +14,31 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
+    {
+      topic: "evolution of humans",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 811,
+      topCountries: ["US", "PH", "ZA", "ID"],
+    },
     {
       topic: "Caribbean people",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1147,
       topCountries: ["US", "CA", "TT", "JM", "NG"],
+    },
+    {
+      topic: "southsudanese",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 13627,
+      topCountries: ["SS", "US", "UG", "SD"],
     },
     {
       topic: "mexican genetics advantages",
@@ -39,6 +53,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 8422,
       topCountries: ["BD", "ZA", "CA", "SO", "AU"],
+    },
+    {
+      topic: "northern mexican",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 249,
+      topCountries: ["US", "MX", "GB", "DE", "IT"],
     },
     {
       topic: "south Sudanese",
@@ -65,7 +86,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Caribbean people",
+    topic: "evolution of humans",
     audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

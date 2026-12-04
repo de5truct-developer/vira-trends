@@ -14,10 +14,10 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "family friendly beach resort stays",
@@ -37,7 +37,7 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topic: "family-friendly beach resort accommodations",
       growthMultiplier: 3814,
       trust: "high",
-      videoNum: 229,
+      videoNum: 482,
       topCountries: ["US", "TH", "AU", "SG", "ZA"],
     },
     {
@@ -53,6 +53,13 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 272,
       topCountries: ["US", "ID", "PR", "GU"],
+    },
+    {
+      topic: "German hotel and accommodation options",
+      growthMultiplier: 332,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "PH", "GU", "AS"],
     },
     {
       topic: "Sterling Point cast and characters",
@@ -81,13 +88,6 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 352,
       topCountries: ["US", "PR", "AS", "GU"],
-    },
-    {
-      topic: "cruise passenger disappearance news",
-      growthMultiplier: 252,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
   ],
   methodologyNote:

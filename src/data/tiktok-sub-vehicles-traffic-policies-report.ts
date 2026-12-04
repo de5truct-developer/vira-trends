@@ -14,10 +14,10 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "traffic awareness",
@@ -69,10 +69,24 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["SA", "SD", "KW", "IQ"],
     },
     {
+      topic: "driver adjustments for more forgiveness",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "BR", "MX", "ID"],
+    },
+    {
+      topic: "who pays the price of fuel hikes",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 164,
+      topCountries: ["PK", "GB", "SA", "AE"],
+    },
+    {
       topic: "motorcycle accident insurance claims",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: null,
+      videoNum: 292,
       topCountries: ["ID", "MX", "NP", "BD", "PK"],
     },
   ],

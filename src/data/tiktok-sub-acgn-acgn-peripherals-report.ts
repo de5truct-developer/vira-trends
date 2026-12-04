@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "levi's guy poster",
@@ -39,6 +39,27 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 960,
       topCountries: ["US", "CA", "AU", "ZA", "PH"],
+    },
+    {
+      topic: "keebo singing",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 486,
+      topCountries: ["US", "CA", "PH", "AU", "ID"],
+    },
+    {
+      topic: "atlas gundam",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 357,
+      topCountries: ["ID", "PH", "VN", "MY", "TH"],
+    },
+    {
+      topic: "cosplay characters",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 13392,
+      topCountries: ["ID", "PH", "BR", "BD"],
     },
     {
       topic: "cipher cosplay",
@@ -67,27 +88,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 442,
       topCountries: ["RU", "UA", "KZ", "BY", "PH"],
-    },
-    {
-      topic: "mikasa costume",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 554,
-      topCountries: ["US", "GB", "PH", "CA", "DE"],
-    },
-    {
-      topic: "catty noir costume",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 389,
-      topCountries: ["US", "PL", "GB", "BR", "DE"],
-    },
-    {
-      topic: "captain save aho costume",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "IE", "ID"],
     },
   ],
   methodologyNote:

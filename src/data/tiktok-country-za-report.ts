@@ -10,18 +10,27 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const zaCountryReport: TikTokCountryReport = {
   country: "South Africa",
   countryCode: "ZA",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
+    {
+      topic: "Trending videos",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 173,
+      trust: "high",
+      videoNum: 81307,
+      topCountries: ["ZA", "PK", "NG", "GH"],
+    },
     {
       topic: "women's skirt styles and outfit ideas",
       category: "Fashion",
       subcategory: "Fashion Products",
       growthMultiplier: 94,
       trust: "high",
-      videoNum: 757,
+      videoNum: 817,
       topCountries: ["ZA", "NG", "PH", "KE"],
     },
     {
@@ -48,7 +57,7 @@ export const zaCountryReport: TikTokCountryReport = {
       subcategory: "Workplace Skills",
       growthMultiplier: 60,
       trust: "high",
-      videoNum: null,
+      videoNum: 213,
       topCountries: ["US", "ZA", "NG", "GB"],
     },
     {
@@ -96,20 +105,11 @@ export const zaCountryReport: TikTokCountryReport = {
       videoNum: 3912,
       topCountries: ["GB", "ZA", "CA", "AU"],
     },
-    {
-      topic: "African river basin geography and exploration",
-      category: "Tourism",
-      subcategory: "Tourism Sites",
-      growthMultiplier: 37,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "UG", "GH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "women's skirt styles and outfit ideas",
-    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
+    topic: "Trending videos",
+    audience: "unknown 25-34, South Africa (dominant segment, snapshot at collection date)",
   },
 };

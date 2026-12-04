@@ -14,10 +14,10 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "authentic French language and behavior",
@@ -41,10 +41,24 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "MX", "SA"],
     },
     {
+      topic: "Spanish Is Easy memes and rhymes",
+      growthMultiplier: 368,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "MX", "SA"],
+    },
+    {
+      topic: "Mayadere character archetype explained",
+      growthMultiplier: 343,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "CA", "US", "GB"],
+    },
+    {
       topic: "name and brand pronunciation guides",
       growthMultiplier: 100,
       trust: "high",
-      videoNum: 780,
+      videoNum: 795,
       topCountries: ["MX", "CL", "GT", "CO", "EC"],
     },
     {
@@ -74,20 +88,6 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "SA"],
-    },
-    {
-      topic: "French people speaking in public",
-      growthMultiplier: 43,
-      trust: "high",
-      videoNum: 160,
-      topCountries: ["US", "PH", "ID", "MY", "SA"],
-    },
-    {
-      topic: "slang and foreign expression meanings",
-      growthMultiplier: 41,
-      trust: "high",
-      videoNum: 124,
-      topCountries: ["US", "DE", "PL", "GB", "PH"],
     },
   ],
   methodologyNote:

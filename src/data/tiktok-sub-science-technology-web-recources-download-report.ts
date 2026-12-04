@@ -14,10 +14,10 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "nathan family background",
@@ -76,18 +76,18 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
-      topic: "dar e nijat ringtone",
-      growthMultiplier: 2,
+      topic: "Christmas photography and photo ideas",
+      growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "BD", "AE", "MU"],
+      videoNum: 120,
+      topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
-      topic: "live wallpaper to set as wallpaper",
+      topic: "wallpaper 4k photos",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 838,
-      topCountries: ["GH", "NG", "UG", "KE"],
+      videoNum: 1629,
+      topCountries: ["PK", "BD", "LK", "NP"],
     },
   ],
   methodologyNote:

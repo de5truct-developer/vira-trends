@@ -14,10 +14,10 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -65,7 +65,7 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topic: "Sudanese and South Sudanese dance styles",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 802,
+      videoNum: 808,
       topCountries: ["NG", "KE", "GH", "AU", "ZA"],
     },
     {
@@ -76,18 +76,18 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "MY", "PH", "AU"],
     },
     {
-      topic: "simple cheer movement ideas",
-      growthMultiplier: 4,
+      topic: "South sudan dance",
+      growthMultiplier: 5,
       trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "EG", "MY", "BR"],
+      videoNum: 4177,
+      topCountries: ["NG", "US", "KE", "AU", "GH"],
     },
     {
-      topic: "christmas dance 2024",
-      growthMultiplier: 3,
+      topic: "brazilian dances 2022",
+      growthMultiplier: 4,
       trust: "high",
-      videoNum: 486,
-      topCountries: ["PH", "US", "MM", "GB", "ID"],
+      videoNum: 583,
+      topCountries: ["PH", "ID", "MM", "MY", "NP"],
     },
   ],
   methodologyNote:

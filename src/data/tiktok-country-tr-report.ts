@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const trCountryReport: TikTokCountryReport = {
   country: "Turkey",
   countryCode: "TR",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Simple iced latte for busy mornings",
@@ -41,6 +41,15 @@ export const trCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 750,
       topCountries: ["VN", "TR", "ID", "PH"],
+    },
+    {
+      topic: "stepover",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 38,
+      trust: "high",
+      videoNum: 328,
+      topCountries: ["TR", "VN", "ID", "TH", "RO"],
     },
     {
       topic: "my football player",
@@ -95,15 +104,6 @@ export const trCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["TR", "AZ", "TM", "AE"],
-    },
-    {
-      topic: "Projectpan",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 991,
-      topCountries: ["TR", "BR", "US", "GB", "RU"],
     },
   ],
   methodologyNote:

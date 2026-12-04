@@ -14,10 +14,10 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "birthday gifts and present ideas",
@@ -65,14 +65,14 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       topic: "small christmas gift for bf",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 344,
+      videoNum: 390,
       topCountries: ["US", "PH", "AU", "CA", "MK"],
     },
     {
       topic: "men christmas gift ideas",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 1094,
+      videoNum: 1111,
       topCountries: ["US", "CA", "AU", "PH", "JM"],
     },
     {

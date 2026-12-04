@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mmCountryReport: TikTokCountryReport = {
   country: "Myanmar",
   countryCode: "MM",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "men's Henley shirt styles and fit",
@@ -93,7 +93,7 @@ export const mmCountryReport: TikTokCountryReport = {
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 1084,
+      videoNum: 1127,
       topCountries: ["BD", "PK", "MM", "NP"],
     },
     {

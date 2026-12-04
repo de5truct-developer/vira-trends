@@ -14,10 +14,10 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Esmiringhoy Dance Challenge",
@@ -83,11 +83,11 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "MX", "AU", "CA"],
     },
     {
-      topic: "hip hop artist connections",
-      growthMultiplier: 135,
+      topic: "daquancequences",
+      growthMultiplier: 164,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "MM", "BB", "ZA"],
+      topCountries: ["US", "GB", "SA", "DE", "FR"],
     },
   ],
   methodologyNote:

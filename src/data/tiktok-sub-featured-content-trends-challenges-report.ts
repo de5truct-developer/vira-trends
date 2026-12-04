@@ -14,10 +14,10 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "original song or audio source",
@@ -48,6 +48,13 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "GB", "FR", "PL", "IT"],
     },
     {
+      topic: "characters that look like me",
+      growthMultiplier: 28,
+      trust: "high",
+      videoNum: 37559,
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
+    },
+    {
       topic: "thats la peace original",
       growthMultiplier: 26,
       trust: "high",
@@ -72,7 +79,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topic: "original source videos of viral quotes",
       growthMultiplier: 11,
       trust: "high",
-      videoNum: null,
+      videoNum: 771,
       topCountries: ["ZA", "ZW", "SZ"],
     },
     {
@@ -81,13 +88,6 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 839,
       topCountries: ["NG", "GH", "ZM", "CM", "KE"],
-    },
-    {
-      topic: "personal accountability and consequences of actions",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "BR", "MX", "MY"],
     },
   ],
   methodologyNote:

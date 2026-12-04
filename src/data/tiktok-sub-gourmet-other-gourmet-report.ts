@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "mukbang eating video content",
@@ -51,7 +51,7 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topic: "food yelling each other",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 3662,
+      videoNum: 3656,
       topCountries: ["PH", "US", "MY", "CA", "ID"],
     },
     {

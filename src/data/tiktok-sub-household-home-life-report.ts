@@ -14,10 +14,10 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "streaming and gaming chair styles",
@@ -62,6 +62,13 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "ID", "FR"],
     },
     {
+      topic: "Building panels for walls and ceilings",
+      growthMultiplier: 485,
+      trust: "high",
+      videoNum: 1232,
+      topCountries: ["US", "ID", "DE", "MY", "IT"],
+    },
+    {
       topic: "soap and whitening soap reviews",
       growthMultiplier: 446,
       trust: "high",
@@ -69,24 +76,17 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
+      topic: "suspended seating for elevated work",
+      growthMultiplier: 384,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "NL", "DE", "SE"],
+    },
+    {
       topic: "chair products and chair models",
       growthMultiplier: 378,
       trust: "high",
       videoNum: 779,
-      topCountries: ["US", "GB", "NL", "DE", "SE"],
-    },
-    {
-      topic: "bosun chair",
-      growthMultiplier: 377,
-      trust: "high",
-      videoNum: 1098,
-      topCountries: ["US", "GB", "NL", "DE", "SE"],
-    },
-    {
-      topic: "nautical seating and chair types",
-      growthMultiplier: 377,
-      trust: "high",
-      videoNum: null,
       topCountries: ["US", "GB", "NL", "DE", "SE"],
     },
   ],

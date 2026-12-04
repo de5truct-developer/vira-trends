@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "original song or audio source",
@@ -56,6 +56,14 @@ export const featuredContentReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "PL", "IT"],
     },
     {
+      topic: "Stream with Tako",
+      subcategory: "Internet",
+      growthMultiplier: 1033,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "MM", "IR", "UG", "ID"],
+    },
+    {
       topic: "expression of something not working",
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 572,
@@ -86,14 +94,6 @@ export const featuredContentReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TH", "MX", "PH", "ID"],
-    },
-    {
-      topic: "ceej betraying rakai",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 220,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "ZA"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mxCountryReport: TikTokCountryReport = {
   country: "Mexico",
   countryCode: "MX",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -39,7 +39,7 @@ export const mxCountryReport: TikTokCountryReport = {
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 134,
       trust: "high",
-      videoNum: 826,
+      videoNum: 835,
       topCountries: ["US", "MX", "CO", "GT", "EC"],
     },
     {
@@ -50,6 +50,15 @@ export const mxCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "BR", "MX", "ID"],
+    },
+    {
+      topic: "Spanish Is Easy memes and rhymes",
+      category: "Education",
+      subcategory: "Language Learning",
+      growthMultiplier: 83,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "MX", "SA"],
     },
     {
       topic: "concealer products and application",
@@ -84,7 +93,7 @@ export const mxCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 34,
       trust: "high",
-      videoNum: 454,
+      videoNum: 510,
       topCountries: ["VE", "CO", "PE", "MX", "EC"],
     },
     {
@@ -95,15 +104,6 @@ export const mxCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "BR", "PH", "GB"],
-    },
-    {
-      topic: "themed sticker banner designs and inspiration",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Other Hobbies",
-      growthMultiplier: 31,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MX", "BR", "DE"],
     },
   ],
   methodologyNote:

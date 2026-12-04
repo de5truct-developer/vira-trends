@@ -14,16 +14,16 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "hailey bieber interview",
       growthMultiplier: 750,
       trust: "high",
-      videoNum: 14414,
+      videoNum: 462,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const vnCountryReport: TikTokCountryReport = {
   country: "Vietnam",
   countryCode: "VN",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "azelaic acid for acne skincare",
@@ -75,7 +75,7 @@ export const vnCountryReport: TikTokCountryReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 1007,
+      videoNum: 1012,
       topCountries: ["US", "ID", "TH", "VN", "PH"],
     },
     {

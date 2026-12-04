@@ -14,11 +14,18 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
+    {
+      topic: "nia ballet audition",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "SA", "AE"],
+    },
     {
       topic: "nutcracker tools",
       growthMultiplier: 7,
@@ -34,17 +41,24 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "US", "ZA", "MY"],
     },
     {
-      topic: "Nutcracker Christmas decorations and events",
-      growthMultiplier: 5,
+      topic: "developpe ballet",
+      growthMultiplier: 6,
       trust: "high",
-      videoNum: 551,
-      topCountries: ["US", "GB", "ID", "PH", "MX"],
+      videoNum: 312,
+      topCountries: ["PH", "BR", "US", "MX", "AR"],
     },
     {
       topic: "Christmas nutcracker decorations and events",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 491,
+      videoNum: 272,
+      topCountries: ["US", "GB", "ID", "PH", "MX"],
+    },
+    {
+      topic: "Nutcracker Christmas decorations and events",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 551,
       topCountries: ["US", "GB", "ID", "PH", "MX"],
     },
     {
@@ -75,25 +89,11 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "MX", "JP", "CA", "AU"],
     },
-    {
-      topic: "Record-breaking pirouette dance performances",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "BR", "AU", "GB"],
-    },
-    {
-      topic: "Nutcracker stories and adaptations",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["US", "PH", "ID", "GB", "MX"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "nutcracker tools",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "nia ballet audition",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

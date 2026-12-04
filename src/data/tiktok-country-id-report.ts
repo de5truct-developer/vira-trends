@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const idCountryReport: TikTokCountryReport = {
   country: "Indonesia",
   countryCode: "ID",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "where is dad peekaboo",
@@ -48,7 +48,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Other Hobbies",
       growthMultiplier: 293,
       trust: "high",
-      videoNum: 665,
+      videoNum: 853,
       topCountries: ["ID", "TL", "MY", "EG"],
     },
     {
@@ -67,6 +67,15 @@ export const idCountryReport: TikTokCountryReport = {
       growthMultiplier: 220,
       trust: "high",
       videoNum: 632,
+      topCountries: ["ID", "PH", "MY", "EG"],
+    },
+    {
+      topic: "scooter liveries and performance modifications",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 213,
+      trust: "high",
+      videoNum: 670,
       topCountries: ["ID", "PH", "MY", "EG"],
     },
     {
@@ -89,15 +98,6 @@ export const idCountryReport: TikTokCountryReport = {
     },
     {
       topic: "meme character audio clips",
-      category: "Science Knowledge",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 95,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "BR"],
-    },
-    {
-      topic: "mango longhorn sound",
       category: "Science Knowledge",
       subcategory: "Biology Knowledge",
       growthMultiplier: 95,

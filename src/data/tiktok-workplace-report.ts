@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "dream job discovery and ideas",
       subcategory: "Working Industry Market",
       growthMultiplier: 1137,
       trust: "high",
-      videoNum: 104,
+      videoNum: 213,
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
@@ -44,7 +44,7 @@ export const workplaceReport: TikTokReport = {
       subcategory: "Working Industry Market",
       growthMultiplier: 550,
       trust: "high",
-      videoNum: 1637,
+      videoNum: 1582,
       topCountries: ["US", "PH", "GB", "CA", "NL"],
     },
     {
@@ -80,20 +80,20 @@ export const workplaceReport: TikTokReport = {
       topCountries: ["US", "CA", "AU", "PH", "MY"],
     },
     {
+      topic: "creator career development programs",
+      subcategory: "Special Work Types",
+      growthMultiplier: 304,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "JM", "CA"],
+    },
+    {
       topic: "data industry job opportunities",
       subcategory: "Recruitment Information",
       growthMultiplier: 287,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "NG", "KE", "ZA", "GH"],
-    },
-    {
-      topic: "data science and analytical computing fundamentals",
-      subcategory: "Special Work Types",
-      growthMultiplier: 282,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "BR", "MX", "CA"],
     },
   ],
   methodologyNote:

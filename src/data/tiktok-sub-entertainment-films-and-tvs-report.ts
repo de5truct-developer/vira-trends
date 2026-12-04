@@ -14,10 +14,10 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "wellie hunger games",
@@ -37,7 +37,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "dractok",
       growthMultiplier: 146,
       trust: "high",
-      videoNum: 628,
+      videoNum: 637,
       topCountries: ["DE", "PL", "GB", "IT", "NL"],
     },
     {
@@ -58,7 +58,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "Romantic Urdu gaanon ke bol",
       growthMultiplier: 54,
       trust: "high",
-      videoNum: 944,
+      videoNum: 948,
       topCountries: ["NP", "PK", "US", "GB", "BD"],
     },
     {
@@ -86,7 +86,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "newjeans mma 2026",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 1007,
+      videoNum: 1012,
       topCountries: ["US", "ID", "TH", "VN", "PH"],
     },
   ],

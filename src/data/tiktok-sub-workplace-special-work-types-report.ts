@@ -14,10 +14,10 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "discovering ideal careers and dream jobs",
@@ -39,6 +39,13 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PH", "MY"],
+    },
+    {
+      topic: "creator career development programs",
+      growthMultiplier: 304,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "JM", "CA"],
     },
     {
       topic: "data science and analytical computing fundamentals",
@@ -76,18 +83,11 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "PH", "CA", "MY"],
     },
     {
-      topic: "ballet performances and beginner auditions",
-      growthMultiplier: 55,
+      topic: "Creative content development tips and tools",
+      growthMultiplier: 72,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "DE", "ZA"],
-    },
-    {
-      topic: "data science and analytics topics",
-      growthMultiplier: 38,
-      trust: "high",
-      videoNum: 584,
-      topCountries: ["US", "PH", "BR", "MX", "CA"],
+      videoNum: 7012,
+      topCountries: ["ID", "PK", "MM", "BD", "NP"],
     },
   ],
   methodologyNote:

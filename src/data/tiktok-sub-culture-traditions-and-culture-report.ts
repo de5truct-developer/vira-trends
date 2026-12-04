@@ -14,23 +14,23 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Christmas gift and shopping ideas",
       growthMultiplier: 174,
       trust: "high",
-      videoNum: 406,
+      videoNum: 563,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
       topic: "Christmas shopping and gift ideas",
       growthMultiplier: 142,
       trust: "high",
-      videoNum: null,
+      videoNum: 409,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
     {
@@ -58,7 +58,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "holiday present recommendations",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: null,
+      videoNum: 196,
       topCountries: ["US", "CA", "AU", "PH", "NZ"],
     },
     {

@@ -14,17 +14,31 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
+    {
+      topic: "ethiopianwomen",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1234,
+      topCountries: ["ET", "SA", "CA", "AE"],
+    },
     {
       topic: "norwegian woman",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
+    },
+    {
+      topic: "Fine mexican",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 909,
+      topCountries: ["US", "CA", "AU", "MX", "AE"],
     },
     {
       topic: "the most handsome man according to science",
@@ -48,6 +62,20 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["US", "PH", "MX", "ZA", "ID"],
     },
     {
+      topic: "Latino men",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 886,
+      topCountries: ["CA", "PH", "AU", "ZA", "BR"],
+    },
+    {
+      topic: "جمال السعوديات",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 870,
+      topCountries: ["SA", "IQ", "DZ", "EG"],
+    },
+    {
       topic: "beautiful woman science",
       growthMultiplier: 1,
       trust: "high",
@@ -65,7 +93,7 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "norwegian woman",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "ethiopianwomen",
+    audience: "unknown 25-34, Ethiopia (dominant segment, snapshot at collection date)",
   },
 };

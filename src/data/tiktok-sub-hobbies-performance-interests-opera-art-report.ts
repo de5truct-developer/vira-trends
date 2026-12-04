@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "connor coin trick",
@@ -32,6 +32,20 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "AU", "VI", "TH"],
+    },
+    {
+      topic: "magictok",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1062,
+      topCountries: ["BR", "KE", "ID", "ZA"],
+    },
+    {
+      topic: "reading your mind",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 602,
+      topCountries: ["PH", "ZA", "MY", "ID"],
     },
     {
       topic: "خدع سهلة لخلفيات مع صوت وحركة",
@@ -60,6 +74,13 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "CA", "GB", "AU"],
+    },
+    {
+      topic: "agt turquoise 77 card trick",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "CA", "AU"],
     },
     {
       topic: "mystery envelope number magic trick",

@@ -14,10 +14,10 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "step by step pop choreography tutorials",
@@ -72,7 +72,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       topic: "easy trending dance tutorials for 2026",
       growthMultiplier: 139,
       trust: "high",
-      videoNum: 160,
+      videoNum: 378,
       topCountries: ["US", "SE", "NL", "GB", "PH"],
     },
     {

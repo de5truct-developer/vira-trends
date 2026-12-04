@@ -14,10 +14,10 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Quirky monster plush toy introductions",
@@ -44,7 +44,7 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       topic: "clay cracking craft tutorials",
       growthMultiplier: 780,
       trust: "high",
-      videoNum: 639,
+      videoNum: 674,
       topCountries: ["US", "PH", "ID", "CA", "AU"],
     },
     {

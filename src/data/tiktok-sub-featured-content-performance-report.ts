@@ -14,10 +14,10 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
-  windowStart: "2026-10-19",
+  computedAt: "2026-12-03T19:10:38Z",
+  windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "humorous holiday gift ideas",
@@ -48,6 +48,13 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "CA", "PH", "ZA"],
     },
     {
+      topic: "funny bangla tiktok",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 2217,
+      topCountries: ["BD", "US", "SA", "MY"],
+    },
+    {
       topic: "shock humor",
       growthMultiplier: 1,
       trust: "high",
@@ -58,7 +65,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "funny humor entertainment content",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1209,
+      videoNum: 1218,
       topCountries: ["PH", "US", "PK", "ID", "ET"],
     },
   ],

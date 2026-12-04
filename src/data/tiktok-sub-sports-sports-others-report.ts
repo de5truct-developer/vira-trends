@@ -14,10 +14,10 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "sports themed advertisement clips",
@@ -39,6 +39,20 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 292,
       topCountries: ["US", "PR", "CA", "PH", "AU"],
+    },
+    {
+      topic: "FunnySports",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 507,
+      topCountries: ["BD", "IQ", "ET", "BR"],
+    },
+    {
+      topic: "What I pack for a long game day",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "IT", "PH", "FR", "GB"],
     },
     {
       topic: "WomenSport",
@@ -74,20 +88,6 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "CA", "NZ", "PH"],
-    },
-    {
-      topic: "أفضل لحظات الحفل الشاطئي",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 192,
-      topCountries: ["BR", "MX", "PE", "NL", "CO"],
-    },
-    {
-      topic: "the diamond poirier",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 454,
-      topCountries: ["ID", "MX", "US", "BR", "VN"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "cute aesthetic pencil cases",
@@ -25,6 +25,13 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 660,
       topCountries: ["JP", "MY", "ID", "PH"],
+    },
+    {
+      topic: "Cute and useful stationery finds",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "ID", "IL"],
     },
     {
       topic: "jelly notebook",
@@ -48,6 +55,13 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "EG", "MY", "MX", "TR"],
     },
     {
+      topic: "muji 2027 planner a6",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "MY", "TH", "ID"],
+    },
+    {
       topic: "Christmas squishy gifts and toys",
       growthMultiplier: 4,
       trust: "high",
@@ -69,25 +83,11 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["AU", "CA", "BR", "ID", "GB"],
     },
     {
-      topic: "original school essentials trend video",
-      growthMultiplier: 2,
+      topic: "Cubicle",
+      growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "MY"],
-    },
-    {
-      topic: "year planner 2027",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 300,
-      topCountries: ["LK", "TH", "MY", "ZA"],
-    },
-    {
-      topic: "essential school supplies and accessories",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "MY"],
+      videoNum: 703,
+      topCountries: ["PH", "ID", "MY", "NG", "CA"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "uterus preserved",
@@ -76,18 +76,18 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "CA", "MY", "AU", "TH"],
     },
     {
+      topic: "extracting dna at home",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 381,
+      topCountries: ["US", "PH", "CA", "ZA", "ID"],
+    },
+    {
       topic: "what is limerence",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 945,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
-    },
-    {
-      topic: "celiac diseases",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA", "SA"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gbCountryReport: TikTokCountryReport = {
   country: "United Kingdom",
   countryCode: "GB",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "shorts for petite body sizes",
@@ -21,7 +21,7 @@ export const gbCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 479,
       trust: "high",
-      videoNum: 1107,
+      videoNum: 1174,
       topCountries: ["US", "GB", "DE", "PH", "IT"],
     },
     {
@@ -30,7 +30,7 @@ export const gbCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 204,
       trust: "high",
-      videoNum: 3003,
+      videoNum: 3156,
       topCountries: ["US", "GB", "DE", "PH", "IT"],
     },
     {
@@ -66,7 +66,7 @@ export const gbCountryReport: TikTokCountryReport = {
       subcategory: "Games",
       growthMultiplier: 29,
       trust: "high",
-      videoNum: 1138,
+      videoNum: 1154,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {

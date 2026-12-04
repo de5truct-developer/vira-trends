@@ -14,10 +14,10 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "returning to school stories",
@@ -76,18 +76,18 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "PR", "ZA"],
     },
     {
+      topic: "college falling and academic decline",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: 276,
+      topCountries: ["US", "CA", "AU", "GB", "PH"],
+    },
+    {
       topic: "graduation ceremonies and procession information",
       growthMultiplier: 18,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "MY", "CA", "JM"],
-    },
-    {
-      topic: "benjamin franklin high school video",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "CA", "NL"],
     },
   ],
   methodologyNote:

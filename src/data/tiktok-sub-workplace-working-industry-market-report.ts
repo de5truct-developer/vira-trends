@@ -14,16 +14,16 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "dream job discovery and ideas",
       growthMultiplier: 1137,
       trust: "high",
-      videoNum: 104,
+      videoNum: 213,
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
@@ -37,7 +37,7 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       topic: "actuary career information",
       growthMultiplier: 550,
       trust: "high",
-      videoNum: 1637,
+      videoNum: 1582,
       topCountries: ["US", "PH", "GB", "CA", "NL"],
     },
     {
@@ -79,15 +79,15 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       topic: "corporate jobs and careers",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: null,
+      videoNum: 192,
       topCountries: ["ZA", "KE", "PH", "NG"],
     },
     {
-      topic: "career dreams and aspirations",
+      topic: "work from home opportunities",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "US", "GT", "CA"],
+      videoNum: 14526,
+      topCountries: ["VE", "US", "PE", "CO", "MX"],
     },
   ],
   methodologyNote:

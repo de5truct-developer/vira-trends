@@ -14,16 +14,16 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
       growthMultiplier: 25234,
       trust: "high",
-      videoNum: 1410,
+      videoNum: 6740,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
@@ -34,10 +34,17 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
+      topic: "open world crime game gameplay footage",
+      growthMultiplier: 1917,
+      trust: "high",
+      videoNum: 866,
+      topCountries: ["US", "PH", "BR", "MY", "CA"],
+    },
+    {
       topic: "GTA 6 comedy and humorous gameplay clips",
       growthMultiplier: 1581,
       trust: "high",
-      videoNum: 867,
+      videoNum: 779,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -76,18 +83,11 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["IT", "US", "IQ", "FR", "SA"],
     },
     {
-      topic: "ball kicking simulator gameplay",
-      growthMultiplier: 52,
+      topic: "kai cenat gta marathon",
+      growthMultiplier: 61,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
-    {
-      topic: "gta 6 cars",
-      growthMultiplier: 39,
-      trust: "high",
-      videoNum: 1138,
-      topCountries: ["US", "GB", "DE", "FR", "IT"],
+      topCountries: ["US", "GB", "SE", "DE", "PH"],
     },
   ],
   methodologyNote:

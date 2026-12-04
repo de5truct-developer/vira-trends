@@ -14,10 +14,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "food market shopping and dining",
@@ -76,18 +76,18 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "CA"],
     },
     {
+      topic: "new product launches and arrivals",
+      growthMultiplier: 46,
+      trust: "high",
+      videoNum: 998,
+      topCountries: ["US", "CA", "AU", "VN", "PH"],
+    },
+    {
       topic: "shopping wishlists and product picks",
       growthMultiplier: 35,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA", "ZA"],
-    },
-    {
-      topic: "children's specialty stores and shopping",
-      growthMultiplier: 31,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
   ],
   methodologyNote:

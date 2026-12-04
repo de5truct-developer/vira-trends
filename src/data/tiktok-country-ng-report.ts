@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ngCountryReport: TikTokCountryReport = {
   country: "Nigeria",
   countryCode: "NG",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "TikTok profile and video banner setup",
@@ -39,7 +39,7 @@ export const ngCountryReport: TikTokCountryReport = {
       subcategory: "Workplace Skills",
       growthMultiplier: 100,
       trust: "high",
-      videoNum: null,
+      videoNum: 213,
       topCountries: ["US", "ZA", "NG", "GB"],
     },
     {
@@ -73,7 +73,7 @@ export const ngCountryReport: TikTokCountryReport = {
       topic: "canvas skirt",
       category: "Fashion",
       subcategory: "Fashion Products",
-      growthMultiplier: 70,
+      growthMultiplier: 47,
       trust: "high",
       videoNum: 710,
       topCountries: ["PH", "ZA", "MY", "NG"],
@@ -82,7 +82,7 @@ export const ngCountryReport: TikTokCountryReport = {
       topic: "duendes in real life",
       category: "Science Knowledge",
       subcategory: "Unresolved Mysteries",
-      growthMultiplier: 25,
+      growthMultiplier: 27,
       trust: "high",
       videoNum: 1027,
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
@@ -93,7 +93,7 @@ export const ngCountryReport: TikTokCountryReport = {
       subcategory: "Fitness",
       growthMultiplier: 19,
       trust: "high",
-      videoNum: 38981,
+      videoNum: 40356,
       topCountries: ["NG", "BD", "ET", "PK"],
     },
     {

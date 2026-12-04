@@ -14,10 +14,10 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "lotus nail style and salons",
@@ -55,6 +55,13 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "PH", "BR"],
     },
     {
+      topic: "trendy haircut styles and techniques",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PL", "ZA", "DE", "GB"],
+    },
+    {
       topic: "bedroom birthday decorations and surprise setups",
       growthMultiplier: 6,
       trust: "high",
@@ -81,13 +88,6 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["NP", "PK", "AE", "ID", "US"],
-    },
-    {
-      topic: "romantic birthday surprise room decorations",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 1012,
-      topCountries: ["US", "PH", "TH", "ID", "PK"],
     },
   ],
   methodologyNote:

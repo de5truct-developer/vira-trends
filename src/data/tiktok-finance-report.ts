@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "What corruption means for buyers",
@@ -36,7 +36,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Other Finance",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 7977,
+      videoNum: 7989,
       topCountries: ["US", "ZA", "NG", "GH", "UG"],
     },
     {
@@ -56,11 +56,27 @@ export const financeReport: TikTokReport = {
       topCountries: ["PK", "US", "PH", "KE"],
     },
     {
+      topic: "how to start your own business",
+      subcategory: "Financial Pan Knowledge",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1364,
+      topCountries: ["US", "ZA", "GH", "NG"],
+    },
+    {
+      topic: "ground pound",
+      subcategory: "Other Finance",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 180,
+      topCountries: ["BR", "CA", "PH", "MX", "ID"],
+    },
+    {
       topic: "Personal budget planning and expense management",
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 140,
+      videoNum: 358,
       topCountries: ["PH", "ID", "NG", "GE"],
     },
     {
@@ -72,28 +88,12 @@ export const financeReport: TikTokReport = {
       topCountries: ["BD", "ET", "PK", "MM"],
     },
     {
-      topic: "market today",
+      topic: "10 million dollars",
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1021,
-      topCountries: ["US", "CA", "BD", "SG", "NG"],
-    },
-    {
-      topic: "high profit business ideas",
-      subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1102,
-      topCountries: ["MX", "PH", "NG", "PK", "GT"],
-    },
-    {
-      topic: "bernie madoff\\'s ponzi scheme",
-      subcategory: "Gossip of Finance Industry",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "ES", "CA", "ZA"],
+      videoNum: 3560,
+      topCountries: ["ID", "US", "MY", "BD"],
     },
   ],
   methodologyNote:

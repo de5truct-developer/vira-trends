@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "career growth in shipping",
@@ -48,7 +48,7 @@ export const thCountryReport: TikTokCountryReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 598,
+      videoNum: 842,
       topCountries: ["ID", "MY", "TH", "VN", "SA"],
     },
     {
@@ -66,7 +66,7 @@ export const thCountryReport: TikTokCountryReport = {
       subcategory: "Stories/Posting Captions",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 1117,
+      videoNum: 1109,
       topCountries: ["VN", "ID", "TH", "PH", "US"],
     },
     {
@@ -93,7 +93,7 @@ export const thCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Tutorials",
       growthMultiplier: 7,
       trust: "high",
-      videoNum: 1172,
+      videoNum: 1177,
       topCountries: ["JP", "ID", "BR", "PH", "TH"],
     },
     {

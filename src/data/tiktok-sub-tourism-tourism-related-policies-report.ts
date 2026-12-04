@@ -14,10 +14,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Complimentary cruise offers and eligibility",
@@ -32,6 +32,13 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "BR", "PH"],
+    },
+    {
+      topic: "emigration",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1193,
+      topCountries: ["SN", "US", "BD", "PH"],
     },
     {
       topic: "what travel in afghanistan reveals",
@@ -76,18 +83,11 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "GB", "PK", "NG"],
     },
     {
-      topic: "who qualifies for a uk visit visa",
+      topic: "Easy guide for first-time visitors",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 385,
-      topCountries: ["ID", "GB", "PK", "NG"],
-    },
-    {
-      topic: "passport process",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 896,
-      topCountries: ["US", "PH", "PK", "NP", "KE"],
+      videoNum: 156,
+      topCountries: ["MY", "ID", "SG", "BN"],
     },
   ],
   methodologyNote:

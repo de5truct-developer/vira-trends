@@ -14,16 +14,16 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Thanksgiving events and celebrations",
       growthMultiplier: 898,
       trust: "high",
-      videoNum: 914,
+      videoNum: 1183,
       topCountries: ["US", "CA", "AU", "GB", "AE"],
     },
     {
@@ -58,7 +58,7 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topic: "swimming pools filled with soft drinks",
       growthMultiplier: 400,
       trust: "high",
-      videoNum: 871,
+      videoNum: 378,
       topCountries: ["PH", "KH", "GB", "US", "MM"],
     },
     {

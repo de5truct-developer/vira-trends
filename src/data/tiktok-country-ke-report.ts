@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const keCountryReport: TikTokCountryReport = {
   country: "Kenya",
   countryCode: "KE",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "duendes in real life",
@@ -41,6 +41,24 @@ export const keCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ZA", "NG", "GH", "KE"],
+    },
+    {
+      topic: "modern design ideas for unconventional homes",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 394,
+      topCountries: ["US", "KE", "ZA", "GB"],
+    },
+    {
+      topic: "EveningRoutine",
+      category: "Household",
+      subcategory: "Home Life",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 904,
+      topCountries: ["US", "GB", "KE", "NG"],
     },
     {
       topic: "Capri pant",
@@ -86,24 +104,6 @@ export const keCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["KE", "SA", "ZA", "TZ"],
-    },
-    {
-      topic: "tiki tiki challenge",
-      category: "Dance",
-      subcategory: "Dance Trend",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 947,
-      topCountries: ["KE", "NG", "KH", "GH", "ZA"],
-    },
-    {
-      topic: "ramos crying when ronaldo was leaving",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NG", "GH", "ZA", "KE"],
     },
   ],
   methodologyNote:

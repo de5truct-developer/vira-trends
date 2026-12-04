@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const myCountryReport: TikTokCountryReport = {
   country: "Malaysia",
   countryCode: "MY",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "anime character personality archetypes explained",
@@ -102,7 +102,7 @@ export const myCountryReport: TikTokCountryReport = {
       subcategory: "Galleries and Exhibitions",
       growthMultiplier: 56,
       trust: "high",
-      videoNum: null,
+      videoNum: 653,
       topCountries: ["PH", "US", "MY", "GB", "DE"],
     },
   ],

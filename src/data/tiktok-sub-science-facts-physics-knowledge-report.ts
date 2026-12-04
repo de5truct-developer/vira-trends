@@ -14,10 +14,10 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "turning graphite into graphene",
@@ -25,6 +25,13 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 902,
       topCountries: ["US", "PH", "CA", "AU", "MY"],
+    },
+    {
+      topic: "atoms lining up perfectly",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 507,
+      topCountries: ["GB", "PH", "CA", "DE", "IT"],
     },
     {
       topic: "Hemi-Sync audio and meditation",
@@ -37,7 +44,7 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "MYCHEMICALROMANCE",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1303,
+      videoNum: 1345,
       topCountries: ["US", "ID", "MY", "CA", "PH"],
     },
     {
@@ -46,6 +53,27 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 706,
       topCountries: ["US", "PH", "FR", "GB", "DE"],
+    },
+    {
+      topic: "atoms perfectly lining up footage",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1069,
+      topCountries: ["PH", "MY", "ID", "CA", "AU"],
+    },
+    {
+      topic: "how dredging ships move sand fast",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["DZ", "MX", "BR", "CO", "AR"],
+    },
+    {
+      topic: "NuclearEnergy",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 696,
+      topCountries: ["US", "BR", "PH", "CA", "AU"],
     },
     {
       topic: "explaining step-powered energy",
@@ -60,34 +88,6 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ES", "GB", "ID"],
-    },
-    {
-      topic: "faster than light",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ID", "VN", "GB"],
-    },
-    {
-      topic: "what makes physics feel so difficult",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 160,
-      topCountries: ["PH", "NG", "SA", "MY", "GB"],
-    },
-    {
-      topic: "Solar Energy",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 22545,
-      topCountries: ["US", "NG", "PK", "MM", "PE"],
-    },
-    {
-      topic: "steganography clancy",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 708,
-      topCountries: ["US", "PR", "GU", "AT"],
     },
   ],
   methodologyNote:

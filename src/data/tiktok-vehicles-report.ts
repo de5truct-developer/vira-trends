@@ -10,17 +10,25 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const vehiclesReport: TikTokReport = {
   category: "Vehicles & Transportation",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
+    {
+      topic: "motor mount",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 4420,
+      trust: "high",
+      videoNum: 813,
+      topCountries: ["US", "GB", "CA", "AU", "IE"],
+    },
     {
       topic: "skin for drag bike 201m sunmori",
       subcategory: "Transport Equipment",
       growthMultiplier: 3517,
       trust: "high",
-      videoNum: 768,
+      videoNum: 791,
       topCountries: ["PH", "ID", "SA", "MY"],
     },
     {
@@ -28,7 +36,7 @@ export const vehiclesReport: TikTokReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 3149,
       trust: "high",
-      videoNum: 724,
+      videoNum: 736,
       topCountries: ["US", "AU", "CA", "NG"],
     },
     {
@@ -68,7 +76,7 @@ export const vehiclesReport: TikTokReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 1454,
       trust: "high",
-      videoNum: null,
+      videoNum: 225,
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
@@ -84,22 +92,14 @@ export const vehiclesReport: TikTokReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 906,
       trust: "high",
-      videoNum: 1115,
+      videoNum: 1116,
       topCountries: ["US", "FR", "GB", "DE", "NL"],
-    },
-    {
-      topic: "sir is this your car",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 729,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MY", "PH", "ID", "SA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "skin for drag bike 201m sunmori",
-    audience: "unknown 25-34, Philippines (dominant segment, snapshot at collection date)",
+    topic: "motor mount",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

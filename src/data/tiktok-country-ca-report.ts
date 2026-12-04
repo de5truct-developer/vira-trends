@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const caCountryReport: TikTokCountryReport = {
   country: "Canada",
   countryCode: "CA",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Starbucks grilled cheese recipes and reviews",
@@ -61,6 +61,15 @@ export const caCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
+      topic: "pick another protein",
+      category: "Healthcare",
+      subcategory: "Pan-health",
+      growthMultiplier: 101,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "PH", "AU"],
+    },
+    {
       topic: "anime character personality archetypes explained",
       category: "Education",
       subcategory: "Language Learning",
@@ -95,15 +104,6 @@ export const caCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "MX"],
-    },
-    {
-      topic: "okay so theres a 56 old woman here",
-      category: "TikTok's Featured Content",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 54,
-      trust: "high",
-      videoNum: 285,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
   ],
   methodologyNote:

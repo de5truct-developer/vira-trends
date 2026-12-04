@@ -14,10 +14,10 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "predictions and expectations for 2028",
@@ -55,11 +55,25 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "PH", "GB", "FR"],
     },
     {
+      topic: "Indonesian university tuition schedules",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DZ", "CA", "AU", "PH"],
+    },
+    {
       topic: "things happening in 2026",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 2338,
       topCountries: ["US", "ZA", "PH", "CA"],
+    },
+    {
+      topic: "2026 videos",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 7639,
+      topCountries: ["ES", "MX", "PH", "VE"],
     },
     {
       topic: "nasa confirm 3 days darkness 2026",
@@ -74,20 +88,6 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "CA", "AU", "ZA"],
-    },
-    {
-      topic: "August 2026 date speculation trends",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "ZA", "AU"],
-    },
-    {
-      topic: "calendario 2026 the economist",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BR", "PE", "CO", "US", "MX"],
     },
   ],
   methodologyNote:

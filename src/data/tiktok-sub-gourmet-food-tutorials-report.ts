@@ -14,10 +14,10 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Kardashian celebrity cake designs",
@@ -69,6 +69,13 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "PH", "ZA"],
     },
     {
+      topic: "vegan turkey recipes and alternatives",
+      growthMultiplier: 450,
+      trust: "high",
+      videoNum: 285,
+      topCountries: ["US", "ID", "GB", "PH", "ZA"],
+    },
+    {
       topic: "High-fiber food recommendations",
       growthMultiplier: 410,
       trust: "high",
@@ -81,13 +88,6 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "BR", "MX", "ID"],
-    },
-    {
-      topic: "celebrity baking and food tasting",
-      growthMultiplier: 385,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "AS", "GU"],
     },
   ],
   methodologyNote:

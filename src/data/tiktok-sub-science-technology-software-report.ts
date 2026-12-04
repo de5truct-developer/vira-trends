@@ -14,10 +14,10 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "learning piano through apps and virtual keyboards",
@@ -86,7 +86,7 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topic: "TikTok banner creation tutorials",
       growthMultiplier: 301,
       trust: "high",
-      videoNum: null,
+      videoNum: 518,
       topCountries: ["US", "PH", "GB", "NG", "PK"],
     },
   ],

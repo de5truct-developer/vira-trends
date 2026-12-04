@@ -14,11 +14,18 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
+    {
+      topic: "knocking in space",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 389,
+      topCountries: ["US", "PH", "GB", "ID", "MY"],
+    },
     {
       topic: "how to see stereograms",
       growthMultiplier: 2,
@@ -62,6 +69,13 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["TH", "ID", "MY", "JP"],
     },
     {
+      topic: "celestron",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 583,
+      topCountries: ["TR", "ID", "SA", "MX", "VN"],
+    },
+    {
       topic: "sun real footage",
       growthMultiplier: 1,
       trust: "high",
@@ -75,18 +89,11 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       videoNum: null,
       topCountries: ["PH", "ID", "PK", "MY"],
     },
-    {
-      topic: "climate clock 00 00 00",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 494,
-      topCountries: ["IT", "DE", "RO", "US"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "how to see stereograms",
+    topic: "knocking in space",
     audience: "unknown 25-34, Philippines (dominant segment, snapshot at collection date)",
   },
 };

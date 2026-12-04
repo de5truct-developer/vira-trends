@@ -14,10 +14,10 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Krampus festival traditions in Austria",
@@ -48,6 +48,13 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CI", "SN", "FR"],
     },
     {
+      topic: "Sebastian Telfair",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: 410,
+      topCountries: ["CA", "PH", "AU", "ZA", "NZ"],
+    },
+    {
       topic: "drake tour dates 2027 tickets",
       growthMultiplier: 20,
       trust: "high",
@@ -58,7 +65,7 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "musical theater ",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: 2467,
+      videoNum: 2471,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
@@ -81,13 +88,6 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "ID", "PH"],
-    },
-    {
-      topic: "Krampus festivals and events",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "ID", "AR", "MY"],
     },
   ],
   methodologyNote:

@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const hobbiesReport: TikTokReport = {
   category: "Personal Interests and Hobbies",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "color combination ideas and palettes",
       subcategory: "Art related Interests",
       growthMultiplier: 3116,
       trust: "high",
-      videoNum: 639,
+      videoNum: 503,
       topCountries: ["US", "DE", "GB", "FR", "IT"],
     },
     {
@@ -44,7 +44,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Other Hobbies",
       growthMultiplier: 1945,
       trust: "high",
-      videoNum: null,
+      videoNum: 245,
       topCountries: ["US", "MX", "FR", "GB", "CO"],
     },
     {
@@ -76,7 +76,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "DIY",
       growthMultiplier: 1038,
       trust: "high",
-      videoNum: 2157,
+      videoNum: 2149,
       topCountries: ["US", "GB", "CA", "NL", "DE"],
     },
     {
@@ -92,7 +92,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Toys",
       growthMultiplier: 780,
       trust: "high",
-      videoNum: 639,
+      videoNum: 674,
       topCountries: ["US", "PH", "ID", "CA", "AU"],
     },
   ],

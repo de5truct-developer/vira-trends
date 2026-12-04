@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const pkCountryReport: TikTokCountryReport = {
   country: "Pakistan",
   countryCode: "PK",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Romantic Urdu gaanon ke bol",
@@ -21,7 +21,7 @@ export const pkCountryReport: TikTokCountryReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 77,
       trust: "high",
-      videoNum: 944,
+      videoNum: 948,
       topCountries: ["NP", "PK", "US", "GB", "BD"],
     },
     {
@@ -52,6 +52,15 @@ export const pkCountryReport: TikTokCountryReport = {
       topCountries: ["ID", "PK", "BD", "NP", "NG"],
     },
     {
+      topic: "saab cars",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 31,
+      trust: "high",
+      videoNum: 1247,
+      topCountries: ["US", "PK", "NG", "ZA", "ID"],
+    },
+    {
       topic: "copy-paste ChatGPT prompts",
       category: "Science and Technology",
       subcategory: "Software",
@@ -75,7 +84,7 @@ export const pkCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Tutorials",
       growthMultiplier: 16,
       trust: "high",
-      videoNum: 1991,
+      videoNum: 2036,
       topCountries: ["PK", "NG", "ID", "SA"],
     },
     {
@@ -84,7 +93,7 @@ export const pkCountryReport: TikTokCountryReport = {
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 997,
+      videoNum: 996,
       topCountries: ["PK", "US", "NG", "KE"],
     },
     {
@@ -95,15 +104,6 @@ export const pkCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 3073,
       topCountries: ["MY", "PK", "PH", "ID", "KH"],
-    },
-    {
-      topic: "Mirror effect",
-      category: "Science and Technology",
-      subcategory: "Software",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 947,
-      topCountries: ["PK", "US", "NP", "BD", "ID"],
     },
   ],
   methodologyNote:

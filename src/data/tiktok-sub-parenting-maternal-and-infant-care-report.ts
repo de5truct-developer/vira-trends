@@ -14,16 +14,16 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "secret.pumping",
       growthMultiplier: 3284,
       trust: "high",
-      videoNum: 1961,
+      videoNum: 2081,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
@@ -72,7 +72,7 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       topic: "kids smashing balloons toys",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1084,
+      videoNum: 1127,
       topCountries: ["BD", "PK", "MM", "NP"],
     },
     {
@@ -83,11 +83,11 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       topCountries: ["AU", "CA", "NZ", "US"],
     },
     {
-      topic: "Kids gift ideas",
+      topic: "new mom life",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 4193,
-      topCountries: ["PH", "MY", "US", "PK", "AU"],
+      videoNum: null,
+      topCountries: ["US", "ID", "EG", "CA"],
     },
   ],
   methodologyNote:

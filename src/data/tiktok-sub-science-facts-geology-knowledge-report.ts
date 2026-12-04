@@ -14,10 +14,10 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "imágenes reales de olas gigantes",
@@ -32,6 +32,13 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1105,
       topCountries: ["ID", "MY", "SG", "JP"],
+    },
+    {
+      topic: "the north sea oil rigs",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "AU", "SA", "ZA", "CA"],
     },
     {
       topic: "volcanoes and volcanic rock formations",
@@ -65,8 +72,15 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "Snowing",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 2027,
+      videoNum: 2036,
       topCountries: ["GB", "CA", "AU", "PH", "SE"],
+    },
+    {
+      topic: "FeverDream",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 628,
+      topCountries: ["GB", "PH", "MX", "ID"],
     },
     {
       topic: "mid terms in 2026 map today",
@@ -74,20 +88,6 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US"],
-    },
-    {
-      topic: "fire whirl phenomena and visuals",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ZA", "CA", "AU"],
-    },
-    {
-      topic: "the rainbow",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1145,
-      topCountries: ["SA", "MM", "BD", "PH", "ID"],
     },
   ],
   methodologyNote:

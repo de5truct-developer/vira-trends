@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ghCountryReport: TikTokCountryReport = {
   country: "Ghana",
   countryCode: "GH",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "ghana cedis new design",
@@ -26,11 +26,11 @@ export const ghCountryReport: TikTokCountryReport = {
     },
     {
       topic: "I WANT TO GO VIRAL",
-      category: "TikTok's Featured Content",
-      subcategory: "Others TikTok and Video Contents",
+      category: "Uncategorized",
+      subcategory: "Uncategorized",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 2044756,
+      videoNum: 2044626,
       topCountries: ["US", "NG", "GH", "GB", "UG"],
     },
     {
@@ -61,6 +61,15 @@ export const ghCountryReport: TikTokCountryReport = {
       topCountries: ["NG", "GH", "ZM", "CM", "KE"],
     },
     {
+      topic: "ghana jollof tiktok",
+      category: "Gourmet",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 811,
+      topCountries: ["GH", "GB", "DE", "AE"],
+    },
+    {
       topic: "olise reaction to musiala fainting",
       category: "Sports",
       subcategory: "Physical Sports",
@@ -79,6 +88,15 @@ export const ghCountryReport: TikTokCountryReport = {
       topCountries: ["NG", "GH", "ZA", "KE"],
     },
     {
+      topic: "koal rice and cloves remedy",
+      category: "Healthcare",
+      subcategory: "Pan-health",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GH", "GB", "AE", "CA"],
+    },
+    {
       topic: "Viral creator identification and social media profiles",
       category: "Fashion",
       subcategory: "Fashion Products",
@@ -86,24 +104,6 @@ export const ghCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 847,
       topCountries: ["NG", "GH", "US", "GB"],
-    },
-    {
-      topic: "live wallpaper to set as wallpaper",
-      category: "Science and Technology",
-      subcategory: "Web Recources Download",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 838,
-      topCountries: ["GH", "NG", "UG", "KE"],
-    },
-    {
-      topic: "CapCut Try This Template",
-      category: "Science and Technology",
-      subcategory: "Software",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 114801,
-      topCountries: ["NG", "KE", "UG", "GH"],
     },
   ],
   methodologyNote:

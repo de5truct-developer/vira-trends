@@ -14,10 +14,10 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Budget birthday getaway ideas",
@@ -44,7 +44,7 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topic: "romantic destinations for couple outings",
       growthMultiplier: 60,
       trust: "high",
-      videoNum: 160,
+      videoNum: 332,
       topCountries: ["MX", "CO", "PE", "MM", "EC"],
     },
     {
@@ -65,7 +65,7 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topic: "Vietnam travel destinations and tour experiences",
       growthMultiplier: 20,
       trust: "high",
-      videoNum: 591,
+      videoNum: 613,
       topCountries: ["PH", "VN", "AU", "MY", "SG"],
     },
     {

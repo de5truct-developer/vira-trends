@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -25,12 +25,21 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["US", "AR", "MX", "PK"],
     },
     {
+      topic: "testing viral sound cleaning hacks",
+      category: "Household",
+      subcategory: "Home Life",
+      growthMultiplier: 146,
+      trust: "high",
+      videoNum: 665,
+      topCountries: ["PK", "ET", "AR", "US"],
+    },
+    {
       topic: "prince albret piercing",
       category: "Fashion",
       subcategory: "Fashion Products",
       growthMultiplier: 11,
       trust: "high",
-      videoNum: 1061,
+      videoNum: 1069,
       topCountries: ["US", "FR", "MX", "CO", "AR"],
     },
     {
@@ -95,15 +104,6 @@ export const arCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "CO", "CL", "AR"],
-    },
-    {
-      topic: "HairInfluencer",
-      category: "Fashion",
-      subcategory: "Fashion Tutorials",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 356,
-      topCountries: ["ZA", "AR", "NG", "JM"],
     },
   ],
   methodologyNote:

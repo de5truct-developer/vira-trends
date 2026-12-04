@@ -14,10 +14,10 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "iec payment salary",
@@ -34,11 +34,25 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "UM"],
     },
     {
+      topic: "copterbank interview",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "MM", "NG", "MY"],
+    },
+    {
       topic: "petition signing link access",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "CL", "US", "HN"],
+    },
+    {
+      topic: "what is a nda contract",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 340,
+      topCountries: ["US", "GB", "JM", "CA", "TT"],
     },
     {
       topic: "going to work while sick",
@@ -55,6 +69,13 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["SA", "IQ", "DZ", "LY"],
     },
     {
+      topic: "tattoos and work concerns abroad",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MM", "ID", "PK", "BR"],
+    },
+    {
       topic: "teacher compensation and low pay concerns",
       growthMultiplier: 2,
       trust: "high",
@@ -62,32 +83,11 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "CA"],
     },
     {
-      topic: "salaries in biomedical careers",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 269,
-      topCountries: ["US", "KH", "KE", "GH", "ZA"],
-    },
-    {
-      topic: "bernadette banner job explain",
+      topic: "how much is a pension for a teacher",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "AU"],
-    },
-    {
-      topic: "what I lack in experience I make up for in integrity",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 241,
-      topCountries: ["US", "CA", "PH", "GB", "ID"],
-    },
-    {
-      topic: "what salary says about job value",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 112,
-      topCountries: ["ID", "MY", "BR", "MX"],
+      topCountries: ["ZA", "US", "CA", "KE"],
     },
   ],
   methodologyNote:

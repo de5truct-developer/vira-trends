@@ -14,10 +14,10 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "study drills that help in let 2026",
@@ -34,11 +34,32 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "ID", "DE", "SE", "FR"],
     },
     {
+      topic: "accounting exam",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 924,
+      topCountries: ["PH", "BD", "ZA", "AU", "MY"],
+    },
+    {
+      topic: "student exam results reactions",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "AU", "KE", "NZ"],
+    },
+    {
       topic: "nclex exam",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1241,
+      videoNum: 1245,
       topCountries: ["PH", "NP", "NG", "CA", "GH"],
+    },
+    {
+      topic: "asvab test questions",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 619,
+      topCountries: ["US", "PH", "CM", "JM", "GH"],
     },
     {
       topic: "online certification and training courses",
@@ -46,6 +67,20 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 192,
       topCountries: ["PH", "TW", "SA", "AE"],
+    },
+    {
+      topic: "midterm exam",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 801,
+      topCountries: ["PH", "MY", "ID", "US", "KH"],
+    },
+    {
+      topic: "Act test",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 637,
+      topCountries: ["US", "AE", "ID", "SA", "TH"],
     },
     {
       topic: "political tests",

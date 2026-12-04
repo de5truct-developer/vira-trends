@@ -14,10 +14,10 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "step by step DIY project tutorials",
@@ -37,7 +37,7 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topic: "accesorios y joyería de Coraline",
       growthMultiplier: 1038,
       trust: "high",
-      videoNum: 2157,
+      videoNum: 2149,
       topCountries: ["US", "GB", "CA", "NL", "DE"],
     },
     {
@@ -46,6 +46,13 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 606,
       topCountries: ["US", "PK", "ID", "BD"],
+    },
+    {
+      topic: "paper quilling craft tutorials",
+      growthMultiplier: 201,
+      trust: "high",
+      videoNum: 3152,
+      topCountries: ["ID", "PH", "US", "CA", "AU"],
     },
     {
       topic: "Creative Christmas gift packaging ideas and tutorials",
@@ -58,8 +65,15 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topic: "step-by-step DIY craft projects",
       growthMultiplier: 186,
       trust: "high",
-      videoNum: 288,
+      videoNum: 334,
       topCountries: ["US", "PK", "ID", "BD"],
+    },
+    {
+      topic: "decorative paper craft techniques",
+      growthMultiplier: 130,
+      trust: "high",
+      videoNum: 3023,
+      topCountries: ["ID", "PH", "US", "VN", "CA"],
     },
     {
       topic: "festive gift packaging ideas",
@@ -74,20 +88,6 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 836,
       topCountries: ["US", "CA", "AU", "MX"],
-    },
-    {
-      topic: "DIY tips tricks and hacks",
-      growthMultiplier: 48,
-      trust: "high",
-      videoNum: 573,
-      topCountries: ["US", "PR", "MP", "BR"],
-    },
-    {
-      topic: "mini gift ideas for birthdays",
-      growthMultiplier: 41,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "CA", "AU"],
     },
   ],
   methodologyNote:

@@ -14,16 +14,16 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "gym culture and fitness centers",
       growthMultiplier: 1425,
       trust: "high",
-      videoNum: null,
+      videoNum: 863,
       topCountries: ["US", "PH", "BR", "AU", "EG"],
     },
     {
@@ -55,6 +55,13 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "BR", "GB", "ZA"],
     },
     {
+      topic: "Spider Curls At Home",
+      growthMultiplier: 128,
+      trust: "high",
+      videoNum: 136,
+      topCountries: ["AR", "MX", "PE", "CL", "CO"],
+    },
+    {
       topic: "Copenhagen landmarks and attractions",
       growthMultiplier: 104,
       trust: "high",
@@ -65,7 +72,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topic: "core and bodyweight exercise tutorials",
       growthMultiplier: 65,
       trust: "high",
-      videoNum: 261,
+      videoNum: 370,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
@@ -79,14 +86,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topic: "bodyweight core and mobility exercise tutorials",
       growthMultiplier: 65,
       trust: "high",
-      videoNum: 927,
-      topCountries: ["US", "GB", "PH", "DE", "CA"],
-    },
-    {
-      topic: "bodyweight exercise techniques and demonstrations",
-      growthMultiplier: 65,
-      trust: "high",
-      videoNum: 543,
+      videoNum: 928,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
   ],

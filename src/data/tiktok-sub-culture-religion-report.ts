@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "videos about god",
@@ -72,7 +72,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "Haitian voodoo",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1382,
+      videoNum: 1495,
       topCountries: ["US", "ZA", "CA", "NG", "AU"],
     },
     {

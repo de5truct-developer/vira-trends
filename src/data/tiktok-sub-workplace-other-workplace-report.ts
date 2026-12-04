@@ -14,10 +14,10 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "mechanic story continuation episodes",
@@ -55,6 +55,13 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "MY", "AU"],
     },
     {
+      topic: "working in",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 982,
+      topCountries: ["PH", "CA", "AU", "ZA", "ID"],
+    },
+    {
       topic: "Walgreens custom photo cutouts for parties",
       growthMultiplier: 6,
       trust: "high",
@@ -69,25 +76,18 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "VE"],
     },
     {
+      topic: "what is sideshift",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 497,
+      topCountries: ["US", "ZA", "CA", "AU", "PH"],
+    },
+    {
       topic: "client side",
       growthMultiplier: 4,
       trust: "high",
       videoNum: 362,
       topCountries: ["US", "VN", "IQ", "TH", "ID"],
-    },
-    {
-      topic: "boss ignoring resignation",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "MX", "NZ"],
-    },
-    {
-      topic: "client payment refusal disputes",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
   ],
   methodologyNote:

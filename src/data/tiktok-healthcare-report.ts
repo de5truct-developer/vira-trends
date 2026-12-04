@@ -10,17 +10,25 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const healthcareReport: TikTokReport = {
   category: "Healthcare",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
+    {
+      topic: "pick another protein",
+      subcategory: "Pan-health",
+      growthMultiplier: 844,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "PH", "AU"],
+    },
     {
       topic: "what is a dry robe",
       subcategory: "Pan-health",
       growthMultiplier: 736,
       trust: "high",
-      videoNum: 373,
+      videoNum: 401,
       topCountries: ["US", "CA", "GB", "AU"],
     },
     {
@@ -87,19 +95,11 @@ export const healthcareReport: TikTokReport = {
       videoNum: 1471,
       topCountries: ["US", "GB", "CA", "AU", "GH"],
     },
-    {
-      topic: "dental alignment terminology explained",
-      subcategory: "Pan-health",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "DE", "PL"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "what is a dry robe",
+    topic: "pick another protein",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

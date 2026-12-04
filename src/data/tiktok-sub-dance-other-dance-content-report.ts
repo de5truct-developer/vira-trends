@@ -14,16 +14,16 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-16",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "celebrity samba dance performances",
       growthMultiplier: 20,
       trust: "high",
-      videoNum: 364,
+      videoNum: 685,
       topCountries: ["US", "GB", "BR", "IE", "CA"],
     },
     {
@@ -39,6 +39,20 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["KR", "US", "GU", "AS"],
+    },
+    {
+      topic: "viral Russian creator clips and memes",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "NL", "PH", "PL", "IT"],
+    },
+    {
+      topic: "money in the bank step up",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: 418,
+      topCountries: ["US", "ZA", "SA", "CA", "AU"],
     },
     {
       topic: "New Year 2026 celebrations and countdown",
@@ -74,20 +88,6 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 497,
       topCountries: ["US", "PH", "CZ", "CY"],
-    },
-    {
-      topic: "SuperDance",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 638,
-      topCountries: ["KH", "BR", "VN", "ID"],
-    },
-    {
-      topic: "celebrity dancing clips and performances",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EC", "BR", "US", "MX"],
     },
   ],
   methodologyNote:

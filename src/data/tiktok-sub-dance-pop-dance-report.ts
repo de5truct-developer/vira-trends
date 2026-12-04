@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -65,7 +65,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topic: "BTS idol performances and reactions",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: 418,
+      videoNum: 439,
       topCountries: ["ID", "PH", "BR", "MX", "MY"],
     },
     {
@@ -76,18 +76,18 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "CA", "ID", "AU"],
     },
     {
-      topic: "1980s disco dance styles",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 398,
-      topCountries: ["MX", "CL", "CO", "AR", "EC"],
-    },
-    {
-      topic: "C-Walk dance tutorials and performances",
-      growthMultiplier: 6,
+      topic: "fancy footwork original",
+      growthMultiplier: 8,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PK", "BR", "TH", "CA"],
+      topCountries: ["US", "AU", "CA", "ZA", "GB"],
+    },
+    {
+      topic: "magnetic choreo james",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 184,
+      topCountries: ["ID", "PH", "MY", "VN"],
     },
   ],
   methodologyNote:

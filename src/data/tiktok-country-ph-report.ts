@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const phCountryReport: TikTokCountryReport = {
   country: "Philippines",
   countryCode: "PH",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "skin for drag bike 201m sunmori",
@@ -21,7 +21,7 @@ export const phCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 3015,
       trust: "high",
-      videoNum: 768,
+      videoNum: 791,
       topCountries: ["PH", "ID", "SA", "MY"],
     },
     {
@@ -30,7 +30,7 @@ export const phCountryReport: TikTokCountryReport = {
       subcategory: "Tourism Sites",
       growthMultiplier: 1517,
       trust: "high",
-      videoNum: 1596,
+      videoNum: 1595,
       topCountries: ["PH", "US", "ID", "MY", "ZA"],
     },
     {
@@ -48,7 +48,7 @@ export const phCountryReport: TikTokCountryReport = {
       subcategory: "Animation and Comics",
       growthMultiplier: 603,
       trust: "high",
-      videoNum: 184016,
+      videoNum: 1071,
       topCountries: ["US", "PH", "GB", "DE", "ID"],
     },
     {
@@ -70,6 +70,15 @@ export const phCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
+      topic: "Odysseus identity reveal scene",
+      category: "Culture",
+      subcategory: "History",
+      growthMultiplier: 462,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "AU"],
+    },
+    {
       topic: "Greek epic hero dialogue and revelations",
       category: "Culture",
       subcategory: "History",
@@ -85,15 +94,6 @@ export const phCountryReport: TikTokCountryReport = {
       growthMultiplier: 462,
       trust: "high",
       videoNum: 778,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
-    },
-    {
-      topic: "Odysseus identity reveal scene",
-      category: "Culture",
-      subcategory: "History",
-      growthMultiplier: 462,
-      trust: "high",
-      videoNum: null,
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {

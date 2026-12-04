@@ -14,16 +14,16 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "public figures' current lives and whereabouts",
       growthMultiplier: 704,
       trust: "high",
-      videoNum: null,
+      videoNum: 192,
       topCountries: ["GB", "US", "CA", "PL", "DE"],
     },
     {
@@ -32,6 +32,13 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "BR", "CA", "AU", "PH"],
+    },
+    {
+      topic: "homes across different price ranges",
+      growthMultiplier: 118,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DE", "BR", "GB", "RO"],
     },
     {
       topic: "1m dollar house in new york",
@@ -81,13 +88,6 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "CA", "GB", "KH"],
-    },
-    {
-      topic: "Bayou homes and residential settings",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "AU", "GH"],
     },
   ],
   methodologyNote:

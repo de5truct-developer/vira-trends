@@ -14,10 +14,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "storytelling and aesthetic story videos",
@@ -55,6 +55,13 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["IQ", "EG", "DZ", "SA"],
     },
     {
+      topic: "TV series episode watch order",
+      growthMultiplier: 33,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "KE", "NG", "PH"],
+    },
+    {
       topic: "Formación gratuita en línea con certificación",
       growthMultiplier: 14,
       trust: "high",
@@ -81,13 +88,6 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "DE", "AU"],
-    },
-    {
-      topic: "teacher appreciation gift box ideas",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "US", "MY"],
     },
   ],
   methodologyNote:

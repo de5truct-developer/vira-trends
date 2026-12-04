@@ -14,10 +14,10 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "bruce jenner pony tail",
@@ -39,6 +39,27 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "PE", "PH", "BR"],
+    },
+    {
+      topic: "kayla nicole costume",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 102445,
+      topCountries: ["US", "JM", "ZA", "CA", "SR"],
+    },
+    {
+      topic: "marlon head shape",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "ID"],
+    },
+    {
+      topic: "jennifer lawrence makeup",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 1117,
+      topCountries: ["US", "GB", "TR", "PH", "MX"],
     },
     {
       topic: "2020 jamie grey jumpsuit",
@@ -67,27 +88,6 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "CA", "NL"],
-    },
-    {
-      topic: "sasha obama outfits",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 573,
-      topCountries: ["US", "CA", "KE", "AU", "ZA"],
-    },
-    {
-      topic: "olivia rodrigo hair sweat",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "AU"],
-    },
-    {
-      topic: "jimin oreo hair",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 680,
-      topCountries: ["ID", "BR", "PH", "MY", "ZA"],
     },
   ],
   methodologyNote:

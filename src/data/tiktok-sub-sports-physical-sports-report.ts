@@ -14,10 +14,10 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "sports advertising and commercials",
@@ -51,7 +51,7 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       topic: "ronaldinho today match 2026",
       growthMultiplier: 1013,
       trust: "high",
-      videoNum: 628,
+      videoNum: 645,
       topCountries: ["NG", "SO", "ZA", "GH", "KE"],
     },
     {

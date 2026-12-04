@@ -14,10 +14,10 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Chicago parks and nearby attractions",
@@ -44,7 +44,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topic: "millstone meaning and uses",
       growthMultiplier: 97,
       trust: "high",
-      videoNum: null,
+      videoNum: 879,
       topCountries: ["US", "PH", "DE", "CA", "TR"],
     },
     {
@@ -76,18 +76,18 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MX", "BR", "PH", "MY"],
     },
     {
+      topic: "City geography and location",
+      growthMultiplier: 27,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["KH", "SA", "US", "IQ", "AE"],
+    },
+    {
       topic: "Armenia country information",
       growthMultiplier: 17,
       trust: "high",
       videoNum: null,
       topCountries: ["BD", "PK", "NP", "AE", "QA"],
-    },
-    {
-      topic: "London travel vlogs and videos",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "BD", "ID", "SO"],
     },
   ],
   methodologyNote:

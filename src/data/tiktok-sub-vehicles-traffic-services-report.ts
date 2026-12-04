@@ -14,10 +14,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "severe turbulence",
@@ -37,7 +37,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topic: "driving license tests and assessments",
       growthMultiplier: 17,
       trust: "high",
-      videoNum: null,
+      videoNum: 523,
       topCountries: ["US", "PK", "MY", "PH"],
     },
     {
@@ -76,18 +76,18 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "AE", "JP", "SA"],
     },
     {
+      topic: "decorative trains for Christmas trees",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA", "MY"],
+    },
+    {
       topic: "Local transport tips for tourists",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "EG", "TL"],
-    },
-    {
-      topic: "train back to boston",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 350,
-      topCountries: ["GB", "US", "NL", "AU", "CA"],
     },
   ],
   methodologyNote:

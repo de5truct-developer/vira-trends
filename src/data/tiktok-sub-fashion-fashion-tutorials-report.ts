@@ -14,23 +14,23 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "nail shape selection and shaping techniques",
       growthMultiplier: 4411,
       trust: "high",
-      videoNum: 973,
+      videoNum: 977,
       topCountries: ["US", "GB", "CA", "AU"],
     },
     {
       topic: "nail shapes and shaping guide",
       growthMultiplier: 3528,
       trust: "high",
-      videoNum: 2246,
+      videoNum: 2257,
       topCountries: ["US", "CA", "GB", "AU"],
     },
     {
@@ -65,7 +65,7 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       topic: "Japanese permanent hair straightening methods",
       growthMultiplier: 191,
       trust: "high",
-      videoNum: 17236,
+      videoNum: 120,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {

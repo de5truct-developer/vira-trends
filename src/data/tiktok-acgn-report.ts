@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const acgnReport: TikTokReport = {
   category: "ACGN (Anime, Comics, Games & Novels)",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
       subcategory: "Games",
       growthMultiplier: 25234,
       trust: "high",
-      videoNum: 1410,
+      videoNum: 6740,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
@@ -40,11 +40,19 @@ export const acgnReport: TikTokReport = {
       topCountries: ["US", "PH", "ID", "DE", "BR"],
     },
     {
+      topic: "open world crime game gameplay footage",
+      subcategory: "Games",
+      growthMultiplier: 1917,
+      trust: "high",
+      videoNum: 866,
+      topCountries: ["US", "PH", "BR", "MY", "CA"],
+    },
+    {
       topic: "GTA 6 comedy and humorous gameplay clips",
       subcategory: "Games",
       growthMultiplier: 1581,
       trust: "high",
-      videoNum: 867,
+      videoNum: 779,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -76,7 +84,7 @@ export const acgnReport: TikTokReport = {
       subcategory: "Animation and Comics",
       growthMultiplier: 391,
       trust: "high",
-      videoNum: 184016,
+      videoNum: 1071,
       topCountries: ["US", "PH", "GB", "DE", "ID"],
     },
     {
@@ -86,14 +94,6 @@ export const acgnReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "IQ", "CA", "TR"],
-    },
-    {
-      topic: "season 7 episode 4 miraculous",
-      subcategory: "Animation and Comics",
-      growthMultiplier: 351,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MX", "BR", "PL"],
     },
   ],
   methodologyNote:

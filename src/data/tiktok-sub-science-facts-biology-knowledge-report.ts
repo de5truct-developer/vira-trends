@@ -14,10 +14,10 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "pigeon nursery rhyme videos",
@@ -30,7 +30,7 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "pterosaurs and pterodactyl facts",
       growthMultiplier: 322,
       trust: "high",
-      videoNum: 708,
+      videoNum: 712,
       topCountries: ["US", "GB", "PH", "DE", "NL"],
     },
     {

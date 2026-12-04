@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "electronic musical instruments and gear",
@@ -36,7 +36,7 @@ export const scienceFactsReport: TikTokReport = {
       subcategory: "Biology Knowledge",
       growthMultiplier: 322,
       trust: "high",
-      videoNum: 708,
+      videoNum: 712,
       topCountries: ["US", "GB", "PH", "DE", "NL"],
     },
     {

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const deCountryReport: TikTokCountryReport = {
   country: "Germany",
   countryCode: "DE",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "shorts for petite body sizes",
@@ -21,7 +21,7 @@ export const deCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 50,
       trust: "high",
-      videoNum: 1107,
+      videoNum: 1174,
       topCountries: ["US", "GB", "DE", "PH", "IT"],
     },
     {
@@ -30,7 +30,7 @@ export const deCountryReport: TikTokCountryReport = {
       subcategory: "Games",
       growthMultiplier: 25,
       trust: "high",
-      videoNum: 1138,
+      videoNum: 1154,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -66,8 +66,17 @@ export const deCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 11,
       trust: "high",
-      videoNum: 3003,
+      videoNum: 3156,
       topCountries: ["US", "GB", "DE", "PH", "IT"],
+    },
+    {
+      topic: "monster can",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Other Hobbies",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: 896,
+      topCountries: ["DE", "FR", "IT", "ES", "ZA"],
     },
     {
       topic: "brownie batter original",
@@ -94,15 +103,6 @@ export const deCountryReport: TikTokCountryReport = {
       growthMultiplier: 8,
       trust: "high",
       videoNum: 426,
-      topCountries: ["US", "GB", "CA", "DE", "AU"],
-    },
-    {
-      topic: "Origins of viral brownie batter videos",
-      category: "Gourmet",
-      subcategory: "Food Tutorials",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 587,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
   ],

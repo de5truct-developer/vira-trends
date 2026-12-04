@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Frutiger Aero aesthetic content",
@@ -83,11 +83,11 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "ZA", "KE", "DZ"],
     },
     {
-      topic: "Venator",
-      growthMultiplier: 1,
+      topic: "Microtel",
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: 701,
-      topCountries: ["PH", "BR", "ID", "GB", "CA"],
+      videoNum: null,
+      topCountries: ["PH", "AE", "CA", "MX"],
     },
   ],
   methodologyNote:

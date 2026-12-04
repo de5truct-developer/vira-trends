@@ -14,16 +14,16 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "reimman hypothesis",
       growthMultiplier: 2446,
       trust: "high",
-      videoNum: 368,
+      videoNum: 523,
       topCountries: ["US", "CA", "PH", "ID", "AU"],
     },
     {
@@ -86,7 +86,7 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topic: "Turnitin usage and similarity reduction",
       growthMultiplier: 115,
       trust: "high",
-      videoNum: 737,
+      videoNum: 132,
       topCountries: ["PH", "SA", "MX", "US", "ID"],
     },
   ],

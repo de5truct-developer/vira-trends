@@ -14,17 +14,24 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "8K Effect TikTok Trend",
       growthMultiplier: 30,
       trust: "high",
-      videoNum: 1132,
+      videoNum: 1173,
       topCountries: ["NG", "PK", "TZ", "ID"],
+    },
+    {
+      topic: "finding anime characters matching personal traits",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
       topic: "anime character look-alike finders",
@@ -34,11 +41,11 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
-      topic: "finding anime characters matching personal traits",
-      growthMultiplier: 2,
+      topic: "8k effect on tiktok viral 2026",
+      growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "DE", "GB"],
+      videoNum: 1181,
+      topCountries: ["NG", "CD", "CI", "FR", "KE"],
     },
     {
       topic: "Funny AI trend videos to try",

@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const frCountryReport: TikTokCountryReport = {
   country: "France",
   countryCode: "FR",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
+    {
+      topic: "Car features that feel truly useful",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 32,
+      trust: "high",
+      videoNum: 410,
+      topCountries: ["ID", "MY", "PK", "FR", "ZA"],
+    },
     {
       topic: "GTA 6 trailer and theme songs",
       category: "ACGN",
@@ -39,7 +48,7 @@ export const frCountryReport: TikTokCountryReport = {
       subcategory: "Games",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: 1138,
+      videoNum: 1154,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -96,20 +105,11 @@ export const frCountryReport: TikTokCountryReport = {
       videoNum: 112,
       topCountries: ["US", "GB", "FR", "PH", "MX"],
     },
-    {
-      topic: "clarks",
-      category: "Local Life",
-      subcategory: "Shopping",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 848,
-      topCountries: ["ID", "MY", "KE", "JM", "FR"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "GTA 6 trailer and theme songs",
-    audience: "male 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "Car features that feel truly useful",
+    audience: "male 18-24, France (dominant segment, snapshot at collection date)",
   },
 };

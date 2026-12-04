@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fashionReport: TikTokReport = {
   category: "Fashion",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "lotus-inspired nail art and press-ons",
       subcategory: "Fashion Products",
       growthMultiplier: 11050,
       trust: "high",
-      videoNum: 949,
+      videoNum: 985,
       topCountries: ["US", "CA", "ZA", "PH", "AU"],
     },
     {
@@ -36,7 +36,7 @@ export const fashionReport: TikTokReport = {
       subcategory: "Fashion Tutorials",
       growthMultiplier: 4411,
       trust: "high",
-      videoNum: 973,
+      videoNum: 977,
       topCountries: ["US", "GB", "CA", "AU"],
     },
     {
@@ -44,7 +44,7 @@ export const fashionReport: TikTokReport = {
       subcategory: "Fashion Tutorials",
       growthMultiplier: 3528,
       trust: "high",
-      videoNum: 2246,
+      videoNum: 2257,
       topCountries: ["US", "CA", "GB", "AU"],
     },
     {

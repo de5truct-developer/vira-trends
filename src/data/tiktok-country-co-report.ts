@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const coCountryReport: TikTokCountryReport = {
   country: "Colombia",
   countryCode: "CO",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-16",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Darth Maul",
@@ -75,7 +75,7 @@ export const coCountryReport: TikTokCountryReport = {
       subcategory: "Other Hobbies",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: 591,
+      videoNum: 381,
       topCountries: ["MX", "US", "ES", "CO", "DO"],
     },
     {
@@ -102,7 +102,7 @@ export const coCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 1061,
+      videoNum: 1069,
       topCountries: ["US", "FR", "MX", "CO", "AR"],
     },
   ],

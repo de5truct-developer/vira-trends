@@ -14,16 +14,16 @@ export const hobbiesOtherHobbiesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "stickers and sticker collections",
       growthMultiplier: 1945,
       trust: "high",
-      videoNum: null,
+      videoNum: 245,
       topCountries: ["US", "MX", "FR", "GB", "CO"],
     },
     {
@@ -72,7 +72,7 @@ export const hobbiesOtherHobbiesSubReport: TikTokSubcategoryReport = {
       topic: "streak api aesthetic captions and ideas",
       growthMultiplier: 287,
       trust: "high",
-      videoNum: 665,
+      videoNum: 853,
       topCountries: ["ID", "TL", "MY", "EG"],
     },
     {

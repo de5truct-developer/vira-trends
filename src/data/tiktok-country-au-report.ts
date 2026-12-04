@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const auCountryReport: TikTokCountryReport = {
   country: "Australia",
   countryCode: "AU",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "when i think about having babies",
@@ -43,6 +43,15 @@ export const auCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
+      topic: "Odysseus identity reveal scene",
+      category: "Culture",
+      subcategory: "History",
+      growthMultiplier: 83,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "AU"],
+    },
+    {
       topic: "Greek epic hero dialogue and revelations",
       category: "Culture",
       subcategory: "History",
@@ -58,15 +67,6 @@ export const auCountryReport: TikTokCountryReport = {
       growthMultiplier: 83,
       trust: "high",
       videoNum: 778,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
-    },
-    {
-      topic: "Odysseus identity reveal scene",
-      category: "Culture",
-      subcategory: "History",
-      growthMultiplier: 83,
-      trust: "high",
-      videoNum: null,
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {

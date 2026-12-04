@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const peCountryReport: TikTokCountryReport = {
   country: "Peru",
   countryCode: "PE",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "international reactions to Mexican culture and events",
@@ -32,6 +32,15 @@ export const peCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 352,
       topCountries: ["BR", "ID", "US", "MX", "PE"],
+    },
+    {
+      topic: "smart running tech to try now",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: 301,
+      topCountries: ["MX", "RU", "IL", "PE", "CA"],
     },
     {
       topic: "home renovation part two videos",
@@ -95,15 +104,6 @@ export const peCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 213,
       topCountries: ["PE", "MX", "CO", "VE"],
-    },
-    {
-      topic: "stainless steel soap for odor removal",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "PE", "AR", "VE"],
     },
   ],
   methodologyNote:

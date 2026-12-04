@@ -14,10 +14,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Hawaii flooding and submersion concerns",
@@ -48,6 +48,13 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "BR", "MX", "PH"],
     },
     {
+      topic: "Recap videos",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: 30377,
+      topCountries: ["MM", "JP", "TH", "MX"],
+    },
+    {
       topic: "Hawaii underwater status and attractions",
       growthMultiplier: 8,
       trust: "high",
@@ -69,25 +76,18 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "US", "PH", "CA"],
     },
     {
+      topic: "hawaii is underwater",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 4030,
+      topCountries: ["GB", "US", "PH", "CA"],
+    },
+    {
       topic: "Viral lifestyle finds under budget",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 892,
+      videoNum: 900,
       topCountries: ["US", "GB", "MA", "DE", "MX"],
-    },
-    {
-      topic: "Romanticizing my life",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 2102,
-      topCountries: ["US", "PH", "ID", "CA", "MA"],
-    },
-    {
-      topic: "football player athletic attributes and skills",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "BR", "CA", "MY"],
     },
   ],
   methodologyNote:

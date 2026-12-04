@@ -14,10 +14,10 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "abdul and his wife",
@@ -27,10 +27,17 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["US", "GB", "CA", "EG", "AE"],
     },
     {
+      topic: "jackson asking preslee to be his gf",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 969,
+      topCountries: ["US", "AU", "CA", "ZA", "NZ"],
+    },
+    {
       topic: "wlw women",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 9030,
+      videoNum: 9058,
       topCountries: ["US", "PH", "BR", "SA", "ZA"],
     },
     {
@@ -53,6 +60,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "MX", "AU", "NZ"],
+    },
+    {
+      topic: "father daughter video ideas",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 749,
+      topCountries: ["NG", "GH", "ID", "PK"],
     },
     {
       topic: "Mums flowers",

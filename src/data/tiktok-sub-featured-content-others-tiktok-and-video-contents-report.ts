@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "expression of something not working",
@@ -58,8 +58,22 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       topic: "followersreelsfypシ゚viralシypシ゚viralシalシcrd_org_respet",
       growthMultiplier: 203,
       trust: "high",
-      videoNum: 39687,
+      videoNum: 50278,
       topCountries: ["BD", "MM", "ET", "LK"],
+    },
+    {
+      topic: "DiscoverYourGift",
+      growthMultiplier: 165,
+      trust: "high",
+      videoNum: 1182,
+      topCountries: ["US", "MX", "GB", "ZA"],
+    },
+    {
+      topic: "discovering personal gifts and talents",
+      growthMultiplier: 162,
+      trust: "high",
+      videoNum: 599,
+      topCountries: ["US", "MX", "GB", "ZA"],
     },
     {
       topic: "emotional serialized story recaps and continuations",
@@ -74,20 +88,6 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GU", "PR", "AU"],
-    },
-    {
-      topic: "we felt the mog",
-      growthMultiplier: 52,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
-      topic: "goth Christmas gift ideas",
-      growthMultiplier: 38,
-      trust: "high",
-      videoNum: 144,
-      topCountries: ["US", "CA", "AU", "MX", "NZ"],
     },
   ],
   methodologyNote:

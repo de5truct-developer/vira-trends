@@ -14,10 +14,10 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Scandinavian kitchen furnishings and accessories",
@@ -44,7 +44,7 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topic: "lighting products and light effects",
       growthMultiplier: 1046,
       trust: "high",
-      videoNum: 644,
+      videoNum: 667,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {

@@ -14,10 +14,10 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "anime character look alike quizzes",
@@ -37,7 +37,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topic: "Disney prince and princess personality matches",
       growthMultiplier: 391,
       trust: "high",
-      videoNum: 184016,
+      videoNum: 1071,
       topCountries: ["US", "PH", "GB", "DE", "ID"],
     },
     {
@@ -51,14 +51,21 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topic: "Naruto live",
       growthMultiplier: 80,
       trust: "high",
-      videoNum: 857,
+      videoNum: 865,
       topCountries: ["US", "PH", "CA", "AU", "ID"],
+    },
+    {
+      topic: "jingle bells spongebob",
+      growthMultiplier: 63,
+      trust: "high",
+      videoNum: 292,
+      topCountries: ["US", "MX", "PH", "GB", "BR"],
     },
     {
       topic: "misanthropy animation",
       growthMultiplier: 61,
       trust: "high",
-      videoNum: 535,
+      videoNum: 546,
       topCountries: ["US", "PH", "BR", "ID", "MY"],
     },
     {
@@ -81,13 +88,6 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "AU", "CA"],
-    },
-    {
-      topic: "mr patlu new update",
-      growthMultiplier: 15,
-      trust: "high",
-      videoNum: 506,
-      topCountries: ["PK", "AE", "GB", "SA"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const dzCountryReport: TikTokCountryReport = {
   country: "Algeria",
   countryCode: "DZ",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Hidden cultural eats in New York",
@@ -79,6 +79,15 @@ export const dzCountryReport: TikTokCountryReport = {
       topCountries: ["NG", "ID", "GH", "NP", "DZ"],
     },
     {
+      topic: "صعدوو_ءڪڪسبلور_للايڪ_متابعه",
+      category: "TikTok's Featured Content",
+      subcategory: "Stories/Posting Captions",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1724,
+      topCountries: ["IQ", "EG", "DZ", "LY"],
+    },
+    {
       topic: "my 100 push-ups daily challenge",
       category: "Sports",
       subcategory: "Fitness",
@@ -94,15 +103,6 @@ export const dzCountryReport: TikTokCountryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 537,
-      topCountries: ["IQ", "EG", "SA", "DZ"],
-    },
-    {
-      topic: "أشهر حركات الدبكة الرائجة",
-      category: "Dance",
-      subcategory: "Other Dance Style",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 582,
       topCountries: ["IQ", "EG", "SA", "DZ"],
     },
   ],

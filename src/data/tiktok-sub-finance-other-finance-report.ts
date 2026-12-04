@@ -14,17 +14,24 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "small business advertising",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 7977,
+      videoNum: 7989,
       topCountries: ["US", "ZA", "NG", "GH", "UG"],
+    },
+    {
+      topic: "ground pound",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 180,
+      topCountries: ["BR", "CA", "PH", "MX", "ID"],
     },
     {
       topic: "Small business owner",
@@ -39,6 +46,13 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 8416,
       topCountries: ["US", "PH", "ID", "ZA", "MY"],
+    },
+    {
+      topic: "young business owner",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 988,
+      topCountries: ["PH", "ZA", "MY", "NG"],
     },
     {
       topic: "my small business",
@@ -62,11 +76,18 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "ZA", "MY", "PK"],
     },
     {
-      topic: "small business ",
+      topic: "private money lender",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 85624,
-      topCountries: ["US", "ZA", "NG", "PK", "PH"],
+      videoNum: 587,
+      topCountries: ["ZA", "US", "TT", "NG", "UG"],
+    },
+    {
+      topic: "5000 dollars",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "MX", "AU"],
     },
   ],
   methodologyNote:

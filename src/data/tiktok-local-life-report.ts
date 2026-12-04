@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "lotus nail style and salons",
@@ -36,7 +36,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Sports and Fitness",
       growthMultiplier: 1745,
       trust: "high",
-      videoNum: 180,
+      videoNum: 525,
       topCountries: ["US", "KE", "KW", "ZA", "GB"],
     },
     {
@@ -44,7 +44,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 898,
       trust: "high",
-      videoNum: 914,
+      videoNum: 1183,
       topCountries: ["US", "CA", "AU", "GB", "AE"],
     },
     {

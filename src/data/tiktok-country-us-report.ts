@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const usCountryReport: TikTokCountryReport = {
   country: "United States",
   countryCode: "US",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "lotus nail style and salons",
@@ -39,7 +39,7 @@ export const usCountryReport: TikTokCountryReport = {
       subcategory: "Animation and Comics",
       growthMultiplier: 1609,
       trust: "high",
-      videoNum: 535,
+      videoNum: 546,
       topCountries: ["US", "PH", "BR", "ID", "MY"],
     },
     {

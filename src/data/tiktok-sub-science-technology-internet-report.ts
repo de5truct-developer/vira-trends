@@ -14,10 +14,10 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "Chinese streamer chair reviews",
@@ -86,7 +86,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       topic: "TikTok app versions and features",
       growthMultiplier: 31,
       trust: "high",
-      videoNum: null,
+      videoNum: 540,
       topCountries: ["JM", "NG", "ZA", "TT", "CA"],
     },
   ],

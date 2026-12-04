@@ -14,10 +14,10 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "duendes in real life",
@@ -25,6 +25,13 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 1027,
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
+    },
+    {
+      topic: "White House alien conspiracy claims",
+      growthMultiplier: 44,
+      trust: "high",
+      videoNum: 564,
+      topCountries: ["US", "PH", "PK", "TR"],
     },
     {
       topic: "russian sleeps experiment",
@@ -81,13 +88,6 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "CA", "IT"],
-    },
-    {
-      topic: "November theory meaning and summary",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "IT"],
     },
   ],
   methodologyNote:

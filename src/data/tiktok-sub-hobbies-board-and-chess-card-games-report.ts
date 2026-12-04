@@ -14,10 +14,10 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "chess insights content creation trends",
@@ -55,6 +55,13 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PH", "US", "MY", "VN"],
     },
     {
+      topic: "viral streamer chess gameplay trend",
+      growthMultiplier: 23,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "ID"],
+    },
+    {
       topic: "chess variants and checkmate rules",
       growthMultiplier: 15,
       trust: "high",
@@ -81,13 +88,6 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "SA"],
-    },
-    {
-      topic: "chess animations and visual effects",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "MY", "CA", "BR"],
     },
   ],
   methodologyNote:

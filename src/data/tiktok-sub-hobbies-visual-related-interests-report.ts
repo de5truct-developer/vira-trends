@@ -14,10 +14,10 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "results of behind the scenes video",
@@ -25,6 +25,13 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 728,
       topCountries: ["US", "BE", "DE", "NL", "UG"],
+    },
+    {
+      topic: "cardboard camera craft ideas",
+      growthMultiplier: 220,
+      trust: "high",
+      videoNum: 704,
+      topCountries: ["PH", "GB", "SE", "PL", "US"],
     },
     {
       topic: "film book keeep",
@@ -81,13 +88,6 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "NG", "JM", "GY", "BS"],
-    },
-    {
-      topic: "three month baby photoshoot ideas",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 413,
-      topCountries: ["PK", "NG", "PH", "ZA", "BD"],
     },
   ],
   methodologyNote:

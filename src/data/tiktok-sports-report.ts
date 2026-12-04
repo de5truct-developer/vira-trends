@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const sportsReport: TikTokReport = {
   category: "Sports",
   region: "global",
-  computedAt: "2026-12-02T15:48:03Z",
+  computedAt: "2026-12-03T19:10:38Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   topics: [
     {
       topic: "sports advertising and commercials",
@@ -52,7 +52,7 @@ export const sportsReport: TikTokReport = {
       subcategory: "Fitness",
       growthMultiplier: 1425,
       trust: "high",
-      videoNum: null,
+      videoNum: 863,
       topCountries: ["US", "PH", "BR", "AU", "EG"],
     },
     {
@@ -68,7 +68,7 @@ export const sportsReport: TikTokReport = {
       subcategory: "Physical Sports",
       growthMultiplier: 1013,
       trust: "high",
-      videoNum: 628,
+      videoNum: 645,
       topCountries: ["NG", "SO", "ZA", "GH", "KE"],
     },
     {
