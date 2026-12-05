@@ -13,17 +13,17 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBoxingReport: YoutubeNicheReport = {
   niche: "Boxing",
   region: "global",
-  dataAsOf: "2026-12-04",
-  updatedAt: "2026-12-04",
+  dataAsOf: "2026-12-05",
+  updatedAt: "2026-12-05",
   channels: [
     {
       channelName: "Jake Paul Biz",
       channelUrl: "https://www.youtube.com/channel/UCR9DulnCeveR0SUGPGC5GNQ",
       topic: "Lifestyle (sociology), Boxing",
       subscribers: 611000,
-      subsGained30d: 9000,
-      growthPct: 1.5,
-      viewsGained30d: 1554471,
+      subsGained30d: 8000,
+      growthPct: 1.3,
+      viewsGained30d: 1557787,
       channelCreatedAt: "2019-05-22",
     },
     {
@@ -33,7 +33,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 980000,
       subsGained30d: 2000,
       growthPct: 0.2,
-      viewsGained30d: 4712633,
+      viewsGained30d: 4718396,
       channelCreatedAt: "2016-05-13",
     },
     {
@@ -43,7 +43,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 114000,
       subsGained30d: 0,
       growthPct: 0.0,
-      viewsGained30d: 734128,
+      viewsGained30d: 750985,
       channelCreatedAt: "2025-11-15",
     },
     {
@@ -53,17 +53,17 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 1010000,
       subsGained30d: 0,
       growthPct: 0.0,
-      viewsGained30d: 1092262,
+      viewsGained30d: 1049103,
       channelCreatedAt: "2012-02-03",
     },
     {
       channelName: "ТИЛЭКС",
       channelUrl: "https://www.youtube.com/channel/UC5nx4a3ZRjl0qXDMhMdKq6g",
-      topic: "Boxing, Entertainment",
+      topic: "Entertainment, Boxing",
       subscribers: 483000,
       subsGained30d: 0,
       growthPct: 0.0,
-      viewsGained30d: 78394,
+      viewsGained30d: 76478,
       channelCreatedAt: "2016-01-26",
     },
     {
@@ -73,7 +73,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       subscribers: 94700,
       subsGained30d: 0,
       growthPct: 0.0,
-      viewsGained30d: 110605,
+      viewsGained30d: 109304,
       channelCreatedAt: "2022-06-22",
     },
   ],
@@ -81,6 +81,6 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
     channelName: "Jake Paul Biz",
-    note: "an established channel (created 2019) that gained 9,000 subscribers in 30 days, a 1.5% increase over its subscriber base a month earlier",
+    note: "an established channel (created 2019) that gained 8,000 subscribers in 30 days, a 1.3% increase over its subscriber base a month earlier",
   },
 };
