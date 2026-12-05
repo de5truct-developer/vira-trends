@@ -14,11 +14,18 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
+    {
+      topic: "2000s ads",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "SA", "ID", "MX", "BR"],
+    },
     {
       topic: "StageBehind",
       growthMultiplier: 1,
@@ -58,7 +65,7 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "StageBehind",
-    audience: "unknown 18-24, Vietnam (dominant segment, snapshot at collection date)",
+    topic: "2000s ads",
+    audience: "unknown 25-34, Philippines (dominant segment, snapshot at collection date)",
   },
 };

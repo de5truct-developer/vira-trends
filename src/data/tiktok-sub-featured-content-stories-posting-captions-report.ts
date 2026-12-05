@@ -14,23 +14,16 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
-      topic: "relatablerepost",
-      growthMultiplier: 38,
-      trust: "high",
-      videoNum: 3369,
-      topCountries: ["ID", "PH", "US", "CA", "MY"],
-    },
-    {
       topic: "fypシ゚vilral",
-      growthMultiplier: 21,
+      growthMultiplier: 18,
       trust: "high",
-      videoNum: 656258,
+      videoNum: 545796,
       topCountries: ["ID", "PK", "NP", "NG"],
     },
     {
@@ -39,6 +32,13 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       trust: "high",
       videoNum: 610,
       topCountries: ["US", "CA", "AU", "NZ", "PH"],
+    },
+    {
+      topic: "crash separated us his regret lasts forever",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "NG", "KE", "ZA", "UG"],
     },
     {
       topic: "viral short story videos",
@@ -55,13 +55,6 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       topCountries: ["US", "PH", "BR", "MX", "ID"],
     },
     {
-      topic: "viral_video_foryou_foryourpage",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 177116,
-      topCountries: ["PK", "BD", "UG", "NP"],
-    },
-    {
       topic: "love options bestie",
       growthMultiplier: 6,
       trust: "high",
@@ -69,17 +62,24 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       topCountries: ["VN", "ID", "TH", "PH", "US"],
     },
     {
-      topic: "fypシ゚foryoupage",
-      growthMultiplier: 5,
+      topic: "viral_video_foryou_foryourpage",
+      growthMultiplier: 4,
       trust: "high",
-      videoNum: 77346,
-      topCountries: ["ID", "NP", "MM", "GH"],
+      videoNum: 177116,
+      topCountries: ["PK", "BD", "UG", "NP"],
+    },
+    {
+      topic: "relatablerepost",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 3056,
+      topCountries: ["ID", "PH", "US", "CA", "MY"],
     },
     {
       topic: "videofypシ゚",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 4560458,
+      videoNum: 4190015,
       topCountries: ["ID", "MM", "MY", "PH"],
     },
     {
@@ -93,7 +93,7 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "relatablerepost",
-    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "fypシ゚vilral",
+    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

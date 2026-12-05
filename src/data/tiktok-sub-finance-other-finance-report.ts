@@ -14,16 +14,16 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "small business advertising",
-      growthMultiplier: 5,
+      growthMultiplier: 3,
       trust: "high",
-      videoNum: 7989,
+      videoNum: 7954,
       topCountries: ["US", "ZA", "NG", "GH", "UG"],
     },
     {
@@ -41,18 +41,18 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "PH", "ZA", "CA"],
     },
     {
+      topic: "china wholesalers",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1057,
+      topCountries: ["US", "NG", "PK", "NP", "ZA"],
+    },
+    {
       topic: "supporting small business",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 8416,
       topCountries: ["US", "PH", "ID", "ZA", "MY"],
-    },
-    {
-      topic: "young business owner",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 988,
-      topCountries: ["PH", "ZA", "MY", "NG"],
     },
     {
       topic: "my small business",
@@ -62,11 +62,18 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "KH", "PH", "ID", "ZA"],
     },
     {
-      topic: "china wholesalers",
+      topic: "young business owner",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1057,
-      topCountries: ["US", "NG", "PK", "NP", "ZA"],
+      videoNum: 988,
+      topCountries: ["PH", "ZA", "MY", "NG"],
+    },
+    {
+      topic: "5000 dollars",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "MX", "AU"],
     },
     {
       topic: "Printers and ideas for printing businesses",
@@ -81,13 +88,6 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 587,
       topCountries: ["ZA", "US", "TT", "NG", "UG"],
-    },
-    {
-      topic: "5000 dollars",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "MX", "AU"],
     },
   ],
   methodologyNote:

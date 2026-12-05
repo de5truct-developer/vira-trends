@@ -10,19 +10,19 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ngCountryReport: TikTokCountryReport = {
   country: "Nigeria",
   countryCode: "NG",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
-      topic: "TikTok profile and video banner setup",
-      category: "Science and Technology",
-      subcategory: "Software",
-      growthMultiplier: 137,
+      topic: "multi-part interview continuations",
+      category: "Workplace",
+      subcategory: "Workplace Skills",
+      growthMultiplier: 116,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "NG", "ZA"],
+      videoNum: 104,
+      topCountries: ["US", "ZA", "NG", "GB"],
     },
     {
       topic: "Later segments of multipart interviews",
@@ -34,19 +34,10 @@ export const ngCountryReport: TikTokCountryReport = {
       topCountries: ["US", "ZA", "NG", "GB"],
     },
     {
-      topic: "multi-part interview continuations",
-      category: "Workplace",
-      subcategory: "Workplace Skills",
-      growthMultiplier: 100,
-      trust: "high",
-      videoNum: 213,
-      topCountries: ["US", "ZA", "NG", "GB"],
-    },
-    {
       topic: "interview series third installment",
       category: "Workplace",
       subcategory: "Workplace Skills",
-      growthMultiplier: 100,
+      growthMultiplier: 110,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "NG", "GB"],
@@ -55,7 +46,7 @@ export const ngCountryReport: TikTokCountryReport = {
       topic: "Third installments of interview videos",
       category: "Workplace",
       subcategory: "Workplace Skills",
-      growthMultiplier: 100,
+      growthMultiplier: 110,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "NG", "GB"],
@@ -77,6 +68,15 @@ export const ngCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 710,
       topCountries: ["PH", "ZA", "MY", "NG"],
+    },
+    {
+      topic: "mctominay bicycle kick",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 38,
+      trust: "high",
+      videoNum: 3501,
+      topCountries: ["GB", "NG", "US", "DE", "ZA"],
     },
     {
       topic: "duendes in real life",
@@ -109,7 +109,7 @@ export const ngCountryReport: TikTokCountryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "TikTok profile and video banner setup",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "multi-part interview continuations",
+    audience: "unknown 35+, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,14 +14,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
-      growthMultiplier: 2200,
+      growthMultiplier: 2134,
       trust: "high",
       videoNum: 792,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -55,13 +55,6 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "NG", "PK", "BD", "NP"],
     },
     {
-      topic: "wind chimes sound",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 740,
-      topCountries: ["US", "CA", "PH", "AU", "MX"],
-    },
-    {
       topic: "police radio sound",
       growthMultiplier: 1,
       trust: "high",
@@ -69,11 +62,11 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PK", "PH", "ZA"],
     },
     {
-      topic: "audios rock",
+      topic: "wind chimes sound",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 951,
-      topCountries: ["MX", "AR", "PE", "CO", "BR"],
+      videoNum: 740,
+      topCountries: ["US", "CA", "PH", "AU", "MX"],
     },
     {
       topic: "commercial sounds",
@@ -88,6 +81,13 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 589,
       topCountries: ["US", "PH", "AU", "CA", "GB"],
+    },
+    {
+      topic: "audios rock",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 951,
+      topCountries: ["MX", "AR", "PE", "CO", "BR"],
     },
   ],
   methodologyNote:

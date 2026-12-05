@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "Confidence tips for bold summer style",
@@ -48,7 +48,16 @@ export const egCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 670,
+      videoNum: null,
+      topCountries: ["ID", "PH", "MY", "EG"],
+    },
+    {
+      topic: "livery vario gen 2",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 646,
       topCountries: ["ID", "PH", "MY", "EG"],
     },
     {
@@ -95,15 +104,6 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 470,
       topCountries: ["ID", "EG", "NG", "PH"],
-    },
-    {
-      topic: "faith messages for year 2026",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EG", "LY", "SA", "SD"],
     },
   ],
   methodologyNote:

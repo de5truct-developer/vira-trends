@@ -14,17 +14,17 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-16",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
-      topic: "wilsons surgrey for kid grey anatomy",
-      growthMultiplier: 4,
+      topic: "paris jackson hole in nose",
+      growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB"],
+      videoNum: 1018,
+      topCountries: ["US", "GB", "CA", "AU", "NZ"],
     },
     {
       topic: "Caregiving",
@@ -32,6 +32,13 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "CA"],
+    },
+    {
+      topic: "wilsons surgrey for kid grey anatomy",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB"],
     },
     {
       topic: "what to know before trying pdrn",
@@ -48,11 +55,11 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["PH", "US", "MM", "ID", "BD"],
     },
     {
-      topic: "how do they test for rabies vet",
+      topic: "circumcission after care",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1137,
-      topCountries: ["US", "CA", "AU", "PH", "CO"],
+      videoNum: null,
+      topCountries: ["US", "PK", "ZA", "NG", "CA"],
     },
     {
       topic: "being high",
@@ -62,18 +69,11 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "ZA", "GB", "CA", "PH"],
     },
     {
-      topic: "circumcission after care",
+      topic: "how do they test for rabies vet",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "ZA", "NG", "CA"],
-    },
-    {
-      topic: "stop vapinig",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 554,
-      topCountries: ["US", "GB", "PH", "ZA", "MY"],
+      videoNum: 1137,
+      topCountries: ["US", "CA", "AU", "PH", "CO"],
     },
     {
       topic: "never broke a bone theory",
@@ -83,17 +83,17 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["GB", "CA", "DE", "FR", "PH"],
     },
     {
-      topic: "my pain chartacer",
+      topic: "stop vapinig",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 531,
-      topCountries: ["US", "DE", "AT", "NG", "BD"],
+      videoNum: 554,
+      topCountries: ["US", "GB", "PH", "ZA", "MY"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "wilsons surgrey for kid grey anatomy",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "paris jackson hole in nose",
+    audience: "female 18-24, Canada (dominant segment, snapshot at collection date)",
   },
 };

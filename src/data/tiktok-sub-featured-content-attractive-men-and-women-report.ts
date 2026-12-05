@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "ethiopianwomen",
@@ -34,18 +34,18 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {
+      topic: "east african beauty",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 903,
+      topCountries: ["SO", "KE", "ZA", "ET", "CA"],
+    },
+    {
       topic: "Fine mexican",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 909,
       topCountries: ["US", "CA", "AU", "MX", "AE"],
-    },
-    {
-      topic: "the most handsome man according to science",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 4948,
-      topCountries: ["US", "PH", "GB", "MY", "DE"],
     },
     {
       topic: "the most beautiful woman in science",
@@ -55,11 +55,25 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["US", "GB", "DE", "PH", "CA"],
     },
     {
+      topic: "police officers and detective characters",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 787,
+      topCountries: ["US", "ZA", "CA", "AU", "PH"],
+    },
+    {
       topic: "mexican men",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 869,
+      videoNum: 871,
       topCountries: ["US", "PH", "MX", "ZA", "ID"],
+    },
+    {
+      topic: "the most handsome man according to science",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 4948,
+      topCountries: ["US", "PH", "GB", "MY", "DE"],
     },
     {
       topic: "Latino men",
@@ -69,25 +83,11 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["CA", "PH", "AU", "ZA", "BR"],
     },
     {
-      topic: "جمال السعوديات",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 870,
-      topCountries: ["SA", "IQ", "DZ", "EG"],
-    },
-    {
       topic: "beautiful woman science",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 297,
       topCountries: ["US", "PH", "MY", "AU", "CA"],
-    },
-    {
-      topic: "my face is somali beautiful",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 605,
-      topCountries: ["US", "CA", "AU", "SA", "KE"],
     },
   ],
   methodologyNote:

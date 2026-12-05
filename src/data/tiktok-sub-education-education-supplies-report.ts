@@ -14,17 +14,17 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
-      topic: "cute aesthetic pencil cases",
-      growthMultiplier: 8,
+      topic: "jelly notebook",
+      growthMultiplier: 10,
       trust: "high",
-      videoNum: 660,
-      topCountries: ["JP", "MY", "ID", "PH"],
+      videoNum: null,
+      topCountries: ["US", "RU", "KZ", "BY", "UA"],
     },
     {
       topic: "Cute and useful stationery finds",
@@ -34,18 +34,25 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "GB", "ID", "IL"],
     },
     {
-      topic: "jelly notebook",
-      growthMultiplier: 8,
+      topic: "cute aesthetic pencil cases",
+      growthMultiplier: 7,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "RU", "KZ", "BY", "UA"],
+      videoNum: 660,
+      topCountries: ["JP", "MY", "ID", "PH"],
     },
     {
-      topic: "Christmas character bulletin board decorations",
+      topic: "e sheet paper in board",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "SA", "AE", "BY"],
+    },
+    {
+      topic: "Christmas squishy gifts and toys",
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "CA", "AU"],
+      topCountries: ["US", "PH", "CA", "AU"],
     },
     {
       topic: "best student buys worth the money",
@@ -56,24 +63,10 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "muji 2027 planner a6",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "MY", "TH", "ID"],
-    },
-    {
-      topic: "Christmas squishy gifts and toys",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU"],
-    },
-    {
-      topic: "Back-to-school items worth buying",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "AU", "CA", "PH"],
+      topCountries: ["PH", "US", "MY", "TH", "ID"],
     },
     {
       topic: "은정 organised favorites time stamp",
@@ -83,8 +76,15 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["AU", "CA", "BR", "ID", "GB"],
     },
     {
-      topic: "Cubicle",
+      topic: "Christmas character bulletin board decorations",
       growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "CA", "AU"],
+    },
+    {
+      topic: "Cubicle",
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 703,
       topCountries: ["PH", "ID", "MY", "NG", "CA"],
@@ -93,7 +93,7 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "cute aesthetic pencil cases",
-    audience: "unknown 25-34, Japan (dominant segment, snapshot at collection date)",
+    topic: "jelly notebook",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

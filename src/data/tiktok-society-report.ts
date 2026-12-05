@@ -10,19 +10,11 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
-    {
-      topic: "MexicanLife",
-      subcategory: "Society News",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 684,
-      topCountries: ["MX", "GT", "SA", "EC"],
-    },
     {
       topic: "SocialExperiment",
       subcategory: "Society News",
@@ -36,8 +28,24 @@ export const societyReport: TikTokReport = {
       subcategory: "Society News",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 696,
+      videoNum: 768,
       topCountries: ["US", "CA", "GB", "AU", "PH"],
+    },
+    {
+      topic: "SocialMediaSafety",
+      subcategory: "Society News",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VE", "CO", "NG", "PE", "MX"],
+    },
+    {
+      topic: "MexicanLife",
+      subcategory: "Society News",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 700,
+      topCountries: ["MX", "GT", "SA", "EC"],
     },
     {
       topic: "PrideMonth",
@@ -48,12 +56,12 @@ export const societyReport: TikTokReport = {
       topCountries: ["US", "PH", "BR", "ID", "TH"],
     },
     {
-      topic: "policestop",
+      topic: "LightningStrike",
       subcategory: "Society News",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 772,
-      topCountries: ["MX", "BR", "PE", "ID"],
+      videoNum: 668,
+      topCountries: ["US", "ID", "BR", "ZA"],
     },
     {
       topic: "IndustryStandard",
@@ -62,6 +70,14 @@ export const societyReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "ID", "AU"],
+    },
+    {
+      topic: "policestop",
+      subcategory: "Society News",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 785,
+      topCountries: ["MX", "BR", "PE", "ID"],
     },
     {
       topic: "StreetVendor",
@@ -83,7 +99,7 @@ export const societyReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "MexicanLife",
-    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "SocialExperiment",
+    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
   },
 };

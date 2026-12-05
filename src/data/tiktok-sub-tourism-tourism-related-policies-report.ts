@@ -14,11 +14,25 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
-  windowStart: "2026-10-19",
+  computedAt: "2026-12-04T17:25:44Z",
+  windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
+    {
+      topic: "content creator ideas and guidance",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1031,
+      topCountries: ["NP", "JP", "SA"],
+    },
+    {
+      topic: "emigration",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1193,
+      topCountries: ["SN", "US", "BD", "PH"],
+    },
     {
       topic: "Complimentary cruise offers and eligibility",
       growthMultiplier: 2,
@@ -34,13 +48,6 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "BR", "PH"],
     },
     {
-      topic: "emigration",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1193,
-      topCountries: ["SN", "US", "BD", "PH"],
-    },
-    {
       topic: "what travel in afghanistan reveals",
       growthMultiplier: 2,
       trust: "high",
@@ -48,11 +55,11 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "PK", "NG", "MY"],
     },
     {
-      topic: "do you need a passport to go to hawaii",
+      topic: "immigration process",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA", "NZ"],
+      videoNum: 3439,
+      topCountries: ["US", "PH", "PK", "NG"],
     },
     {
       topic: "korea e arrival card",
@@ -62,13 +69,6 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "SG", "ID", "MY"],
     },
     {
-      topic: "USImmigration",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1111,
-      topCountries: ["US", "ET", "CA", "NP", "ZA"],
-    },
-    {
       topic: "uk e-visa updates applicants should know",
       growthMultiplier: 1,
       trust: "high",
@@ -76,24 +76,24 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "GB", "PK", "NG"],
     },
     {
-      topic: "how to prove funds for a uk visa",
+      topic: "who qualifies for a uk visit visa",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 209,
+      videoNum: 385,
       topCountries: ["ID", "GB", "PK", "NG"],
     },
     {
-      topic: "Easy guide for first-time visitors",
+      topic: "do you need a passport to go to hawaii",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 156,
-      topCountries: ["MY", "ID", "SG", "BN"],
+      videoNum: null,
+      topCountries: ["US", "PH", "AU", "CA", "NZ"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Complimentary cruise offers and eligibility",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "content creator ideas and guidance",
+    audience: "female 25-34, Nepal (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,14 +14,14 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "traffic awareness",
-      growthMultiplier: 14,
+      growthMultiplier: 10,
       trust: "high",
       videoNum: 702,
       topCountries: ["US", "PK", "ID", "TR", "MY"],
@@ -35,7 +35,7 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "traffic break",
-      growthMultiplier: 6,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 958,
       topCountries: ["US", "CA", "PH", "MX", "MY"],
@@ -53,6 +53,13 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 583,
       topCountries: ["GB", "ID", "PH", "SA", "CA"],
+    },
+    {
+      topic: "qué pasa con la seguridad vial",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 579,
+      topCountries: ["CI", "ML", "CD", "NG"],
     },
     {
       topic: "ways to avoid car fraud",
@@ -81,13 +88,6 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 164,
       topCountries: ["PK", "GB", "SA", "AE"],
-    },
-    {
-      topic: "motorcycle accident insurance claims",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 292,
-      topCountries: ["ID", "MX", "NP", "BD", "PK"],
     },
   ],
   methodologyNote:

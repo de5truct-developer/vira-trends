@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "worst termite inspection",
       subcategory: "Production and Manufacturing - Others",
-      growthMultiplier: 72,
+      growthMultiplier: 71,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "AU"],
@@ -32,12 +32,28 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["ZA", "ID", "PH", "CA", "MY"],
     },
     {
+      topic: "skipper aura farming",
+      subcategory: "Livestock Husbandry",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "NG", "MY"],
+    },
+    {
       topic: "manufacturing",
       subcategory: "Manufacturing Industry",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
-      videoNum: 4335,
+      videoNum: 4353,
       topCountries: ["NG", "CI", "ID", "MM"],
+    },
+    {
+      topic: "how products move through production",
+      subcategory: "Production and Manufacturing - Others",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 461,
+      topCountries: ["ID", "BD", "NG", "SN"],
     },
     {
       topic: "emko developments",
@@ -58,7 +74,7 @@ export const productionAndManufacturingReport: TikTokReport = {
     {
       topic: "Manufacturing industry",
       subcategory: "Manufacturing Industry",
-      growthMultiplier: 0,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: 1014,
       topCountries: ["MM", "JP", "PK", "ID", "TH"],

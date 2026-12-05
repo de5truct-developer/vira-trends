@@ -14,10 +14,10 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "nasa found hell in space",
@@ -41,11 +41,25 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "BR", "MX"],
     },
     {
+      topic: "moonrockhard",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ZA", "DE", "JM"],
+    },
+    {
       topic: "Sx9",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 373,
       topCountries: ["PH", "CA", "RU", "TH", "SA"],
+    },
+    {
+      topic: "stephenson 218",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "ID", "PH", "MX"],
     },
     {
       topic: "neuralink first human",
@@ -55,11 +69,11 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GH", "ZA", "GB", "NG"],
     },
     {
-      topic: "stephenson 218",
-      growthMultiplier: 1,
+      topic: "stephenson 218 vs sun",
+      growthMultiplier: 0,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "ID", "PH", "MX"],
+      videoNum: 160,
+      topCountries: ["ID", "ZA", "PH", "TH", "MX"],
     },
   ],
   methodologyNote:

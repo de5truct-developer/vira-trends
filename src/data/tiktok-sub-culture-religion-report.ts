@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "videos about god",
@@ -25,6 +25,13 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 72618,
       topCountries: ["MX", "CO", "VE", "DO", "AR"],
+    },
+    {
+      topic: "Christian discipleship and following Jesus",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 954,
+      topCountries: ["US", "PH", "ZA", "CA"],
     },
     {
       topic: "amen jesus christ",
@@ -48,11 +55,25 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "JM", "TT", "GY", "KE"],
     },
     {
+      topic: "muslims in america",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 1196,
+      topCountries: ["US", "ID", "SA", "MY", "SO"],
+    },
+    {
       topic: "quran verses for me",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1171,
       topCountries: ["PK", "MY", "ID", "EG"],
+    },
+    {
+      topic: "Messianic",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 901,
+      topCountries: ["KE", "ID", "ZA", "NG", "PH"],
     },
     {
       topic: "Islamic prayer",
@@ -62,32 +83,11 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "PK", "KE", "GH"],
     },
     {
-      topic: "psalm 94 19",
+      topic: "give your life to jesus",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 909,
-      topCountries: ["US", "PH", "ZA", "KR", "NG"],
-    },
-    {
-      topic: "Haitian voodoo",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1495,
-      topCountries: ["US", "ZA", "CA", "NG", "AU"],
-    },
-    {
-      topic: "nation of Islam",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 9635,
-      topCountries: ["US", "GB", "MY", "CA", "FR"],
-    },
-    {
-      topic: "abyssinian baptist church harlem",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 237,
-      topCountries: ["US", "GB", "ES", "ID", "DE"],
+      videoNum: 1197,
+      topCountries: ["PH", "ZA", "CA", "AU", "NG"],
     },
   ],
   methodologyNote:

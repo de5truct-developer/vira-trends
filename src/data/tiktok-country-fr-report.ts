@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const frCountryReport: TikTokCountryReport = {
   country: "France",
   countryCode: "FR",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "Car features that feel truly useful",
@@ -46,9 +46,9 @@ export const frCountryReport: TikTokCountryReport = {
       topic: "gta 6 cars",
       category: "ACGN",
       subcategory: "Games",
-      growthMultiplier: 9,
+      growthMultiplier: 11,
       trust: "high",
-      videoNum: 1154,
+      videoNum: 1162,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -68,6 +68,15 @@ export const frCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 977,
       topCountries: ["US", "GB", "FR", "IT", "PL"],
+    },
+    {
+      topic: "expected gta 6 features fans want",
+      category: "ACGN",
+      subcategory: "Games",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 526,
+      topCountries: ["US", "GB", "DE", "MX", "FR"],
     },
     {
       topic: "kids meeting disney characters",
@@ -95,15 +104,6 @@ export const frCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "GB", "FR", "DE", "NL"],
-    },
-    {
-      topic: "young adult novel character profiles",
-      category: "Culture",
-      subcategory: "Serious Literature",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 112,
-      topCountries: ["US", "GB", "FR", "PH", "MX"],
     },
   ],
   methodologyNote:

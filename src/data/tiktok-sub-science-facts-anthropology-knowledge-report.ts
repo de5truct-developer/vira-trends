@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "evolution of humans",
@@ -27,18 +27,18 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["US", "PH", "ZA", "ID"],
     },
     {
-      topic: "Caribbean people",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1147,
-      topCountries: ["US", "CA", "TT", "JM", "NG"],
-    },
-    {
       topic: "southsudanese",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 13627,
       topCountries: ["SS", "US", "UG", "SD"],
+    },
+    {
+      topic: "Caribbean people",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1147,
+      topCountries: ["US", "CA", "TT", "JM", "NG"],
     },
     {
       topic: "mexican genetics advantages",
@@ -48,10 +48,17 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["US"],
     },
     {
+      topic: "south Sudanese",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 85056,
+      topCountries: ["US", "SS", "AU", "KE", "NG"],
+    },
+    {
       topic: "Somalians",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 8422,
+      videoNum: 8397,
       topCountries: ["BD", "ZA", "CA", "SO", "AU"],
     },
     {
@@ -60,13 +67,6 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 249,
       topCountries: ["US", "MX", "GB", "DE", "IT"],
-    },
-    {
-      topic: "south Sudanese",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 85056,
-      topCountries: ["US", "SS", "AU", "KE", "NG"],
     },
     {
       topic: "geneology",

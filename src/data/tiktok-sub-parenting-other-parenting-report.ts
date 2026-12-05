@@ -14,11 +14,18 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
+    {
+      topic: "Number songs kids can sing along",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PK", "VN", "PH"],
+    },
     {
       topic: "cocomelon nursery rhymes song how to",
       growthMultiplier: 1,
@@ -58,7 +65,7 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "cocomelon nursery rhymes song how to",
-    audience: "unknown 25-34, South Africa (dominant segment, snapshot at collection date)",
+    topic: "Number songs kids can sing along",
+    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

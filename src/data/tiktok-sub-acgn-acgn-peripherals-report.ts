@@ -14,14 +14,21 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
+      topic: "elsa frozen cosplay dress",
+      growthMultiplier: 162,
+      trust: "high",
+      videoNum: 276,
+      topCountries: ["US", "PH", "BR", "ID", "MX"],
+    },
+    {
       topic: "levi's guy poster",
-      growthMultiplier: 20,
+      growthMultiplier: 31,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "US", "DE", "SA", "IT"],
@@ -35,7 +42,7 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "aniya costume",
-      growthMultiplier: 4,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: 960,
       topCountries: ["US", "CA", "AU", "ZA", "PH"],
@@ -55,13 +62,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PH", "VN", "MY", "TH"],
     },
     {
-      topic: "cosplay characters",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 13392,
-      topCountries: ["ID", "PH", "BR", "BD"],
-    },
-    {
       topic: "cipher cosplay",
       growthMultiplier: 1,
       trust: "high",
@@ -76,24 +76,24 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "GB", "CA"],
     },
     {
+      topic: "cosplay characters",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 13392,
+      topCountries: ["ID", "PH", "BR", "BD"],
+    },
+    {
       topic: "anime cosplay costume ideas",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "PH", "TH"],
     },
-    {
-      topic: "voxalike",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 442,
-      topCountries: ["RU", "UA", "KZ", "BY", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "levi's guy poster",
-    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "elsa frozen cosplay dress",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

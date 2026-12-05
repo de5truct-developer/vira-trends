@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const bdCountryReport: TikTokCountryReport = {
   country: "Bangladesh",
   countryCode: "BD",
-  computedAt: "2026-12-03T19:10:38Z",
+  computedAt: "2026-12-04T17:25:44Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-05",
   topics: [
     {
       topic: "ai walking effect",
@@ -52,6 +52,15 @@ export const bdCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "NP", "ET", "BD"],
     },
     {
+      topic: "massages relax for sleep back",
+      category: "Healthcare",
+      subcategory: "Pan-health",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MM", "BD", "PK", "KH"],
+    },
+    {
       topic: "FIFA World Cup venues and tickets",
       category: "Local Life",
       subcategory: "Sports and Fitness",
@@ -59,6 +68,15 @@ export const bdCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 261,
       topCountries: ["BD", "PK", "IQ", "EG"],
+    },
+    {
+      topic: "how to choose active speakers",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "BD", "ID", "MM"],
     },
     {
       topic: "video content ideas",
@@ -70,12 +88,12 @@ export const bdCountryReport: TikTokCountryReport = {
       topCountries: ["KZ", "PH", "MY", "BD", "NP"],
     },
     {
-      topic: "ai tools for cute baby videos",
+      topic: "step-by-step baby reel editing",
       category: "Science and Technology",
       subcategory: "Software",
       growthMultiplier: 7,
       trust: "high",
-      videoNum: 812,
+      videoNum: null,
       topCountries: ["PH", "BD", "PK", "NP"],
     },
     {
@@ -86,24 +104,6 @@ export const bdCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "BD", "PK", "NP"],
-    },
-    {
-      topic: "mystery clay pot part 1 2 3 4",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Toys",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NG", "ID", "GH", "BD"],
-    },
-    {
-      topic: "GTA 6 video",
-      category: "ACGN",
-      subcategory: "Games",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 921,
-      topCountries: ["PK", "BR", "BD", "MX"],
     },
   ],
   methodologyNote:
