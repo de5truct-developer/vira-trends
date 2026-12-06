@@ -200,6 +200,16 @@
     "dataFile": "tiktok-sub-education-language-learning-report.ts"
   },
   {
+    "slug": "education-off-campus-training",
+    "subcategory": "Off-campus Training",
+    "parentSlug": "education",
+    "parentCategory": "Education",
+    "catL1": "Education",
+    "catL2": "Off-campus Training",
+    "exportName": "educationOffCampusTrainingSubReport",
+    "dataFile": "tiktok-sub-education-off-campus-training-report.ts"
+  },
+  {
     "slug": "education-online-education",
     "subcategory": "Online Education",
     "parentSlug": "education",
@@ -298,6 +308,16 @@
     "catL2": "Fashion Tutorials",
     "exportName": "fashionFashionTutorialsSubReport",
     "dataFile": "tiktok-sub-fashion-fashion-tutorials-report.ts"
+  },
+  {
+    "slug": "fashion-other-fashions",
+    "subcategory": "Other Fashions",
+    "parentSlug": "fashion",
+    "parentCategory": "Fashion",
+    "catL1": "Fashion",
+    "catL2": "Other Fashions",
+    "exportName": "fashionOtherFashionsSubReport",
+    "dataFile": "tiktok-sub-fashion-other-fashions-report.ts"
   },
   {
     "slug": "featured-content-asmr",
@@ -400,6 +420,16 @@
     "dataFile": "tiktok-sub-featured-content-trends-challenges-report.ts"
   },
   {
+    "slug": "finance-digital-currency",
+    "subcategory": "Digital Currency",
+    "parentSlug": "finance",
+    "parentCategory": "Finance and Economics",
+    "catL1": "Finance and Economics",
+    "catL2": "Digital Currency",
+    "exportName": "financeDigitalCurrencySubReport",
+    "dataFile": "tiktok-sub-finance-digital-currency-report.ts"
+  },
+  {
     "slug": "finance-financial-pan-knowledge",
     "subcategory": "Financial Pan Knowledge",
     "parentSlug": "finance",
@@ -428,6 +458,16 @@
     "catL2": "Other Finance",
     "exportName": "financeOtherFinanceSubReport",
     "dataFile": "tiktok-sub-finance-other-finance-report.ts"
+  },
+  {
+    "slug": "finance-stock",
+    "subcategory": "Stock",
+    "parentSlug": "finance",
+    "parentCategory": "Finance and Economics",
+    "catL1": "Finance and Economics",
+    "catL2": "Stock",
+    "exportName": "financeStockSubReport",
+    "dataFile": "tiktok-sub-finance-stock-report.ts"
   },
   {
     "slug": "gourmet-food-festivals-activities",
@@ -590,6 +630,16 @@
     "dataFile": "tiktok-sub-hobbies-performance-interests-opera-art-report.ts"
   },
   {
+    "slug": "hobbies-physical-sports",
+    "subcategory": "Physical Sports",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Physical Sports",
+    "exportName": "hobbiesPhysicalSportsSubReport",
+    "dataFile": "tiktok-sub-hobbies-physical-sports-report.ts"
+  },
+  {
     "slug": "hobbies-toys",
     "subcategory": "Toys",
     "parentSlug": "hobbies",
@@ -638,6 +688,16 @@
     "catL2": "Real Estate",
     "exportName": "householdRealEstateSubReport",
     "dataFile": "tiktok-sub-household-real-estate-report.ts"
+  },
+  {
+    "slug": "household-traditions-and-culture",
+    "subcategory": "Traditions and Culture",
+    "parentSlug": "household",
+    "parentCategory": "Household",
+    "catL1": "Household",
+    "catL2": "Traditions and Culture",
+    "exportName": "householdTraditionsAndCultureSubReport",
+    "dataFile": "tiktok-sub-household-traditions-and-culture-report.ts"
   },
   {
     "slug": "local-life-galleries-and-exhibitions",
@@ -710,6 +770,16 @@
     "dataFile": "tiktok-sub-music-music-recommendations-report.ts"
   },
   {
+    "slug": "music-music-teaching",
+    "subcategory": "Music Teaching",
+    "parentSlug": "music",
+    "parentCategory": "Music",
+    "catL1": "Music",
+    "catL2": "Music Teaching",
+    "exportName": "musicMusicTeachingSubReport",
+    "dataFile": "tiktok-sub-music-music-teaching-report.ts"
+  },
+  {
     "slug": "music-singles",
     "subcategory": "Singles",
     "parentSlug": "music",
@@ -758,6 +828,16 @@
     "catL2": "Gifts/Presents",
     "exportName": "relationshipsGiftsPresentsSubReport",
     "dataFile": "tiktok-sub-relationships-gifts-presents-report.ts"
+  },
+  {
+    "slug": "relationships-marriage-knowledge",
+    "subcategory": "Marriage Knowledge",
+    "parentSlug": "relationships",
+    "parentCategory": "Relationship and Psychology",
+    "catL1": "Relationship and Psychology",
+    "catL2": "Marriage Knowledge",
+    "exportName": "relationshipsMarriageKnowledgeSubReport",
+    "dataFile": "tiktok-sub-relationships-marriage-knowledge-report.ts"
   },
   {
     "slug": "relationships-other-relationship-contents",

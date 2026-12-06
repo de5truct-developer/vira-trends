@@ -105,6 +105,13 @@
     "dataFile": "tiktok-country-iq-report.ts"
   },
   {
+    "slug": "it",
+    "name": "Italy",
+    "code": "IT",
+    "exportName": "itCountryReport",
+    "dataFile": "tiktok-country-it-report.ts"
+  },
+  {
     "slug": "ke",
     "name": "Kenya",
     "code": "KE",
@@ -187,6 +194,13 @@
     "code": "TR",
     "exportName": "trCountryReport",
     "dataFile": "tiktok-country-tr-report.ts"
+  },
+  {
+    "slug": "ug",
+    "name": "Uganda",
+    "code": "UG",
+    "exportName": "ugCountryReport",
+    "dataFile": "tiktok-country-ug-report.ts"
   },
   {
     "slug": "us",
