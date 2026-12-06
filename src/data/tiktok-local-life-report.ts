@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "lotus nail style and salons",
@@ -30,14 +30,6 @@ export const localLifeReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "VI", "GU"],
-    },
-    {
-      topic: "Atlanta stadium and arena locations",
-      subcategory: "Sports and Fitness",
-      growthMultiplier: 1649,
-      trust: "high",
-      videoNum: 289,
-      topCountries: ["US", "KE", "KW", "ZA", "GB"],
     },
     {
       topic: "Central European tourist attractions and venues",
@@ -72,14 +64,6 @@ export const localLifeReport: TikTokReport = {
       topCountries: ["US", "AU", "CA", "AR", "BR"],
     },
     {
-      topic: "tambourine use in nightclub music",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 481,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "JM", "ZA", "BS"],
-    },
-    {
       topic: "tambourines in club",
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 481,
@@ -88,12 +72,28 @@ export const localLifeReport: TikTokReport = {
       topCountries: ["US", "CA", "JM", "ZA", "BS"],
     },
     {
+      topic: "imara mall christmas decorations",
+      subcategory: "Leisure and Entertainment",
+      growthMultiplier: 470,
+      trust: "high",
+      videoNum: 497,
+      topCountries: ["KE", "SA", "QA", "AE"],
+    },
+    {
       topic: "Central European landmarks and travel attractions",
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 458,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "CA", "AR", "BR"],
+    },
+    {
+      topic: "tambourine use in nightclub music",
+      subcategory: "Leisure and Entertainment",
+      growthMultiplier: 449,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "JM", "ZA", "BS"],
     },
   ],
   methodologyNote:

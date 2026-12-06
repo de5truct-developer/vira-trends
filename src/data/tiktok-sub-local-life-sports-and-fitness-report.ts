@@ -14,10 +14,10 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "Atlanta sports arenas and event venues",
@@ -28,7 +28,7 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Atlanta stadium and arena locations",
-      growthMultiplier: 1649,
+      growthMultiplier: 299,
       trust: "high",
       videoNum: 289,
       topCountries: ["US", "KE", "KW", "ZA", "GB"],
@@ -69,11 +69,11 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "PK", "IQ", "EG"],
     },
     {
-      topic: "meemaw atlanta ga stadium",
+      topic: "basement sports court",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["US"],
+      topCountries: ["US", "PH", "ID", "CA", "MY"],
     },
     {
       topic: "marlon diamond gym unc",
@@ -83,10 +83,10 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "PH", "NZ"],
     },
     {
-      topic: "mirror arena",
+      topic: "Hunger Games arena puzzles and scenes",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 342,
+      videoNum: 374,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
   ],

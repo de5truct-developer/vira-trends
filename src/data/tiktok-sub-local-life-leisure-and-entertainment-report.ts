@@ -14,10 +14,10 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "Central European tourist attractions and venues",
@@ -48,18 +48,18 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "AU", "CA", "AR", "BR"],
     },
     {
-      topic: "tambourine use in nightclub music",
+      topic: "tambourines in club",
       growthMultiplier: 481,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "JM", "ZA", "BS"],
     },
     {
-      topic: "tambourines in club",
-      growthMultiplier: 481,
+      topic: "imara mall christmas decorations",
+      growthMultiplier: 470,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "JM", "ZA", "BS"],
+      videoNum: 497,
+      topCountries: ["KE", "SA", "QA", "AE"],
     },
     {
       topic: "Central European landmarks and travel attractions",
@@ -69,11 +69,11 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "AU", "CA", "AR", "BR"],
     },
     {
-      topic: "swimming pools filled with soft drinks",
-      growthMultiplier: 400,
+      topic: "tambourine use in nightclub music",
+      growthMultiplier: 449,
       trust: "high",
-      videoNum: 378,
-      topCountries: ["PH", "KH", "GB", "US", "MM"],
+      videoNum: null,
+      topCountries: ["US", "CA", "JM", "ZA", "BS"],
     },
     {
       topic: "Texas nightclub locations and venues",

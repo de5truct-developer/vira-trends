@@ -14,10 +14,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "food market shopping and dining",
@@ -51,7 +51,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       topic: "shopping mall guides and locations",
       growthMultiplier: 60,
       trust: "high",
-      videoNum: 906,
+      videoNum: 905,
       topCountries: ["US", "RU", "UA", "BY", "DE"],
     },
     {
@@ -76,18 +76,18 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "TH", "PH", "GB", "AU"],
     },
     {
-      topic: "new product launches and arrivals",
-      growthMultiplier: 35,
-      trust: "high",
-      videoNum: 938,
-      topCountries: ["US", "CA", "AU", "VN", "PH"],
-    },
-    {
       topic: "auction sales and bidding events",
       growthMultiplier: 35,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KR", "JM", "GB"],
+    },
+    {
+      topic: "shopping wishlists and product picks",
+      growthMultiplier: 35,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA", "ZA"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "lotus nail style and salons",
@@ -55,13 +55,6 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "NL", "SE"],
     },
     {
-      topic: "trendy haircut styles and techniques",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PL", "ZA", "DE", "GB"],
-    },
-    {
       topic: "bedroom birthday decorations and surprise setups",
       growthMultiplier: 6,
       trust: "high",
@@ -76,6 +69,13 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "GB", "PK", "AU"],
     },
     {
+      topic: "surface studio 2026",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VN", "ID", "MY", "PH", "MX"],
+    },
+    {
       topic: "celebrity-branded residential real estate projects",
       growthMultiplier: 4,
       trust: "high",
@@ -83,11 +83,11 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["NP", "PK", "AE", "ID", "US"],
     },
     {
-      topic: "romantic birthday surprise room decorations",
-      growthMultiplier: 3,
+      topic: "christmas photoshoot studio",
+      growthMultiplier: 4,
       trust: "high",
-      videoNum: 1012,
-      topCountries: ["US", "PH", "TH", "ID", "PK"],
+      videoNum: 764,
+      topCountries: ["PH", "ZA", "MX", "CA"],
     },
   ],
   methodologyNote:

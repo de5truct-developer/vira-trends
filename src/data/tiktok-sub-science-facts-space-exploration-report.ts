@@ -14,16 +14,23 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "thefakemoon",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["RU", "MX", "BR", "KZ", "AR"],
+    },
     {
       topic: "nasa found hell in space",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1073,
+      videoNum: 1074,
       topCountries: ["US", "PH", "ID", "CA"],
     },
     {
@@ -32,13 +39,6 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1085,
       topCountries: ["PH", "US", "ID", "ZA", "TR"],
-    },
-    {
-      topic: "captain underparents in space",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 245,
-      topCountries: ["US", "PH", "CA", "BR", "MX"],
     },
     {
       topic: "moonrockhard",
@@ -53,6 +53,20 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 373,
       topCountries: ["PH", "CA", "RU", "TH", "SA"],
+    },
+    {
+      topic: "captain underparents in space",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 245,
+      topCountries: ["US", "PH", "CA", "BR", "MX"],
+    },
+    {
+      topic: "nibiru real footage",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 495,
+      topCountries: ["PH", "MY", "CA", "ZA"],
     },
     {
       topic: "stephenson 218",
@@ -79,7 +93,7 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "nasa found hell in space",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "thefakemoon",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

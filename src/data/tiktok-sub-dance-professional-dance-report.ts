@@ -14,11 +14,18 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "dance routine tutorials and performances",
+      growthMultiplier: 871,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "FR", "DE", "PH", "CA"],
+    },
     {
       topic: "nutcracker and ornament original",
       growthMultiplier: 16,
@@ -58,7 +65,7 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topic: "Christmas nutcracker decorations and events",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 491,
+      videoNum: 272,
       topCountries: ["US", "GB", "ID", "PH", "MX"],
     },
     {
@@ -67,13 +74,6 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 551,
       topCountries: ["US", "GB", "ID", "PH", "MX"],
-    },
-    {
-      topic: "Ballerina Farm influencer content",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "GB", "ZA", "AU", "PH"],
     },
     {
       topic: "THE NUTCRACKER",
@@ -93,7 +93,7 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "nutcracker and ornament original",
+    topic: "dance routine tutorials and performances",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

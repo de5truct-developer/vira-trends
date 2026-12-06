@@ -14,10 +14,10 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "behind-the-scenes video content",
@@ -35,7 +35,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "cardboard camera craft ideas",
-      growthMultiplier: 146,
+      growthMultiplier: 172,
       trust: "high",
       videoNum: 704,
       topCountries: ["PH", "GB", "SE", "PL", "US"],
@@ -56,10 +56,17 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "How to pose better in mirror selfies",
-      growthMultiplier: 18,
+      growthMultiplier: 20,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "AU", "ZA"],
+    },
+    {
+      topic: "photography equipment reviews and image quality",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["FR", "AU", "BR", "BE", "PH"],
     },
     {
       topic: "viral video creator identity",
@@ -81,13 +88,6 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 426,
       topCountries: ["JP", "PH", "MY", "ID"],
-    },
-    {
-      topic: "Christmas best friend celebration ideas",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 128,
-      topCountries: ["US", "NG", "JM", "GY", "BS"],
     },
   ],
   methodologyNote:

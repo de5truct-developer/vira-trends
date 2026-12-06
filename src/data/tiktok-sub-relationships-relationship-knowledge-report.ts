@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "social media streaks with romantic interests",
@@ -34,11 +34,25 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       topCountries: ["ES", "CL", "MX", "CO", "PE"],
     },
     {
+      topic: "Teorías populares sobre las relaciones amorosas",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "GB", "ZA", "ID", "DE"],
+    },
+    {
       topic: "lucia gt6 relationship",
       growthMultiplier: 10,
       trust: "high",
       videoNum: 293,
       topCountries: ["GB", "US", "SE", "CA", "AU"],
+    },
+    {
+      topic: "guidance for building healthy romantic relationships",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 437,
+      topCountries: ["SA", "EG", "IQ", "LY"],
     },
     {
       topic: "giving space in relationships",
@@ -74,20 +88,6 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PH", "SA", "AU"],
-    },
-    {
-      topic: "what to tell my bf i want for christmas",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU"],
-    },
-    {
-      topic: "cant wait to have a son so he can",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 976,
-      topCountries: ["US", "GB", "PL", "PH", "CA"],
     },
   ],
   methodologyNote:

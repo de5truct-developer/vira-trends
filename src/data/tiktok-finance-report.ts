@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "trumpcoins",
+      subcategory: "Foreign Exchange Market",
+      growthMultiplier: 74,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "ZA", "GT"],
+    },
     {
       topic: "What corruption means for buyers",
       subcategory: "Financial Pan Knowledge",
@@ -26,9 +34,9 @@ export const financeReport: TikTokReport = {
     {
       topic: "in-game wealth accumulation strategies",
       subcategory: "Games",
-      growthMultiplier: 12,
+      growthMultiplier: 10,
       trust: "high",
-      videoNum: null,
+      videoNum: 128,
       topCountries: ["US", "PH", "ID", "VN", "KH"],
     },
     {
@@ -40,20 +48,20 @@ export const financeReport: TikTokReport = {
       topCountries: ["ID", "US", "CA", "ZA", "KE"],
     },
     {
-      topic: "trading courses and beginner mentorship",
-      subcategory: "Stock",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "US", "ET", "ID"],
-    },
-    {
       topic: "small business advertising",
       subcategory: "Other Finance",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 7954,
+      videoNum: 8002,
       topCountries: ["US", "ZA", "NG", "GH", "UG"],
+    },
+    {
+      topic: "trading courses and beginner mentorship",
+      subcategory: "Stock",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "US", "ET", "ID"],
     },
     {
       topic: "big beautiful bill explained for 2027",
@@ -62,6 +70,14 @@ export const financeReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "MP", "GU"],
+    },
+    {
+      topic: "beginner trading guides, strategies and platforms",
+      subcategory: "Stock",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 609,
+      topCountries: ["US", "PH", "ZA", "KE", "MY"],
     },
     {
       topic: "Business opportunities for extra income",
@@ -79,27 +95,11 @@ export const financeReport: TikTokReport = {
       videoNum: null,
       topCountries: ["PK", "US", "PH", "KE"],
     },
-    {
-      topic: "ground pound",
-      subcategory: "Other Finance",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 180,
-      topCountries: ["BR", "CA", "PH", "MX", "ID"],
-    },
-    {
-      topic: "MillionVsBillionComparison",
-      subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1124,
-      topCountries: ["BD", "ET", "PK", "MM"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "What corruption means for buyers",
-    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "trumpcoins",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

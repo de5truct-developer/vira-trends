@@ -14,11 +14,18 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "Oreo cookie snack trends",
+      growthMultiplier: 4487,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "PL", "NL"],
+    },
     {
       topic: "pink toned hair color inspiration",
       growthMultiplier: 249,
@@ -28,7 +35,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Candy themed viral meme origins",
-      growthMultiplier: 244,
+      growthMultiplier: 208,
       trust: "high",
       videoNum: 783,
       topCountries: ["MX", "GB", "PH", "PL"],
@@ -42,7 +49,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Prime player comparisons and profiles",
-      growthMultiplier: 65,
+      growthMultiplier: 64,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MX", "MY", "TH", "ZA"],
@@ -70,7 +77,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "natto definition and taste profile",
-      growthMultiplier: 29,
+      growthMultiplier: 28,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "AU", "CA", "MX", "ZA"],
@@ -82,18 +89,11 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "NG", "GB", "ZA"],
     },
-    {
-      topic: "creamy cooking ingredients and dessert preparations",
-      growthMultiplier: 25,
-      trust: "high",
-      videoNum: 336,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "pink toned hair color inspiration",
-    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "Oreo cookie snack trends",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "pick another protein",
@@ -48,6 +48,13 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["MM", "BD", "PK", "KH"],
     },
     {
+      topic: "jade walnut outcome and meaning",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 253,
+      topCountries: ["US", "ZA", "CA", "GB", "PH"],
+    },
+    {
       topic: "ichthyosis peeling removal",
       growthMultiplier: 4,
       trust: "high",
@@ -62,20 +69,6 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["GH", "GB", "AE", "CA"],
     },
     {
-      topic: "dental alignment terminology explained",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "DE", "PL"],
-    },
-    {
-      topic: "meaning of proper tooth alignment",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "DE", "PL"],
-    },
-    {
       topic: "first aid kit essentials",
       growthMultiplier: 3,
       trust: "high",
@@ -83,11 +76,18 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "PH", "VE", "CO", "AR"],
     },
     {
-      topic: "best azelaic acid",
+      topic: "stamina booster for men",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 911,
-      topCountries: ["US", "GB", "PH", "CA", "DE"],
+      videoNum: null,
+      topCountries: ["US", "ZA", "PH", "KE", "MY"],
+    },
+    {
+      topic: "How To Fall Asleep Quickly",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 721,
+      topCountries: ["US", "PH", "GB", "CA", "MY"],
     },
   ],
   methodologyNote:

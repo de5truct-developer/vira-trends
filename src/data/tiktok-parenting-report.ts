@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "where is dad peekaboo messy",
@@ -28,7 +28,7 @@ export const parentingReport: TikTokReport = {
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 3373,
       trust: "high",
-      videoNum: 2081,
+      videoNum: 2387,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
@@ -58,7 +58,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "parent conflict stories and discussions",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 11,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PL", "PH", "MX"],
@@ -76,7 +76,7 @@ export const parentingReport: TikTokReport = {
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1088,
+      videoNum: 1144,
       topCountries: ["BD", "PK", "MM", "NP"],
     },
     {
@@ -84,7 +84,7 @@ export const parentingReport: TikTokReport = {
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1020,
+      videoNum: 1021,
       topCountries: ["GB", "NG", "PH", "ZA", "ID"],
     },
     {

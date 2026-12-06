@@ -14,11 +14,18 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "city center attractions and exploration",
+      growthMultiplier: 138,
+      trust: "high",
+      videoNum: 997,
+      topCountries: ["US", "CA", "AU", "MX", "ID"],
+    },
     {
       topic: "Las Vegas activities and attractions",
       growthMultiplier: 115,
@@ -28,7 +35,7 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "scenic bridge viewpoints and sightseeing",
-      growthMultiplier: 66,
+      growthMultiplier: 88,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "NP", "PH", "ID"],
@@ -37,7 +44,7 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topic: "romantic destinations for couple outings",
       growthMultiplier: 56,
       trust: "high",
-      videoNum: 1179,
+      videoNum: 332,
       topCountries: ["MX", "CO", "PE", "MM", "EC"],
     },
     {
@@ -48,6 +55,13 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "CO", "CL", "AR"],
     },
     {
+      topic: "Michigan couples getaway ideas",
+      growthMultiplier: 54,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA"],
+    },
+    {
       topic: "Christmas gift shopping inspiration",
       growthMultiplier: 30,
       trust: "high",
@@ -55,11 +69,11 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "AU", "CA"],
     },
     {
-      topic: "Vietnam travel destinations and tour experiences",
-      growthMultiplier: 19,
+      topic: "nice places to visit",
+      growthMultiplier: 23,
       trust: "high",
-      videoNum: 613,
-      topCountries: ["PH", "VN", "AU", "MY", "SG"],
+      videoNum: 10480,
+      topCountries: ["SA", "ID", "PH", "ZA"],
     },
     {
       topic: "hoover dam photo spots",
@@ -75,25 +89,11 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       videoNum: 529,
       topCountries: ["US", "PE", "PR", "EG", "PH"],
     },
-    {
-      topic: "Saint Nicholas gift wish ideas",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["UA", "KZ", "CA", "EG"],
-    },
-    {
-      topic: "Tokyo travel spots and sightseeing",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["JP", "PH", "MY", "NP", "US"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Las Vegas activities and attractions",
+    topic: "city center attractions and exploration",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

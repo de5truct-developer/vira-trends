@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const mediaAccountsReport: TikTokReport = {
   category: "Media Accounts",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "chicagobean",
@@ -36,7 +36,7 @@ export const mediaAccountsReport: TikTokReport = {
       subcategory: "Personal Media Accounts",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 583,
+      videoNum: 594,
       topCountries: ["US", "MX", "ES", "AU", "CL"],
     },
     {
@@ -56,12 +56,12 @@ export const mediaAccountsReport: TikTokReport = {
       topCountries: ["US", "CA", "PH", "AU", "GB"],
     },
     {
-      topic: "StudioLife",
+      topic: "LocalGuide",
       subcategory: "Personal Media Accounts",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "ID", "NG"],
+      videoNum: 537,
+      topCountries: ["JP", "ID", "VN", "MM"],
     },
     {
       topic: "luberto canon",
@@ -76,8 +76,16 @@ export const mediaAccountsReport: TikTokReport = {
       subcategory: "Personal Media Accounts",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 12565,
+      videoNum: 13265,
       topCountries: ["NG", "US", "ZA", "GH"],
+    },
+    {
+      topic: "StudioLife",
+      subcategory: "Personal Media Accounts",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "ID", "NG"],
     },
     {
       topic: "Heart2Hearts",
@@ -86,14 +94,6 @@ export const mediaAccountsReport: TikTokReport = {
       trust: "high",
       videoNum: 33032,
       topCountries: ["ID", "VN", "JP", "MY"],
-    },
-    {
-      topic: "IndieAuthor",
-      subcategory: "Personal Media Accounts",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "NG", "ZA", "CA", "AU"],
     },
   ],
   methodologyNote:

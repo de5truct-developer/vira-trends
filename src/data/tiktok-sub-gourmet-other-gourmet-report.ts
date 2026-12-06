@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "reaction videos to popular songs",
@@ -55,6 +55,13 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "MY", "CA", "ID"],
     },
     {
+      topic: "Last meal",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 580,
+      topCountries: ["US", "CA", "PH", "SA", "AU"],
+    },
+    {
       topic: "would you eat this for 100 million",
       growthMultiplier: 2,
       trust: "high",
@@ -67,13 +74,6 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 688,
       topCountries: ["GB", "ID", "BR", "FR", "US"],
-    },
-    {
-      topic: "Last meal",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 580,
-      topCountries: ["US", "CA", "PH", "SA", "AU"],
     },
     {
       topic: "drew afualo french restaurant",

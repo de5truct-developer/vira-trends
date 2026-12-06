@@ -14,10 +14,10 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "scary and horror content",
@@ -46,6 +46,13 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 229,
       topCountries: ["PH", "MX", "CA", "AU", "MY"],
+    },
+    {
+      topic: "be careful of my heart",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 587,
+      topCountries: ["PH", "TR", "MX", "BR"],
     },
     {
       topic: "my mafia don episode 36 review",

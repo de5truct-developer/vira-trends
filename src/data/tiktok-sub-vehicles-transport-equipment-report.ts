@@ -14,11 +14,18 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "BMW M3 and M340i models",
+      growthMultiplier: 5258,
+      trust: "high",
+      videoNum: 651,
+      topCountries: ["US", "DE", "PL", "FR", "IT"],
+    },
     {
       topic: "motor mount",
       growthMultiplier: 2672,
@@ -28,17 +35,10 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "skin for drag bike 201m sunmori",
-      growthMultiplier: 2481,
+      growthMultiplier: 2482,
       trust: "high",
       videoNum: 791,
       topCountries: ["PH", "ID", "SA", "MY"],
-    },
-    {
-      topic: "electric sports car variants and performance",
-      growthMultiplier: 2287,
-      trust: "high",
-      videoNum: 724,
-      topCountries: ["US", "AU", "CA", "NG"],
     },
     {
       topic: "Cybertruck 2019 metal ball test",
@@ -48,11 +48,25 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "VI"],
     },
     {
+      topic: "Classic Corvette styling and colors",
+      growthMultiplier: 1693,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "JM", "NG", "GB"],
+    },
+    {
       topic: "Porsche vehicle models and styling",
-      growthMultiplier: 1475,
+      growthMultiplier: 1531,
       trust: "high",
       videoNum: 606,
       topCountries: ["DE", "RU", "ID", "ZA", "AT"],
+    },
+    {
+      topic: "gla 250 crash test",
+      growthMultiplier: 1419,
+      trust: "high",
+      videoNum: 14190,
+      topCountries: ["US", "PK", "CA", "BD", "NP"],
     },
     {
       topic: "insect inspired car designs",
@@ -63,7 +77,7 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Mercedes car camera systems",
-      growthMultiplier: 1050,
+      growthMultiplier: 1020,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SA", "CA", "AU", "ZA"],
@@ -75,25 +89,11 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
       videoNum: 515,
       topCountries: ["US", "PH", "IQ", "MY", "CA"],
     },
-    {
-      topic: "personal color palette matching",
-      growthMultiplier: 738,
-      trust: "high",
-      videoNum: 622,
-      topCountries: ["US", "DE", "GB", "FR", "IT"],
-    },
-    {
-      topic: "kennedy car",
-      growthMultiplier: 721,
-      trust: "high",
-      videoNum: 1116,
-      topCountries: ["US", "FR", "GB", "DE", "NL"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "motor mount",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "BMW M3 and M340i models",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,24 +14,24 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "celebrity fashion photoshoots",
+      growthMultiplier: 278,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MX", "CA", "AE"],
+    },
     {
       topic: "bruce jenner pony tail",
       growthMultiplier: 155,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "TH", "MP"],
-    },
-    {
-      topic: "celebrity fashion photoshoots",
-      growthMultiplier: 131,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MX", "CA", "AE"],
     },
     {
       topic: "nia long 90s look",
@@ -48,11 +48,11 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NP", "AU", "GB", "JP"],
     },
     {
-      topic: "olivia rodrigo concerts outfits",
-      growthMultiplier: 13,
+      topic: "Television characters in bikini scenes",
+      growthMultiplier: 12,
       trust: "high",
-      videoNum: 789,
-      topCountries: ["US", "ID", "BR", "PH", "CA"],
+      videoNum: null,
+      topCountries: ["PH", "MY", "ID", "GB"],
     },
     {
       topic: "chanel result nicole kidman",
@@ -69,13 +69,6 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "JM", "ZA", "CA", "SR"],
     },
     {
-      topic: "Celebrity and personal style outfit inspiration",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "AU", "CA", "PH"],
-    },
-    {
       topic: "ja morant cut hair",
       growthMultiplier: 10,
       trust: "high",
@@ -83,17 +76,24 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "PH", "AU", "ZA"],
     },
     {
-      topic: "john cena shorts outfit",
+      topic: "Celebrity nightgown fashion",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 577,
-      topCountries: ["US", "GB", "AU", "CA", "ZA"],
+      videoNum: null,
+      topCountries: ["US", "ZA", "NZ", "CH", "IE"],
+    },
+    {
+      topic: "football players’ styles of play",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 132,
+      topCountries: ["ID", "US", "PH", "VN", "MY"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "bruce jenner pony tail",
+    topic: "celebrity fashion photoshoots",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "deep ellum",
@@ -48,25 +48,25 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "NL", "AU", "DE"],
     },
     {
-      topic: "millstone meaning and uses",
-      growthMultiplier: 70,
-      trust: "high",
-      videoNum: 878,
-      topCountries: ["US", "PH", "DE", "CA", "TR"],
-    },
-    {
       topic: "Kazakhstan cities and urban locations",
       growthMultiplier: 68,
       trust: "high",
-      videoNum: 539,
+      videoNum: 550,
       topCountries: ["MY", "PH", "ID", "TH", "AE"],
     },
     {
       topic: "teen drama characters and relationships",
       growthMultiplier: 66,
       trust: "high",
-      videoNum: 120,
+      videoNum: 229,
       topCountries: ["US", "CA", "GB", "BR", "DE"],
+    },
+    {
+      topic: "millstone meaning and uses",
+      growthMultiplier: 63,
+      trust: "high",
+      videoNum: 879,
+      topCountries: ["US", "PH", "DE", "CA", "TR"],
     },
     {
       topic: "underground and hidden city exploration",

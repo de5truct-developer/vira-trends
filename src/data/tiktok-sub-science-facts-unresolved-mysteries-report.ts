@@ -14,10 +14,10 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "duendes in real life",
@@ -32,6 +32,13 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 564,
       topCountries: ["US", "PH", "PK", "TR"],
+    },
+    {
+      topic: "Eventos y actividades de noviembre de 2026",
+      growthMultiplier: 30,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "VN", "PH", "MY"],
     },
     {
       topic: "russian sleeps experiment",
@@ -81,13 +88,6 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 498,
       topCountries: ["PH", "MY", "ID", "ZA"],
-    },
-    {
-      topic: "meat moving",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 409,
-      topCountries: ["PH", "US", "DE", "MU", "ZA"],
     },
   ],
   methodologyNote:

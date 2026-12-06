@@ -14,11 +14,25 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "passport renewal and application services",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 606,
+      topCountries: ["US", "PH", "PK", "SN", "SA"],
+    },
+    {
+      topic: "Saving up before relocating abroad",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "BR", "PH"],
+    },
     {
       topic: "content creator ideas and guidance",
       growthMultiplier: 2,
@@ -41,13 +55,6 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR"],
     },
     {
-      topic: "Saving up before relocating abroad",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "BR", "PH"],
-    },
-    {
       topic: "what travel in afghanistan reveals",
       growthMultiplier: 2,
       trust: "high",
@@ -60,20 +67,6 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 3439,
       topCountries: ["US", "PH", "PK", "NG"],
-    },
-    {
-      topic: "korea e arrival card",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 289,
-      topCountries: ["PH", "US", "SG", "ID", "MY"],
-    },
-    {
-      topic: "uk e-visa updates applicants should know",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "GB", "PK", "NG"],
     },
     {
       topic: "who qualifies for a uk visit visa",
@@ -89,11 +82,18 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "AU", "CA", "NZ"],
     },
+    {
+      topic: "who must pay uae visa fines now",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "GH", "NG", "AE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "content creator ideas and guidance",
-    audience: "female 25-34, Nepal (dominant segment, snapshot at collection date)",
+    topic: "passport renewal and application services",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

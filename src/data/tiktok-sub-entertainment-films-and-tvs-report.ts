@@ -14,11 +14,18 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "Hunger Games character information",
+      growthMultiplier: 665,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["US", "GB", "PH", "MX", "FR"],
+    },
     {
       topic: "kylie and malia space between",
       growthMultiplier: 466,
@@ -41,13 +48,6 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "IE", "DE", "NL"],
     },
     {
-      topic: "dractok",
-      growthMultiplier: 126,
-      trust: "high",
-      videoNum: 628,
-      topCountries: ["DE", "PL", "GB", "IT", "NL"],
-    },
-    {
       topic: "clashing through the snow",
       growthMultiplier: 100,
       trust: "high",
@@ -58,8 +58,15 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "Romantic Urdu gaanon ke bol",
       growthMultiplier: 50,
       trust: "high",
-      videoNum: 948,
+      videoNum: 973,
       topCountries: ["NP", "PK", "US", "GB", "BD"],
+    },
+    {
+      topic: "dractok",
+      growthMultiplier: 48,
+      trust: "high",
+      videoNum: 628,
+      topCountries: ["DE", "PL", "GB", "IT", "NL"],
     },
     {
       topic: "i wanna be like you live action",
@@ -67,13 +74,6 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 369,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
-    {
-      topic: "wellie hunger games",
-      growthMultiplier: 35,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
       topic: "christmasmovie",
@@ -93,7 +93,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "kylie and malia space between",
+    topic: "Hunger Games character information",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "chess insights content creation trends",
@@ -42,10 +42,17 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "viral streamer chess gameplay trend",
-      growthMultiplier: 24,
+      growthMultiplier: 25,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "MY", "ID"],
+    },
+    {
+      topic: "Chess queen",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 489,
+      topCountries: ["PH", "CA", "TH", "SA", "AU"],
     },
     {
       topic: "chess tactics, game analysis and bots",
@@ -58,7 +65,7 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       topic: "Chess strategies, game analysis and bots",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 505,
+      videoNum: 487,
       topCountries: ["US", "PH", "ID", "BR", "TH"],
     },
     {
@@ -81,13 +88,6 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "MY", "CA", "BR"],
-    },
-    {
-      topic: "Chess popularity and player psychology",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
   ],
   methodologyNote:

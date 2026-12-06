@@ -14,10 +14,10 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "odysseus strings the bow",
@@ -41,25 +41,25 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "ID", "AU"],
     },
     {
-      topic: "young adult novel character profiles",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 112,
-      topCountries: ["US", "GB", "FR", "PH", "MX"],
-    },
-    {
       topic: "Book character",
-      growthMultiplier: 3,
+      growthMultiplier: 4,
       trust: "high",
       videoNum: 1211,
       topCountries: ["PH", "US", "AU", "CA"],
     },
     {
-      topic: "trystsixvenom",
+      topic: "young adult novel character profiles",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 124,
-      topCountries: ["US", "BR", "PH", "CA", "GB"],
+      videoNum: 112,
+      topCountries: ["US", "GB", "FR", "PH", "MX"],
+    },
+    {
+      topic: "personalized books and book-themed gifts",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "AU", "CA", "ID"],
     },
     {
       topic: "island of stars and chains",
@@ -67,6 +67,13 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "PH", "MY", "BR", "TH"],
+    },
+    {
+      topic: "trystsixvenom",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 124,
+      topCountries: ["US", "BR", "PH", "CA", "GB"],
     },
     {
       topic: "is it verity verity verity solo",
@@ -81,13 +88,6 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "CA", "ID", "AU", "ZA"],
-    },
-    {
-      topic: "once upon a broken heart series",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1037,
-      topCountries: ["US", "TH", "PH", "ID", "MY"],
     },
   ],
   methodologyNote:

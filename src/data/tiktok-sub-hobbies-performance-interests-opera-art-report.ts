@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "connor coin trick",
@@ -34,18 +34,25 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["ML", "CM", "CI", "SN"],
     },
     {
-      topic: "cardistry meaning",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "VI", "TH"],
-    },
-    {
       topic: "magician girl",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 481,
       topCountries: ["ZA", "US", "ID", "PH", "TH"],
+    },
+    {
+      topic: "cardistry meaning",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "AU", "VI", "TH"],
+    },
+    {
+      topic: "magic tricks using paper napkins",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 576,
+      topCountries: ["US", "CA", "PH", "GB", "AU"],
     },
     {
       topic: "magictok",
@@ -81,13 +88,6 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: 845,
       topCountries: ["ID", "MX", "PK", "BR"],
-    },
-    {
-      topic: "magic is real",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 967,
-      topCountries: ["US", "PH", "CA", "MX", "ZA"],
     },
   ],
   methodologyNote:

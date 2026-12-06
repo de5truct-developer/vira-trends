@@ -14,10 +14,10 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "humorous holiday gift ideas",
@@ -25,6 +25,13 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["TH", "MX", "ES", "US"],
+    },
+    {
+      topic: "shock humor",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 868,
+      topCountries: ["US", "PH", "CA", "ID", "AU"],
     },
     {
       topic: "funny viral video ideas",
@@ -51,15 +58,15 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "funny humor entertainment content",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1189,
+      videoNum: 1229,
       topCountries: ["PH", "US", "PK", "ID", "ET"],
     },
     {
-      topic: "shock humor",
+      topic: "vicky kodu funny clip",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 868,
-      topCountries: ["US", "PH", "CA", "ID", "AU"],
+      videoNum: 413,
+      topCountries: ["PK", "AE", "SA", "MY"],
     },
     {
       topic: "funny tiktok videos to laugh",
@@ -76,11 +83,11 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ZA", "US", "LK"],
     },
     {
-      topic: "#Funny",
+      topic: "khizeromerfunnyvideo",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 184516,
-      topCountries: ["PK", "MM", "BD", "NG", "US"],
+      videoNum: 594,
+      topCountries: ["PK", "NP", "SA", "AE"],
     },
   ],
   methodologyNote:

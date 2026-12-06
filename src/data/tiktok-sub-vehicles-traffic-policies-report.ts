@@ -14,24 +14,24 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "highway routes and toll roads explained",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: 757,
+      topCountries: ["US", "CA", "GB", "AU", "AL"],
+    },
     {
       topic: "traffic awareness",
       growthMultiplier: 10,
       trust: "high",
       videoNum: 702,
       topCountries: ["US", "PK", "ID", "TR", "MY"],
-    },
-    {
-      topic: "highway routes and toll roads explained",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 757,
-      topCountries: ["US", "CA", "GB", "AU", "AL"],
     },
     {
       topic: "traffic break",
@@ -83,17 +83,17 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "BR", "MX", "ID"],
     },
     {
-      topic: "who pays the price of fuel hikes",
+      topic: "fuel economy in everyday driving",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 164,
-      topCountries: ["PK", "GB", "SA", "AE"],
+      videoNum: null,
+      topCountries: ["PK", "ZW", "KE", "ZM", "JP"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "traffic awareness",
+    topic: "highway routes and toll roads explained",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

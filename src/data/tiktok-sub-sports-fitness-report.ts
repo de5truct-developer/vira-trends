@@ -14,24 +14,24 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
-    {
-      topic: "gym culture and fitness centers",
-      growthMultiplier: 1271,
-      trust: "high",
-      videoNum: 835,
-      topCountries: ["US", "PH", "BR", "AU", "EG"],
-    },
     {
       topic: "back extension exercises and technique",
       growthMultiplier: 1232,
       trust: "high",
       videoNum: 522,
       topCountries: ["US", "PH", "SA", "SO", "KW"],
+    },
+    {
+      topic: "gym culture and fitness centers",
+      growthMultiplier: 1220,
+      trust: "high",
+      videoNum: 868,
+      topCountries: ["US", "PH", "BR", "AU", "EG"],
     },
     {
       topic: "heart biceps",
@@ -49,7 +49,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "posture correction exercises and supportive devices",
-      growthMultiplier: 234,
+      growthMultiplier: 210,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "ID", "PL"],
@@ -62,6 +62,13 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PL", "DE", "AU"],
     },
     {
+      topic: "james harrison diamond gym i did",
+      growthMultiplier: 98,
+      trust: "high",
+      videoNum: 809,
+      topCountries: ["US", "GB", "CA", "AU", "AT"],
+    },
+    {
       topic: "Spider Curls At Home",
       growthMultiplier: 84,
       trust: "high",
@@ -69,31 +76,24 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["AR", "MX", "PE", "CL", "CO"],
     },
     {
+      topic: "core strengthening exercise demonstrations and tutorials",
+      growthMultiplier: 84,
+      trust: "high",
+      videoNum: 643,
+      topCountries: ["US", "GB", "DE", "NL", "CA"],
+    },
+    {
       topic: "Copenhagen landmarks and attractions",
-      growthMultiplier: 70,
+      growthMultiplier: 73,
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "AU", "GB", "UA", "NL"],
-    },
-    {
-      topic: "dead bug exercise technique",
-      growthMultiplier: 38,
-      trust: "high",
-      videoNum: 1214,
-      topCountries: ["US", "GB", "DE", "PH", "ZA"],
-    },
-    {
-      topic: "beep and suppressor sound effects",
-      growthMultiplier: 29,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "CA", "MX", "GB"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "gym culture and fitness centers",
+    topic: "back extension exercises and technique",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "elsa frozen cosplay dress",
@@ -83,11 +83,11 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PH", "BR", "BD"],
     },
     {
-      topic: "anime cosplay costume ideas",
+      topic: "voxalike",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "MY", "PH", "TH"],
+      videoNum: 442,
+      topCountries: ["RU", "UA", "KZ", "BY", "PH"],
     },
   ],
   methodologyNote:

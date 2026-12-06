@@ -14,10 +14,10 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "is perpetual stew safe",
@@ -55,13 +55,6 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "AU", "CA", "PH", "ZA"],
     },
     {
-      topic: "everyday items linked to microplastics",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 537,
-      topCountries: ["MX", "AR", "PE", "CO", "CL"],
-    },
-    {
       topic: "inorganic chemistry",
       growthMultiplier: 1,
       trust: "high",
@@ -74,6 +67,13 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW"],
+    },
+    {
+      topic: "everyday items linked to microplastics",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 537,
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
     {
       topic: "functional groups organic chemistry",

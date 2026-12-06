@@ -14,18 +14,11 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
-    {
-      topic: "step by step pop choreography tutorials",
-      growthMultiplier: 1282,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["TR", "US", "PH", "BR", "PL"],
-    },
     {
       topic: "dance tutorials and easy dances 2026",
       growthMultiplier: 1069,
@@ -42,7 +35,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "dance instruction across styles and songs",
-      growthMultiplier: 633,
+      growthMultiplier: 452,
       trust: "high",
       videoNum: null,
       topCountries: ["TR", "US", "PH", "BR", "PL"],
@@ -63,23 +56,16 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "dance tutorial choreography lessons",
-      growthMultiplier: 176,
+      growthMultiplier: 138,
       trust: "high",
       videoNum: null,
       topCountries: ["TR", "US", "PH", "MX", "BR"],
     },
     {
-      topic: "reverse spin optical illusion tutorial",
-      growthMultiplier: 126,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "FR", "AU"],
-    },
-    {
       topic: "easy trending dance tutorials for 2026",
       growthMultiplier: 121,
       trust: "high",
-      videoNum: 160,
+      videoNum: 413,
       topCountries: ["US", "SE", "NL", "GB", "PH"],
     },
     {
@@ -89,11 +75,25 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "NG", "KE"],
     },
+    {
+      topic: "easy dance tutorial routines",
+      growthMultiplier: 74,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NG", "PH", "KE", "BR"],
+    },
+    {
+      topic: "rock and roll dance styles",
+      growthMultiplier: 38,
+      trust: "high",
+      videoNum: 421,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "step by step pop choreography tutorials",
-    audience: "unknown 18-24, Türkiye (dominant segment, snapshot at collection date)",
+    topic: "dance tutorials and easy dances 2026",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-17",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "ambiguity meaning",
@@ -35,7 +35,7 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "gray rock communication technique",
-      growthMultiplier: 17,
+      growthMultiplier: 16,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KE", "ZA", "CA", "NG"],
@@ -55,6 +55,13 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "KE", "ZA"],
     },
     {
+      topic: "standing up for goodness and others",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: [],
+    },
+    {
       topic: "self improvement after a breakup",
       growthMultiplier: 3,
       trust: "high",
@@ -72,22 +79,15 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topic: "psychological tests and assessments",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 967,
+      videoNum: 977,
       topCountries: ["CA", "PH", "RU", "RS", "NZ"],
     },
     {
       topic: "My mental state",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 786,
+      videoNum: 824,
       topCountries: ["US", "AU", "CA", "PH", "ID"],
-    },
-    {
-      topic: "why do i ruin everything",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 546,
-      topCountries: ["PH", "AU", "CA", "ZA", "MY"],
     },
   ],
   methodologyNote:

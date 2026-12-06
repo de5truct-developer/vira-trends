@@ -14,10 +14,10 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "iec payment salary",
@@ -25,6 +25,13 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ZA", "LS", "SZ", "BW"],
+    },
+    {
+      topic: "salary information in Nepal and abroad for Nepalis",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NP", "JP", "AU", "AE"],
     },
     {
       topic: "livestream creator incentive programs",
@@ -48,13 +55,6 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PH", "MM", "NG", "MY"],
     },
     {
-      topic: "petition signing link access",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "CL", "US", "HN"],
-    },
-    {
       topic: "what is a nda contract",
       growthMultiplier: 3,
       trust: "high",
@@ -76,18 +76,18 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PE", "GT", "EC", "MX", "CO"],
     },
     {
-      topic: "handling traffic police encounters and misconduct",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 144,
-      topCountries: ["KE", "CA", "ZA", "ID"],
-    },
-    {
       topic: "what I lack in experience I make up for in integrity",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 241,
       topCountries: ["US", "CA", "PH", "GB", "ID"],
+    },
+    {
+      topic: "handling traffic police encounters and misconduct",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 144,
+      topCountries: ["KE", "CA", "ZA", "ID"],
     },
   ],
   methodologyNote:

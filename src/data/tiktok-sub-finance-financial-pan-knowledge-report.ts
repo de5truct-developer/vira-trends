@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "What corruption means for buyers",
@@ -62,17 +62,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "ID", "US", "DE", "PH"],
     },
     {
-      topic: "market today",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1021,
-      topCountries: ["US", "CA", "BD", "SG", "NG"],
-    },
-    {
       topic: "real estate trends",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 6118,
+      videoNum: 6136,
       topCountries: ["US", "TH", "EG", "MM", "NG"],
     },
     {
@@ -88,6 +81,13 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1364,
       topCountries: ["US", "ZA", "GH", "NG"],
+    },
+    {
+      topic: "10 million dollars",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 3560,
+      topCountries: ["ID", "US", "MY", "BD"],
     },
   ],
   methodologyNote:

@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "animal identification and species explanations",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 3709,
+      trust: "high",
+      videoNum: 779,
+      topCountries: ["US", "PH", "GB", "ZA", "DE"],
+    },
     {
       topic: "electronic musical instruments and gear",
       subcategory: "Music Teaching",
@@ -22,6 +30,14 @@ export const scienceFactsReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "GB", "MY"],
+    },
+    {
+      topic: "Snow and Tigris relationship and actions",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 737,
+      trust: "high",
+      videoNum: 136,
+      topCountries: ["US", "GB", "DE", "CA", "IE"],
     },
     {
       topic: "pigeon nursery rhyme videos",
@@ -40,36 +56,12 @@ export const scienceFactsReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "CA", "PL"],
     },
     {
-      topic: "Shark eyes",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 201,
-      trust: "high",
-      videoNum: 916,
-      topCountries: ["US", "GB", "CA", "AU", "ZA"],
-    },
-    {
       topic: "duendes in real life",
       subcategory: "Unresolved Mysteries",
       growthMultiplier: 195,
       trust: "high",
       videoNum: 1027,
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
-    },
-    {
-      topic: "mango longhorn sound",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 192,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "BR"],
-    },
-    {
-      topic: "imágenes reales de olas gigantes",
-      subcategory: "Geology Knowledge",
-      growthMultiplier: 126,
-      trust: "high",
-      videoNum: 607,
-      topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
       topic: "cherokee lizard original",
@@ -80,12 +72,20 @@ export const scienceFactsReport: TikTokReport = {
       topCountries: ["US", "PR", "GU"],
     },
     {
-      topic: "pterosaurs and pterodactyl facts",
+      topic: "armadillo animal facts and identification",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 63,
+      growthMultiplier: 102,
       trust: "high",
-      videoNum: 708,
-      topCountries: ["US", "GB", "PH", "DE", "NL"],
+      videoNum: 410,
+      topCountries: ["PH", "US", "NL", "DE"],
+    },
+    {
+      topic: "california waves",
+      subcategory: "Geology Knowledge",
+      growthMultiplier: 91,
+      trust: "high",
+      videoNum: 410,
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
       topic: "White House alien conspiracy claims",
@@ -99,7 +99,7 @@ export const scienceFactsReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "electronic musical instruments and gear",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "animal identification and species explanations",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,24 +14,24 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
-  windowStart: "2026-10-17",
+  computedAt: "2026-12-05T15:48:59Z",
+  windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "retrograde in november 2026",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ZA", "US", "MM", "CA"],
+    },
     {
       topic: "knocking in space",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 389,
       topCountries: ["US", "PH", "GB", "ID", "MY"],
-    },
-    {
-      topic: "holographic universe theory",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "BR", "US", "AR"],
     },
     {
       topic: "how to see stereograms",
@@ -48,11 +48,11 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "PH", "GB", "PL", "MM"],
     },
     {
-      topic: "what is a nebula",
-      growthMultiplier: 1,
+      topic: "200 million years ago",
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: 611,
-      topCountries: ["US", "NG", "PH", "ZA", "GH"],
+      videoNum: 4073,
+      topCountries: ["PH", "ID", "MY", "US"],
     },
     {
       topic: "The moon?",
@@ -69,6 +69,13 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["TH", "ID", "MY", "JP"],
     },
     {
+      topic: "end times and doomsday themes",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "PK", "ZA"],
+    },
+    {
       topic: "super earth planet",
       growthMultiplier: 1,
       trust: "high",
@@ -82,18 +89,11 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       videoNum: 1004,
       topCountries: ["SA", "IQ", "PH", "MX", "CA"],
     },
-    {
-      topic: "celestron",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 583,
-      topCountries: ["TR", "ID", "SA", "MX", "VN"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "knocking in space",
-    audience: "unknown 25-34, Philippines (dominant segment, snapshot at collection date)",
+    topic: "retrograde in november 2026",
+    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

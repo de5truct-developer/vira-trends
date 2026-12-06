@@ -14,10 +14,10 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "soal dan jawaban tka sejarah 2026",
@@ -34,18 +34,18 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "ID", "DE", "SE", "FR"],
     },
     {
-      topic: "best self-review tips for let 2026",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 273,
-      topCountries: ["US", "ID", "DE", "SE", "FR"],
-    },
-    {
       topic: "accounting exam",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 924,
       topCountries: ["PH", "BD", "ZA", "AU", "MY"],
+    },
+    {
+      topic: "best self-review tips for let 2026",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 273,
+      topCountries: ["US", "ID", "DE", "SE", "FR"],
     },
     {
       topic: "ged exam help",
@@ -55,6 +55,20 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["KE", "US", "PK", "JP", "CM"],
     },
     {
+      topic: "learners memorandum 2026",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "NA", "ZW", "SZ"],
+    },
+    {
+      topic: "toefl itp 2026",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 338,
+      topCountries: ["MX", "TH", "PK", "ID", "SV"],
+    },
+    {
       topic: "student exam results reactions",
       growthMultiplier: 1,
       trust: "high",
@@ -62,11 +76,11 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "ZA", "AU", "KE", "NZ"],
     },
     {
-      topic: "nclex exam",
+      topic: "Rbt exam",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1243,
-      topCountries: ["PH", "NP", "NG", "CA", "GH"],
+      videoNum: 976,
+      topCountries: ["CA", "MY", "EG", "PH", "MX"],
     },
     {
       topic: "test part 3 result isaac",
@@ -74,20 +88,6 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["ZA", "US", "CA", "PH"],
-    },
-    {
-      topic: "icfes mistakes to avoid that day",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "GT", "PE"],
-    },
-    {
-      topic: "asvab test questions",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 619,
-      topCountries: ["US", "PH", "CM", "JM", "GH"],
     },
   ],
   methodologyNote:

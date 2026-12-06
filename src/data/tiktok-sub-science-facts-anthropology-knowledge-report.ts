@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "evolution of humans",
@@ -27,11 +27,18 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["US", "PH", "ZA", "ID"],
     },
     {
-      topic: "southsudanese",
-      growthMultiplier: 1,
+      topic: "CAUCASIAN",
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: 13627,
-      topCountries: ["SS", "US", "UG", "SD"],
+      videoNum: 591,
+      topCountries: ["US", "PH", "ZA", "CA", "SA"],
+    },
+    {
+      topic: "asian look younger than their age",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MY", "TH", "VN"],
     },
     {
       topic: "Caribbean people",
@@ -39,6 +46,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 1147,
       topCountries: ["US", "CA", "TT", "JM", "NG"],
+    },
+    {
+      topic: "southsudanese",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 13627,
+      topCountries: ["SS", "US", "UG", "SD"],
     },
     {
       topic: "mexican genetics advantages",
@@ -72,15 +86,8 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topic: "geneology",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 715,
+      videoNum: 507,
       topCountries: ["PH", "BD", "AU", "CA", "ID"],
-    },
-    {
-      topic: "mysterious mexico",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "NZ", "MX", "AU"],
     },
   ],
   methodologyNote:

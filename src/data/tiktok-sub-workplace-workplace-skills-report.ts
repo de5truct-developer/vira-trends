@@ -14,10 +14,10 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "AI tools and interactions in job interviews",
@@ -28,7 +28,7 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Later segments of multipart interviews",
-      growthMultiplier: 248,
+      growthMultiplier: 189,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "NG", "GB"],
@@ -37,7 +37,7 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
       topic: "multi-part interview continuations",
       growthMultiplier: 189,
       trust: "high",
-      videoNum: 104,
+      videoNum: 213,
       topCountries: ["US", "ZA", "NG", "GB"],
     },
     {
@@ -76,18 +76,18 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MM", "ID", "MY"],
     },
     {
-      topic: "serialized interview follow-up episodes",
-      growthMultiplier: 53,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "NG", "ZA", "PH"],
-    },
-    {
       topic: "final interview questions and preparation",
       growthMultiplier: 51,
       trust: "high",
       videoNum: 503,
       topCountries: ["ID", "PH", "VN", "MY", "MM"],
+    },
+    {
+      topic: "AI job interview tools and strategies",
+      growthMultiplier: 43,
+      trust: "high",
+      videoNum: 188,
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
   ],
   methodologyNote:

@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const cultureReport: TikTokReport = {
   category: "Culture",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "mythological hero identity reveal scenes",
       subcategory: "History",
-      growthMultiplier: 492,
+      growthMultiplier: 553,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "MY", "AU"],
@@ -29,6 +29,22 @@ export const cultureReport: TikTokReport = {
       growthMultiplier: 492,
       trust: "high",
       videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "AU"],
+    },
+    {
+      topic: "Greek epic hero dialogue and revelations",
+      subcategory: "History",
+      growthMultiplier: 492,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "AU"],
+    },
+    {
+      topic: "hero identity revelations in epic literature",
+      subcategory: "History",
+      growthMultiplier: 492,
+      trust: "high",
+      videoNum: 778,
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
@@ -44,7 +60,7 @@ export const cultureReport: TikTokReport = {
       subcategory: "Traditions and Culture",
       growthMultiplier: 156,
       trust: "high",
-      videoNum: 563,
+      videoNum: 618,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
@@ -66,7 +82,7 @@ export const cultureReport: TikTokReport = {
     {
       topic: "advent calendars 2026 shopping and releases",
       subcategory: "Traditions and Culture",
-      growthMultiplier: 73,
+      growthMultiplier: 66,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "MX", "PH"],
@@ -78,22 +94,6 @@ export const cultureReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "MY", "AU"],
-    },
-    {
-      topic: "Christmas gift lists and ideas",
-      subcategory: "Traditions and Culture",
-      growthMultiplier: 60,
-      trust: "high",
-      videoNum: 659,
-      topCountries: ["US", "GB", "CA", "IE", "AU"],
-    },
-    {
-      topic: "Christmas gift shopping ideas",
-      subcategory: "Traditions and Culture",
-      growthMultiplier: 39,
-      trust: "high",
-      videoNum: 795,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
   ],
   methodologyNote:

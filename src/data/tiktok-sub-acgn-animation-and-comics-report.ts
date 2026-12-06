@@ -14,18 +14,11 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
-    {
-      topic: "anime character look alike quizzes",
-      growthMultiplier: 2306,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "DE", "BR"],
-    },
     {
       topic: "godzila minus zero",
       growthMultiplier: 1637,
@@ -51,8 +44,15 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topic: "Disney prince and princess personality matches",
       growthMultiplier: 331,
       trust: "high",
-      videoNum: 385,
+      videoNum: 1093,
       topCountries: ["US", "PH", "GB", "DE", "ID"],
+    },
+    {
+      topic: "judge realizing patrick did it",
+      growthMultiplier: 102,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "AU", "ZA"],
     },
     {
       topic: "buddha vs 7 gods",
@@ -70,10 +70,17 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "misanthropy animation",
-      growthMultiplier: 68,
+      growthMultiplier: 78,
       trust: "high",
       videoNum: 546,
       topCountries: ["US", "PH", "BR", "ID", "MY"],
+    },
+    {
+      topic: "comic book collection appraisals on television",
+      growthMultiplier: 48,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["US", "GB", "NL", "IE", "MY"],
     },
     {
       topic: "zack barbie dream house modern family",
@@ -82,18 +89,11 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "AU", "PH", "TN", "CA"],
     },
-    {
-      topic: "Naruto live",
-      growthMultiplier: 34,
-      trust: "high",
-      videoNum: 869,
-      topCountries: ["US", "PH", "CA", "AU", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "anime character look alike quizzes",
+    topic: "godzila minus zero",
     audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

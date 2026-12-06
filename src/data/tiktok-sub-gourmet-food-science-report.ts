@@ -14,10 +14,10 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "dietary sources of fiber",
@@ -55,18 +55,18 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ZA", "US", "CA", "MY"],
     },
     {
-      topic: "dry ices",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 564,
-      topCountries: ["US", "PH", "MY", "ID", "SA"],
-    },
-    {
       topic: "what does olive oil and lemon juice do",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "ZA", "CA", "AU", "GH"],
+    },
+    {
+      topic: "dry ices",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 564,
+      topCountries: ["US", "PH", "MY", "ID", "SA"],
     },
     {
       topic: "melting salt",
@@ -83,11 +83,11 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "PH", "BT", "NG", "UG"],
     },
     {
-      topic: "how to store tofu after opened",
+      topic: "Organic food",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "MY"],
+      videoNum: 1273,
+      topCountries: ["AU", "PH", "ZA", "CA", "NP"],
     },
   ],
   methodologyNote:

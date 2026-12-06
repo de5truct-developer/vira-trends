@@ -14,10 +14,10 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "Snoop Dogg Super Bowl C-Walk performance",
@@ -83,11 +83,11 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "ZA", "ID"],
     },
     {
-      topic: "james brown moonwalk",
+      topic: "james brown footwork",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "NG", "PH", "ID"],
+      videoNum: 358,
+      topCountries: ["US", "ZA", "BR", "PH", "TH"],
     },
   ],
   methodologyNote:

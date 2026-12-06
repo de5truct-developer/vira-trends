@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -41,18 +41,18 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "MY", "CA", "SG"],
     },
     {
-      topic: "Macarena dance performances",
-      growthMultiplier: 18,
-      trust: "high",
-      videoNum: 928,
-      topCountries: ["MX", "KR", "PE", "CO", "CL"],
-    },
-    {
       topic: "bts insane choreography",
       growthMultiplier: 16,
       trust: "high",
       videoNum: 908,
       topCountries: ["ID", "PH", "BR", "MY", "MX"],
+    },
+    {
+      topic: "Macarena dance performances",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: 928,
+      topCountries: ["MX", "KR", "PE", "CO", "CL"],
     },
     {
       topic: "New York dance performances",
@@ -69,6 +69,13 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "PH", "AR", "ID", "PE"],
     },
     {
+      topic: "BTS idol performances and reactions",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: 439,
+      topCountries: ["ID", "PH", "BR", "MX", "MY"],
+    },
+    {
       topic: "Sabrina Carpenter song dance trends",
       growthMultiplier: 8,
       trust: "high",
@@ -81,13 +88,6 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 479,
       topCountries: ["PH", "US", "CA", "ID", "AU"],
-    },
-    {
-      topic: "BTS idol performances and reactions",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 439,
-      topCountries: ["ID", "PH", "BR", "MX", "MY"],
     },
   ],
   methodologyNote:

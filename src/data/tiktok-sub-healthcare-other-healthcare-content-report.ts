@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-16",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "paris jackson hole in nose",
@@ -41,6 +41,13 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "GB"],
     },
     {
+      topic: "tolerance break",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 350,
+      topCountries: ["GB", "CA", "PH", "ZA", "AU"],
+    },
+    {
       topic: "what to know before trying pdrn",
       growthMultiplier: 1,
       trust: "high",
@@ -48,18 +55,18 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["MM", "ID", "PK", "BR"],
     },
     {
-      topic: "medical technology",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 909,
-      topCountries: ["PH", "US", "MM", "ID", "BD"],
-    },
-    {
       topic: "circumcission after care",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PK", "ZA", "NG", "CA"],
+    },
+    {
+      topic: "medical technology",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 909,
+      topCountries: ["PH", "US", "MM", "ID", "BD"],
     },
     {
       topic: "being high",
@@ -81,13 +88,6 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: 24956,
       topCountries: ["GB", "CA", "DE", "FR", "PH"],
-    },
-    {
-      topic: "stop vapinig",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 554,
-      topCountries: ["US", "GB", "PH", "ZA", "MY"],
     },
   ],
   methodologyNote:

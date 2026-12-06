@@ -14,16 +14,16 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "WinterNights",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 459,
+      videoNum: 558,
       topCountries: ["SA", "CA", "ID", "KW", "AE"],
     },
     {
@@ -77,7 +77,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Troublemaker",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 584,
       topCountries: ["JP", "ID", "GB", "US", "VN"],

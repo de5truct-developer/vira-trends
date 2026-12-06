@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "megan and daniel radcliffe",
+      subcategory: "Celebrity Entertainment",
+      growthMultiplier: 1189,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "FR", "BR", "PH"],
+    },
     {
       topic: "chris evans beyonce concert",
       subcategory: "Celebrity Entertainment",
@@ -24,20 +32,20 @@ export const entertainmentReport: TikTokReport = {
       topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {
-      topic: "megan and daniel radcliffe",
-      subcategory: "Celebrity Entertainment",
-      growthMultiplier: 870,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "FR", "BR", "PH"],
-    },
-    {
       topic: "jensen huang and wife",
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 832,
       trust: "high",
       videoNum: 184,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
+    },
+    {
+      topic: "Hunger Games character information",
+      subcategory: "Films and TVs",
+      growthMultiplier: 665,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["US", "GB", "PH", "MX", "FR"],
     },
     {
       topic: "kylie and malia space between",
@@ -72,14 +80,6 @@ export const entertainmentReport: TikTokReport = {
       topCountries: ["US", "GB", "IE", "DE", "NL"],
     },
     {
-      topic: "dractok",
-      subcategory: "Films and TVs",
-      growthMultiplier: 126,
-      trust: "high",
-      videoNum: 628,
-      topCountries: ["DE", "PL", "GB", "IT", "NL"],
-    },
-    {
       topic: "jennifer lawrence hooded eyes",
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 126,
@@ -99,7 +99,7 @@ export const entertainmentReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "chris evans beyonce concert",
+    topic: "megan and daniel radcliffe",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

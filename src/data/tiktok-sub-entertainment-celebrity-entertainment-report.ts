@@ -14,24 +14,24 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "megan and daniel radcliffe",
+      growthMultiplier: 1189,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "FR", "BR", "PH"],
+    },
     {
       topic: "chris evans beyonce concert",
       growthMultiplier: 1120,
       trust: "high",
       videoNum: 184,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
-      topic: "megan and daniel radcliffe",
-      growthMultiplier: 870,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "FR", "BR", "PH"],
     },
     {
       topic: "jensen huang and wife",
@@ -76,24 +76,24 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topCountries: ["US", "GB", "AU", "CA", "DE"],
     },
     {
+      topic: "Peyton now",
+      growthMultiplier: 77,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "AU", "CA", "NZ"],
+    },
+    {
       topic: "brooke averick and connor wood",
       growthMultiplier: 59,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "GB", "NZ"],
     },
-    {
-      topic: "channon and chris knoxville summary",
-      growthMultiplier: 44,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "AU", "AS"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "chris evans beyonce concert",
+    topic: "megan and daniel radcliffe",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

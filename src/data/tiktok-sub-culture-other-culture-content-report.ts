@@ -14,16 +14,16 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "traditional folklore stories and legends",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 937,
+      videoNum: 938,
       topCountries: ["US", "PH", "ZA", "NG"],
     },
     {
@@ -55,6 +55,13 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MY", "BD", "US"],
     },
     {
+      topic: "يبجي الولد وشكاك ذيالي",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 100,
+      topCountries: ["IQ", "SA", "KW", "JO", "AE"],
+    },
+    {
       topic: "ابيات شعر",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1016,
       topCountries: ["IQ", "SA", "EG", "LY"],
-    },
-    {
-      topic: "Pakistan people",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 46164,
-      topCountries: ["PH", "PK", "NG", "ID", "US"],
     },
   ],
   methodologyNote:

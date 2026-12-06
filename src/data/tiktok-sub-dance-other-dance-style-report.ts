@@ -14,10 +14,10 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -32,6 +32,13 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "AU", "NZ", "ZA"],
+    },
+    {
+      topic: "cumbia dance styles and steps",
+      growthMultiplier: 132,
+      trust: "high",
+      videoNum: 425,
+      topCountries: ["MX", "GT", "CO", "EC"],
     },
     {
       topic: "Balinese dance",
@@ -55,18 +62,18 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "CA", "GU"],
     },
     {
+      topic: "Hip-Hop Jazz",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "MY", "PH", "AU"],
+    },
+    {
       topic: "shaking afro",
       growthMultiplier: 5,
       trust: "high",
       videoNum: 281,
       topCountries: ["VE", "CO", "MX", "PE", "US"],
-    },
-    {
-      topic: "Hip-Hop Jazz",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MY", "PH", "AU"],
     },
     {
       topic: "South sudan dance",
@@ -76,18 +83,11 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["NG", "US", "KE", "AU", "GH"],
     },
     {
-      topic: "brazilian dances 2022",
+      topic: "flexibility dances",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 583,
-      topCountries: ["PH", "ID", "MM", "MY", "NP"],
-    },
-    {
-      topic: "simple cheer movement ideas",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "EG", "MY", "BR"],
+      videoNum: 982,
+      topCountries: ["PH", "ZA", "ID", "BR", "SA"],
     },
   ],
   methodologyNote:

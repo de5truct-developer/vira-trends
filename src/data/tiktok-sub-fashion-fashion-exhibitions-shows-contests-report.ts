@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "behind the scenes of a dress launch",
@@ -41,13 +41,6 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["VN", "JP", "TW", "KR"],
     },
     {
-      topic: "miami swim week bikini",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 701,
-      topCountries: ["AU", "CA", "ZA", "TR", "ID"],
-    },
-    {
       topic: "pageant headshots",
       growthMultiplier: 1,
       trust: "high",
@@ -60,6 +53,13 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 898,
       topCountries: ["US", "PH", "ID", "BR"],
+    },
+    {
+      topic: "FashionDesigners",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 21054,
+      topCountries: ["NG", "MM", "GH", "US"],
     },
     {
       topic: "keonho paris fashion week",
@@ -76,18 +76,18 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["AU", "PH", "CA", "BR", "SA"],
     },
     {
-      topic: "FashionDesigners",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 20356,
-      topCountries: ["NG", "MM", "GH", "US"],
-    },
-    {
       topic: "me as a model",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 898,
       topCountries: ["PH", "IR", "BR", "ID", "BD"],
+    },
+    {
+      topic: "miami swim week bikini",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 701,
+      topCountries: ["AU", "CA", "ZA", "TR", "ID"],
     },
   ],
   methodologyNote:

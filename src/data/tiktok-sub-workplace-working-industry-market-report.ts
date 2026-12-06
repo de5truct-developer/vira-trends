@@ -14,16 +14,16 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "dream job discovery and ideas",
       growthMultiplier: 993,
       trust: "high",
-      videoNum: 104,
+      videoNum: 276,
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
@@ -62,6 +62,13 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "CA", "AU", "PH", "GB"],
     },
     {
+      topic: "legitimate online income and side hustles",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 261,
+      topCountries: ["PH", "CA", "AU", "ZA", "MY"],
+    },
+    {
       topic: "work from home opportunities",
       growthMultiplier: 8,
       trust: "high",
@@ -81,13 +88,6 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "EG", "MY"],
-    },
-    {
-      topic: "2026 job search and careers",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 241,
-      topCountries: ["BR", "MZ", "AO", "PK"],
     },
   ],
   methodologyNote:

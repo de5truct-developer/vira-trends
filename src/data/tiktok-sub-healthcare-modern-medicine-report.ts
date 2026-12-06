@@ -14,10 +14,10 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "uterus preserved",
@@ -34,18 +34,18 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
+      topic: "limerence meaning and explanation",
+      growthMultiplier: 281,
+      trust: "high",
+      videoNum: 209,
+      topCountries: ["US", "GB", "CA", "ZA", "BR"],
+    },
+    {
       topic: "what is metacognition",
       growthMultiplier: 89,
       trust: "high",
       videoNum: 606,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
-    {
-      topic: "negative personality trait meanings",
-      growthMultiplier: 75,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
       topic: "chs disease",
@@ -55,8 +55,15 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
+      topic: "negative personality trait meanings",
+      growthMultiplier: 21,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "ZA", "AU"],
+    },
+    {
       topic: "nurses taking baby after labor",
-      growthMultiplier: 19,
+      growthMultiplier: 15,
       trust: "high",
       videoNum: 293,
       topCountries: ["US", "PR", "GB", "IT"],
@@ -81,13 +88,6 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 678,
       topCountries: ["US", "FR", "PH", "SA", "GB"],
-    },
-    {
-      topic: "extracting dna at home",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 381,
-      topCountries: ["US", "PH", "CA", "ZA", "ID"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "Krampus festival traditions in Austria",
@@ -27,11 +27,11 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AL", "MX", "XK", "MC"],
     },
     {
-      topic: "Krampus festival events",
-      growthMultiplier: 79,
+      topic: "BTS concert seating and seat views",
+      growthMultiplier: 174,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "ID", "AR", "MY"],
+      videoNum: 517,
+      topCountries: ["US", "PH", "BR", "GB", "MY"],
     },
     {
       topic: "drake tour dates 2027",
@@ -49,7 +49,7 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "drake tour dates 2027 tickets",
-      growthMultiplier: 33,
+      growthMultiplier: 20,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GU", "PR"],
@@ -79,7 +79,7 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "musical theater ",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 2473,
+      videoNum: 2478,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {

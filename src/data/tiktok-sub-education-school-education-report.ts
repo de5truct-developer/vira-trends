@@ -14,10 +14,10 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "educational institution information",
@@ -37,8 +37,15 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topic: "elementary schools and classroom activities",
       growthMultiplier: 572,
       trust: "high",
-      videoNum: 805,
+      videoNum: 128,
       topCountries: ["US", "PH", "CA", "AU", "ID"],
+    },
+    {
+      topic: "local high school information",
+      growthMultiplier: 477,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BD", "SA", "KW"],
     },
     {
       topic: "elementary school information and background",
@@ -62,13 +69,6 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "AU", "ID"],
     },
     {
-      topic: "Yale dining hall",
-      growthMultiplier: 159,
-      trust: "high",
-      videoNum: 324,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
-    },
-    {
       topic: "elementary school classroom photos and interiors",
       growthMultiplier: 136,
       trust: "high",
@@ -76,18 +76,18 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "AU"],
     },
     {
-      topic: "sorority membership point system",
-      growthMultiplier: 124,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "PH"],
-    },
-    {
       topic: "Turnitin usage and similarity reduction",
       growthMultiplier: 109,
       trust: "high",
-      videoNum: 734,
+      videoNum: 132,
       topCountries: ["PH", "SA", "MX", "US", "ID"],
+    },
+    {
+      topic: "sorority points system",
+      growthMultiplier: 108,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "PH", "AU"],
     },
   ],
   methodologyNote:

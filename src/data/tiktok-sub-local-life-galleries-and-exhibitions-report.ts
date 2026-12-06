@@ -14,17 +14,17 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
-      topic: "Albert Einstein brain museum exhibits",
-      growthMultiplier: 42,
+      topic: "themed museum exhibits and visitor experiences",
+      growthMultiplier: 59,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "MY", "GB", "DE"],
+      topCountries: ["US", "ID", "PH", "CA", "SA"],
     },
     {
       topic: "Wax museum portraiture",
@@ -34,11 +34,18 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "PR", "MP", "GU", "FR"],
     },
     {
-      topic: "themed museum exhibits and visitor experiences",
-      growthMultiplier: 38,
+      topic: "Albert Einstein brain museum exhibits",
+      growthMultiplier: 34,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "PH", "CA", "SA"],
+      videoNum: 669,
+      topCountries: ["PH", "US", "MY", "GB", "DE"],
+    },
+    {
+      topic: "Museums and cultural attractions to visit",
+      growthMultiplier: 28,
+      trust: "high",
+      videoNum: 493,
+      topCountries: ["US", "FR", "GB", "PH", "ID"],
     },
     {
       topic: "bookstores and book shopping",
@@ -55,17 +62,17 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       topCountries: ["GB", "PL", "IE", "DE", "FR"],
     },
     {
+      topic: "Museum of Glass Tacoma visitor information",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 276,
+      topCountries: ["US", "PR", "GU", "AS"],
+    },
+    {
       topic: "preserved scientist brains in museum exhibits",
       growthMultiplier: 16,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "MY", "ID", "CA"],
-    },
-    {
-      topic: "preserved brains in museum collections",
-      growthMultiplier: 15,
-      trust: "high",
-      videoNum: 120,
       topCountries: ["PH", "US", "MY", "ID", "CA"],
     },
     {
@@ -82,18 +89,11 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       videoNum: 293,
       topCountries: ["PH", "US", "MY", "ID", "CA"],
     },
-    {
-      topic: "Museum of Glass Tacoma visitor information",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: 276,
-      topCountries: ["US", "PR", "GU", "AS"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Albert Einstein brain museum exhibits",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "themed museum exhibits and visitor experiences",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

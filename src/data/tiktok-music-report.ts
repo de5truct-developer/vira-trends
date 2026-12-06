@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const musicReport: TikTokReport = {
   category: "Music",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "WinterNights",
       subcategory: "Singles",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 459,
+      videoNum: 558,
       topCountries: ["SA", "CA", "ID", "KW", "AE"],
     },
     {
@@ -88,12 +88,12 @@ export const musicReport: TikTokReport = {
       topCountries: ["US", "ZA", "BR", "NG"],
     },
     {
-      topic: "VikingMusic",
-      subcategory: "Music Recommendations",
-      growthMultiplier: 1,
+      topic: "Troublemaker",
+      subcategory: "Singles",
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: 4767,
-      topCountries: ["US", "DE", "KR", "BR"],
+      videoNum: 584,
+      topCountries: ["JP", "ID", "GB", "US", "VN"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
-  windowStart: "2026-10-19",
+  computedAt: "2026-12-05T15:48:59Z",
+  windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "abdul and his wife",
@@ -25,6 +25,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "EG", "AE"],
+    },
+    {
+      topic: "james new girlfriend",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 473,
+      topCountries: ["PH", "ZA", "AU", "SA"],
     },
     {
       topic: "عيد ميلاد يارا",
@@ -76,18 +83,11 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["ZA", "PH", "CA", "AU"],
     },
     {
-      topic: "mom...",
+      topic: "royce and romeo original",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "NP", "PH", "US", "BR"],
-    },
-    {
-      topic: "flames and his daughter",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "AU", "NZ"],
+      topCountries: ["US"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "Oversized steak meals and eating challenges",
@@ -27,11 +27,18 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "PL", "NL"],
     },
     {
-      topic: "togis teriyaki restaurant",
-      growthMultiplier: 221,
+      topic: "Swedish and IKEA breakfast foods",
+      growthMultiplier: 303,
+      trust: "high",
+      videoNum: 807,
+      topCountries: ["US", "SE", "NO", "GB", "FI"],
+    },
+    {
+      topic: "Popeyes holiday turkey offerings",
+      growthMultiplier: 220,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "AU"],
+      topCountries: ["US", "CA", "AU", "SA", "TH"],
     },
     {
       topic: "sandwich and lunch menu items",
@@ -55,18 +62,18 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "BR", "GB", "ID"],
     },
     {
-      topic: "Swedish and IKEA breakfast foods",
-      growthMultiplier: 153,
-      trust: "high",
-      videoNum: 807,
-      topCountries: ["US", "SE", "NO", "GB", "FI"],
-    },
-    {
       topic: "dee dee restaurant sandwich",
       growthMultiplier: 140,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "BR", "GB", "ID"],
+    },
+    {
+      topic: "steak dishes and cooking styles",
+      growthMultiplier: 101,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["AU", "CA", "GB", "PH", "ZA"],
     },
     {
       topic: "Hawaiian food and local dishes",
@@ -76,18 +83,11 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "CA", "NG", "MY"],
     },
     {
-      topic: "nine vicious pizza original",
+      topic: "theme park scare actor interactions",
       growthMultiplier: 65,
       trust: "high",
-      videoNum: 639,
-      topCountries: ["GB", "US", "CA", "SE", "DE"],
-    },
-    {
-      topic: "popeyes onion rings",
-      growthMultiplier: 50,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "ID", "VN"],
+      videoNum: 812,
+      topCountries: ["US", "MX", "AU", "CA"],
     },
   ],
   methodologyNote:

@@ -14,17 +14,17 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
-      topic: "imágenes reales de olas gigantes",
-      growthMultiplier: 126,
+      topic: "california waves",
+      growthMultiplier: 91,
       trust: "high",
-      videoNum: 607,
-      topCountries: ["US", "PH", "CA", "GB", "AU"],
+      videoNum: 410,
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
       topic: "the north sea oil rigs",
@@ -48,6 +48,13 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MY", "SG", "JP"],
     },
     {
+      topic: "seaglass",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 1073,
+      topCountries: ["TH", "US", "PH", "GB", "DE"],
+    },
+    {
       topic: "volcanoes and volcanic rock formations",
       growthMultiplier: 3,
       trust: "high",
@@ -62,20 +69,6 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "CA", "PH", "DE", "AU"],
     },
     {
-      topic: "cara membuat air cepat membeku",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "GB", "PH", "DE", "MY"],
-    },
-    {
-      topic: "seaglass",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 1073,
-      topCountries: ["TH", "US", "PH", "GB", "DE"],
-    },
-    {
       topic: "Snowing",
       growthMultiplier: 3,
       trust: "high",
@@ -83,17 +76,24 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "CA", "AU", "PH", "SE"],
     },
     {
-      topic: "the rainbow",
+      topic: "yellow rock",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1145,
-      topCountries: ["SA", "MM", "BD", "PH", "ID"],
+      videoNum: 132,
+      topCountries: ["GB", "CA", "AU", "PH", "ZA"],
+    },
+    {
+      topic: "Flint water crisis information",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 537,
+      topCountries: ["ZA", "KE", "MX", "SA", "CA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "imágenes reales de olas gigantes",
+    topic: "california waves",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

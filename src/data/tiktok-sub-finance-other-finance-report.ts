@@ -14,16 +14,16 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "small business advertising",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 7954,
+      videoNum: 8002,
       topCountries: ["US", "ZA", "NG", "GH", "UG"],
     },
     {
@@ -41,20 +41,6 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "PH", "ZA", "CA"],
     },
     {
-      topic: "china wholesalers",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1057,
-      topCountries: ["US", "NG", "PK", "NP", "ZA"],
-    },
-    {
-      topic: "supporting small business",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 8416,
-      topCountries: ["US", "PH", "ID", "ZA", "MY"],
-    },
-    {
       topic: "my small business",
       growthMultiplier: 1,
       trust: "high",
@@ -62,11 +48,25 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "KH", "PH", "ID", "ZA"],
     },
     {
+      topic: "china wholesalers",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1057,
+      topCountries: ["US", "NG", "PK", "NP", "ZA"],
+    },
+    {
       topic: "young business owner",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 988,
       topCountries: ["PH", "ZA", "MY", "NG"],
+    },
+    {
+      topic: "supporting small business",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 8416,
+      topCountries: ["US", "PH", "ID", "ZA", "MY"],
     },
     {
       topic: "5000 dollars",

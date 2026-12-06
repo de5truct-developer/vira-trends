@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const healthcareReport: TikTokReport = {
   category: "Healthcare",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "pick another protein",
@@ -48,20 +48,20 @@ export const healthcareReport: TikTokReport = {
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
+      topic: "limerence meaning and explanation",
+      subcategory: "Modern Medicine",
+      growthMultiplier: 281,
+      trust: "high",
+      videoNum: 209,
+      topCountries: ["US", "GB", "CA", "ZA", "BR"],
+    },
+    {
       topic: "what is metacognition",
       subcategory: "Modern Medicine",
       growthMultiplier: 89,
       trust: "high",
       videoNum: 606,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
-    {
-      topic: "negative personality trait meanings",
-      subcategory: "Modern Medicine",
-      growthMultiplier: 75,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
       topic: "chs disease",
@@ -72,9 +72,17 @@ export const healthcareReport: TikTokReport = {
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
+      topic: "negative personality trait meanings",
+      subcategory: "Modern Medicine",
+      growthMultiplier: 21,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "ZA", "AU"],
+    },
+    {
       topic: "nurses taking baby after labor",
       subcategory: "Modern Medicine",
-      growthMultiplier: 19,
+      growthMultiplier: 15,
       trust: "high",
       videoNum: 293,
       topCountries: ["US", "PR", "GB", "IT"],
@@ -86,14 +94,6 @@ export const healthcareReport: TikTokReport = {
       trust: "high",
       videoNum: 876,
       topCountries: ["PH", "PK", "US", "NP", "MY"],
-    },
-    {
-      topic: "massages relax for sleep back",
-      subcategory: "Pan-health",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MM", "BD", "PK", "KH"],
     },
   ],
   methodologyNote:

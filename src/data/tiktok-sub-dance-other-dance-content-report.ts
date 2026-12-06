@@ -14,17 +14,17 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
-      topic: "celebrity samba dance performances",
+      topic: "elderly dancers and folk dance performances",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 678,
-      topCountries: ["US", "GB", "BR", "IE", "CA"],
+      videoNum: null,
+      topCountries: ["MX", "CO", "AR", "ES"],
     },
     {
       topic: "money in the bank step up",
@@ -34,18 +34,18 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "SA", "CA", "AU"],
     },
     {
-      topic: "elderly dancers and folk dance performances",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "AR", "ES"],
-    },
-    {
       topic: "dance mishaps and recovery moments",
       growthMultiplier: 9,
       trust: "high",
       videoNum: null,
       topCountries: ["KR", "US", "GU", "AS"],
+    },
+    {
+      topic: "New Year 2026 celebrations and countdown",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["KZ", "RU", "BY", "US", "UA"],
     },
     {
       topic: "dance scenes in television dramas",
@@ -62,18 +62,18 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NL", "PH", "PL", "IT"],
     },
     {
-      topic: "New Year 2026 celebrations and countdown",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["KZ", "RU", "BY", "US", "UA"],
-    },
-    {
       topic: "James choreography by ILLIT",
       growthMultiplier: 7,
       trust: "high",
       videoNum: 301,
       topCountries: ["US", "PH", "ID", "MY", "MX"],
+    },
+    {
+      topic: "celebrity dancing clips and performances",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["EC", "BR", "US", "MX"],
     },
     {
       topic: "DancingDad",
@@ -93,7 +93,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "celebrity samba dance performances",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "elderly dancers and folk dance performances",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

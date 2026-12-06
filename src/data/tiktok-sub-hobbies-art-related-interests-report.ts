@@ -14,23 +14,23 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "color combination ideas and tools",
       growthMultiplier: 610,
       trust: "high",
-      videoNum: 867,
+      videoNum: 879,
       topCountries: ["US", "PH", "RU", "MX", "CA"],
     },
     {
       topic: "harmonious color palettes and pairing ideas",
       growthMultiplier: 610,
       trust: "high",
-      videoNum: null,
+      videoNum: 100,
       topCountries: ["US", "PH", "RU", "MX", "CA"],
     },
     {
@@ -56,10 +56,17 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "art style spectrum",
-      growthMultiplier: 51,
+      growthMultiplier: 36,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "TH", "ID", "PH"],
+    },
+    {
+      topic: "texture paste techniques for murals",
+      growthMultiplier: 31,
+      trust: "high",
+      videoNum: 304,
+      topCountries: ["PK", "BD", "NP", "ET"],
     },
     {
       topic: "my grandfather drew his wife original",
@@ -81,13 +88,6 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 301,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
-    },
-    {
-      topic: "drawing and sketchbook art ideas",
-      growthMultiplier: 23,
-      trust: "high",
-      videoNum: 573,
-      topCountries: ["BR", "MX", "US", "PH", "MY"],
     },
   ],
   methodologyNote:

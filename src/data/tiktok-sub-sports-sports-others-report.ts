@@ -14,14 +14,14 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "sports themed advertisement clips",
-      growthMultiplier: 315,
+      growthMultiplier: 446,
       trust: "high",
       videoNum: 553,
       topCountries: ["US", "CA", "AU", "NZ", "ZA"],

@@ -14,11 +14,25 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "Australian river crossing visitor information",
+      growthMultiplier: 4008,
+      trust: "high",
+      videoNum: 931,
+      topCountries: ["US", "AU", "PH", "ID"],
+    },
+    {
+      topic: "Cahills Crossing travel information",
+      growthMultiplier: 3984,
+      trust: "high",
+      videoNum: 956,
+      topCountries: ["US", "AU", "CA", "NZ"],
+    },
     {
       topic: "Denver airport flights and airlines",
       growthMultiplier: 445,
@@ -75,25 +89,11 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["NP", "AE", "JP", "IN"],
     },
-    {
-      topic: "AVIATION",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 27344,
-      topCountries: ["US", "PH", "ID", "NG", "MY"],
-    },
-    {
-      topic: "Denver International Airport information and rumors",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "GB", "AU"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Denver airport flights and airlines",
-    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Australian river crossing visitor information",
+    audience: "female 25-34, United States of America (dominant segment, snapshot at collection date)",
   },
 };

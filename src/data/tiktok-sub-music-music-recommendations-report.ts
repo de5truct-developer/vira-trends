@@ -14,10 +14,10 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "rnbclassics",
@@ -30,7 +30,7 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topic: "VikingMusic",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 4767,
+      videoNum: 4849,
       topCountries: ["US", "DE", "KR", "BR"],
     },
     {

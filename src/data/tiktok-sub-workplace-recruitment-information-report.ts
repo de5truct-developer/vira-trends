@@ -14,10 +14,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-18",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "data center and data entry careers",
@@ -46,13 +46,6 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MY", "GB", "PH", "ZA"],
-    },
-    {
-      topic: "Maritime employment opportunities",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "CA", "ID"],
     },
     {
       topic: "police officer recruitment and application",
@@ -88,6 +81,13 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 887,
       topCountries: ["US", "ET", "ZA", "NG", "LA"],
+    },
+    {
+      topic: "my futrure job",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "PL", "DE", "IT", "NL"],
     },
   ],
   methodologyNote:

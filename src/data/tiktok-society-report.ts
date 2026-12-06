@@ -10,19 +10,11 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
-    {
-      topic: "SocialExperiment",
-      subcategory: "Society News",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1298,
-      topCountries: ["ID", "US", "NG", "PH"],
-    },
     {
       topic: "911Dispatcher",
       subcategory: "Society News",
@@ -32,20 +24,20 @@ export const societyReport: TikTokReport = {
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
+      topic: "SocialExperiment",
+      subcategory: "Society News",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1298,
+      topCountries: ["ID", "US", "NG", "PH"],
+    },
+    {
       topic: "SocialMediaSafety",
       subcategory: "Society News",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["VE", "CO", "NG", "PE", "MX"],
-    },
-    {
-      topic: "MexicanLife",
-      subcategory: "Society News",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 700,
-      topCountries: ["MX", "GT", "SA", "EC"],
     },
     {
       topic: "PrideMonth",
@@ -70,6 +62,14 @@ export const societyReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "ID", "AU"],
+    },
+    {
+      topic: "MexicanLife",
+      subcategory: "Society News",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 700,
+      topCountries: ["MX", "GT", "SA", "EC"],
     },
     {
       topic: "policestop",
@@ -99,7 +99,7 @@ export const societyReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "SocialExperiment",
-    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
+    topic: "911Dispatcher",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

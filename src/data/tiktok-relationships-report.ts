@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -74,10 +74,18 @@ export const relationshipsReport: TikTokReport = {
     {
       topic: "gray rock communication technique",
       subcategory: "Psychology",
-      growthMultiplier: 17,
+      growthMultiplier: 16,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KE", "ZA", "CA", "NG"],
+    },
+    {
+      topic: "Teorías populares sobre las relaciones amorosas",
+      subcategory: "Relationship Knowledge",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "GB", "ZA", "ID", "DE"],
     },
     {
       topic: "abdul and his wife",
@@ -86,14 +94,6 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "EG", "AE"],
-    },
-    {
-      topic: "lucia gt6 relationship",
-      subcategory: "Relationship Knowledge",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 293,
-      topCountries: ["GB", "US", "SE", "CA", "AU"],
     },
   ],
   methodologyNote:

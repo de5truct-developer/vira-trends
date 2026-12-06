@@ -14,10 +14,10 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "philanthropy meaning",
@@ -25,6 +25,20 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 777,
       topCountries: ["GB", "DE", "CA", "AU", "FR"],
+    },
+    {
+      topic: "trench excavation basics and purposes",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 116,
+      topCountries: ["US", "GB", "DE", "PL", "NL"],
+    },
+    {
+      topic: "19 theory trend explanations",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 626,
+      topCountries: ["US", "GB", "CA", "ZA", "PH"],
     },
     {
       topic: "what is the 19 theory",
@@ -48,8 +62,15 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       topCountries: ["PH", "US", "ID", "SA", "NG"],
     },
     {
-      topic: "elephant toothpaste experiment",
+      topic: "Deja Vu Meaning",
       growthMultiplier: 2,
+      trust: "high",
+      videoNum: 553,
+      topCountries: ["PH", "KH", "AU", "CA"],
+    },
+    {
+      topic: "elephant toothpaste experiment",
+      growthMultiplier: 1,
       trust: "high",
       videoNum: 397,
       topCountries: ["PH", "MY", "ID", "CA", "AU"],
@@ -67,27 +88,6 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 281,
       topCountries: ["MX", "PE", "CO", "AR", "CL"],
-    },
-    {
-      topic: "Hz frequency measurement",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 621,
-      topCountries: ["PH", "CA", "ZA", "AU", "TH"],
-    },
-    {
-      topic: "sleeping dictionary",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 586,
-      topCountries: ["ID", "PH", "MY", "GB", "SA"],
-    },
-    {
-      topic: "flower color change experiments",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "BD", "MM", "PH", "CA"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "videos about god",
@@ -30,7 +30,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "Christian discipleship and following Jesus",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 954,
+      videoNum: 965,
       topCountries: ["US", "PH", "ZA", "CA"],
     },
     {
@@ -53,6 +53,13 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ZA", "JM", "TT", "GY", "KE"],
+    },
+    {
+      topic: "prayer mat with faces",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 873,
+      topCountries: ["GB", "MY", "NL", "ID", "DE"],
     },
     {
       topic: "muslims in america",
@@ -81,13 +88,6 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 59628,
       topCountries: ["US", "NG", "PK", "KE", "GH"],
-    },
-    {
-      topic: "give your life to jesus",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1197,
-      topCountries: ["PH", "ZA", "CA", "AU", "NG"],
     },
   ],
   methodologyNote:

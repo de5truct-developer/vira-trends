@@ -14,10 +14,10 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "oversized steak meals and challenges",
@@ -34,6 +34,13 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "GB", "ID", "BR", "DE"],
     },
     {
+      topic: "egg cracking techniques and variations",
+      growthMultiplier: 291,
+      trust: "high",
+      videoNum: 245,
+      topCountries: ["US", "CA", "PH", "AU", "MY"],
+    },
+    {
       topic: "juicy and flavorful turkey preparation",
       growthMultiplier: 36,
       trust: "high",
@@ -48,11 +55,11 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "PH", "ID", "TR", "MY"],
     },
     {
-      topic: "oversized steaks and steakhouse dining",
+      topic: "saging original",
       growthMultiplier: 11,
       trust: "high",
-      videoNum: 120,
-      topCountries: ["US", "GB", "CA", "PH", "DE"],
+      videoNum: null,
+      topCountries: ["PH", "MY", "AE", "ID"],
     },
     {
       topic: "Turkey recipes for juicy meat",
@@ -81,13 +88,6 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CA", "PH", "BR", "AU"],
-    },
-    {
-      topic: "juiciest brisket",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 477,
-      topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
   ],
   methodologyNote:

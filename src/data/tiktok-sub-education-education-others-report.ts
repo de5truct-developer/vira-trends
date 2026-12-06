@@ -14,10 +14,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "blending print and cursive handwriting",
@@ -76,18 +76,18 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "KE", "NG", "PH"],
     },
     {
+      topic: "study methods and memorization techniques",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: 168,
+      topCountries: ["US", "EG", "CA", "MY", "ZA"],
+    },
+    {
       topic: "Formación gratuita en línea con certificación",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
       topCountries: ["PE", "US", "EC", "VE", "MX"],
-    },
-    {
-      topic: "school popularity and social image",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "US", "CA", "AU"],
     },
   ],
   methodologyNote:

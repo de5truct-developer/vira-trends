@@ -10,17 +10,25 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
+    {
+      topic: "cruise ship employment opportunities",
+      subcategory: "Special Work Types",
+      growthMultiplier: 2289,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "NG", "GB", "ID", "PH"],
+    },
     {
       topic: "dream job discovery and ideas",
       subcategory: "Working Industry Market",
       growthMultiplier: 993,
       trust: "high",
-      videoNum: 104,
+      videoNum: 276,
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
@@ -58,7 +66,7 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "discovering ideal careers and dream jobs",
       subcategory: "Special Work Types",
-      growthMultiplier: 474,
+      growthMultiplier: 454,
       trust: "high",
       videoNum: 4377,
       topCountries: ["PH", "US", "ID", "GB", "MX"],
@@ -74,18 +82,10 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "creator career development programs",
       subcategory: "Special Work Types",
-      growthMultiplier: 290,
+      growthMultiplier: 277,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "JM", "CA"],
-    },
-    {
-      topic: "Later segments of multipart interviews",
-      subcategory: "Workplace Skills",
-      growthMultiplier: 248,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "NG", "GB"],
     },
     {
       topic: "data science and analytical computing fundamentals",
@@ -99,7 +99,7 @@ export const workplaceReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "dream job discovery and ideas",
+    topic: "cruise ship employment opportunities",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

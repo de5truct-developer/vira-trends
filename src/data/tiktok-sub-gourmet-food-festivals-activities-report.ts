@@ -14,24 +14,17 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-04T17:25:44Z",
+  computedAt: "2026-12-05T15:48:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-11-29",
-  updatedAt: "2026-12-05",
+  updatedAt: "2026-12-06",
   topics: [
     {
       topic: "birth month food trend content",
-      growthMultiplier: 3114,
+      growthMultiplier: 1724,
       trust: "high",
       videoNum: 233,
       topCountries: ["US", "PH", "ZA", "AU"],
-    },
-    {
-      topic: "Friendsgiving and Friendsmas food ideas",
-      growthMultiplier: 183,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "AU", "PH"],
     },
     {
       topic: "Food, shopping and family vlog ideas",
@@ -55,13 +48,6 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "GB", "PH", "ZA", "MY"],
     },
     {
-      topic: "food and activities for friend gatherings",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "AU", "PH"],
-    },
-    {
       topic: "festive Christmas meal planning ideas",
       growthMultiplier: 6,
       trust: "high",
@@ -83,11 +69,25 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       topCountries: ["VN", "KR", "JP", "EG"],
     },
     {
+      topic: "birth month food trends",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 160,
+      topCountries: ["US", "CA", "PH", "ZA", "AU"],
+    },
+    {
       topic: "christmas potluck",
       growthMultiplier: 4,
       trust: "high",
       videoNum: 281,
       topCountries: ["US", "CA", "AU", "PH", "SG"],
+    },
+    {
+      topic: "foods challenges",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 1092,
+      topCountries: ["PK", "BD", "US", "SO", "NG"],
     },
   ],
   methodologyNote:
