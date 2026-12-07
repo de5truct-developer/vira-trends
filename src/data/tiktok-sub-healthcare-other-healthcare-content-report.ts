@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-16",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "paris jackson hole in nose",
@@ -48,6 +48,13 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["GB", "CA", "PH", "ZA", "AU"],
     },
     {
+      topic: "pretty privilege at healthcare",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PK"],
+    },
+    {
       topic: "what to know before trying pdrn",
       growthMultiplier: 1,
       trust: "high",
@@ -74,13 +81,6 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: 755,
       topCountries: ["US", "ZA", "GB", "CA", "PH"],
-    },
-    {
-      topic: "how do they test for rabies vet",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1137,
-      topCountries: ["US", "CA", "AU", "PH", "CO"],
     },
     {
       topic: "never broke a bone theory",

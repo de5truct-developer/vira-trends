@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "social media streaks with romantic interests",
@@ -34,6 +34,13 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       topCountries: ["ES", "CL", "MX", "CO", "PE"],
     },
     {
+      topic: "lucia gt6 relationship",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 293,
+      topCountries: ["GB", "US", "SE", "CA", "AU"],
+    },
+    {
       topic: "Teorías populares sobre las relaciones amorosas",
       growthMultiplier: 12,
       trust: "high",
@@ -41,15 +48,8 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       topCountries: ["PH", "GB", "ZA", "ID", "DE"],
     },
     {
-      topic: "lucia gt6 relationship",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 293,
-      topCountries: ["GB", "US", "SE", "CA", "AU"],
-    },
-    {
       topic: "guidance for building healthy romantic relationships",
-      growthMultiplier: 8,
+      growthMultiplier: 9,
       trust: "high",
       videoNum: 437,
       topCountries: ["SA", "EG", "IQ", "LY"],
@@ -62,20 +62,6 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       topCountries: ["PH", "MX", "ZA", "PE", "CO"],
     },
     {
-      topic: "father daughter conflict resolution p2",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "NG", "KE", "PH"],
-    },
-    {
-      topic: "non biological brother",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 549,
-      topCountries: ["PH", "CA", "GB", "AU", "ZA"],
-    },
-    {
       topic: "honeymoon stage relationship",
       growthMultiplier: 3,
       trust: "high",
@@ -83,11 +69,25 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ZA", "CA", "ID"],
     },
     {
+      topic: "helping families in crisis at home",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 192,
+      topCountries: ["US", "GB", "AU", "CA", "PH"],
+    },
+    {
       topic: "Moms side",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PH", "SA", "AU"],
+    },
+    {
+      topic: "non biological brother",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 549,
+      topCountries: ["PH", "CA", "GB", "AU", "ZA"],
     },
   ],
   methodologyNote:

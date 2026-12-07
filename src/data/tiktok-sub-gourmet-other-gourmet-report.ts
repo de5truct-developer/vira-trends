@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "reaction videos to popular songs",
@@ -27,11 +27,25 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "CA", "AU", "ID"],
     },
     {
+      topic: "scandinavian chocolate toon space drama reel short",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "EG", "MA"],
+    },
+    {
       topic: "FoodieCouple",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "BD", "IQ", "PK"],
+    },
+    {
+      topic: "viral reaction videos to food",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "AS", "GU"],
     },
     {
       topic: "wheelchair users entering police academies",
@@ -41,11 +55,11 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["JP", "SG", "ID", "TW"],
     },
     {
-      topic: "shibu pandey egg eating",
+      topic: "james calling out food brand",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["NP", "JP", "AU", "AE"],
+      topCountries: ["NG", "BO", "TR", "BD"],
     },
     {
       topic: "food yelling each other",
@@ -55,18 +69,18 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "MY", "CA", "ID"],
     },
     {
+      topic: "shibu pandey egg eating",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NP", "JP", "AU", "AE"],
+    },
+    {
       topic: "Last meal",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 580,
       topCountries: ["US", "CA", "PH", "SA", "AU"],
-    },
-    {
-      topic: "would you eat this for 100 million",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 409,
-      topCountries: ["ID", "PH", "BR", "MX", "TR"],
     },
     {
       topic: "still hungry",
@@ -74,20 +88,6 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 688,
       topCountries: ["GB", "ID", "BR", "FR", "US"],
-    },
-    {
-      topic: "drew afualo french restaurant",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "AS"],
-    },
-    {
-      topic: "Daily vlog with food and errands",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 715,
-      topCountries: ["MX", "CO", "GT", "VE"],
     },
   ],
   methodologyNote:

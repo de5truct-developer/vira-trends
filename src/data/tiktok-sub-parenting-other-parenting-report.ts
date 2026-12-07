@@ -14,10 +14,10 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "Number songs kids can sing along",

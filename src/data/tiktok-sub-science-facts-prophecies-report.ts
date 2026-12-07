@@ -14,14 +14,21 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-18",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
+      topic: "what happens on april 13 2029",
+      growthMultiplier: 93,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "MP", "VI"],
+    },
+    {
       topic: "2026 predictions",
-      growthMultiplier: 18,
+      growthMultiplier: 16,
       trust: "high",
       videoNum: 2153,
       topCountries: ["GB", "US", "IE", "MM", "DE"],
@@ -30,7 +37,7 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topic: "predictions and expectations for 2028",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: 533,
+      videoNum: null,
       topCountries: ["ZA", "US", "NG", "GH"],
     },
     {
@@ -41,11 +48,11 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["VN", "ZA", "PH", "KH"],
     },
     {
-      topic: "economic outlooks and future forecasts",
+      topic: "doomsday prophecies and predictions",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 368,
-      topCountries: ["MX", "US", "BR", "CO", "PE"],
+      videoNum: null,
+      topCountries: ["US", "GB", "PH", "AU", "CA"],
     },
     {
       topic: "predictions and speculation for 2028",
@@ -55,13 +62,6 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "NG", "GH", "MW"],
     },
     {
-      topic: "the 2026 theory",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "CA", "AU", "ZA"],
-    },
-    {
       topic: "calendar-based predictions of the world's end",
       growthMultiplier: 2,
       trust: "high",
@@ -69,11 +69,11 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "KE", "NG", "GH"],
     },
     {
-      topic: "doomsday prophecies and predictions",
+      topic: "economic outlooks and future forecasts",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "AU", "CA"],
+      videoNum: 368,
+      topCountries: ["MX", "US", "BR", "CO", "PE"],
     },
     {
       topic: "July 2026 calendars and notable dates",
@@ -83,17 +83,17 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "CA"],
     },
     {
-      topic: "2028 what will happen",
+      topic: "predictions for future world events",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 479,
-      topCountries: ["ZA", "NG", "GH", "PH"],
+      videoNum: null,
+      topCountries: ["US", "NG", "GH", "ZA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "2026 predictions",
-    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "what happens on april 13 2029",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

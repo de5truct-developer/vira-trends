@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
+  computedAt: "2026-12-06T12:10:40Z",
   windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "What corruption means for buyers",
@@ -34,13 +34,6 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "MP", "GU"],
     },
     {
-      topic: "Business opportunities for extra income",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 2013,
-      topCountries: ["US", "PH", "ZA", "BR", "MX"],
-    },
-    {
       topic: "profitable skills to learn",
       growthMultiplier: 2,
       trust: "high",
@@ -48,11 +41,11 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "US", "PH", "KE"],
     },
     {
-      topic: "MillionVsBillionComparison",
+      topic: "high profit business ideas",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1124,
-      topCountries: ["BD", "ET", "PK", "MM"],
+      videoNum: 1102,
+      topCountries: ["MX", "PH", "NG", "PK", "GT"],
     },
     {
       topic: "banks and financial institutions",
@@ -62,11 +55,11 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "ID", "US", "DE", "PH"],
     },
     {
-      topic: "real estate trends",
+      topic: "MillionVsBillionComparison",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 6136,
-      topCountries: ["US", "TH", "EG", "MM", "NG"],
+      videoNum: 1124,
+      topCountries: ["BD", "ET", "PK", "MM"],
     },
     {
       topic: "online business for beginners",
@@ -76,6 +69,13 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["NG", "KE", "UG", "MM"],
     },
     {
+      topic: "real estate trends",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 6134,
+      topCountries: ["US", "TH", "EG", "MM", "NG"],
+    },
+    {
       topic: "how to start your own business",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +83,11 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "GH", "NG"],
     },
     {
-      topic: "10 million dollars",
+      topic: "Budget habits that grow your savings",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 3560,
-      topCountries: ["ID", "US", "MY", "BD"],
+      videoNum: null,
+      topCountries: ["DE", "GB", "NG", "FR", "PK"],
     },
   ],
   methodologyNote:

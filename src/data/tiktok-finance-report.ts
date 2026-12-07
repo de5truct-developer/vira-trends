@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "trumpcoins",
@@ -34,7 +34,7 @@ export const financeReport: TikTokReport = {
     {
       topic: "in-game wealth accumulation strategies",
       subcategory: "Games",
-      growthMultiplier: 10,
+      growthMultiplier: 11,
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "PH", "ID", "VN", "KH"],
@@ -64,12 +64,12 @@ export const financeReport: TikTokReport = {
       topCountries: ["PK", "US", "ET", "ID"],
     },
     {
-      topic: "big beautiful bill explained for 2027",
-      subcategory: "Financial Pan Knowledge",
+      topic: "Automated financial trading software development",
+      subcategory: "Digital Currency",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "MP", "GU"],
+      videoNum: 156,
+      topCountries: ["ZA", "UG", "KE", "NG"],
     },
     {
       topic: "beginner trading guides, strategies and platforms",
@@ -80,12 +80,12 @@ export const financeReport: TikTokReport = {
       topCountries: ["US", "PH", "ZA", "KE", "MY"],
     },
     {
-      topic: "Business opportunities for extra income",
+      topic: "big beautiful bill explained for 2027",
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 2013,
-      topCountries: ["US", "PH", "ZA", "BR", "MX"],
+      videoNum: null,
+      topCountries: ["US", "PR", "MP", "GU"],
     },
     {
       topic: "profitable skills to learn",

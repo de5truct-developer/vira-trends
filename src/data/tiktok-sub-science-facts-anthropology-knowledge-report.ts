@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "evolution of humans",
@@ -55,6 +55,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["SS", "US", "UG", "SD"],
     },
     {
+      topic: "Somalians",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 8397,
+      topCountries: ["BD", "ZA", "CA", "SO", "AU"],
+    },
+    {
       topic: "mexican genetics advantages",
       growthMultiplier: 1,
       trust: "high",
@@ -69,13 +76,6 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["US", "SS", "AU", "KE", "NG"],
     },
     {
-      topic: "Somalians",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 8397,
-      topCountries: ["BD", "ZA", "CA", "SO", "AU"],
-    },
-    {
       topic: "northern mexican",
       growthMultiplier: 1,
       trust: "high",
@@ -86,7 +86,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topic: "geneology",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 507,
+      videoNum: 715,
       topCountries: ["PH", "BD", "AU", "CA", "ID"],
     },
   ],

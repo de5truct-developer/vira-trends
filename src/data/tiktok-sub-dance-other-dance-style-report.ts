@@ -14,11 +14,18 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
+    {
+      topic: "quinceañera party planning and traditions",
+      growthMultiplier: 476,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "US", "GT", "PE"],
+    },
     {
       topic: "La Llorona sightings and folklore",
       growthMultiplier: 222,
@@ -55,11 +62,11 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "IT"],
     },
     {
-      topic: "the camden bop dance",
-      growthMultiplier: 13,
+      topic: "georgian dance women",
+      growthMultiplier: 9,
       trust: "high",
-      videoNum: 364,
-      topCountries: ["US", "PR", "CA", "GU"],
+      videoNum: 857,
+      topCountries: ["DE", "GE", "ID", "PH", "CA"],
     },
     {
       topic: "Hip-Hop Jazz",
@@ -76,24 +83,17 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["VE", "CO", "MX", "PE", "US"],
     },
     {
-      topic: "South sudan dance",
+      topic: "the camden bop dance",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 4201,
-      topCountries: ["NG", "US", "KE", "AU", "GH"],
-    },
-    {
-      topic: "flexibility dances",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 982,
-      topCountries: ["PH", "ZA", "ID", "BR", "SA"],
+      videoNum: 364,
+      topCountries: ["US", "PR", "CA", "GU"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "La Llorona sightings and folklore",
-    audience: "male 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "quinceañera party planning and traditions",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

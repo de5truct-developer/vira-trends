@@ -14,14 +14,14 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "social media personality piercing styles",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SA", "CA", "PH", "BR"],
@@ -30,7 +30,7 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       topic: "hairstyle changes and appearance transformation",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 288,
+      videoNum: null,
       topCountries: ["ID", "MY", "MM", "TH"],
     },
     {
@@ -39,6 +39,13 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 519,
       topCountries: ["US", "NG", "ZA", "PR", "GH"],
+    },
+    {
+      topic: "boyfriend behavior and personality change",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 116,
+      topCountries: ["ID", "MY", "EG", "CO"],
     },
     {
       topic: "90s minimalism",
@@ -53,13 +60,6 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["DE", "MX", "ID", "US", "ET"],
-    },
-    {
-      topic: "boyfriend behavior and personality change",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 116,
-      topCountries: ["ID", "MY", "EG", "CO"],
     },
   ],
   methodologyNote:

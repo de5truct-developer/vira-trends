@@ -14,10 +14,10 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "rnbclassics",
@@ -27,25 +27,18 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "BR", "NG"],
     },
     {
-      topic: "VikingMusic",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 4849,
-      topCountries: ["US", "DE", "KR", "BR"],
-    },
-    {
-      topic: "UndergroundArtists",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 8765,
-      topCountries: ["US", "NG", "ZA", "BR"],
-    },
-    {
       topic: "SpanishRock",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 517,
       topCountries: ["MX", "CL", "PE", "AR", "CO"],
+    },
+    {
+      topic: "VikingMusic",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 4849,
+      topCountries: ["US", "DE", "KR", "BR"],
     },
     {
       topic: "IndieRockMusic",
@@ -55,6 +48,13 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "BR", "ZA", "PH", "CA"],
     },
     {
+      topic: "UndergroundArtists",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 8765,
+      topCountries: ["US", "NG", "ZA", "BR"],
+    },
+    {
       topic: "TrendingSong",
       growthMultiplier: 1,
       trust: "high",
@@ -62,18 +62,18 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "NP", "ID", "NG"],
     },
     {
-      topic: "UndergroundMusic",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 41327,
-      topCountries: ["US", "ZA", "GB", "FR", "CA"],
-    },
-    {
       topic: "ClassicRock",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1017,
       topCountries: ["BR", "ID", "MX", "PH"],
+    },
+    {
+      topic: "UndergroundMusic",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 41327,
+      topCountries: ["US", "ZA", "GB", "FR", "CA"],
     },
     {
       topic: "drillremix",

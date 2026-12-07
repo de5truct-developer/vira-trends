@@ -14,11 +14,18 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-18",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
+    {
+      topic: "josh hutcherson whistle memes",
+      growthMultiplier: 1317,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "GU", "ID", "PH"],
+    },
     {
       topic: "megan and daniel radcliffe",
       growthMultiplier: 1189,
@@ -28,7 +35,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
     },
     {
       topic: "chris evans beyonce concert",
-      growthMultiplier: 1120,
+      growthMultiplier: 1073,
       trust: "high",
       videoNum: 184,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
@@ -41,18 +48,25 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {
+      topic: "billie eilish and nat",
+      growthMultiplier: 691,
+      trust: "high",
+      videoNum: 505,
+      topCountries: ["US", "GB", "DE", "FR", "PL"],
+    },
+    {
+      topic: "Peyton now",
+      growthMultiplier: 185,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "AU", "CA", "NZ"],
+    },
+    {
       topic: "beyonce real age",
-      growthMultiplier: 189,
+      growthMultiplier: 170,
       trust: "high",
       videoNum: 276,
       topCountries: ["US", "GB", "FR", "DE", "IT"],
-    },
-    {
-      topic: "jennifer lawrence hooded eyes",
-      growthMultiplier: 126,
-      trust: "high",
-      videoNum: 1065,
-      topCountries: ["US", "CA", "AU", "DE", "PH"],
     },
     {
       topic: "dani austin house",
@@ -63,28 +77,14 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
     },
     {
       topic: "jennie central cee",
-      growthMultiplier: 89,
+      growthMultiplier: 79,
       trust: "high",
       videoNum: 1169,
       topCountries: ["TR", "TH", "PH", "ID", "US"],
     },
     {
-      topic: "grace reiter taylor swift",
-      growthMultiplier: 85,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "AU", "CA", "DE"],
-    },
-    {
-      topic: "Peyton now",
-      growthMultiplier: 77,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "AU", "CA", "NZ"],
-    },
-    {
       topic: "brooke averick and connor wood",
-      growthMultiplier: 59,
+      growthMultiplier: 36,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "GB", "NZ"],
@@ -93,7 +93,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "megan and daniel radcliffe",
+    topic: "josh hutcherson whistle memes",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

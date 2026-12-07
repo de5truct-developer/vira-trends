@@ -14,14 +14,14 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "8K Effect TikTok Trend",
-      growthMultiplier: 10,
+      growthMultiplier: 26,
       trust: "high",
       videoNum: 1153,
       topCountries: ["NG", "PK", "TZ", "ID"],
@@ -55,6 +55,13 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
+      topic: "perfect lip sync",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 3606,
+      topCountries: ["GB", "DE", "PH", "US", "PL"],
+    },
+    {
       topic: "8k effect on tiktok viral 2026",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 6464,
       topCountries: ["PH", "NP", "US", "NG", "ET"],
-    },
-    {
-      topic: "try pomni filter",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "GB"],
     },
   ],
   methodologyNote:

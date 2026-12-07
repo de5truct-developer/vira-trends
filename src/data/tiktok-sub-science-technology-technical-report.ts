@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "jet ski riding and watercraft types",
@@ -30,7 +30,7 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topic: "consumer technology product recommendations",
       growthMultiplier: 32,
       trust: "high",
-      videoNum: 245,
+      videoNum: null,
       topCountries: ["US", "ID", "PH", "MM", "SA"],
     },
     {
@@ -48,11 +48,11 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PK", "BD", "PH"],
     },
     {
-      topic: "status queued di drillbit",
+      topic: "beginner stereogram viewing guides",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "AE", "MY"],
+      topCountries: ["NG", "GH", "UG", "KE", "ZA"],
     },
     {
       topic: "evertales",
@@ -62,13 +62,6 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["GH", "NG", "KE", "ZA"],
     },
     {
-      topic: "beginner stereogram viewing guides",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NG", "GH", "UG", "KE", "ZA"],
-    },
-    {
       topic: "flashlight update",
       growthMultiplier: 4,
       trust: "high",
@@ -76,18 +69,25 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "CA", "PH", "ZA", "AU"],
     },
     {
-      topic: "streetsweeper",
+      topic: "status queued di drillbit",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 148,
-      topCountries: ["AU", "CA", "PH", "MX", "ID"],
+      videoNum: null,
+      topCountries: ["ID", "AE", "MY"],
     },
     {
-      topic: "tech products",
+      topic: "packagingmachine",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 4945,
-      topCountries: ["BD", "PK", "SO", "PH"],
+      videoNum: 1168,
+      topCountries: ["US", "ID", "VN", "TR"],
+    },
+    {
+      topic: "Microtel",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "AE", "CA", "MX"],
     },
   ],
   methodologyNote:

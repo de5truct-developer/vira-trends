@@ -14,10 +14,10 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "small business advertising",
@@ -28,7 +28,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "ground pound",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: 180,
       topCountries: ["BR", "CA", "PH", "MX", "ID"],
@@ -41,18 +41,25 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "PH", "ZA", "CA"],
     },
     {
-      topic: "my small business",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 56748,
-      topCountries: ["US", "KH", "PH", "ID", "ZA"],
-    },
-    {
       topic: "china wholesalers",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1057,
       topCountries: ["US", "NG", "PK", "NP", "ZA"],
+    },
+    {
+      topic: "supporting small business",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 8493,
+      topCountries: ["US", "PH", "ID", "ZA", "MY"],
+    },
+    {
+      topic: "my small business",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 56748,
+      topCountries: ["US", "KH", "PH", "ID", "ZA"],
     },
     {
       topic: "young business owner",
@@ -62,13 +69,6 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ZA", "MY", "NG"],
     },
     {
-      topic: "supporting small business",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 8416,
-      topCountries: ["US", "PH", "ID", "ZA", "MY"],
-    },
-    {
       topic: "5000 dollars",
       growthMultiplier: 1,
       trust: "high",
@@ -76,18 +76,18 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "MX", "AU"],
     },
     {
+      topic: "pajama business",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1050,
+      topCountries: ["PH", "KE", "SA", "AE", "CA"],
+    },
+    {
       topic: "Printers and ideas for printing businesses",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ZA", "MY", "PK"],
-    },
-    {
-      topic: "private money lender",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 587,
-      topCountries: ["ZA", "US", "TT", "NG", "UG"],
     },
   ],
   methodologyNote:

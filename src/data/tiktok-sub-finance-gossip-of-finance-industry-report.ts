@@ -14,10 +14,10 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "leopold hedge fund",
@@ -41,18 +41,18 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
       topCountries: ["FR", "SN", "ZA", "CD"],
     },
     {
-      topic: "50 cent water company",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 426,
-      topCountries: ["US", "CA", "AU", "PH", "ZA"],
-    },
-    {
       topic: "nancy grace flipping opinion nolan wells",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US"],
+    },
+    {
+      topic: "50 cent water company",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 426,
+      topCountries: ["US", "CA", "AU", "PH", "ZA"],
     },
     {
       topic: "networth",

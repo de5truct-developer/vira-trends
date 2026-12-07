@@ -14,10 +14,10 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "trading courses and beginner mentorship",
@@ -34,18 +34,18 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "KE", "MY"],
     },
     {
+      topic: "beginner trading courses and lessons",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PK", "ZA", "PH", "ID"],
+    },
+    {
       topic: "trade ",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 31235,
       topCountries: ["US", "MY", "PH", "VN", "NG"],
-    },
-    {
-      topic: "TradingStrategy",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1131,
-      topCountries: ["US", "ID", "NG", "IT", "BR"],
     },
     {
       topic: "trading techniques, chart analysis and platform tutorials",
@@ -62,18 +62,18 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "AU", "CA", "PK"],
     },
     {
+      topic: "TradingStrategy",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1131,
+      topCountries: ["US", "ID", "NG", "IT", "BR"],
+    },
+    {
       topic: "trading before and after",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1031,
       topCountries: ["PK", "US", "PH", "ZA", "MY"],
-    },
-    {
-      topic: "beginner trading courses and lessons",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "ZA", "PH", "ID"],
     },
     {
       topic: "panduan trading untuk pemula dari nol",
@@ -83,11 +83,11 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "GH", "PH", "ZA"],
     },
     {
-      topic: "Guía de trading para principiantes",
+      topic: "best indicator",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "AU", "CA"],
+      videoNum: 1005,
+      topCountries: ["ZA", "KH", "PK", "PH", "KE"],
     },
   ],
   methodologyNote:

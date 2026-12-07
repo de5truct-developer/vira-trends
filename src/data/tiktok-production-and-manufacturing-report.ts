@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "worst termite inspection",
       subcategory: "Production and Manufacturing - Others",
-      growthMultiplier: 71,
+      growthMultiplier: 72,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "AU"],
@@ -26,18 +26,10 @@ export const productionAndManufacturingReport: TikTokReport = {
     {
       topic: "homestead farm",
       subcategory: "Livestock Husbandry",
-      growthMultiplier: 5,
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: 1225,
+      videoNum: 1224,
       topCountries: ["ZA", "ID", "PH", "CA", "MY"],
-    },
-    {
-      topic: "skipper aura farming",
-      subcategory: "Livestock Husbandry",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "NG", "MY"],
     },
     {
       topic: "manufacturing",
@@ -52,7 +44,7 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Manufacturing Industry",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1111,
+      videoNum: 1110,
       topCountries: ["PH", "MM", "MY", "TH", "ID"],
     },
     {
@@ -86,6 +78,14 @@ export const productionAndManufacturingReport: TikTokReport = {
       trust: "high",
       videoNum: 1014,
       topCountries: ["MM", "JP", "PK", "ID", "TH"],
+    },
+    {
+      topic: "a skid steer",
+      subcategory: "Production and Manufacturing - Others",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 2571,
+      topCountries: ["US", "CA", "AU", "SA", "MX"],
     },
   ],
   methodologyNote:

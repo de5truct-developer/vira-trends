@@ -14,10 +14,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-18",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-06T12:10:40Z",
+  windowStart: "2026-10-20",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "passport renewal and application services",
@@ -41,6 +41,13 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["NP", "JP", "SA"],
     },
     {
+      topic: "immigration process",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 3439,
+      topCountries: ["US", "PH", "PK", "NG"],
+    },
+    {
       topic: "emigration",
       growthMultiplier: 2,
       trust: "high",
@@ -55,18 +62,18 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR"],
     },
     {
-      topic: "what travel in afghanistan reveals",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "PK", "NG", "MY"],
-    },
-    {
-      topic: "immigration process",
+      topic: "faith and patience in the visa process",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 3439,
-      topCountries: ["US", "PH", "PK", "NG"],
+      videoNum: null,
+      topCountries: ["US", "PH", "VN", "CA", "AU"],
+    },
+    {
+      topic: "USCIS immigration news and policy updates",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DO", "PH", "JM"],
     },
     {
       topic: "who qualifies for a uk visit visa",
@@ -76,18 +83,11 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "GB", "PK", "NG"],
     },
     {
-      topic: "do you need a passport to go to hawaii",
+      topic: "uk e-visa updates applicants should know",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA", "NZ"],
-    },
-    {
-      topic: "who must pay uae visa fines now",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "GH", "NG", "AE"],
+      topCountries: ["ID", "GB", "PK", "NG"],
     },
   ],
   methodologyNote:

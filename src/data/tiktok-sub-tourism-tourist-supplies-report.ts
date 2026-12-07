@@ -14,14 +14,14 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
+  computedAt: "2026-12-06T12:10:40Z",
   windowStart: "2026-10-19",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  windowEnd: "2026-11-30",
+  updatedAt: "2026-12-07",
   topics: [
     {
       topic: "camping chairs and folding seats",
-      growthMultiplier: 41,
+      growthMultiplier: 40,
       trust: "high",
       videoNum: 1024,
       topCountries: ["PH", "MY", "MM", "AE"],
@@ -32,13 +32,6 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["AU", "ZA", "CA", "PH", "NZ"],
-    },
-    {
-      topic: "trtl travel neck pillow",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 714,
-      topCountries: ["PH", "US", "CA", "AU", "GB"],
     },
     {
       topic: "travel neck pillow features and comfort",
@@ -53,6 +46,13 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "US", "CA", "MY", "NZ"],
+    },
+    {
+      topic: "trtl travel neck pillow",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 714,
+      topCountries: ["PH", "US", "CA", "AU", "GB"],
     },
     {
       topic: "hiking packing list",
@@ -83,11 +83,11 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "ZA", "NG", "NZ"],
     },
     {
-      topic: "Luxury glamping accommodations and camping experiences",
+      topic: "travel needs",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "BR", "PH", "CA", "MX"],
+      videoNum: 1369,
+      topCountries: ["PH", "AU", "ID", "MY", "CA"],
     },
   ],
   methodologyNote:
