@@ -14,31 +14,31 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-22",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
-      topic: "highway routes and toll roads explained",
-      growthMultiplier: 11,
+      topic: "byd in america",
+      growthMultiplier: 8,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "AL"],
-    },
-    {
-      topic: "traffic awareness",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 702,
-      topCountries: ["US", "PK", "ID", "TR", "MY"],
+      videoNum: 722,
+      topCountries: ["US", "ID", "ET", "TR", "BH"],
     },
     {
       topic: "traffic break",
-      growthMultiplier: 3,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: 958,
       topCountries: ["US", "CA", "PH", "MX", "MY"],
+    },
+    {
+      topic: "traffic awareness",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 702,
+      topCountries: ["US", "PK", "ID", "TR", "MY"],
     },
     {
       topic: "what to show in a car inspection video",
@@ -55,18 +55,18 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "PH", "US", "ID"],
     },
     {
-      topic: "emergency stop",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 583,
-      topCountries: ["GB", "ID", "PH", "SA", "CA"],
-    },
-    {
       topic: "qué pasa con la seguridad vial",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 579,
       topCountries: ["CI", "ML", "CD", "NG"],
+    },
+    {
+      topic: "emergency stop",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 583,
+      topCountries: ["GB", "ID", "PH", "SA", "CA"],
     },
     {
       topic: "best insurance timing after buying a car",
@@ -93,7 +93,7 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "highway routes and toll roads explained",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "byd in america",
+    audience: "unknown 25-34, United States of America (dominant segment, snapshot at collection date)",
   },
 };

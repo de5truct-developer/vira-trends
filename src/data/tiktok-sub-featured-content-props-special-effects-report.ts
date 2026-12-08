@@ -14,10 +14,10 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
+  computedAt: "2026-12-08T06:19:39Z",
   windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "8K Effect TikTok Trend",
@@ -35,21 +35,21 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
     },
     {
       topic: "anime look-alike filters and comparisons",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
       topic: "finding anime characters matching personal traits",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
       topic: "anime character look-alike finders",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "DE", "GB"],
@@ -58,7 +58,7 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topic: "perfect lip sync",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 3606,
+      videoNum: 3607,
       topCountries: ["GB", "DE", "PH", "US", "PL"],
     },
     {
@@ -69,11 +69,11 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["NG", "CD", "CI", "FR", "KE"],
     },
     {
-      topic: "trying viral face analysis trends",
+      topic: "try pomni filter",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 736,
-      topCountries: ["US", "GB", "BR", "DE", "FR"],
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "MY", "GB"],
     },
     {
       topic: "Funny AI trend videos to try",
@@ -83,11 +83,11 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["ID", "BD", "MM", "BR"],
     },
     {
-      topic: "Dancing AI Effect",
+      topic: "trying viral face analysis trends",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 6464,
-      topCountries: ["PH", "NP", "US", "NG", "ET"],
+      videoNum: 736,
+      topCountries: ["US", "GB", "BR", "DE", "FR"],
     },
   ],
   methodologyNote:

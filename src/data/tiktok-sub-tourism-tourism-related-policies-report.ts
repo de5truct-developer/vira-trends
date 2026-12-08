@@ -14,17 +14,17 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
+  computedAt: "2026-12-08T06:19:39Z",
   windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "passport renewal and application services",
-      growthMultiplier: 4,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: 606,
-      topCountries: ["US", "PH", "PK", "SN", "SA"],
+      topCountries: ["US", "PR", "PH", "MP"],
     },
     {
       topic: "Saving up before relocating abroad",
@@ -34,6 +34,20 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "BR", "PH"],
     },
     {
+      topic: "immigration process",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 3439,
+      topCountries: ["US", "PH", "PK", "NG"],
+    },
+    {
+      topic: "do you need a passport to go to hawaii",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "AU", "CA", "NZ"],
+    },
+    {
       topic: "content creator ideas and guidance",
       growthMultiplier: 2,
       trust: "high",
@@ -41,11 +55,11 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["NP", "JP", "SA"],
     },
     {
-      topic: "immigration process",
+      topic: "delta offering money for flight",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 3439,
-      topCountries: ["US", "PH", "PK", "NG"],
+      videoNum: null,
+      topCountries: ["US", "PR", "GU"],
     },
     {
       topic: "emigration",
@@ -55,18 +69,11 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["SN", "US", "BD", "PH"],
     },
     {
-      topic: "Complimentary cruise offers and eligibility",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR"],
-    },
-    {
-      topic: "faith and patience in the visa process",
+      topic: "who must pay uae visa fines now",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "VN", "CA", "AU"],
+      topCountries: ["PH", "ID", "GH", "NG", "AE"],
     },
     {
       topic: "USCIS immigration news and policy updates",
@@ -74,13 +81,6 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DO", "PH", "JM"],
-    },
-    {
-      topic: "who qualifies for a uk visit visa",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 385,
-      topCountries: ["ID", "GB", "PK", "NG"],
     },
     {
       topic: "uk e-visa updates applicants should know",

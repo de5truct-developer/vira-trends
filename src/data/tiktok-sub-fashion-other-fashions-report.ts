@@ -14,10 +14,10 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-21",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "social media personality piercing styles",
@@ -28,17 +28,17 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "hairstyle changes and appearance transformation",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 288,
       topCountries: ["ID", "MY", "MM", "TH"],
     },
     {
-      topic: "stylist social media content ideas",
+      topic: "my modelً",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 519,
-      topCountries: ["US", "NG", "ZA", "PR", "GH"],
+      videoNum: 933,
+      topCountries: ["DE", "US", "GB", "IT", "FR"],
     },
     {
       topic: "boyfriend behavior and personality change",
@@ -46,6 +46,13 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 116,
       topCountries: ["ID", "MY", "EG", "CO"],
+    },
+    {
+      topic: "stylist social media content ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 519,
+      topCountries: ["US", "NG", "ZA", "PR", "GH"],
     },
     {
       topic: "90s minimalism",

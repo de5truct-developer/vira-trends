@@ -14,10 +14,10 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-21",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "thefakemoon",
@@ -48,20 +48,6 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "ID", "ZA", "TR"],
     },
     {
-      topic: "stephenson 218 vs sun",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 160,
-      topCountries: ["ID", "ZA", "PH", "TH", "MX"],
-    },
-    {
-      topic: "moonrockhard",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "DE", "JM"],
-    },
-    {
       topic: "Sx9",
       growthMultiplier: 1,
       trust: "high",
@@ -69,11 +55,11 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "CA", "RU", "TH", "SA"],
     },
     {
-      topic: "neuralink first human",
+      topic: "stephenson 218",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 672,
-      topCountries: ["US", "GH", "ZA", "GB", "NG"],
+      videoNum: null,
+      topCountries: ["US", "BR", "ID", "PH", "MX"],
     },
     {
       topic: "captain underparents in space",
@@ -83,11 +69,25 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "BR", "MX"],
     },
     {
-      topic: "stephenson 218",
+      topic: "moonrockhard",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "ID", "PH", "MX"],
+      topCountries: ["US", "PH", "ZA", "DE", "JM"],
+    },
+    {
+      topic: "neuralink first human",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 672,
+      topCountries: ["US", "GH", "ZA", "GB", "NG"],
+    },
+    {
+      topic: "stephenson 218 vs sun",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 160,
+      topCountries: ["ID", "ZA", "PH", "TH", "MX"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-22",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "StageBehind",
@@ -53,6 +53,13 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "IT", "GB", "DE", "PH"],
+    },
+    {
+      topic: "YG Entertainment salary and pay",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "ID", "SG", "NP"],
     },
     {
       topic: "french show lighting",

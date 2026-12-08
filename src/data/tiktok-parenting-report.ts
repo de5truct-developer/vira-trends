@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-21",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "where is dad peekaboo messy",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 3036,
+      growthMultiplier: 3031,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "IT", "ID"],
@@ -26,7 +26,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "where is dad peekaboo",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 743,
+      growthMultiplier: 723,
       trust: "high",
       videoNum: 461,
       topCountries: ["US", "ID", "PH", "MY", "MX"],
@@ -34,7 +34,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "when i think about having babies",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 151,
+      growthMultiplier: 140,
       trust: "high",
       videoNum: 612,
       topCountries: ["US", "GB", "AU", "BR", "IE"],
@@ -42,7 +42,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "easy feeding finds for parents",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 20,
+      growthMultiplier: 24,
       trust: "high",
       videoNum: 322,
       topCountries: ["PK", "US", "PH", "NP"],
@@ -50,10 +50,18 @@ export const parentingReport: TikTokReport = {
     {
       topic: "parent conflict stories and discussions",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 10,
+      growthMultiplier: 18,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PL", "PH", "MX"],
+      topCountries: ["US", "GB", "PL", "IT", "PH"],
+    },
+    {
+      topic: "children\\'s entertainer videos and viral memes",
+      subcategory: "Child Education",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PL", "DE"],
     },
     {
       topic: "christmas ideas for 5 y old boy",
@@ -62,6 +70,14 @@ export const parentingReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US"],
+    },
+    {
+      topic: "orphanage babies",
+      subcategory: "Maternal and Infant Care",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 1021,
+      topCountries: ["GB", "NG", "PH", "ZA", "ID"],
     },
     {
       topic: "Number songs kids can sing along",
@@ -74,26 +90,10 @@ export const parentingReport: TikTokReport = {
     {
       topic: "kids meeting disney characters",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 3,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 867,
       topCountries: ["GB", "US", "FR", "IT", "DE"],
-    },
-    {
-      topic: "orphanage babies",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 1020,
-      topCountries: ["GB", "NG", "PH", "ZA", "ID"],
-    },
-    {
-      topic: "children\\'s entertainer videos and viral memes",
-      subcategory: "Child Education",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PL", "DE"],
     },
   ],
   methodologyNote:

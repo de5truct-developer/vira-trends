@@ -14,24 +14,24 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-21",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
-      topic: "turning graphite into graphene",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 902,
-      topCountries: ["US", "PH", "CA", "AU", "MY"],
-    },
-    {
       topic: "atoms lining up perfectly",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 507,
       topCountries: ["GB", "PH", "CA", "DE", "IT"],
+    },
+    {
+      topic: "40 Hz gamma audio for meditation",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "CA", "GB", "PK", "KE"],
     },
     {
       topic: "MYCHEMICALROMANCE",
@@ -42,24 +42,10 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Hemi-Sync audio and meditation",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "ZA", "CA", "PH", "CO"],
-    },
-    {
-      topic: "steganography clancy",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 708,
-      topCountries: ["US", "PR", "GU", "AT"],
-    },
-    {
-      topic: "faster than light",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 498,
-      topCountries: ["PH", "US", "ID", "VN", "GB"],
     },
     {
       topic: "atoms perfectly lining up footage",
@@ -67,6 +53,13 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1069,
       topCountries: ["PH", "MY", "ID", "CA", "AU"],
+    },
+    {
+      topic: "faster than light",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 498,
+      topCountries: ["PH", "US", "ID", "VN", "GB"],
     },
     {
       topic: "nikola tesla time machine",
@@ -89,11 +82,18 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "ES", "GB", "ID"],
     },
+    {
+      topic: "steganography clancy",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 708,
+      topCountries: ["US", "PR", "GU", "AT"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "turning graphite into graphene",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "atoms lining up perfectly",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

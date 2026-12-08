@@ -14,17 +14,24 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-05T15:48:59Z",
-  windowStart: "2026-10-16",
-  windowEnd: "2026-11-29",
-  updatedAt: "2026-12-06",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-22",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
+    {
+      topic: "trombone plastic",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 374,
+      topCountries: ["US", "PH", "MY", "ID", "MX"],
+    },
     {
       topic: "PianoCover",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 2205,
-      topCountries: ["ID", "VN", "PH", "TH", "GB"],
+      topCountries: ["ID", "US", "VN", "PH", "TH"],
     },
     {
       topic: "piano keys",
@@ -34,13 +41,6 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ZA", "KE", "ID"],
     },
     {
-      topic: "toss your washing machine piano tutorial",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1108,
-      topCountries: ["ID", "PH", "MY", "BR"],
-    },
-    {
       topic: "love is in the air guitar tutorial",
       growthMultiplier: 1,
       trust: "high",
@@ -48,17 +48,17 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "MY", "CA", "MX"],
     },
     {
-      topic: "trombone plastic",
+      topic: "toss your washing machine piano tutorial",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: 374,
-      topCountries: ["US", "PH", "MY", "ID", "MX"],
+      videoNum: 1108,
+      topCountries: ["ID", "PH", "MY", "BR"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "PianoCover",
-    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "trombone plastic",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

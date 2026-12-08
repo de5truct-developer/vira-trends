@@ -14,24 +14,17 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
+  computedAt: "2026-12-08T06:19:39Z",
   windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
-      topic: "rnbclassics",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 934,
-      topCountries: ["US", "ZA", "BR", "NG"],
-    },
-    {
-      topic: "SpanishRock",
+      topic: "ClassicRock",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 517,
-      topCountries: ["MX", "CL", "PE", "AR", "CO"],
+      videoNum: 1095,
+      topCountries: ["BR", "ID", "MX", "PH"],
     },
     {
       topic: "VikingMusic",
@@ -41,10 +34,17 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "DE", "KR", "BR"],
     },
     {
+      topic: "rnbclassics",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 934,
+      topCountries: ["US", "ZA", "BR", "NG"],
+    },
+    {
       topic: "IndieRockMusic",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1270,
+      videoNum: 1113,
       topCountries: ["MX", "BR", "ZA", "PH", "CA"],
     },
     {
@@ -55,6 +55,13 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "ZA", "BR"],
     },
     {
+      topic: "MusicSongs",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 111476,
+      topCountries: ["MM", "ID", "US", "BD"],
+    },
+    {
       topic: "TrendingSong",
       growthMultiplier: 1,
       trust: "high",
@@ -62,11 +69,11 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "NP", "ID", "NG"],
     },
     {
-      topic: "ClassicRock",
+      topic: "MusicProducers",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1017,
-      topCountries: ["BR", "ID", "MX", "PH"],
+      videoNum: 8769,
+      topCountries: ["NG", "US", "ZA", "GH"],
     },
     {
       topic: "UndergroundMusic",
@@ -74,13 +81,6 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 41327,
       topCountries: ["US", "ZA", "GB", "FR", "CA"],
-    },
-    {
-      topic: "drillremix",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 975,
-      topCountries: ["TH", "ID", "NG", "KE"],
     },
     {
       topic: "OriginalSong",
@@ -93,7 +93,7 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "rnbclassics",
-    audience: "unknown 25-34, South Africa (dominant segment, snapshot at collection date)",
+    topic: "ClassicRock",
+    audience: "unknown 35+, Brazil (dominant segment, snapshot at collection date)",
   },
 };

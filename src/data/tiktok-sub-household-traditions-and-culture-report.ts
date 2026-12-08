@@ -14,23 +14,16 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-22",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
-    {
-      topic: "Christmas decoration trends and ideas",
-      growthMultiplier: 1212,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "MX", "AU"],
-    },
     {
       topic: "Christmas decoration shopping ideas",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: null,
+      videoNum: 221,
       topCountries: ["US", "PH", "GB", "AU", "ID"],
     },
     {
@@ -41,18 +34,18 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
+      topic: "2027 Christmas decoration trends",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 304,
+      topCountries: ["US", "GE", "PH", "AM", "CA"],
+    },
+    {
       topic: "Christmas homeware and festive decorating inspiration",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "AU", "CA", "PR"],
-    },
-    {
-      topic: "2027 Christmas decoration trends",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 241,
-      topCountries: ["US", "GE", "PH", "AM", "CA"],
     },
     {
       topic: "Creative Christmas tree designs and decorations",
@@ -61,11 +54,18 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["BR", "US", "VN", "PH", "AU"],
     },
+    {
+      topic: "Christmas decorative lighting ideas",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 558,
+      topCountries: ["PH", "MY", "ID", "CA", "SG"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Christmas decoration trends and ideas",
-    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Christmas decoration shopping ideas",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

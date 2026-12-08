@@ -14,14 +14,14 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-19",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-22",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "scary and horror content",
-      growthMultiplier: 99,
+      growthMultiplier: 104,
       trust: "high",
       videoNum: 911,
       topCountries: ["MX", "PE", "AR", "EC"],
@@ -49,7 +49,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
     },
     {
       topic: "be careful of my heart",
-      growthMultiplier: 1,
+      growthMultiplier: 0,
       trust: "high",
       videoNum: 587,
       topCountries: ["PH", "TR", "MX", "BR"],

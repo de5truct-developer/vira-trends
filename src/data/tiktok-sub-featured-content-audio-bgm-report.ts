@@ -14,14 +14,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-21",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
-      growthMultiplier: 2207,
+      growthMultiplier: 2274,
       trust: "high",
       videoNum: 792,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -34,6 +34,13 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topCountries: ["TZ", "UG", "NG", "AZ"],
     },
     {
+      topic: "motivation sounds",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 2401,
+      topCountries: ["NG", "PK", "KE", "TZ", "UG"],
+    },
+    {
       topic: "Sound effects trend",
       growthMultiplier: 2,
       trust: "high",
@@ -44,7 +51,7 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topic: "use this sound to go viral",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 195188,
+      videoNum: 195196,
       topCountries: ["US", "NG", "AU", "PH", "CA"],
     },
     {
@@ -74,13 +81,6 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 589,
       topCountries: ["US", "PH", "AU", "CA", "GB"],
-    },
-    {
-      topic: "wind chimes sound",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 740,
-      topCountries: ["US", "CA", "PH", "AU", "MX"],
     },
     {
       topic: "commercial sounds",

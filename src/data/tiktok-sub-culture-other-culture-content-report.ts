@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-06T12:10:40Z",
-  windowStart: "2026-10-20",
-  windowEnd: "2026-11-30",
-  updatedAt: "2026-12-07",
+  computedAt: "2026-12-08T06:19:39Z",
+  windowStart: "2026-10-21",
+  windowEnd: "2026-12-02",
+  updatedAt: "2026-12-08",
   topics: [
     {
       topic: "traditional folklore stories and legends",
@@ -27,6 +27,13 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "NG"],
     },
     {
+      topic: "Fae Farm",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 545,
+      topCountries: ["ID", "PH", "CA", "BR", "AU"],
+    },
+    {
       topic: "witchtips",
       growthMultiplier: 2,
       trust: "high",
@@ -34,11 +41,11 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "CO", "PE"],
     },
     {
-      topic: "Fae Farm",
+      topic: "يبجي الولد وشكاك ذيالي",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 545,
-      topCountries: ["ID", "PH", "CA", "BR", "AU"],
+      videoNum: 100,
+      topCountries: ["IQ", "SA", "KW", "JO", "AE"],
     },
     {
       topic: "poetry about loyalty and faithfulness",
@@ -48,18 +55,11 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["YE", "SA", "IQ", "EG"],
     },
     {
-      topic: "mystery story with local beliefs",
+      topic: "things & such",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 749,
-      topCountries: ["ID", "MY", "BD", "US"],
-    },
-    {
-      topic: "يبجي الولد وشكاك ذيالي",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 100,
-      topCountries: ["IQ", "SA", "KW", "JO", "AE"],
+      videoNum: 542,
+      topCountries: ["PH", "ZA", "CA", "ID", "AU"],
     },
     {
       topic: "ابيات شعر",
@@ -76,11 +76,11 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["IQ", "TR", "SA", "EG"],
     },
     {
-      topic: "thai people",
+      topic: "hair strength and styling products",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["TH", "PH", "MY", "ID", "AU"],
+      topCountries: ["IQ", "SA", "YE", "TR"],
     },
     {
       topic: "Pakistan people",
