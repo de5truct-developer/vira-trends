@@ -17,7 +17,7 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-08T06:19:39Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-08",
+  updatedAt: "2026-12-09",
   topics: [
     {
       topic: "dietary sources of fiber",

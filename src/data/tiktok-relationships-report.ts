@@ -13,7 +13,7 @@ export const relationshipsReport: TikTokReport = {
   computedAt: "2026-12-08T06:19:39Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-08",
+  updatedAt: "2026-12-09",
   topics: [
     {
       topic: "social media streaks with romantic interests",
