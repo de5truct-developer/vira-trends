@@ -10,26 +10,26 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const hobbiesReport: TikTokReport = {
   category: "Personal Interests and Hobbies",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "rock and geode cracking videos",
       subcategory: "Other Hobbies",
       growthMultiplier: 4001,
       trust: "high",
-      videoNum: 196,
-      topCountries: ["US", "PH", "CA", "AU"],
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
     {
       topic: "color combination ideas and palettes",
       subcategory: "Art related Interests",
       growthMultiplier: 3108,
       trust: "high",
-      videoNum: 503,
-      topCountries: ["US", "DE", "GB", "FR", "IT"],
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "IT", "FR"],
     },
     {
       topic: "sticker banner designs and templates",
@@ -37,7 +37,7 @@ export const hobbiesReport: TikTokReport = {
       growthMultiplier: 2907,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "PH", "BR", "DE"],
+      topCountries: ["US", "PH", "MX", "BR", "DE"],
     },
     {
       topic: "DIY project tutorial parts",
@@ -85,7 +85,7 @@ export const hobbiesReport: TikTokReport = {
       growthMultiplier: 1576,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MY", "CA", "ID"],
+      topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
       topic: "tree valuation and pricing",
@@ -93,7 +93,7 @@ export const hobbiesReport: TikTokReport = {
       growthMultiplier: 1576,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MY", "CA", "ID"],
+      topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
   ],
   methodologyNote:

@@ -10,19 +10,19 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const saCountryReport: TikTokCountryReport = {
   country: "Saudi Arabia",
   countryCode: "SA",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
-      topic: "Artisan soap quality and performance reviews",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 34,
+      topic: "Saudi football stadium information",
+      category: "Local Life",
+      subcategory: "Sports and Fitness",
+      growthMultiplier: 90,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "SA", "MY", "CA"],
+      topCountries: ["SA", "DZ", "IQ", "LY", "MA"],
     },
     {
       topic: "Confidence tips for bold summer style",
@@ -32,15 +32,6 @@ export const saCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["EG", "PH", "ID", "VN", "SA"],
-    },
-    {
-      topic: "artisan soap reviews and reactions",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "SA", "MY", "CA"],
     },
     {
       topic: "kia telluride 2027",
@@ -58,7 +49,7 @@ export const saCountryReport: TikTokCountryReport = {
       growthMultiplier: 15,
       trust: "high",
       videoNum: 477,
-      topCountries: ["IT", "US", "IQ", "FR", "SA"],
+      topCountries: ["IT", "US", "FR", "IQ", "EG"],
     },
     {
       topic: "No white cast SPF for daily wear",
@@ -79,13 +70,22 @@ export const saCountryReport: TikTokCountryReport = {
       topCountries: ["IQ", "SA", "KW", "PH"],
     },
     {
+      topic: "tiktok creative award 2026 vote link",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: 703,
+      topCountries: ["ET", "US", "SA", "AE"],
+    },
+    {
       topic: "easy Spanish learning",
       category: "Education",
       subcategory: "Language Learning",
       growthMultiplier: 8,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "MX", "SA"],
+      topCountries: ["ZA", "MX", "US", "SA"],
     },
     {
       topic: "Spanish Is Easy memes and rhymes",
@@ -109,7 +109,7 @@ export const saCountryReport: TikTokCountryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Artisan soap quality and performance reviews",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Saudi football stadium information",
+    audience: "male 25-34, Saudi Arabia (dominant segment, snapshot at collection date)",
   },
 };

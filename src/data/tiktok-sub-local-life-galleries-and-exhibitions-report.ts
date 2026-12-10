@@ -14,10 +14,10 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "British Museum visitor information",
@@ -31,7 +31,7 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       growthMultiplier: 82,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PH", "CA", "SA"],
+      topCountries: ["US", "ID", "PH", "CA", "AU"],
     },
     {
       topic: "Albert Einstein brain museum exhibits",
@@ -42,10 +42,24 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "Wax museum portraiture",
-      growthMultiplier: 44,
+      growthMultiplier: 46,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "MP", "GU", "FR"],
+    },
+    {
+      topic: "premium sports trading card collections",
+      growthMultiplier: 33,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "MX", "ID", "TH"],
+    },
+    {
+      topic: "Creepy museums and horror exhibits",
+      growthMultiplier: 32,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "MY", "TH", "PH"],
     },
     {
       topic: "Museums and cultural attractions to visit",
@@ -55,25 +69,11 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "FR", "GB", "PH", "ID"],
     },
     {
-      topic: "Creepy museums and horror exhibits",
-      growthMultiplier: 28,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MY", "TH", "PH"],
-    },
-    {
-      topic: "premium sports trading card collections",
-      growthMultiplier: 27,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "TH", "ID"],
-    },
-    {
       topic: "bookstores and book shopping",
       growthMultiplier: 19,
       trust: "high",
       videoNum: 821,
-      topCountries: ["ID", "MX", "PH", "JP", "VN"],
+      topCountries: ["US", "ID", "JP", "MX", "PH"],
     },
     {
       topic: "edinburgh mural hunger games",

@@ -14,14 +14,14 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "comic book collection appraisals on Pawn Stars",
-      growthMultiplier: 3130,
+      growthMultiplier: 4495,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "NL", "IE", "MY"],
@@ -32,6 +32,13 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1030,
       topCountries: ["VN", "US", "BR", "FR", "IT"],
+    },
+    {
+      topic: "Overgeared web novel and manhwa",
+      growthMultiplier: 1726,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "PH", "BR", "TH"],
     },
     {
       topic: "luffy new form",
@@ -52,7 +59,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 443,
       trust: "high",
       videoNum: 1094,
-      topCountries: ["US", "PH", "GB", "DE", "ID"],
+      topCountries: ["US", "PH", "GB", "ID", "DE"],
     },
     {
       topic: "comic book collection appraisals on television",
@@ -81,13 +88,6 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 564,
       topCountries: ["PH", "US", "ZA", "NG", "ID"],
-    },
-    {
-      topic: "jingle bells spongebob",
-      growthMultiplier: 138,
-      trust: "high",
-      videoNum: 292,
-      topCountries: ["US", "MX", "PH", "GB", "BR"],
     },
   ],
   methodologyNote:

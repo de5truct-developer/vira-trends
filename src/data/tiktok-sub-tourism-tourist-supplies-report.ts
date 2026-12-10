@@ -14,10 +14,10 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "camping chairs and folding seats",
@@ -38,7 +38,7 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "NL", "DE"],
+      topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
       topic: "What to pack for boys on vacation",
@@ -80,7 +80,7 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "MX", "ID", "GB"],
+      topCountries: ["US", "BR", "MX", "ID", "PH"],
     },
     {
       topic: "pack for vacation",

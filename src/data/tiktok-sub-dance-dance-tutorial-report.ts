@@ -14,31 +14,24 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "dance choreography and formation ideas",
       growthMultiplier: 2997,
       trust: "high",
       videoNum: 670,
-      topCountries: ["US", "AU", "PH", "NZ", "ID"],
-    },
-    {
-      topic: "dance tutorials and easy dances 2026",
-      growthMultiplier: 1229,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "SE", "NL", "GB", "BE"],
+      topCountries: ["US", "GU", "PR", "MP"],
     },
     {
       topic: "step by step pop choreography tutorials",
       growthMultiplier: 1083,
       trust: "high",
       videoNum: null,
-      topCountries: ["TR", "US", "PH", "BR", "PL"],
+      topCountries: ["US", "TR", "PH", "BR", "PL"],
     },
     {
       topic: "Step-by-step guides to trending TikTok dances",
@@ -52,7 +45,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 543,
       trust: "high",
       videoNum: null,
-      topCountries: ["TR", "US", "PH", "BR", "PL"],
+      topCountries: ["US", "TR", "PH", "BR", "PL"],
     },
     {
       topic: "easy trending dances to learn in 2026",
@@ -73,7 +66,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 154,
       trust: "high",
       videoNum: null,
-      topCountries: ["TR", "US", "PH", "MX", "BR"],
+      topCountries: ["US", "TR", "PH", "MX", "BR"],
     },
     {
       topic: "easy trending dance tutorials for 2026",
@@ -84,10 +77,17 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "easy dance tutorial routines",
-      growthMultiplier: 148,
+      growthMultiplier: 109,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "PH", "KE", "BR"],
+    },
+    {
+      topic: "Barbie tutorials and DIY ideas",
+      growthMultiplier: 100,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "US", "GB", "TH", "JM"],
     },
   ],
   methodologyNote:

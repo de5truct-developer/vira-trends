@@ -10,18 +10,26 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const householdReport: TikTokReport = {
   category: "Household",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "television types and features",
       subcategory: "Home Life",
       growthMultiplier: 5380,
       trust: "high",
-      videoNum: 156,
+      videoNum: null,
       topCountries: ["US", "BR", "PH", "FR", "GB"],
+    },
+    {
+      topic: "swimming pool attractions and viral clips",
+      subcategory: "House Decoration",
+      growthMultiplier: 5189,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "ZA", "NG", "LK"],
     },
     {
       topic: "television brands and products",
@@ -29,7 +37,7 @@ export const householdReport: TikTokReport = {
       growthMultiplier: 4565,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "PH", "FR", "IT"],
+      topCountries: ["US", "BR", "PH", "FR", "GB"],
     },
     {
       topic: "cleaning and polishing copper surfaces",
@@ -45,7 +53,7 @@ export const householdReport: TikTokReport = {
       growthMultiplier: 2268,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "CA", "PR"],
+      topCountries: ["US", "CA", "MX", "PH", "AU"],
     },
     {
       topic: "lake house and lakeside residence inspiration",
@@ -77,7 +85,7 @@ export const householdReport: TikTokReport = {
       growthMultiplier: 1240,
       trust: "high",
       videoNum: 486,
-      topCountries: ["US", "PH", "CA", "NG", "ID"],
+      topCountries: ["US", "PR", "PH", "CA", "NG"],
     },
     {
       topic: "soap product reviews and evaluations",
@@ -86,14 +94,6 @@ export const householdReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SA", "PH", "CA", "AE"],
-    },
-    {
-      topic: "lighting products and light effects",
-      subcategory: "House Decoration",
-      growthMultiplier: 913,
-      trust: "high",
-      videoNum: 667,
-      topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
   ],
   methodologyNote:

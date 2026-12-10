@@ -14,14 +14,14 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Oversized steak meals and eating challenges",
-      growthMultiplier: 954,
+      growthMultiplier: 953,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PL", "NL"],
@@ -31,7 +31,7 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 287,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "AU"],
+      topCountries: ["US", "GB", "DE", "AU", "PH"],
     },
     {
       topic: "Popeyes holiday turkey offerings",
@@ -44,8 +44,15 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topic: "burger menu items and recipes",
       growthMultiplier: 198,
       trust: "high",
-      videoNum: 904,
+      videoNum: null,
       topCountries: ["GB", "MX", "US", "DE", "IT"],
+    },
+    {
+      topic: "Burger King Snoopy themed promotions",
+      growthMultiplier: 193,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "PE", "GT", "CO"],
     },
     {
       topic: "Swedish and IKEA breakfast foods",
@@ -58,7 +65,7 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topic: "local restaurant recommendations across Japan",
       growthMultiplier: 149,
       trust: "high",
-      videoNum: 990,
+      videoNum: null,
       topCountries: ["US", "JP", "GB", "DE", "AU"],
     },
     {
@@ -81,13 +88,6 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 217,
       topCountries: ["US", "MX", "BR", "PE", "GT"],
-    },
-    {
-      topic: "steak dishes and cooking styles",
-      growthMultiplier: 110,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["AU", "CA", "GB", "PH", "ZA"],
     },
   ],
   methodologyNote:

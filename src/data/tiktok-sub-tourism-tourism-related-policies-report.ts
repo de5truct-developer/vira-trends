@@ -14,10 +14,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "passport renewal and application services",
@@ -69,25 +69,25 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["SN", "US", "BD", "PH"],
     },
     {
+      topic: "Caribbean citizenship by investment passports",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NG", "PH", "AE", "TR", "US"],
+    },
+    {
+      topic: "Complimentary cruise offers and eligibility",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR"],
+    },
+    {
       topic: "who must pay uae visa fines now",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "GH", "NG", "AE"],
-    },
-    {
-      topic: "USCIS immigration news and policy updates",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "DO", "PH", "JM"],
-    },
-    {
-      topic: "uk e-visa updates applicants should know",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "GB", "PK", "NG"],
     },
   ],
   methodologyNote:

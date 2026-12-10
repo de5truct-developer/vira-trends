@@ -14,10 +14,10 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "pink lamborghini toy car",
@@ -37,15 +37,15 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       topic: "clay cracking craft tutorials",
       growthMultiplier: 722,
       trust: "high",
-      videoNum: 674,
-      topCountries: ["US", "PH", "ID", "CA", "AU"],
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "CA"],
     },
     {
       topic: "NeeDoh lava lamp toy",
       growthMultiplier: 631,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "ID", "GB"],
+      topCountries: ["US", "PH", "ID", "CA", "GB"],
     },
     {
       topic: "character dolls and doll collections",
@@ -77,17 +77,17 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Marvel character lore and collectible figures",
-      growthMultiplier: 52,
+      growthMultiplier: 54,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "NG", "MX"],
     },
     {
-      topic: "soap squishy videos and products",
-      growthMultiplier: 47,
+      topic: "mysterion funko pop",
+      growthMultiplier: 49,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "DE", "CA"],
+      topCountries: ["PH", "US", "ID", "CA", "MY"],
     },
   ],
   methodologyNote:

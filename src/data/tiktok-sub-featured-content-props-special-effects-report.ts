@@ -14,10 +14,10 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "8K Effect TikTok Trend",
@@ -34,13 +34,6 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["DZ", "MA", "IQ", "SA"],
     },
     {
-      topic: "anime look-alike filters and comparisons",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "DE", "GB"],
-    },
-    {
       topic: "finding anime characters matching personal traits",
       growthMultiplier: 2,
       trust: "high",
@@ -55,10 +48,17 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
+      topic: "anime look-alike filters and comparisons",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "DE", "GB"],
+    },
+    {
       topic: "perfect lip sync",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 3607,
+      videoNum: 3610,
       topCountries: ["GB", "DE", "PH", "US", "PL"],
     },
     {
@@ -80,7 +80,7 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1141,
-      topCountries: ["ID", "BD", "MM", "BR"],
+      topCountries: ["ID", "BD", "BR", "MM"],
     },
     {
       topic: "trying viral face analysis trends",

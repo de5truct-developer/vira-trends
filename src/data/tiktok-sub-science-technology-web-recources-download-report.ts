@@ -14,10 +14,10 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "banner background design inspiration",
@@ -25,6 +25,13 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
+    },
+    {
+      topic: "Setting live wallpapers on phones",
+      growthMultiplier: 72,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GH", "UG", "KE", "ET"],
     },
     {
       topic: "live photo collections for social media",
@@ -66,7 +73,7 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA", "AU"],
+      topCountries: ["PH", "US", "GB", "CA", "MM"],
     },
     {
       topic: "BlackPhoto",
@@ -81,13 +88,6 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       trust: "high",
       videoNum: null,
       topCountries: ["VN", "ID", "US", "TH", "PH"],
-    },
-    {
-      topic: "ali ringtone name",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 168,
-      topCountries: ["PK", "AE", "SA", "BD"],
     },
   ],
   methodologyNote:

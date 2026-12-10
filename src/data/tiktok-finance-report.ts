@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "online money making methods",
       subcategory: "Internet",
       growthMultiplier: 261,
       trust: "high",
-      videoNum: 788,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "RO", "GR"],
     },
     {
@@ -29,7 +29,7 @@ export const financeReport: TikTokReport = {
       growthMultiplier: 231,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "ZA", "GT"],
+      topCountries: ["US", "BR", "ZA", "RU"],
     },
     {
       topic: "What corruption means for buyers",

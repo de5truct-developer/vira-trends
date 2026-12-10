@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "SocialMediaSafety",
@@ -61,7 +61,7 @@ export const societyReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 700,
-      topCountries: ["MX", "GT", "SA", "EC"],
+      topCountries: ["US", "MX", "GT", "SA"],
     },
     {
       topic: "911Dispatcher",

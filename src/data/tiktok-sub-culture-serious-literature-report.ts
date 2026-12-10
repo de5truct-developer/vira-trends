@@ -14,10 +14,10 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
-  windowStart: "2026-10-19",
+  computedAt: "2026-12-09T12:43:59Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "sylvia plath oven explained",
@@ -37,14 +37,14 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topic: "The Hunger Games character death scenes",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: 152,
+      videoNum: 261,
       topCountries: ["US", "PH", "ID", "CA", "AU"],
     },
     {
       topic: "book recommendations for engaging reading",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 386,
+      videoNum: null,
       topCountries: ["BR", "PT", "AO", "MZ"],
     },
     {
@@ -69,18 +69,18 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "AU", "CA"],
     },
     {
-      topic: "is it verity verity verity solo",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "SG"],
-    },
-    {
       topic: "trystsixvenom",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 124,
       topCountries: ["US", "BR", "PH", "CA", "GB"],
+    },
+    {
+      topic: "saving jessica buchanan",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB"],
     },
     {
       topic: "personalized books and book-themed gifts",

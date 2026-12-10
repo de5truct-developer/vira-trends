@@ -14,11 +14,25 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-09T12:43:59Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "partner dance routines and choreography",
+      growthMultiplier: 1090,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ES", "MX", "AR", "CO", "CL"],
+    },
+    {
+      topic: "salsa dancing steps and turns",
+      growthMultiplier: 602,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CO", "PE", "MX", "EC", "VE"],
+    },
     {
       topic: "dance routine tutorials and performances",
       growthMultiplier: 460,
@@ -28,10 +42,17 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "dew drop nutcracker",
-      growthMultiplier: 322,
+      growthMultiplier: 371,
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "MX", "GB", "AU", "DE"],
+    },
+    {
+      topic: "Nutcracker themed collectibles and costumes",
+      growthMultiplier: 178,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "MM", "GB"],
     },
     {
       topic: "arabesque turns",
@@ -39,6 +60,13 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PL", "CA", "IT", "AU"],
+    },
+    {
+      topic: "nutcracker and ornament original",
+      growthMultiplier: 18,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB"],
     },
     {
       topic: "developpe ballet",
@@ -49,7 +77,7 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "pole dance training and techniques",
-      growthMultiplier: 6,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "US", "ZA", "MY"],
@@ -61,39 +89,11 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "MX", "BR", "AU"],
     },
-    {
-      topic: "ballet dancers' feet anatomy and training",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 378,
-      topCountries: ["PH", "US", "ID", "MY", "GB"],
-    },
-    {
-      topic: "nutcracker tools",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MM", "ID", "KH", "MY"],
-    },
-    {
-      topic: "Nutcracker Christmas decorations and events",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 551,
-      topCountries: ["US", "GB", "ID", "PH", "MX"],
-    },
-    {
-      topic: "Ballerina Farm influencer content",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "GB", "ZA", "AU", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "dance routine tutorials and performances",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "partner dance routines and choreography",
+    audience: "unknown 18-24, Spain (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "iPhone model features, reviews, and rumors",
@@ -37,7 +37,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       topic: "foldable iPhone Duo reviews and features",
       growthMultiplier: 1651,
       trust: "high",
-      videoNum: 1729,
+      videoNum: null,
       topCountries: ["US", "ID", "MX", "VN", "BR"],
     },
     {
@@ -73,7 +73,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 185,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "ID", "ZA"],
+      topCountries: ["US", "PH", "ID", "GB", "MY"],
     },
     {
       topic: "handheld gaming consoles and comparisons",
@@ -84,10 +84,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Samsung smartphone hidden features and shortcuts",
-      growthMultiplier: 104,
+      growthMultiplier: 111,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "AR", "GT", "VE"],
+      topCountries: ["MX", "CO", "AR", "PE", "GT"],
     },
   ],
   methodologyNote:

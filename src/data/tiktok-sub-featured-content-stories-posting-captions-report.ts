@@ -14,16 +14,16 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
-  windowStart: "2026-10-20",
+  computedAt: "2026-12-09T12:43:59Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Black Girl Effect trend and self-confidence",
       growthMultiplier: 298,
       trust: "high",
-      videoNum: null,
+      videoNum: 903,
       topCountries: ["GB", "US", "IE", "AU"],
     },
     {
@@ -38,13 +38,13 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       growthMultiplier: 29,
       trust: "high",
       videoNum: 3369,
-      topCountries: ["ID", "PH", "US", "CA", "MY"],
+      topCountries: ["ID", "PH", "MY", "CA", "AU"],
     },
     {
       topic: "fypシ゚vilral",
       growthMultiplier: 21,
       trust: "high",
-      videoNum: 629560,
+      videoNum: 656258,
       topCountries: ["ID", "PK", "NP", "NG"],
     },
     {
@@ -76,18 +76,18 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       topCountries: ["US", "PH", "BR", "MX", "ID"],
     },
     {
+      topic: "viral_video_foryou_foryourpage",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 177116,
+      topCountries: ["PK", "BD", "UG", "NP"],
+    },
+    {
       topic: "crash separated us his regret lasts forever",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "NG", "KE", "ZA", "UG"],
-    },
-    {
-      topic: "viral_video_foryou_foryourpage",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 177116,
-      topCountries: ["PK", "BD", "UG", "NP"],
     },
   ],
   methodologyNote:

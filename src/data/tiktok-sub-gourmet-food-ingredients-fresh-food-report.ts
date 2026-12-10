@@ -14,11 +14,18 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "juicy roast turkey recipes",
+      growthMultiplier: 1298,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "PH", "ID", "MY"],
+    },
     {
       topic: "oversized steak meals and challenges",
       growthMultiplier: 573,
@@ -82,18 +89,11 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       videoNum: null,
       topCountries: ["MX", "CA", "PH", "BR", "AU"],
     },
-    {
-      topic: "chestnut brown hair dye shades",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "MX", "MY", "PE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "oversized steak meals and challenges",
+    topic: "juicy roast turkey recipes",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

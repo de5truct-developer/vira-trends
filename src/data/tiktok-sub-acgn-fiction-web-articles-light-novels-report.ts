@@ -14,10 +14,10 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "scary and horror content",
@@ -53,6 +53,13 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 587,
       topCountries: ["PH", "TR", "MX", "BR"],
+    },
+    {
+      topic: "police officer video series episodes",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["IQ", "SA", "EG", "IL"],
     },
     {
       topic: "my mafia don episode 36 review",

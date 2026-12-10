@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "traditional folklore stories and legends",
@@ -28,7 +28,7 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Fae Farm",
-      growthMultiplier: 3,
+      growthMultiplier: 4,
       trust: "high",
       videoNum: 545,
       topCountries: ["ID", "PH", "CA", "BR", "AU"],
@@ -48,18 +48,18 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["IQ", "SA", "KW", "JO", "AE"],
     },
     {
-      topic: "poetry about loyalty and faithfulness",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 471,
-      topCountries: ["YE", "SA", "IQ", "EG"],
-    },
-    {
       topic: "things & such",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 542,
       topCountries: ["PH", "ZA", "CA", "ID", "AU"],
+    },
+    {
+      topic: "poetry about loyalty and faithfulness",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 471,
+      topCountries: ["YE", "SA", "IQ", "EG"],
     },
     {
       topic: "ابيات شعر",
@@ -83,11 +83,11 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["IQ", "SA", "YE", "TR"],
     },
     {
-      topic: "Pakistan people",
+      topic: "Moon water",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 46164,
-      topCountries: ["PH", "PK", "NG", "ID", "US"],
+      videoNum: 784,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
   ],
   methodologyNote:

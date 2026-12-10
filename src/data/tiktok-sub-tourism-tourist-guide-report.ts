@@ -14,10 +14,10 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Michigan couples getaway ideas",
@@ -25,6 +25,13 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA"],
+    },
+    {
+      topic: "October future location predictions",
+      growthMultiplier: 361,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["RU", "KZ", "BY", "UA"],
     },
     {
       topic: "city center attractions and exploration",
@@ -38,21 +45,21 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 130,
       trust: "high",
       videoNum: 807,
-      topCountries: ["US", "MX", "CA", "PH", "AU"],
+      topCountries: ["US", "CA", "MX", "PH", "AU"],
     },
     {
       topic: "scenic bridge viewpoints and sightseeing",
       growthMultiplier: 93,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "NP", "PH", "ID"],
+      topCountries: ["US", "AU", "NP", "PH", "CA"],
     },
     {
       topic: "romantic destinations for couple outings",
       growthMultiplier: 60,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "PE", "MM", "EC"],
+      topCountries: ["MX", "CO", "PE", "EC", "MM"],
     },
     {
       topic: "Christmas gift shopping inspiration",
@@ -63,7 +70,7 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "holiday gift wishlist ideas",
-      growthMultiplier: 33,
+      growthMultiplier: 35,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "CL", "AR"],
@@ -80,14 +87,7 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 25,
       trust: "high",
       videoNum: 288,
-      topCountries: ["US", "MX", "CA", "PH"],
-    },
-    {
-      topic: "nice places to visit",
-      growthMultiplier: 25,
-      trust: "high",
-      videoNum: 10480,
-      topCountries: ["SA", "ID", "PH", "ZA"],
+      topCountries: ["US", "MX", "CA", "BR"],
     },
   ],
   methodologyNote:

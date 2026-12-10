@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const vehiclesReport: TikTokReport = {
   category: "Vehicles & Transportation",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Australian river crossing visitor information",
@@ -21,7 +21,7 @@ export const vehiclesReport: TikTokReport = {
       growthMultiplier: 7950,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "PH", "ID"],
+      topCountries: ["US", "AU", "PR", "CA"],
     },
     {
       topic: "Cahills Crossing travel information",
@@ -29,7 +29,7 @@ export const vehiclesReport: TikTokReport = {
       growthMultiplier: 7915,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "CA", "NZ"],
+      topCountries: ["US", "AU", "PR", "CA"],
     },
     {
       topic: "BMW M3 and M340i models",
@@ -37,7 +37,15 @@ export const vehiclesReport: TikTokReport = {
       growthMultiplier: 6378,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "DE", "PL", "FR", "IT"],
+      topCountries: ["US", "PL", "DE", "FR", "ES"],
+    },
+    {
+      topic: "trucks trailers and lorry models",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 3296,
+      trust: "high",
+      videoNum: 365,
+      topCountries: ["DE", "US", "NL", "SE", "BE"],
     },
     {
       topic: "insect inspired car designs",
@@ -69,7 +77,7 @@ export const vehiclesReport: TikTokReport = {
       growthMultiplier: 1733,
       trust: "high",
       videoNum: 249,
-      topCountries: ["US", "CO", "PR", "PA"],
+      topCountries: ["US", "PR", "CO", "PA"],
     },
     {
       topic: "customized taxi cars and tuning inspiration",
@@ -77,7 +85,7 @@ export const vehiclesReport: TikTokReport = {
       growthMultiplier: 1724,
       trust: "high",
       videoNum: 360,
-      topCountries: ["US", "CO", "PR", "PA"],
+      topCountries: ["US", "PR", "CO", "PA"],
     },
     {
       topic: "Taxi car customization and video edits",
@@ -85,15 +93,7 @@ export const vehiclesReport: TikTokReport = {
       growthMultiplier: 1512,
       trust: "high",
       videoNum: 373,
-      topCountries: ["US", "BR", "BY", "AR", "RU"],
-    },
-    {
-      topic: "Toyota model previews, features and pricing",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 1389,
-      trust: "high",
-      videoNum: 515,
-      topCountries: ["US", "PH", "IQ", "MY", "CA"],
+      topCountries: ["US", "PR", "BR", "BY"],
     },
   ],
   methodologyNote:

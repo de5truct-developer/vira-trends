@@ -14,10 +14,10 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "DIY project tutorial parts",
@@ -84,7 +84,7 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "festive gift packaging ideas",
-      growthMultiplier: 63,
+      growthMultiplier: 66,
       trust: "high",
       videoNum: null,
       topCountries: ["BR", "PH", "US", "MY", "MX"],

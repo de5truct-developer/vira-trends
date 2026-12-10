@@ -14,16 +14,16 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "continuation episodes of serialized stories",
       growthMultiplier: 157,
       trust: "high",
-      videoNum: 635,
+      videoNum: null,
       topCountries: ["PK", "NG", "ZA", "BD"],
     },
     {
@@ -70,7 +70,7 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "wheelchair users entering police academies",
-      growthMultiplier: 3,
+      growthMultiplier: 4,
       trust: "high",
       videoNum: null,
       topCountries: ["JP", "SG", "ID", "TW"],

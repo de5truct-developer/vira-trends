@@ -14,10 +14,10 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "iec payment salary",
@@ -62,6 +62,13 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US"],
     },
     {
+      topic: "2026 salary and wage benchmarks",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "GH", "NG", "US"],
+    },
+    {
       topic: "live incentive program videos",
       growthMultiplier: 4,
       trust: "high",
@@ -74,13 +81,6 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MY", "US", "SG", "BN"],
-    },
-    {
-      topic: "متى تترك الوظيفة للعمل الحر",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 265,
-      topCountries: ["SA", "IQ", "DZ", "LY"],
     },
     {
       topic: "Kenyan military salaries and pay scales",

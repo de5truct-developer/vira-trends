@@ -14,14 +14,14 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "where is dad peekaboo messy",
-      growthMultiplier: 3031,
+      growthMultiplier: 2336,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "IT", "ID"],
@@ -38,7 +38,7 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 140,
       trust: "high",
       videoNum: 612,
-      topCountries: ["US", "GB", "AU", "BR", "IE"],
+      topCountries: ["US", "GB", "AU", "BR", "CA"],
     },
     {
       topic: "easy feeding finds for parents",
@@ -76,18 +76,18 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       topCountries: ["GB", "US", "FR", "IT", "DE"],
     },
     {
+      topic: "Bebe kids",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1100,
+      topCountries: ["US", "DZ", "MA", "SN"],
+    },
+    {
       topic: "gifts for kids christmas",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 735,
       topCountries: ["PH", "US", "VN", "CA", "AU"],
-    },
-    {
-      topic: "let downs",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 390,
-      topCountries: ["ID", "PH", "MX", "BR", "MY"],
     },
   ],
   methodologyNote:

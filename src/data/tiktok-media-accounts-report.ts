@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const mediaAccountsReport: TikTokReport = {
   category: "Media Accounts",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "StayBeautiful",
@@ -64,22 +64,6 @@ export const mediaAccountsReport: TikTokReport = {
       topCountries: ["NG", "US", "ZA", "GH"],
     },
     {
-      topic: "luberto canon",
-      subcategory: "Personal Media Accounts",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 308,
-      topCountries: ["PH", "MX", "BR", "CA", "ID"],
-    },
-    {
-      topic: "neverfadeproject",
-      subcategory: "Personal Media Accounts",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["TH", "BR", "PH", "MM", "ID"],
-    },
-    {
       topic: "Heart2Hearts",
       subcategory: "Personal Media Accounts",
       growthMultiplier: 1,
@@ -94,6 +78,22 @@ export const mediaAccountsReport: TikTokReport = {
       trust: "high",
       videoNum: 9090,
       topCountries: ["MX", "PE", "CO", "VE"],
+    },
+    {
+      topic: "luberto canon",
+      subcategory: "Personal Media Accounts",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 308,
+      topCountries: ["PH", "MX", "BR", "CA", "ID"],
+    },
+    {
+      topic: "DailyInspo",
+      subcategory: "Personal Media Accounts",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1000,
+      topCountries: ["ID", "ZA", "PH", "NG"],
     },
   ],
   methodologyNote:

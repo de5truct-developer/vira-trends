@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const bdCountryReport: TikTokCountryReport = {
   country: "Bangladesh",
   countryCode: "BD",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "multipart DIY project tutorials",
@@ -43,6 +43,15 @@ export const bdCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "BD", "UG", "NP", "MM"],
     },
     {
+      topic: "best tools for smooth wall finish",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "ID", "MX", "BD"],
+    },
+    {
       topic: "ai walking effect video",
       category: "Science and Technology",
       subcategory: "Digital",
@@ -58,13 +67,13 @@ export const bdCountryReport: TikTokCountryReport = {
       growthMultiplier: 18,
       trust: "high",
       videoNum: 948,
-      topCountries: ["NP", "PK", "US", "GB", "BD"],
+      topCountries: ["NP", "US", "PK", "GB", "BD"],
     },
     {
       topic: "sensi geral 198 red dot 200 2x 200 4x 198 2026 com dpi1vs4",
       category: "ACGN",
       subcategory: "Games",
-      growthMultiplier: 18,
+      growthMultiplier: 17,
       trust: "high",
       videoNum: null,
       topCountries: ["BD", "NP", "PK", "BR"],
@@ -95,15 +104,6 @@ export const bdCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 554,
       topCountries: ["PK", "NP", "ET", "BD"],
-    },
-    {
-      topic: "step-by-step baby reel editing",
-      category: "Science and Technology",
-      subcategory: "Software",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "BD", "PK", "NP"],
     },
   ],
   methodologyNote:

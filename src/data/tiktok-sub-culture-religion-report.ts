@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "videos about god",
@@ -34,6 +34,13 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topCountries: ["KE", "ZA", "GH", "NG", "ZM"],
     },
     {
+      topic: "signs of being chosen by god",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: 869,
+      topCountries: ["GB", "PH", "CA", "AU", "ID"],
+    },
+    {
       topic: "islamic video اللهtiktoktiktok",
       growthMultiplier: 4,
       trust: "high",
@@ -44,7 +51,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "Christian discipleship and following Jesus",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 964,
+      videoNum: null,
       topCountries: ["US", "PH", "ZA", "CA"],
     },
     {
@@ -81,13 +88,6 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "ZA", "MU"],
-    },
-    {
-      topic: "islamic video 7000 islamic video",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1096,
-      topCountries: ["PK", "NG", "BD", "ID"],
     },
   ],
   methodologyNote:

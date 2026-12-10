@@ -14,14 +14,14 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "volleyball shorts and spandex",
-      growthMultiplier: 4552,
+      growthMultiplier: 4551,
       trust: "high",
       videoNum: 692,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
@@ -37,7 +37,7 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       topic: "volleyball shorts sizing and fit",
       growthMultiplier: 1838,
       trust: "high",
-      videoNum: 829,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
@@ -45,7 +45,7 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1648,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "US", "MY", "ID", "DE"],
+      topCountries: ["GB", "MY", "ID", "IT", "DE"],
     },
     {
       topic: "Celebrity fashion brand campaign appearances",
@@ -72,8 +72,15 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       topic: "TikTok profile banner setup and customization",
       growthMultiplier: 1422,
       trust: "high",
-      videoNum: 618,
+      videoNum: 192,
       topCountries: ["US", "GB", "ES", "DE", "PL"],
+    },
+    {
+      topic: "basketball fundamentals and game strategies",
+      growthMultiplier: 1006,
+      trust: "high",
+      videoNum: 6031,
+      topCountries: ["US", "PH", "GB", "CA", "FR"],
     },
     {
       topic: "celebrity concert appearance news",
@@ -81,13 +88,6 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 361,
       topCountries: ["US", "GB", "AR", "FR", "DE"],
-    },
-    {
-      topic: "Rube Goldberg machine concepts",
-      growthMultiplier: 896,
-      trust: "high",
-      videoNum: 160,
-      topCountries: ["US", "PH", "MX", "CO", "PR"],
     },
   ],
   methodologyNote:

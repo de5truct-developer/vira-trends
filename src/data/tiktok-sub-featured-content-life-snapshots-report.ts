@@ -14,10 +14,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "creator lifestyle vlog videos",
@@ -58,8 +58,8 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       topic: "Hawaii flooding and submersion concerns",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 3852,
-      topCountries: ["GB", "ZA", "CA", "AU"],
+      videoNum: null,
+      topCountries: ["US", "GB", "ZA", "CA"],
     },
     {
       topic: "Recap videos",
@@ -76,18 +76,18 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "NG", "PH"],
     },
     {
+      topic: "Hawaii underwater landscape and submersion",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "US", "ZA", "CA"],
+    },
+    {
       topic: "monday mini vlogs",
       growthMultiplier: 6,
       trust: "high",
       videoNum: 1170,
       topCountries: ["US", "BR", "PR", "PK", "KR"],
-    },
-    {
-      topic: "Hawaii underwater status and attractions",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "PH", "CA"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "French conversation and speaking examples",
@@ -28,10 +28,10 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "British accent phrase pronunciation",
-      growthMultiplier: 492,
+      growthMultiplier: 803,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY"],
+      topCountries: ["US", "PH", "ID", "MY", "MM"],
     },
     {
       topic: "anime character personality archetypes explained",
@@ -55,6 +55,20 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "CA", "US", "GB"],
     },
     {
+      topic: "Burmese language serialized movie recaps",
+      growthMultiplier: 108,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MM", "TH", "JP", "MY"],
+    },
+    {
+      topic: "English military rank pronunciation guidance",
+      growthMultiplier: 100,
+      trust: "high",
+      videoNum: 574,
+      topCountries: ["US", "GH", "PH", "SA", "EG"],
+    },
+    {
       topic: "slang and foreign expression meanings",
       growthMultiplier: 82,
       trust: "high",
@@ -73,21 +87,7 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 70,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "PH", "ID", "GB"],
-    },
-    {
-      topic: "Spanish Is Easy memes and rhymes",
-      growthMultiplier: 47,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "MX", "SA"],
-    },
-    {
-      topic: "easy Spanish learning",
-      growthMultiplier: 47,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "MX", "SA"],
+      topCountries: ["US", "PH", "BR", "ID", "GB"],
     },
   ],
   methodologyNote:

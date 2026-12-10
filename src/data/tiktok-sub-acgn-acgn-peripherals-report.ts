@@ -14,14 +14,14 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "fushiguro costume",
-      growthMultiplier: 3,
+      growthMultiplier: 4,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "PH", "AS", "CA"],
@@ -83,11 +83,11 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
-      topic: "mikasa costume",
+      topic: "ladybug on shirt original",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: 554,
-      topCountries: ["US", "GB", "PH", "CA", "DE"],
+      videoNum: 757,
+      topCountries: ["US", "ID", "PH", "BR", "MX"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "video game character jiggle physics",
@@ -31,7 +31,7 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: 2325,
-      topCountries: ["ZA", "KE", "US", "NG", "PH"],
+      topCountries: ["ZA", "US", "KE", "NG", "PH"],
     },
     {
       topic: "creators pilot program",
@@ -44,7 +44,7 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topic: "wordlist",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 457,
+      videoNum: 482,
       topCountries: ["TR", "VN", "PH", "PK", "AZ"],
     },
     {
@@ -58,7 +58,7 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topic: "virtual academic support and lessons",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 2454,
+      videoNum: 409,
       topCountries: ["US", "ZA", "NG", "ET", "PH"],
     },
     {

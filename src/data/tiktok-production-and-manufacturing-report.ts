@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "worst termite inspection",
@@ -72,20 +72,20 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["GB", "CA", "PH", "MX", "AU"],
     },
     {
+      topic: "aluminum factory",
+      subcategory: "Production and Manufacturing - Others",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 950,
+      topCountries: ["MM", "US", "PH", "ZA"],
+    },
+    {
       topic: "Manufacturing industry",
       subcategory: "Manufacturing Industry",
       growthMultiplier: 0,
       trust: "high",
       videoNum: 1014,
       topCountries: ["MM", "JP", "PK", "ID", "TH"],
-    },
-    {
-      topic: "a skid steer",
-      subcategory: "Production and Manufacturing - Others",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 2571,
-      topCountries: ["US", "CA", "AU", "SA", "MX"],
     },
   ],
   methodologyNote:

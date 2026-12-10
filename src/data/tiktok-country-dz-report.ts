@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const dzCountryReport: TikTokCountryReport = {
   country: "Algeria",
   countryCode: "DZ",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Hidden cultural eats in New York",
@@ -67,7 +67,16 @@ export const dzCountryReport: TikTokCountryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 265,
-      topCountries: ["SA", "IQ", "DZ", "LY"],
+      topCountries: ["SA", "IQ", "DZ", "MA"],
+    },
+    {
+      topic: "Custom shoes that stand out",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "IQ", "DZ", "MA"],
     },
     {
       topic: "Behind a small fashion business",
@@ -79,22 +88,13 @@ export const dzCountryReport: TikTokCountryReport = {
       topCountries: ["SA", "IQ", "DZ", "LY"],
     },
     {
-      topic: "Custom shoes that stand out",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["SA", "IQ", "DZ", "LY"],
-    },
-    {
       topic: "chess content creation ideas",
       category: "Personal Interests and Hobbies",
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 176,
-      topCountries: ["PK", "NP", "ET", "SA", "DZ"],
+      videoNum: null,
+      topCountries: ["PK", "NP", "ET", "SA", "UG"],
     },
     {
       topic: "morocco spirit in world cup visuals",

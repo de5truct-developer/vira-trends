@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const pkCountryReport: TikTokCountryReport = {
   country: "Pakistan",
   countryCode: "PK",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "multipart DIY project tutorials",
@@ -49,7 +49,7 @@ export const pkCountryReport: TikTokCountryReport = {
       growthMultiplier: 76,
       trust: "high",
       videoNum: 948,
-      topCountries: ["NP", "PK", "US", "GB", "BD"],
+      topCountries: ["NP", "US", "PK", "GB", "BD"],
     },
     {
       topic: "creator analytics for viral growth",
@@ -70,15 +70,6 @@ export const pkCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "BD", "NP", "ET"],
     },
     {
-      topic: "diy tropical wall decor ideas",
-      category: "Household",
-      subcategory: "House Decoration",
-      growthMultiplier: 50,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "BD", "NP", "ET"],
-    },
-    {
       topic: "practical shampoo tips for soft hair",
       category: "Fashion",
       subcategory: "Fashion Products",
@@ -88,13 +79,22 @@ export const pkCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "BD", "NP", "ET"],
     },
     {
+      topic: "diy tropical wall decor ideas",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 50,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "BD", "NP", "ET"],
+    },
+    {
       topic: "content creator growth and content ideas 2026",
       category: "Science and Technology",
       subcategory: "Internet",
       growthMultiplier: 37,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PK", "BD", "NP", "NG"],
+      topCountries: ["ID", "PK", "BD", "PH", "NP"],
     },
     {
       topic: "FoodRecipe",

@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "ethiopianwomen",
@@ -34,18 +34,18 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {
-      topic: "east african beauty",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 903,
-      topCountries: ["SO", "KE", "ZA", "ET", "CA"],
-    },
-    {
       topic: "the most handsome man according to science",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 4948,
       topCountries: ["US", "PH", "GB", "MY", "DE"],
+    },
+    {
+      topic: "east african beauty",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 903,
+      topCountries: ["SO", "KE", "ZA", "ET", "CA"],
     },
     {
       topic: "saudi girls",
@@ -69,13 +69,6 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["US", "PH", "MX", "ZA", "ID"],
     },
     {
-      topic: "Latino men",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 886,
-      topCountries: ["CA", "PH", "AU", "ZA", "BR"],
-    },
-    {
       topic: "جمال السعوديات",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +76,18 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["SA", "IQ", "DZ", "EG"],
     },
     {
-      topic: "Latino man",
+      topic: "Latino men",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 993,
-      topCountries: ["CA", "ID", "PH", "BR", "AU"],
+      videoNum: 886,
+      topCountries: ["CA", "PH", "AU", "ZA", "BR"],
+    },
+    {
+      topic: "cute police officer imagery",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "ID", "PK", "SA"],
     },
   ],
   methodologyNote:

@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const auCountryReport: TikTokCountryReport = {
   country: "Australia",
   countryCode: "AU",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
-    {
-      topic: "liquid measuring cups",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 390,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "CA", "NZ", "MX"],
-    },
     {
       topic: "jonathan taylor traded",
       category: "Sports",
@@ -37,10 +28,10 @@ export const auCountryReport: TikTokCountryReport = {
       topic: "elementary school classrooms and photos",
       category: "Education",
       subcategory: "School Education",
-      growthMultiplier: 210,
+      growthMultiplier: 200,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "ID"],
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
       topic: "volleyball shorts sizing and fit",
@@ -48,7 +39,7 @@ export const auCountryReport: TikTokCountryReport = {
       subcategory: "Physical Sports",
       growthMultiplier: 104,
       trust: "high",
-      videoNum: 829,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
@@ -59,6 +50,15 @@ export const auCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 332,
       topCountries: ["US", "GB", "PH", "CA", "AU"],
+    },
+    {
+      topic: "liquid measuring cups",
+      category: "Household",
+      subcategory: "Home Life",
+      growthMultiplier: 57,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "CA", "NZ", "MX"],
     },
     {
       topic: "Smooth Dougie dance performances",
@@ -109,7 +109,7 @@ export const auCountryReport: TikTokCountryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "liquid measuring cups",
-    audience: "female 18-24, Australia (dominant segment, snapshot at collection date)",
+    topic: "jonathan taylor traded",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

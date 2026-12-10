@@ -14,11 +14,18 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "ATM internal structure and components",
+      growthMultiplier: 641,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "CL", "AR", "PE"],
+    },
     {
       topic: "work from home humor content",
       growthMultiplier: 204,
@@ -32,13 +39,6 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 410,
       topCountries: ["US", "PH", "CA", "MY", "AU"],
-    },
-    {
-      topic: "generational workplace culture and work-life balance",
-      growthMultiplier: 38,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MY", "ZA", "TH"],
     },
     {
       topic: "Closing",
@@ -73,7 +73,7 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "NZ", "MX"],
+      topCountries: ["US", "CA", "AU", "NZ", "ZA"],
     },
     {
       topic: "thanksgiving potluck at work",
@@ -93,7 +93,7 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "work from home humor content",
+    topic: "ATM internal structure and components",
     audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

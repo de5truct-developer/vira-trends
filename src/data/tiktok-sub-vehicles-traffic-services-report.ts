@@ -14,10 +14,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
-  windowStart: "2026-10-20",
+  computedAt: "2026-12-09T12:43:59Z",
+  windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "lane campus driver",
@@ -28,10 +28,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "severe turbulence",
-      growthMultiplier: 148,
+      growthMultiplier: 135,
       trust: "high",
       videoNum: 769,
-      topCountries: ["US", "GB", "CA", "AU", "NL"],
+      topCountries: ["US", "GB", "AU", "CA", "NL"],
     },
     {
       topic: "Christmas tree train decorations and setup",
@@ -59,7 +59,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 7,
       trust: "high",
       videoNum: 607,
-      topCountries: ["CA", "AU", "PH", "TT", "ID"],
+      topCountries: ["US", "CA", "BS", "AU", "PH"],
     },
     {
       topic: "driving licence test preparation and practice",
@@ -76,18 +76,18 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["MM", "PH", "SO", "TH", "KE"],
     },
     {
+      topic: "Christmas attractions and festive light displays",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["HN", "US", "SV", "MX"],
+    },
+    {
       topic: "red dyed diesel fuel",
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "GB", "SA"],
-    },
-    {
-      topic: "motorcycle repair shop",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 1163,
-      topCountries: ["BD", "PK", "KH", "MM"],
     },
   ],
   methodologyNote:

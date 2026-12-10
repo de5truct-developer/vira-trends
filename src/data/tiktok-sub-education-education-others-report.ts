@@ -14,11 +14,18 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "Propeller school information",
+      growthMultiplier: 214,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["RU", "BY", "UA", "US", "KZ"],
+    },
     {
       topic: "PlagiarismCheck",
       growthMultiplier: 117,
@@ -49,17 +56,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "storytelling and aesthetic story videos",
-      growthMultiplier: 93,
+      growthMultiplier: 91,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "EC", "GT", "MM"],
-    },
-    {
-      topic: "blended print and cursive penmanship",
-      growthMultiplier: 66,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
+      topCountries: ["MX", "CO", "EC", "GT", "AR"],
     },
     {
       topic: "academic self-worth and reassurance",
@@ -83,17 +83,17 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "KE", "NG", "PH"],
     },
     {
-      topic: "music group debut information",
-      growthMultiplier: 25,
+      topic: "blended print and cursive penmanship",
+      growthMultiplier: 33,
       trust: "high",
-      videoNum: 798,
-      topCountries: ["PH", "BR", "MX", "AR", "JP"],
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "PlagiarismCheck",
-    audience: "unknown 25-34, New Zealand (dominant segment, snapshot at collection date)",
+    topic: "Propeller school information",
+    audience: "female 18-24, Russia (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Christmas gift and shopping ideas",
@@ -30,7 +30,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas shopping and gift ideas",
       growthMultiplier: 123,
       trust: "high",
-      videoNum: null,
+      videoNum: 409,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
     {
@@ -38,13 +38,13 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 84,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "MX", "PH"],
+      topCountries: ["US", "GB", "MX", "DE", "CA"],
     },
     {
       topic: "Christmas gift lists and ideas",
       growthMultiplier: 57,
       trust: "high",
-      videoNum: 667,
+      videoNum: 675,
       topCountries: ["US", "GB", "CA", "IE", "AU"],
     },
     {
@@ -52,14 +52,14 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 57,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA"],
+      topCountries: ["US", "PH", "CA", "DE"],
     },
     {
       topic: "Christmas gift and surprise ideas for children",
       growthMultiplier: 21,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA", "AU"],
+      topCountries: ["US", "PH", "GB", "CA"],
     },
     {
       topic: "Christmas gift shopping ideas",
@@ -70,7 +70,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "holiday present recommendations",
-      growthMultiplier: 18,
+      growthMultiplier: 19,
       trust: "high",
       videoNum: 196,
       topCountries: ["US", "CA", "AU", "PH", "NZ"],

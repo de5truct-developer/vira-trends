@@ -14,17 +14,17 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
       growthMultiplier: 1299,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ID", "BR", "GB"],
+      topCountries: ["US", "PL", "PH", "ID", "BR"],
     },
     {
       topic: "easy popular song dance tutorials",
@@ -34,8 +34,15 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "PH", "NG"],
     },
     {
+      topic: "K-pop dance choreography and practice",
+      growthMultiplier: 124,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MY", "CA", "US"],
+    },
+    {
       topic: "K-pop idol ballet performances",
-      growthMultiplier: 58,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "PH", "VN", "BR", "MY"],
@@ -45,7 +52,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 53,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "AU", "NZ"],
+      topCountries: ["PH", "US", "AU", "CA"],
     },
     {
       topic: "A2O Lite Neon Choreography",
@@ -59,14 +66,14 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 12,
       trust: "high",
       videoNum: 284,
-      topCountries: ["BR", "PH", "AR", "ID", "PE"],
+      topCountries: ["BR", "PH", "US", "AR", "ID"],
     },
     {
       topic: "Macarena dance performances",
       growthMultiplier: 12,
       trust: "high",
       videoNum: 928,
-      topCountries: ["MX", "KR", "PE", "CO", "CL"],
+      topCountries: ["MX", "US", "PE", "KR", "CO"],
     },
     {
       topic: "magnetic choreo james",
@@ -81,13 +88,6 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 393,
       topCountries: ["ID", "PH", "TH", "MY", "VN"],
-    },
-    {
-      topic: "C-Walk dance tutorials and performances",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "BR", "TH", "CA"],
     },
   ],
   methodologyNote:

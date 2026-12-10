@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const usCountryReport: TikTokCountryReport = {
   country: "United States",
   countryCode: "US",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "memes about waiting for fast food",
@@ -31,7 +31,7 @@ export const usCountryReport: TikTokCountryReport = {
       growthMultiplier: 11664,
       trust: "high",
       videoNum: 1162,
-      topCountries: ["US", "CA", "PK", "MK", "DO"],
+      topCountries: ["US", "PR", "GU", "AS"],
     },
     {
       topic: "Thanksgiving events and celebrations",
@@ -40,13 +40,13 @@ export const usCountryReport: TikTokCountryReport = {
       growthMultiplier: 7731,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "AE"],
+      topCountries: ["US", "CA", "AU", "GB", "SA"],
     },
     {
       topic: "lotus nail style and salons",
       category: "Local Life",
       subcategory: "Life Services",
-      growthMultiplier: 5699,
+      growthMultiplier: 5144,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "ZA", "PH", "AU"],
@@ -55,7 +55,7 @@ export const usCountryReport: TikTokCountryReport = {
       topic: "Atlanta sports arenas and event venues",
       category: "Local Life",
       subcategory: "Sports and Fitness",
-      growthMultiplier: 4964,
+      growthMultiplier: 4966,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CL", "BR", "KE"],
@@ -76,7 +76,7 @@ export const usCountryReport: TikTokCountryReport = {
       growthMultiplier: 3705,
       trust: "high",
       videoNum: 682,
-      topCountries: ["US", "ID", "TH", "BR", "PH"],
+      topCountries: ["US", "ID", "PH", "BR", "TH"],
     },
     {
       topic: "animal identification and species explanations",

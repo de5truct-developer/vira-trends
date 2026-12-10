@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const etCountryReport: TikTokCountryReport = {
   country: "Ethiopia",
   countryCode: "ET",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "ContentCreationTips",
@@ -34,6 +34,15 @@ export const etCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
+      topic: "tiktok creative award 2026 vote link",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 703,
+      topCountries: ["ET", "US", "SA", "AE"],
+    },
+    {
       topic: "AI video creation for viral content",
       category: "Science and Technology",
       subcategory: "Internet",
@@ -48,8 +57,8 @@ export const etCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 176,
-      topCountries: ["PK", "NP", "ET", "SA", "DZ"],
+      videoNum: null,
+      topCountries: ["PK", "NP", "ET", "SA", "UG"],
     },
     {
       topic: "my real age",
@@ -93,17 +102,8 @@ export const etCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 1119,
+      videoNum: 1157,
       topCountries: ["CA", "ZA", "NG", "ET", "AU"],
-    },
-    {
-      topic: "tiktok awards vote 2026 link",
-      category: "TikTok's Featured Content",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 348,
-      topCountries: ["ET", "US", "GB", "VN", "ZA"],
     },
   ],
   methodologyNote:

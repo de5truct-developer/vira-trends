@@ -14,24 +14,24 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
-    {
-      topic: "abdul and his wife",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "EG", "AE"],
-    },
     {
       topic: "james new girlfriend",
       growthMultiplier: 5,
       trust: "high",
       videoNum: 473,
       topCountries: ["PH", "ZA", "AU", "SA"],
+    },
+    {
+      topic: "abdul and his wife",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "EG", "AE"],
     },
     {
       topic: "jackson asking preslee to be his gf",
@@ -41,11 +41,25 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["US", "AU", "CA", "ZA", "NZ"],
     },
     {
+      topic: "Marlon relationship status updates",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "CA", "AU", "PH", "ZA"],
+    },
+    {
       topic: "my life has been better since i met you",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 773,
       topCountries: ["PH", "MY", "ID", "KH", "ZA"],
+    },
+    {
+      topic: "chloe walsh and her husband",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 269,
+      topCountries: ["AU", "CA", "ZA", "PH"],
     },
     {
       topic: "the twin sister",
@@ -75,25 +89,11 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       videoNum: 9112,
       topCountries: ["US", "PH", "BR", "SA", "ZA"],
     },
-    {
-      topic: "juliano valdi and his girlfriend",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 132,
-      topCountries: ["ZA", "PH", "CA", "AU"],
-    },
-    {
-      topic: "mom...",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "NP", "PH", "US", "BR"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "abdul and his wife",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "james new girlfriend",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

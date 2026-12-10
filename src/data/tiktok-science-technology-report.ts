@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceTechnologyReport: TikTokReport = {
   category: "Science and Technology",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "learning piano through apps and virtual keyboards",
@@ -48,12 +48,12 @@ export const scienceTechnologyReport: TikTokReport = {
       topCountries: ["US", "ID", "PH", "VN", "MX"],
     },
     {
-      topic: "height comparisons between men and women",
+      topic: "TikTok updates and creator tutorials",
       subcategory: "Software",
-      growthMultiplier: 2976,
+      growthMultiplier: 2207,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "TR", "ZA"],
+      videoNum: 805,
+      topCountries: ["US", "NP", "PK", "ET", "BD"],
     },
     {
       topic: "Xbox console models and features",
@@ -69,14 +69,14 @@ export const scienceTechnologyReport: TikTokReport = {
       growthMultiplier: 2058,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "ES", "DE", "PL"],
+      topCountries: ["US", "GB", "ES", "PL", "DE"],
     },
     {
       topic: "foldable iPhone Duo reviews and features",
       subcategory: "Digital",
       growthMultiplier: 1651,
       trust: "high",
-      videoNum: 1729,
+      videoNum: null,
       topCountries: ["US", "ID", "MX", "VN", "BR"],
     },
     {
@@ -84,7 +84,7 @@ export const scienceTechnologyReport: TikTokReport = {
       subcategory: "Software",
       growthMultiplier: 770,
       trust: "high",
-      videoNum: 292,
+      videoNum: 373,
       topCountries: ["RU", "UA", "BY", "US", "DE"],
     },
     {

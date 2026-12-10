@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const sportsReport: TikTokReport = {
   category: "Sports",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "volleyball shorts and spandex",
       subcategory: "Physical Sports",
-      growthMultiplier: 4552,
+      growthMultiplier: 4551,
       trust: "high",
       videoNum: 692,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
@@ -29,7 +29,7 @@ export const sportsReport: TikTokReport = {
       growthMultiplier: 2604,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "BD", "ET", "PH", "NG"],
+      topCountries: ["PK", "ET", "BD", "PH", "NG"],
     },
     {
       topic: "HYROX training and competition preparation",
@@ -37,7 +37,7 @@ export const sportsReport: TikTokReport = {
       growthMultiplier: 2229,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "DE", "PL", "AT", "GB"],
+      topCountries: ["US", "DE", "PL", "GB", "AT"],
     },
     {
       topic: "sports advertising and commercials",
@@ -52,7 +52,7 @@ export const sportsReport: TikTokReport = {
       subcategory: "Physical Sports",
       growthMultiplier: 1838,
       trust: "high",
-      videoNum: 829,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
@@ -61,7 +61,7 @@ export const sportsReport: TikTokReport = {
       growthMultiplier: 1648,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "US", "MY", "ID", "DE"],
+      topCountries: ["GB", "MY", "ID", "IT", "DE"],
     },
     {
       topic: "Celebrity fashion brand campaign appearances",
@@ -92,7 +92,7 @@ export const sportsReport: TikTokReport = {
       subcategory: "Physical Sports",
       growthMultiplier: 1422,
       trust: "high",
-      videoNum: 618,
+      videoNum: 192,
       topCountries: ["US", "GB", "ES", "DE", "PL"],
     },
   ],

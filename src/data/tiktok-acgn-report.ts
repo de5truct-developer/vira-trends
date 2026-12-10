@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const acgnReport: TikTokReport = {
   category: "ACGN (Anime, Comics, Games & Novels)",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -26,7 +26,7 @@ export const acgnReport: TikTokReport = {
     {
       topic: "comic book collection appraisals on Pawn Stars",
       subcategory: "Animation and Comics",
-      growthMultiplier: 3130,
+      growthMultiplier: 4495,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "NL", "IE", "MY"],
@@ -46,6 +46,14 @@ export const acgnReport: TikTokReport = {
       trust: "high",
       videoNum: 490,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
+    },
+    {
+      topic: "Overgeared web novel and manhwa",
+      subcategory: "Animation and Comics",
+      growthMultiplier: 1726,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "PH", "BR", "TH"],
     },
     {
       topic: "GTA 6 endings and story outcomes",
@@ -86,14 +94,6 @@ export const acgnReport: TikTokReport = {
       trust: "high",
       videoNum: 1039,
       topCountries: ["US", "DE", "MX", "GB", "PH"],
-    },
-    {
-      topic: "Grand Theft Auto character interaction scenes",
-      subcategory: "Games",
-      growthMultiplier: 443,
-      trust: "high",
-      videoNum: 746,
-      topCountries: ["US", "GB", "DE", "IT", "MX"],
     },
   ],
   methodologyNote:

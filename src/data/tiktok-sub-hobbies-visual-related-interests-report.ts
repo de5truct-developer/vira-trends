@@ -14,10 +14,10 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "behind-the-scenes video content",
@@ -31,13 +31,13 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 883,
       trust: "high",
       videoNum: 728,
-      topCountries: ["US", "BE", "DE", "NL", "UG"],
+      topCountries: ["US", "BE", "DE", "NL"],
     },
     {
       topic: "tutorial efek video cinematic",
       growthMultiplier: 273,
       trust: "high",
-      videoNum: null,
+      videoNum: 421,
       topCountries: ["ID", "MY", "EG", "TL"],
     },
     {
@@ -80,7 +80,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 27,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "CO", "VE"],
+      topCountries: ["US", "MX", "GT", "CO"],
     },
     {
       topic: "photoshoot and picture pose ideas",

@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "social media streaks with romantic interests",
@@ -31,21 +31,21 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       growthMultiplier: 65,
       trust: "high",
       videoNum: null,
-      topCountries: ["ES", "CL", "MX", "CO", "PE"],
+      topCountries: ["ES", "US", "CL", "MX", "CO"],
     },
     {
       topic: "safe words y palabras de seguridad",
       growthMultiplier: 22,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "LS", "PH", "GB", "CA"],
+      topCountries: ["ZA", "SA", "US", "LS", "PH"],
     },
     {
       topic: "Teorías populares sobre las relaciones amorosas",
       growthMultiplier: 17,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "GB", "ZA", "ID", "DE"],
+      topCountries: ["US", "PH", "GB", "ZA", "DE"],
     },
     {
       topic: "lucia gt6 relationship",
@@ -59,14 +59,7 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       growthMultiplier: 6,
       trust: "high",
       videoNum: 285,
-      topCountries: ["PH", "MX", "ZA", "PE", "CO"],
-    },
-    {
-      topic: "what to tell my bf i want for christmas",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU"],
+      topCountries: ["PH", "ZA", "US", "NG", "KE"],
     },
     {
       topic: "building healthy and lasting romantic relationships",
@@ -88,6 +81,13 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 192,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
+    },
+    {
+      topic: "honeymoon stage relationship",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 449,
+      topCountries: ["US", "PH", "ZA", "CA", "ID"],
     },
   ],
   methodologyNote:

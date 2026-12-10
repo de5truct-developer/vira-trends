@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "standout looks from paris fashion week",
@@ -45,21 +45,7 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       growthMultiplier: 2,
       trust: "high",
       videoNum: 701,
-      topCountries: ["AU", "CA", "ZA", "TR", "ID"],
-    },
-    {
-      topic: "prada villain runway",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 802,
-      topCountries: ["US", "GB", "FR", "DE", "CA"],
-    },
-    {
-      topic: "What to pack for a pageant fan event",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VN", "JP", "TW", "KR"],
+      topCountries: ["US", "AU", "CA", "ID", "TR"],
     },
     {
       topic: "keonho paris fashion week",
@@ -67,6 +53,13 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 692,
       topCountries: ["ID", "VN", "PH", "TH", "MY"],
+    },
+    {
+      topic: "prada villain runway",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 802,
+      topCountries: ["US", "GB", "FR", "DE", "CA"],
     },
     {
       topic: "FashionDesigners",
@@ -88,6 +81,13 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 898,
       topCountries: ["PH", "IR", "BR", "ID", "BD"],
+    },
+    {
+      topic: "model lifestyle vlogs",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 988,
+      topCountries: ["BR", "RU", "ZA", "ID", "PH"],
     },
   ],
   methodologyNote:

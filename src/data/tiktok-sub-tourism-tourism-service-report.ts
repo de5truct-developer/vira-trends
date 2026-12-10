@@ -14,10 +14,10 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "comedy film hotel settings and scenes",
@@ -37,7 +37,7 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topic: "island villa accommodations",
       growthMultiplier: 918,
       trust: "high",
-      videoNum: 272,
+      videoNum: null,
       topCountries: ["US", "ID", "PR", "GU"],
     },
     {
@@ -56,7 +56,7 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "womyn's land en Oregon",
-      growthMultiplier: 549,
+      growthMultiplier: 564,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "AS"],
@@ -70,24 +70,24 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Great Wolf Lodge themed room types",
-      growthMultiplier: 316,
+      growthMultiplier: 338,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "VI"],
+    },
+    {
+      topic: "cruise passenger disappearance incident coverage",
+      growthMultiplier: 278,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "PR", "AU"],
     },
     {
       topic: "hotel location elevation and terrain",
       growthMultiplier: 242,
       trust: "high",
       videoNum: 180,
-      topCountries: ["US", "PR", "AS", "GU"],
-    },
-    {
-      topic: "German hotel and accommodation options",
-      growthMultiplier: 155,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "PH", "GU", "AS"],
+      topCountries: ["US", "AF"],
     },
   ],
   methodologyNote:

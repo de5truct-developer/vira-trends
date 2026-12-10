@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "cute cartoon character calendars",
       category: "Personal Interests and Hobbies",
       subcategory: "Toys",
-      growthMultiplier: 194,
+      growthMultiplier: 200,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "BR", "PH", "GB"],
@@ -31,7 +31,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 123,
       trust: "high",
       videoNum: 358,
-      topCountries: ["US", "DE", "BR", "PH", "VE"],
+      topCountries: ["US", "BR", "DE", "FR", "PH"],
     },
     {
       topic: "student funding and early career opportunities",
@@ -40,7 +40,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 119,
       trust: "high",
       videoNum: null,
-      topCountries: ["BR", "TR", "SA", "MX", "EG"],
+      topCountries: ["BR", "TR", "SA", "MX", "US"],
     },
     {
       topic: "CampusDriver platform information",
@@ -85,13 +85,13 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 51,
       trust: "high",
       videoNum: null,
-      topCountries: ["TR", "US", "PH", "MX", "BR"],
+      topCountries: ["US", "TR", "PH", "MX", "BR"],
     },
     {
       topic: "sticker banner editing tutorials",
       category: "Personal Interests and Hobbies",
       subcategory: "Software",
-      growthMultiplier: 37,
+      growthMultiplier: 41,
       trust: "high",
       videoNum: 237,
       topCountries: ["PH", "US", "MX", "ID", "BR"],

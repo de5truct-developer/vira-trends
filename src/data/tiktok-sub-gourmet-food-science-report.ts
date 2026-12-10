@@ -14,24 +14,17 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "dietary sources of fiber",
       growthMultiplier: 125,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "NG", "TR", "ZA"],
-    },
-    {
-      topic: "eating eggs late at night",
-      growthMultiplier: 74,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "NL", "SE", "AU"],
+      topCountries: ["US", "PH", "NG", "ET", "ZA"],
     },
     {
       topic: "high fiber foods and examples",
@@ -66,7 +59,14 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 564,
-      topCountries: ["US", "PH", "MY", "ID", "SA"],
+      topCountries: ["US", "PH", "MY", "ID", "MM"],
+    },
+    {
+      topic: "dry ice and freeze drying",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "ID", "MM"],
     },
     {
       topic: "what does olive oil and lemon juice do",

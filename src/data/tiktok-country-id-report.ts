@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const idCountryReport: TikTokCountryReport = {
   country: "Indonesia",
   countryCode: "ID",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "viral fire steak social media trend",
@@ -21,7 +21,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 7460,
       trust: "high",
-      videoNum: 481,
+      videoNum: 495,
       topCountries: ["ID", "MY", "TL", "TW"],
     },
     {
@@ -30,7 +30,16 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 3945,
       trust: "high",
-      videoNum: 184,
+      videoNum: null,
+      topCountries: ["ID", "MY", "TL", "TW", "BN"],
+    },
+    {
+      topic: "flaming steak social media trend",
+      category: "Gourmet",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 3009,
+      trust: "high",
+      videoNum: 221,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -66,7 +75,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Visual related Interests",
       growthMultiplier: 270,
       trust: "high",
-      videoNum: null,
+      videoNum: 421,
       topCountries: ["ID", "MY", "EG", "TL"],
     },
     {
@@ -79,6 +88,15 @@ export const idCountryReport: TikTokCountryReport = {
       topCountries: ["US", "ID", "PH", "MY", "VN"],
     },
     {
+      topic: "king mechanics in strategy board games",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Board and Chess/Card Games",
+      growthMultiplier: 164,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "GB", "CA"],
+    },
+    {
       topic: "Panduan area air dalam God of War",
       category: "Local Life",
       subcategory: "Leisure and Entertainment",
@@ -86,24 +104,6 @@ export const idCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 587,
       topCountries: ["ID", "MY", "EG", "CO"],
-    },
-    {
-      topic: "North African mountain destinations",
-      category: "Tourism",
-      subcategory: "Tourism Sites",
-      growthMultiplier: 154,
-      trust: "high",
-      videoNum: 1594,
-      topCountries: ["PH", "US", "ID", "MY", "ZA"],
-    },
-    {
-      topic: "Danish Gambit chess opening",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Board and Chess/Card Games",
-      growthMultiplier: 145,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "US", "PH", "MY", "GB"],
     },
   ],
   methodologyNote:

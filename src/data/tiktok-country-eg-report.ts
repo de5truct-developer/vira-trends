@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-08T06:19:39Z",
-  windowStart: "2026-10-20",
+  computedAt: "2026-12-09T12:43:59Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "gta 6 night club",
+      category: "ACGN",
+      subcategory: "Games",
+      growthMultiplier: 71,
+      trust: "high",
+      videoNum: 477,
+      topCountries: ["IT", "US", "FR", "IQ", "EG"],
+    },
     {
       topic: "No white cast SPF for daily wear",
       category: "Fashion",
@@ -52,6 +61,15 @@ export const egCountryReport: TikTokCountryReport = {
       topCountries: ["EG", "SA", "AE", "TR"],
     },
     {
+      topic: "online retail shopping",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: 1203,
+      topCountries: ["US", "EG", "SA", "AE"],
+    },
+    {
       topic: "Amazon Shopping",
       category: "Science and Technology",
       subcategory: "Internet",
@@ -67,15 +85,6 @@ export const egCountryReport: TikTokCountryReport = {
       growthMultiplier: 11,
       trust: "high",
       videoNum: 324,
-      topCountries: ["US", "EG", "SA", "AE"],
-    },
-    {
-      topic: "online retail shopping",
-      category: "Science and Technology",
-      subcategory: "Internet",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 1203,
       topCountries: ["US", "EG", "SA", "AE"],
     },
     {
@@ -96,20 +105,11 @@ export const egCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["ID", "PH", "MY", "EG"],
     },
-    {
-      topic: "أخطاء تغيّر نتيجة طبقك",
-      category: "Education",
-      subcategory: "Education - Others",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EG", "IQ", "SA", "LY", "TN"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "No white cast SPF for daily wear",
-    audience: "unknown 25-34, Iraq (dominant segment, snapshot at collection date)",
+    topic: "gta 6 night club",
+    audience: "male 18-24, Italy (dominant segment, snapshot at collection date)",
   },
 };

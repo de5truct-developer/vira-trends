@@ -14,17 +14,17 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Memorable entrances of performers and fictional characters",
       growthMultiplier: 716,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "GT", "US", "EC"],
+      topCountries: ["MX", "CO", "US", "GT", "EC"],
     },
     {
       topic: "BTS concert seating and seat views",
@@ -35,10 +35,17 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Krampus festival traditions in Austria",
-      growthMultiplier: 293,
+      growthMultiplier: 226,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AL", "MX", "XK", "MC"],
+    },
+    {
+      topic: "Upcoming music festivals in 2026",
+      growthMultiplier: 220,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "US", "MY", "CO"],
     },
     {
       topic: "Krampus festival events",
@@ -76,18 +83,11 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
-      topic: "Sebastian Telfair",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 410,
-      topCountries: ["US", "PH", "CA", "AU", "ZA"],
-    },
-    {
-      topic: "private cinema venues and bookings",
-      growthMultiplier: 9,
+      topic: "gma id station",
+      growthMultiplier: 11,
       trust: "high",
       videoNum: null,
-      topCountries: ["LK", "MM", "US", "JP"],
+      topCountries: ["PH", "SA", "CA", "KW"],
     },
   ],
   methodologyNote:

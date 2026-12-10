@@ -14,10 +14,10 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -31,7 +31,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2527,
       trust: "high",
       videoNum: 591,
-      topCountries: ["US", "ID", "GB", "TR", "PH"],
+      topCountries: ["US", "ID", "GB", "PH", "CA"],
     },
     {
       topic: "wellie hunger games",
@@ -72,22 +72,22 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "ampert hunger games",
       growthMultiplier: 38,
       trust: "high",
-      videoNum: 533,
+      videoNum: 565,
       topCountries: ["US", "GB", "PH", "MX", "FR"],
+    },
+    {
+      topic: "hunger games sunrise on the reaping review",
+      growthMultiplier: 38,
+      trust: "high",
+      videoNum: 507,
+      topCountries: ["US", "GB", "AU", "PH", "ID"],
     },
     {
       topic: "Romantic Urdu gaanon ke bol",
       growthMultiplier: 30,
       trust: "high",
       videoNum: 948,
-      topCountries: ["NP", "PK", "US", "GB", "BD"],
-    },
-    {
-      topic: "dractok",
-      growthMultiplier: 23,
-      trust: "high",
-      videoNum: 628,
-      topCountries: ["DE", "PL", "GB", "IT", "NL"],
+      topCountries: ["NP", "US", "PK", "GB", "BD"],
     },
   ],
   methodologyNote:

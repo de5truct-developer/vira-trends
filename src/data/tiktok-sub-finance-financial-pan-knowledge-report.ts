@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "What corruption means for buyers",
@@ -76,18 +76,18 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "NG", "GE"],
     },
     {
+      topic: "big beautiful bill explained for 2027",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "MP", "GU"],
+    },
+    {
       topic: "10 million dollars",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 3560,
       topCountries: ["ID", "US", "MY", "BD"],
-    },
-    {
-      topic: "MillionVsBillionComparison",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1124,
-      topCountries: ["BD", "ET", "PK", "MM"],
     },
   ],
   methodologyNote:

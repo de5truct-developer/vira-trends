@@ -14,17 +14,17 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Snoop Dogg Super Bowl C-Walk performance",
-      growthMultiplier: 10,
+      growthMultiplier: 8,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "GB", "FR", "CA", "DE"],
+      topCountries: ["PH", "GB", "FR", "DE", "CA"],
     },
     {
       topic: "shakira dance performance",

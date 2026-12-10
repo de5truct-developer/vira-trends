@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -29,7 +29,7 @@ export const entertainmentReport: TikTokReport = {
       growthMultiplier: 2527,
       trust: "high",
       videoNum: 591,
-      topCountries: ["US", "ID", "GB", "TR", "PH"],
+      topCountries: ["US", "ID", "GB", "PH", "CA"],
     },
     {
       topic: "megan and daniel radcliffe",
@@ -37,14 +37,14 @@ export const entertainmentReport: TikTokReport = {
       growthMultiplier: 1280,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "FR", "BR", "PH"],
+      topCountries: ["US", "GB", "FR", "BR", "ZA"],
     },
     {
       topic: "hailey bieber interview",
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 759,
       trust: "high",
-      videoNum: 12496,
+      videoNum: 14414,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -53,7 +53,7 @@ export const entertainmentReport: TikTokReport = {
       growthMultiplier: 757,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "ID", "PH"],
+      topCountries: ["US", "PR", "PH", "ID"],
     },
     {
       topic: "jensen huang and wife",

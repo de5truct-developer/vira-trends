@@ -14,10 +14,10 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Chicago parks and nearby attractions",
@@ -28,7 +28,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Lapland travel and tourism",
-      growthMultiplier: 446,
+      growthMultiplier: 448,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "NL", "AU", "DE"],
@@ -49,9 +49,9 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "teen drama characters and relationships",
-      growthMultiplier: 110,
+      growthMultiplier: 132,
       trust: "high",
-      videoNum: 229,
+      videoNum: null,
       topCountries: ["US", "CA", "GB", "BR", "DE"],
     },
     {
@@ -59,7 +59,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 95,
       trust: "high",
       videoNum: 879,
-      topCountries: ["US", "PH", "DE", "CA", "TR"],
+      topCountries: ["US", "PH", "DE", "CA", "GB"],
     },
     {
       topic: "lesser-known problems behind national reputations",
@@ -77,17 +77,17 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "notable bridges and travel attractions",
-      growthMultiplier: 82,
+      growthMultiplier: 84,
       trust: "high",
       videoNum: 646,
-      topCountries: ["US", "GB", "RO", "RU", "NL"],
+      topCountries: ["US", "GB", "RO", "NL", "IT"],
     },
     {
-      topic: "Chicago park destinations and attractions",
-      growthMultiplier: 67,
+      topic: "Kazakhstan cities and urban locations",
+      growthMultiplier: 71,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "CA", "MX", "NG"],
+      videoNum: 550,
+      topCountries: ["MY", "PH", "ID", "TH", "AE"],
     },
   ],
   methodologyNote:

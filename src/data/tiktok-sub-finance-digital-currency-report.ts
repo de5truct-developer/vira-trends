@@ -14,10 +14,10 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "ai tradding",
@@ -46,6 +46,13 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "NG", "AU", "CA"],
+    },
+    {
+      topic: "trading strategies and methods",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NG", "KE", "CA", "GH", "UG"],
     },
     {
       topic: "how much is 1 bitcoin",

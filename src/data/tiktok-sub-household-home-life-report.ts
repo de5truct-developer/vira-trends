@@ -14,16 +14,16 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "television types and features",
       growthMultiplier: 5380,
       trust: "high",
-      videoNum: 156,
+      videoNum: null,
       topCountries: ["US", "BR", "PH", "FR", "GB"],
     },
     {
@@ -31,7 +31,7 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4565,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "PH", "FR", "IT"],
+      topCountries: ["US", "BR", "PH", "FR", "GB"],
     },
     {
       topic: "cleaning and polishing copper surfaces",
@@ -59,7 +59,7 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 769,
       trust: "high",
       videoNum: 860,
-      topCountries: ["US", "PH", "GB", "DE", "IT"],
+      topCountries: ["US", "GB", "PH", "DE", "FR"],
     },
     {
       topic: "gris xxl full bed",
@@ -72,8 +72,8 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       topic: "chairs used by Chinese livestreamers",
       growthMultiplier: 702,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "CA", "AU"],
+      videoNum: 613,
+      topCountries: ["US", "CA", "PH", "AU", "SA"],
     },
     {
       topic: "lacey sofa bed on the couch",

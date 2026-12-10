@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const vnCountryReport: TikTokCountryReport = {
   country: "Vietnam",
   countryCode: "VN",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "JoJo stands and character abilities",
@@ -28,19 +28,10 @@ export const vnCountryReport: TikTokCountryReport = {
       topic: "sydney sweeney workout",
       category: "Sports",
       subcategory: "Fitness",
-      growthMultiplier: 30,
+      growthMultiplier: 33,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "VN", "ID", "TR", "PH"],
-    },
-    {
-      topic: "arshavin career",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 28,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "TH", "BR", "VN"],
     },
     {
       topic: "VinFast Wild pickup specifications",
@@ -48,7 +39,7 @@ export const vnCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 28,
       trust: "high",
-      videoNum: 567,
+      videoNum: null,
       topCountries: ["VN", "PH", "JP", "ID"],
     },
     {
@@ -103,7 +94,16 @@ export const vnCountryReport: TikTokCountryReport = {
       growthMultiplier: 17,
       trust: "high",
       videoNum: 124,
-      topCountries: ["US", "VN", "ID", "PH", "MY"],
+      topCountries: ["US", "VN", "PH", "ID", "MY"],
+    },
+    {
+      topic: "must-know items for forest survival",
+      category: "Science Knowledge",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VN", "TH", "MX", "ID"],
     },
   ],
   methodologyNote:

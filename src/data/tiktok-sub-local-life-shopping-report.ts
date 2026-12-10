@@ -14,17 +14,24 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
-  windowStart: "2026-10-22",
+  computedAt: "2026-12-09T12:43:59Z",
+  windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "supermarket reviews and shopping experiences",
-      growthMultiplier: 1536,
+      growthMultiplier: 1611,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "GB", "PH"],
+    },
+    {
+      topic: "luxury convenience store concept and origins",
+      growthMultiplier: 649,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
       topic: "Miami shopping malls and outlets",
@@ -32,6 +39,13 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "ZA"],
+    },
+    {
+      topic: "luxury bodegas and upscale convenience stores",
+      growthMultiplier: 585,
+      trust: "high",
+      videoNum: 835,
+      topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
       topic: "children's toy and retail stores",
@@ -45,7 +59,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 345,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MY", "PH", "AU", "CA"],
+      topCountries: ["US", "MY", "PH", "AU", "ID"],
     },
     {
       topic: "Christmas party themes and ideas",
@@ -53,6 +67,13 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "CA", "AU", "AE"],
+    },
+    {
+      topic: "Walter White clothing style outfits",
+      growthMultiplier: 132,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "GU", "AS"],
     },
     {
       topic: "apartments and residential development information",
@@ -67,27 +88,6 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 814,
       topCountries: ["ID", "PH", "MY", "TH", "MM"],
-    },
-    {
-      topic: "shopping mall guides and locations",
-      growthMultiplier: 80,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "RU", "UA", "BY", "DE"],
-    },
-    {
-      topic: "birthday freebies and free gifts",
-      growthMultiplier: 59,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "CA", "GU", "ZA"],
-    },
-    {
-      topic: "Japan trip packing and luggage",
-      growthMultiplier: 59,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "GB", "MY"],
     },
   ],
   methodologyNote:

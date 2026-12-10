@@ -14,11 +14,18 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "pick another protein",
+      growthMultiplier: 842,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "PH", "AU"],
+    },
     {
       topic: "what is a dry robe",
       growthMultiplier: 791,
@@ -27,18 +34,11 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "GB", "AU"],
     },
     {
-      topic: "pick another protein",
-      growthMultiplier: 492,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "PH", "AU"],
-    },
-    {
       topic: "xxl back pain treatment xxl",
       growthMultiplier: 281,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PH", "EG", "IT"],
+      topCountries: ["ID", "IT", "PH", "ES"],
     },
     {
       topic: "acne marks treatment and skincare",
@@ -93,7 +93,7 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "what is a dry robe",
+    topic: "pick another protein",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

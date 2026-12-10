@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Drummer Boy Campground information",
@@ -45,14 +45,14 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       growthMultiplier: 292,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "TH", "MX", "PH", "ID"],
+      topCountries: ["US", "TH", "MX", "BR", "ID"],
     },
     {
       topic: "significado y uso de bare minimum",
       growthMultiplier: 251,
       trust: "high",
       videoNum: null,
-      topCountries: ["VN", "MX", "SO", "PE"],
+      topCountries: ["VN", "MX", "US", "SO"],
     },
     {
       topic: "ceej betraying rakai",
@@ -73,14 +73,14 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       growthMultiplier: 91,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PK", "GB", "BD"],
+      topCountries: ["US", "PK", "GB", "ZA"],
     },
     {
       topic: "followersreelsfypシ゚viralシypシ゚viralシalシcrd_org_respet",
       growthMultiplier: 83,
       trust: "high",
       videoNum: 50278,
-      topCountries: ["BD", "MM", "ET", "LK"],
+      topCountries: ["BD", "MM", "ET", "UG"],
     },
     {
       topic: "this is just a test",

@@ -14,10 +14,10 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
@@ -37,7 +37,7 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topic: "motivation sounds",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 2401,
+      videoNum: 2402,
       topCountries: ["NG", "PK", "KE", "TZ", "UG"],
     },
     {
@@ -55,6 +55,13 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "AU", "PH", "CA"],
     },
     {
+      topic: "police radio sound",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 693,
+      topCountries: ["US", "GB", "PK", "PH", "ZA"],
+    },
+    {
       topic: "sound fixes for more viral videos",
       growthMultiplier: 1,
       trust: "high",
@@ -67,13 +74,6 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 52711,
       topCountries: ["ID", "NG", "PK", "BD", "NP"],
-    },
-    {
-      topic: "police radio sound",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 693,
-      topCountries: ["US", "GB", "PK", "PH", "ZA"],
     },
     {
       topic: "Annoying sound",

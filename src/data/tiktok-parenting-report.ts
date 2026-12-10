@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "where is dad peekaboo messy",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 3031,
+      growthMultiplier: 2336,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "IT", "ID"],
@@ -37,7 +37,7 @@ export const parentingReport: TikTokReport = {
       growthMultiplier: 140,
       trust: "high",
       videoNum: 612,
-      topCountries: ["US", "GB", "AU", "BR", "IE"],
+      topCountries: ["US", "GB", "AU", "BR", "CA"],
     },
     {
       topic: "easy feeding finds for parents",

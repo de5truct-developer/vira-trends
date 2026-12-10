@@ -14,17 +14,17 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "celebrity fashion photoshoots",
       growthMultiplier: 291,
       trust: "high",
       videoNum: 766,
-      topCountries: ["US", "PH", "MX", "CA", "AE"],
+      topCountries: ["US", "PH", "PR", "MX"],
     },
     {
       topic: "women's fashion trends and clothing styles",
@@ -72,7 +72,7 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       topic: "Brooke & Jeffrey dating follow-up stories",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 188,
+      videoNum: 550,
       topCountries: ["US", "GB", "ZA", "DE", "PH"],
     },
     {

@@ -14,10 +14,10 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-09T12:43:59Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "ilt 2026 schedule",
@@ -28,7 +28,7 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "marshall bar exam result",
-      growthMultiplier: 4,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "IT", "PH"],
@@ -69,6 +69,13 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["PH", "BD", "ZA", "AU", "MY"],
     },
     {
+      topic: "anki whiteboard",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MN", "MY", "US"],
+    },
+    {
       topic: "ged exam help",
       growthMultiplier: 1,
       trust: "high",
@@ -79,15 +86,8 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topic: "nclex exam",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1244,
+      videoNum: 1245,
       topCountries: ["PH", "NP", "NG", "CA", "GH"],
-    },
-    {
-      topic: "test part 3 result isaac",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "US", "CA", "PH"],
     },
   ],
   methodologyNote:

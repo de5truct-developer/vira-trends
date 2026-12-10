@@ -14,16 +14,16 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "career types and personal job fit",
       growthMultiplier: 1387,
       trust: "high",
-      videoNum: 409,
+      videoNum: null,
       topCountries: ["PK", "BD", "ZA", "LK"],
     },
     {
@@ -31,14 +31,7 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 1094,
       trust: "high",
       videoNum: 213,
-      topCountries: ["US", "PH", "CA", "GB", "AU"],
-    },
-    {
-      topic: "career aspirations and ideal occupations",
-      growthMultiplier: 766,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "PH", "DE", "NL"],
+      topCountries: ["US", "PH", "CA", "AU", "VN"],
     },
     {
       topic: "“My dream job”",
@@ -52,13 +45,13 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 249,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "GB", "ZA"],
+      topCountries: ["US", "PH", "CA", "ZA", "GB"],
     },
     {
       topic: "actuary career information",
       growthMultiplier: 235,
       trust: "high",
-      videoNum: 1533,
+      videoNum: null,
       topCountries: ["US", "PH", "GB", "CA", "NL"],
     },
     {
@@ -88,6 +81,13 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "NG", "GH"],
+    },
+    {
+      topic: "accounting careers and employment opportunities",
+      growthMultiplier: 53,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "CA", "KE"],
     },
   ],
   methodologyNote:

@@ -14,11 +14,32 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "trench excavation fundamentals",
+      growthMultiplier: 124,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "PL", "NL"],
+    },
+    {
+      topic: "Land and underwater excavation methods",
+      growthMultiplier: 124,
+      trust: "high",
+      videoNum: 100,
+      topCountries: ["US", "GB", "DE", "PL", "NL"],
+    },
+    {
+      topic: "excavation and earthmoving methods",
+      growthMultiplier: 124,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "PL", "NL"],
+    },
     {
       topic: "trench excavation basics and purposes",
       growthMultiplier: 95,
@@ -35,7 +56,7 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
     },
     {
       topic: "philanthropy meaning",
-      growthMultiplier: 10,
+      growthMultiplier: 4,
       trust: "high",
       videoNum: 777,
       topCountries: ["GB", "DE", "CA", "AU", "FR"],
@@ -68,32 +89,11 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       videoNum: 553,
       topCountries: ["PH", "KH", "AU", "CA"],
     },
-    {
-      topic: "19 theory trend explanations",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 626,
-      topCountries: ["US", "GB", "CA", "ZA", "PH"],
-    },
-    {
-      topic: "elephant toothpaste experiment",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 397,
-      topCountries: ["US", "PH", "ID", "MY", "CA"],
-    },
-    {
-      topic: "Hz frequency measurement",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 621,
-      topCountries: ["PH", "CA", "ZA", "AU", "MY"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "trench excavation basics and purposes",
+    topic: "trench excavation fundamentals",
     audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

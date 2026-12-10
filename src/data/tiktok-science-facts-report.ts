@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "dingo animal definition and meaning",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 5284,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "ZA", "DE"],
+    },
     {
       topic: "electronic musical instruments and gear",
       subcategory: "Music Teaching",
@@ -38,6 +46,14 @@ export const scienceFactsReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "ID", "MX"],
+    },
+    {
+      topic: "pop music celebrity profiles",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 324,
+      trust: "high",
+      videoNum: 963,
+      topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
       topic: "Russian rock song recordings",
@@ -79,27 +95,11 @@ export const scienceFactsReport: TikTokReport = {
       videoNum: null,
       topCountries: ["US", "GB", "DE", "CA", "PL"],
     },
-    {
-      topic: "california waves",
-      subcategory: "Geology Knowledge",
-      growthMultiplier: 118,
-      trust: "high",
-      videoNum: 410,
-      topCountries: ["US", "CA", "GB", "AU", "PH"],
-    },
-    {
-      topic: "pterosaurs and pterodactyl facts",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 98,
-      trust: "high",
-      videoNum: 708,
-      topCountries: ["US", "GB", "PH", "DE", "NL"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "electronic musical instruments and gear",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "dingo animal definition and meaning",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

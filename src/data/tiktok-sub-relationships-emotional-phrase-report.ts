@@ -14,17 +14,31 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "self prioritization and personal growth",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 398,
+      topCountries: ["MX", "PE", "CO", "AR", "GT"],
+    },
     {
       topic: "daily motivation and inspiration",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 40183,
+      videoNum: 40291,
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
+    },
+    {
+      topic: "i will be a different person",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 728,
+      topCountries: ["ID", "PH", "BR", "MY", "MM"],
     },
     {
       topic: "living for yourself",
@@ -55,10 +69,17 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "NG", "ID", "MM"],
     },
     {
+      topic: "sibling and extended family affection quotes",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["EG", "YE", "IQ", "SA"],
+    },
+    {
       topic: "Enjoy the little things",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1190,
+      videoNum: 1191,
       topCountries: ["US", "ID", "MY", "VN", "MX"],
     },
     {
@@ -68,32 +89,11 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       videoNum: 1169,
       topCountries: ["ZA", "PK", "LK", "KE"],
     },
-    {
-      topic: "sibling and extended family affection quotes",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EG", "YE", "IQ", "SA"],
-    },
-    {
-      topic: "KeepStrong",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 449,
-      topCountries: ["ID", "MY", "PH", "BN"],
-    },
-    {
-      topic: "motivation for growth",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 15900,
-      topCountries: ["US", "PH", "PK", "GB", "NG"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "daily motivation and inspiration",
-    audience: "unknown 25-34, United States of America (dominant segment, snapshot at collection date)",
+    topic: "self prioritization and personal growth",
+    audience: "male 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

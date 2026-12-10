@@ -14,10 +14,10 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "original song or audio source",
@@ -56,7 +56,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "chris why you at that house original",
-      growthMultiplier: 115,
+      growthMultiplier: 127,
       trust: "high",
       videoNum: 828,
       topCountries: ["US", "PH", "GB", "ZA", "CA"],
@@ -66,7 +66,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       growthMultiplier: 51,
       trust: "high",
       videoNum: 245,
-      topCountries: ["US", "GB", "FR", "PL", "IT"],
+      topCountries: ["US", "GB", "FR", "IT", "PL"],
     },
     {
       topic: "characters that look like me",
@@ -83,11 +83,11 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "PH", "GB", "FR", "ID"],
     },
     {
-      topic: "remember november 2026 is coming italy",
-      growthMultiplier: 29,
+      topic: "audio originali per meme e trend",
+      growthMultiplier: 16,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "AR", "IT"],
+      topCountries: ["US", "GB", "PH", "CA", "AU"],
     },
   ],
   methodologyNote:

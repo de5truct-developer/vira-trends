@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "social media streaks with romantic interests",
@@ -26,7 +26,7 @@ export const relationshipsReport: TikTokReport = {
     {
       topic: "ambiguity meaning",
       subcategory: "Psychology",
-      growthMultiplier: 127,
+      growthMultiplier: 167,
       trust: "high",
       videoNum: 413,
       topCountries: ["US", "PH", "ZA", "NG", "CA"],
@@ -45,7 +45,7 @@ export const relationshipsReport: TikTokReport = {
       growthMultiplier: 65,
       trust: "high",
       videoNum: null,
-      topCountries: ["ES", "CL", "MX", "CO", "PE"],
+      topCountries: ["ES", "US", "CL", "MX", "CO"],
     },
     {
       topic: "who is my alter ego",
@@ -85,7 +85,7 @@ export const relationshipsReport: TikTokReport = {
       growthMultiplier: 22,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "LS", "PH", "GB", "CA"],
+      topCountries: ["ZA", "SA", "US", "LS", "PH"],
     },
     {
       topic: "Football-inspired mindset and mentality",

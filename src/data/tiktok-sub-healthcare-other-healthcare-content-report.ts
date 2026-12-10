@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Caregiving",
@@ -38,7 +38,7 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB"],
+      topCountries: ["US", "PR", "GU", "AS"],
     },
     {
       topic: "tolerance break",
@@ -53,13 +53,6 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "ID", "PK", "BR"],
-    },
-    {
-      topic: "pretty privilege at healthcare",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK"],
     },
     {
       topic: "how do they test for rabies vet",
@@ -88,6 +81,13 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: 755,
       topCountries: ["US", "ZA", "GB", "CA", "PH"],
+    },
+    {
+      topic: "pretty privilege at healthcare",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PK"],
     },
   ],
   methodologyNote:

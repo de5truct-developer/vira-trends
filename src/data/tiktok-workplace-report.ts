@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "CampusDriver",
@@ -28,7 +28,7 @@ export const workplaceReport: TikTokReport = {
       subcategory: "Working Industry Market",
       growthMultiplier: 1387,
       trust: "high",
-      videoNum: 409,
+      videoNum: null,
       topCountries: ["PK", "BD", "ZA", "LK"],
     },
     {
@@ -37,7 +37,7 @@ export const workplaceReport: TikTokReport = {
       growthMultiplier: 1262,
       trust: "high",
       videoNum: null,
-      topCountries: ["BR", "TR", "SA", "MX", "EG"],
+      topCountries: ["BR", "TR", "SA", "MX", "US"],
     },
     {
       topic: "CampusDriver platform information",
@@ -53,15 +53,7 @@ export const workplaceReport: TikTokReport = {
       growthMultiplier: 1094,
       trust: "high",
       videoNum: 213,
-      topCountries: ["US", "PH", "CA", "GB", "AU"],
-    },
-    {
-      topic: "career aspirations and ideal occupations",
-      subcategory: "Working Industry Market",
-      growthMultiplier: 766,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "PH", "DE", "NL"],
+      topCountries: ["US", "PH", "CA", "AU", "VN"],
     },
     {
       topic: "AI tools and interactions in job interviews",
@@ -70,6 +62,14 @@ export const workplaceReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
+      topic: "ATM internal structure and components",
+      subcategory: "Other-Workplace",
+      growthMultiplier: 641,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "CL", "AR", "PE"],
     },
     {
       topic: "social media\\'s role in reality casting",
@@ -85,15 +85,15 @@ export const workplaceReport: TikTokReport = {
       growthMultiplier: 448,
       trust: "high",
       videoNum: 4377,
-      topCountries: ["PH", "US", "ID", "GB", "MX"],
+      topCountries: ["VN", "US", "PH", "ID", "MX"],
     },
     {
-      topic: "“My dream job”",
-      subcategory: "Working Industry Market",
-      growthMultiplier: 416,
+      topic: "fast food executive interview insights",
+      subcategory: "Special Work Types",
+      growthMultiplier: 437,
       trust: "high",
-      videoNum: 531,
-      topCountries: ["US", "PH", "CA", "ID", "AU"],
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PR"],
     },
   ],
   methodologyNote:

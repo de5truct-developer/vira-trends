@@ -14,10 +14,10 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "learning piano through apps and virtual keyboards",
@@ -41,24 +41,24 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "VN", "PH", "ID", "MY"],
     },
     {
-      topic: "height comparisons between men and women",
-      growthMultiplier: 2976,
+      topic: "TikTok updates and creator tutorials",
+      growthMultiplier: 2207,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "TR", "ZA"],
+      videoNum: 805,
+      topCountries: ["US", "NP", "PK", "ET", "BD"],
     },
     {
       topic: "TikTok banner design and setup",
       growthMultiplier: 2058,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "ES", "DE", "PL"],
+      topCountries: ["US", "GB", "ES", "PL", "DE"],
     },
     {
       topic: "C://windows/system32",
       growthMultiplier: 770,
       trust: "high",
-      videoNum: 292,
+      videoNum: 373,
       topCountries: ["RU", "UA", "BY", "US", "DE"],
     },
     {
@@ -80,7 +80,7 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 513,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "NG", "ZA"],
+      topCountries: ["US", "PH", "GB", "PK", "ZA"],
     },
     {
       topic: "why short videos stop getting views",

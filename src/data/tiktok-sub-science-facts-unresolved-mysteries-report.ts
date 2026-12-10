@@ -14,10 +14,10 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "duendes in real life",
@@ -30,7 +30,7 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topic: "third eye spiritual practices",
       growthMultiplier: 79,
       trust: "high",
-      videoNum: 328,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "MY"],
     },
     {
@@ -41,25 +41,18 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "MX", "VN", "PH", "MY"],
     },
     {
+      topic: "gateway arch monument information",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "CA", "PH", "PL", "DE"],
+    },
+    {
       topic: "russian sleeps experiment",
       growthMultiplier: 10,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "IT", "AU"],
-    },
-    {
-      topic: "folklore ghost chase horror scenes",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "NG", "GB", "ZA"],
-    },
-    {
-      topic: "folklore ghost chase scenarios",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "NG", "GB", "ZA"],
     },
     {
       topic: "mythical sea creatures caught on camera",
@@ -88,6 +81,13 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 385,
       topCountries: ["PH", "CA", "AU", "ZA", "MY"],
+    },
+    {
+      topic: "ufo toronto",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "CA", "IT"],
     },
   ],
   methodologyNote:

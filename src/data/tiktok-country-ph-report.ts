@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const phCountryReport: TikTokCountryReport = {
   country: "Philippines",
   countryCode: "PH",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "elementary school classroom and campus scenes",
@@ -22,7 +22,7 @@ export const phCountryReport: TikTokCountryReport = {
       growthMultiplier: 1117,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "ID"],
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
       topic: "Disney prince and princess personality matches",
@@ -31,7 +31,7 @@ export const phCountryReport: TikTokCountryReport = {
       growthMultiplier: 551,
       trust: "high",
       videoNum: 1094,
-      topCountries: ["US", "PH", "GB", "DE", "ID"],
+      topCountries: ["US", "PH", "GB", "ID", "DE"],
     },
     {
       topic: "North African mountain destinations",
@@ -58,7 +58,7 @@ export const phCountryReport: TikTokCountryReport = {
       growthMultiplier: 432,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "ID"],
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
       topic: "luffy new form",
@@ -76,7 +76,7 @@ export const phCountryReport: TikTokCountryReport = {
       growthMultiplier: 406,
       trust: "high",
       videoNum: 1259,
-      topCountries: ["US", "PH", "ID", "ZA", "MY"],
+      topCountries: ["US", "PH", "ZA", "ID", "MY"],
     },
     {
       topic: "mythological hero identity reveal scenes",
@@ -94,16 +94,16 @@ export const phCountryReport: TikTokCountryReport = {
       growthMultiplier: 372,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "PH", "BR", "DE"],
+      topCountries: ["US", "PH", "MX", "BR", "DE"],
     },
     {
-      topic: "Billionaires bunker",
-      category: "Tourism",
-      subcategory: "Tourism Service",
-      growthMultiplier: 333,
+      topic: "moo makeup trend",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 257,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "MY", "ID", "NG"],
+      videoNum: 575,
+      topCountries: ["US", "PH", "ID", "BR", "MX"],
     },
   ],
   methodologyNote:

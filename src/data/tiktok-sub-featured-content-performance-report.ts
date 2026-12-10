@@ -14,10 +14,10 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "humorous holiday gift ideas",
@@ -58,7 +58,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "Lipsyncs",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 38403,
+      videoNum: 38577,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
@@ -69,18 +69,18 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "ID", "BD", "MM"],
     },
     {
-      topic: "funny bangla tiktok",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 2217,
-      topCountries: ["BD", "US", "SA", "MY"],
-    },
-    {
       topic: "funny humor entertainment content",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1229,
       topCountries: ["PH", "US", "PK", "ID", "ET"],
+    },
+    {
+      topic: "funny bangla tiktok",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 2237,
+      topCountries: ["BD", "US", "SA", "MY"],
     },
     {
       topic: "vicky kodu funny clip",

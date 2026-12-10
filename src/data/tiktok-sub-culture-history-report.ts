@@ -14,10 +14,10 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Odysseus identity reveal scene",
@@ -73,7 +73,14 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 1232,
-      topCountries: ["US", "AU", "CW", "BB", "PW"],
+      topCountries: ["US", "AU", "CW", "BB", "LA"],
+    },
+    {
+      topic: "JFK assassination motorcade footage",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1084,
+      topCountries: ["US", "PR", "GU", "AS"],
     },
     {
       topic: "The war",
@@ -81,13 +88,6 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TR", "GB", "NG", "KR"],
-    },
-    {
-      topic: "Morgan family",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 132,
-      topCountries: ["US", "ZA", "ID", "JM", "GB"],
     },
   ],
   methodologyNote:

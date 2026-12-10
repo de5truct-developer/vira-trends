@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "original song or audio source",
@@ -77,15 +77,15 @@ export const featuredContentReport: TikTokReport = {
       growthMultiplier: 548,
       trust: "high",
       videoNum: 1032,
-      topCountries: ["MM", "PK", "MA", "AE", "ID"],
+      topCountries: ["PK", "MM", "ID"],
     },
     {
       topic: "Stream with Tako",
       subcategory: "Internet",
-      growthMultiplier: 455,
+      growthMultiplier: 522,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "MM", "IR", "UG", "ID"],
+      topCountries: ["BJ", "JP", "TH"],
     },
     {
       topic: "expression of something not working",

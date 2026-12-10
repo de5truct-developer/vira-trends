@@ -14,10 +14,10 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "acts of kindness between strangers",
@@ -31,14 +31,14 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 61,
       trust: "high",
       videoNum: 128,
-      topCountries: ["MX", "US", "PE", "CO", "AR"],
+      topCountries: ["US", "MX", "PE", "CO", "AR"],
     },
     {
       topic: "elderly dancers and folk dance performances",
       growthMultiplier: 10,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "AR", "ES"],
+      topCountries: ["MX", "US", "ES", "CO", "AR"],
     },
     {
       topic: "celebrity samba dance performances",
@@ -52,7 +52,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 9,
       trust: "high",
       videoNum: null,
-      topCountries: ["EG", "MX", "BR", "CO", "PE"],
+      topCountries: ["US", "EG", "MX", "BR", "CO"],
     },
     {
       topic: "New Year 2026 celebrations and countdown",

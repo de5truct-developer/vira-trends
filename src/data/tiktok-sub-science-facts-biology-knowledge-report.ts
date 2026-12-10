@@ -14,11 +14,18 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
+    {
+      topic: "dingo animal definition and meaning",
+      growthMultiplier: 5284,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "ZA", "DE"],
+    },
     {
       topic: "Snow and Tigris relationship and actions",
       growthMultiplier: 1212,
@@ -32,6 +39,13 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "ID", "MX"],
+    },
+    {
+      topic: "pop music celebrity profiles",
+      growthMultiplier: 324,
+      trust: "high",
+      videoNum: 963,
+      topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
       topic: "Shark eyes",
@@ -48,18 +62,18 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "CA", "PL"],
     },
     {
+      topic: "giant pop star",
+      growthMultiplier: 109,
+      trust: "high",
+      videoNum: 683,
+      topCountries: ["US", "GB", "DE", "FR", "IT"],
+    },
+    {
       topic: "pterosaurs and pterodactyl facts",
       growthMultiplier: 98,
       trust: "high",
       videoNum: 708,
-      topCountries: ["US", "GB", "PH", "DE", "NL"],
-    },
-    {
-      topic: "Amber snail",
-      growthMultiplier: 89,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "ZA", "NG"],
+      topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
       topic: "cherokee lizard original",
@@ -75,25 +89,11 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "ZA", "MX", "CA"],
     },
-    {
-      topic: "armadillo animal facts and identification",
-      growthMultiplier: 69,
-      trust: "high",
-      videoNum: 410,
-      topCountries: ["PH", "US", "NL", "SE"],
-    },
-    {
-      topic: "axolotl development and changes in appearance",
-      growthMultiplier: 68,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "PH", "GB"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Snow and Tigris relationship and actions",
+    topic: "dingo animal definition and meaning",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

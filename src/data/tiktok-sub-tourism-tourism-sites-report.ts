@@ -14,10 +14,10 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Comparación de parques y castillos Disney",
@@ -59,7 +59,7 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1110,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PT", "GB", "RO", "DE"],
+      topCountries: ["US", "DE", "PT", "GB", "RO"],
     },
     {
       topic: "sea glass beach travel information",
@@ -80,14 +80,14 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 885,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "MX", "VI"],
+      topCountries: ["US", "PR", "GT", "VI"],
     },
     {
       topic: "scenic natural landscapes and outdoor destinations",
       growthMultiplier: 745,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "PR", "NZ"],
+      topCountries: ["US", "AU", "CA", "PH", "SA"],
     },
   ],
   methodologyNote:

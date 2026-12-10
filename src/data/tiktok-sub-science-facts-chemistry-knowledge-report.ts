@@ -14,24 +14,24 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
-    {
-      topic: "is perpetual stew safe",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "PH", "NZ"],
-    },
     {
       topic: "Qué explica el crecimiento de Apple",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["VN", "ID", "US", "BR", "MX"],
+    },
+    {
+      topic: "functional groups organic chemistry",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 288,
+      topCountries: ["PH", "CA", "ZA", "PK", "MY"],
     },
     {
       topic: "gene expression mechanisms and protein synthesis",
@@ -48,25 +48,11 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "AU", "CA", "PH", "ZA"],
     },
     {
-      topic: "functional groups organic chemistry",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 288,
-      topCountries: ["PH", "CA", "ZA", "PK", "MY"],
-    },
-    {
       topic: "inorganic chemistry",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 826,
       topCountries: ["PH", "MY", "ZA", "PK", "KE"],
-    },
-    {
-      topic: "colossal bioscience",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 386,
-      topCountries: ["US", "ID", "MX", "PH", "PE"],
     },
     {
       topic: "how the paperfuge actually works",
@@ -89,11 +75,18 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       videoNum: 172,
       topCountries: ["US", "GB", "PH", "ID", "BR"],
     },
+    {
+      topic: "colossal bioscience",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 386,
+      topCountries: ["US", "ID", "MX", "PH", "PE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "is perpetual stew safe",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Qué explica el crecimiento de Apple",
+    audience: "female 18-24, Vietnam (dominant segment, snapshot at collection date)",
   },
 };

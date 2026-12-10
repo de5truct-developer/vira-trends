@@ -14,10 +14,10 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "sports themed advertisement clips",
@@ -30,8 +30,8 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       topic: "holiday gift ideas for running enthusiasts",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: 292,
-      topCountries: ["US", "PR", "CA", "PH", "AU"],
+      videoNum: null,
+      topCountries: ["US", "PR", "PH", "CA", "AU"],
     },
     {
       topic: "runner christmas gifts",
@@ -55,6 +55,13 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "IT", "PH", "FR", "GB"],
     },
     {
+      topic: "fitness influencer early workout footage",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BR", "AO", "MZ", "PY", "VE"],
+    },
+    {
       topic: "porters",
       growthMultiplier: 2,
       trust: "high",
@@ -66,7 +73,7 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PH", "BR", "GB", "MY"],
+      topCountries: ["US", "ID", "PH", "GB", "BR"],
     },
     {
       topic: "The Crew 2024 content",
@@ -81,13 +88,6 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "CA", "NZ", "PH"],
-    },
-    {
-      topic: "تصميم كره قدم",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 6880,
-      topCountries: ["IQ", "YE", "EG", "SA"],
     },
   ],
   methodologyNote:

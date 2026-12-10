@@ -14,23 +14,23 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "megan and daniel radcliffe",
       growthMultiplier: 1280,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "FR", "BR", "PH"],
+      topCountries: ["US", "GB", "FR", "BR", "ZA"],
     },
     {
       topic: "hailey bieber interview",
       growthMultiplier: 759,
       trust: "high",
-      videoNum: 12496,
+      videoNum: 14414,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -38,7 +38,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       growthMultiplier: 757,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "ID", "PH"],
+      topCountries: ["US", "PR", "PH", "ID"],
     },
     {
       topic: "jensen huang and wife",
@@ -76,18 +76,18 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topCountries: ["TR", "TH", "PH", "ID", "US"],
     },
     {
+      topic: "rdj and pedro pascal",
+      growthMultiplier: 36,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "GB", "MY"],
+    },
+    {
       topic: "brooke averick and connor wood",
       growthMultiplier: 28,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "GB", "NZ"],
-    },
-    {
-      topic: "what happened with russell brand",
-      growthMultiplier: 24,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "CA", "TH"],
     },
   ],
   methodologyNote:

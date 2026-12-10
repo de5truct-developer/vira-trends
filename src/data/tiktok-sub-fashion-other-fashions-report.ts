@@ -14,10 +14,10 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "social media personality piercing styles",
@@ -30,7 +30,7 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       topic: "hairstyle changes and appearance transformation",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 288,
+      videoNum: null,
       topCountries: ["ID", "MY", "MM", "TH"],
     },
     {
@@ -38,6 +38,20 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 933,
+      topCountries: ["DE", "US", "GB", "IT", "FR"],
+    },
+    {
+      topic: "imagining oneself as a fashion model",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["DE", "US", "GB", "IT", "FR"],
+    },
+    {
+      topic: "being a model fantasies",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
       topCountries: ["DE", "US", "GB", "IT", "FR"],
     },
     {
@@ -52,7 +66,7 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 519,
-      topCountries: ["US", "NG", "ZA", "PR", "GH"],
+      topCountries: ["US", "NG", "ZA", "MN", "PR"],
     },
     {
       topic: "90s minimalism",

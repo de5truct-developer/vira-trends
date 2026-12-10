@@ -14,10 +14,10 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -59,14 +59,14 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 443,
       trust: "high",
       videoNum: 746,
-      topCountries: ["US", "GB", "DE", "IT", "MX"],
+      topCountries: ["US", "GB", "IT", "DE", "MX"],
     },
     {
       topic: "video game character screaming scenes",
       growthMultiplier: 179,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "PH", "CA", "PR"],
+      topCountries: ["US", "PH", "PR", "BR", "CA"],
     },
     {
       topic: "GTA 6 gameplay and pricing humor",
@@ -87,7 +87,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 79,
       trust: "high",
       videoNum: 477,
-      topCountries: ["IT", "US", "IQ", "FR", "SA"],
+      topCountries: ["IT", "US", "FR", "IQ", "EG"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const cultureReport: TikTokReport = {
   category: "Culture",
   region: "global",
-  computedAt: "2026-12-08T06:19:39Z",
+  computedAt: "2026-12-09T12:43:59Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   topics: [
     {
       topic: "Odysseus identity reveal scene",
@@ -68,7 +68,7 @@ export const cultureReport: TikTokReport = {
       subcategory: "Traditions and Culture",
       growthMultiplier: 123,
       trust: "high",
-      videoNum: null,
+      videoNum: 409,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
     {
@@ -77,14 +77,14 @@ export const cultureReport: TikTokReport = {
       growthMultiplier: 84,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "MX", "PH"],
+      topCountries: ["US", "GB", "MX", "DE", "CA"],
     },
     {
       topic: "Christmas gift lists and ideas",
       subcategory: "Traditions and Culture",
       growthMultiplier: 57,
       trust: "high",
-      videoNum: 667,
+      videoNum: 675,
       topCountries: ["US", "GB", "CA", "IE", "AU"],
     },
     {
@@ -93,7 +93,7 @@ export const cultureReport: TikTokReport = {
       growthMultiplier: 57,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA"],
+      topCountries: ["US", "PH", "CA", "DE"],
     },
   ],
   methodologyNote:
