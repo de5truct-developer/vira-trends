@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ngCountryReport: TikTokCountryReport = {
   country: "Nigeria",
   countryCode: "NG",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "Later segments of multipart interviews",
@@ -66,7 +66,7 @@ export const ngCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 64,
       trust: "high",
-      videoNum: 808,
+      videoNum: 811,
       topCountries: ["ZA", "NG", "KE", "GH", "MY"],
     },
     {
@@ -97,13 +97,13 @@ export const ngCountryReport: TikTokCountryReport = {
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
     },
     {
-      topic: "mctominay bicycle kick",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 19,
+      topic: "intricate meaning",
+      category: "Education",
+      subcategory: "Language Learning",
+      growthMultiplier: 22,
       trust: "high",
-      videoNum: 3501,
-      topCountries: ["GB", "NG", "US", "DE", "ZA"],
+      videoNum: 233,
+      topCountries: ["US", "PH", "GB", "NG", "CA"],
     },
   ],
   methodologyNote:

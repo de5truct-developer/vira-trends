@@ -10,19 +10,11 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
-    {
-      topic: "original song or audio source",
-      subcategory: "Trends/Challenges",
-      growthMultiplier: 9403,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "DE", "AU"],
-    },
     {
       topic: "memes about waiting for fast food",
       subcategory: "Trends/Challenges",
@@ -32,9 +24,9 @@ export const featuredContentReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "PH", "CA"],
     },
     {
-      topic: "original audio identification from quoted lyrics",
+      topic: "original song or audio source",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 3264,
+      growthMultiplier: 8118,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
@@ -42,7 +34,7 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "sleep inducing ASMR sounds and tingles",
       subcategory: "Audio/BGM",
-      growthMultiplier: 2274,
+      growthMultiplier: 2256,
       trust: "high",
       videoNum: 792,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -50,7 +42,7 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "relaxing ASMR sounds for deep sleep",
       subcategory: "ASMR",
-      growthMultiplier: 1596,
+      growthMultiplier: 1588,
       trust: "high",
       videoNum: 300,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -66,18 +58,18 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "video funny video funny video funny video funny video funny video",
       subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 1018,
+      growthMultiplier: 947,
       trust: "high",
       videoNum: 881,
       topCountries: ["PK", "ID", "NP", "BD"],
     },
     {
-      topic: "Ben A Critic hotel review in Lumberton",
-      subcategory: "Internet",
-      growthMultiplier: 548,
+      topic: "bag contents and essentials videos",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 638,
       trust: "high",
-      videoNum: 1032,
-      topCountries: ["PK", "MM", "ID"],
+      videoNum: null,
+      topCountries: ["JP", "ID", "TH", "PH", "MY"],
     },
     {
       topic: "Stream with Tako",
@@ -86,6 +78,14 @@ export const featuredContentReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["BJ", "JP", "TH"],
+    },
+    {
+      topic: "Ben A Critic hotel review in Lumberton",
+      subcategory: "Internet",
+      growthMultiplier: 441,
+      trust: "high",
+      videoNum: 1032,
+      topCountries: ["PK", "MM", "ID"],
     },
     {
       topic: "expression of something not working",
@@ -99,7 +99,7 @@ export const featuredContentReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "original song or audio source",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "memes about waiting for fast food",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -55,6 +55,20 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "AU", "CA"],
     },
     {
+      topic: "group dance choreography ideas",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: 711,
+      topCountries: ["US", "MM", "PH", "MX", "ID"],
+    },
+    {
+      topic: "Macarena dance performances",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 928,
+      topCountries: ["MX", "US", "PE", "KR", "CO"],
+    },
+    {
       topic: "A2O Lite Neon Choreography",
       growthMultiplier: 12,
       trust: "high",
@@ -69,25 +83,11 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "PH", "US", "AR", "ID"],
     },
     {
-      topic: "Macarena dance performances",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: 928,
-      topCountries: ["MX", "US", "PE", "KR", "CO"],
-    },
-    {
       topic: "magnetic choreo james",
       growthMultiplier: 11,
       trust: "high",
       videoNum: 184,
       topCountries: ["ID", "PH", "MY", "VN"],
-    },
-    {
-      topic: "hoot hoot snsd dance",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 393,
-      topCountries: ["ID", "PH", "TH", "MY", "VN"],
     },
   ],
   methodologyNote:

@@ -10,34 +10,18 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
-    {
-      topic: "CampusDriver",
-      subcategory: "Special Work Types",
-      growthMultiplier: 1874,
-      trust: "high",
-      videoNum: 700,
-      topCountries: ["BR", "TR", "SA", "MX", "EG"],
-    },
     {
       topic: "career types and personal job fit",
       subcategory: "Working Industry Market",
       growthMultiplier: 1387,
       trust: "high",
-      videoNum: null,
+      videoNum: 409,
       topCountries: ["PK", "BD", "ZA", "LK"],
-    },
-    {
-      topic: "student funding and early career opportunities",
-      subcategory: "Special Work Types",
-      growthMultiplier: 1262,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BR", "TR", "SA", "MX", "US"],
     },
     {
       topic: "CampusDriver platform information",
@@ -50,9 +34,9 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "dream job discovery and ideas",
       subcategory: "Working Industry Market",
-      growthMultiplier: 1094,
+      growthMultiplier: 1030,
       trust: "high",
-      videoNum: 213,
+      videoNum: 276,
       topCountries: ["US", "PH", "CA", "AU", "VN"],
     },
     {
@@ -72,20 +56,20 @@ export const workplaceReport: TikTokReport = {
       topCountries: ["MX", "CO", "CL", "AR", "PE"],
     },
     {
+      topic: "discovering ideal careers and dream jobs",
+      subcategory: "Special Work Types",
+      growthMultiplier: 474,
+      trust: "high",
+      videoNum: 4377,
+      topCountries: ["VN", "US", "PH", "ID", "MX"],
+    },
+    {
       topic: "social media\\'s role in reality casting",
       subcategory: "Special Work Types",
       growthMultiplier: 468,
       trust: "high",
       videoNum: null,
       topCountries: ["KE", "TZ", "ZA", "NG", "AL"],
-    },
-    {
-      topic: "discovering ideal careers and dream jobs",
-      subcategory: "Special Work Types",
-      growthMultiplier: 448,
-      trust: "high",
-      videoNum: 4377,
-      topCountries: ["VN", "US", "PH", "ID", "MX"],
     },
     {
       topic: "fast food executive interview insights",
@@ -95,11 +79,27 @@ export const workplaceReport: TikTokReport = {
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PR"],
     },
+    {
+      topic: "“My dream job”",
+      subcategory: "Working Industry Market",
+      growthMultiplier: 416,
+      trust: "high",
+      videoNum: 531,
+      topCountries: ["US", "PH", "CA", "ID", "AU"],
+    },
+    {
+      topic: "Later segments of multipart interviews",
+      subcategory: "Workplace Skills",
+      growthMultiplier: 303,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "NG", "GB"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "CampusDriver",
-    audience: "female 18-24, Brazil (dominant segment, snapshot at collection date)",
+    topic: "career types and personal job fit",
+    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
   },
 };

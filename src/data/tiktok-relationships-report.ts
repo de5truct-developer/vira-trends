@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "social media streaks with romantic interests",
@@ -34,7 +34,7 @@ export const relationshipsReport: TikTokReport = {
     {
       topic: "gift exchange ideas for gatherings",
       subcategory: "Gifts/Presents",
-      growthMultiplier: 68,
+      growthMultiplier: 81,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MX", "MY"],
@@ -72,28 +72,28 @@ export const relationshipsReport: TikTokReport = {
       topCountries: ["US", "AU", "CA", "ZA", "JM"],
     },
     {
-      topic: "gray rock communication technique",
-      subcategory: "Psychology",
-      growthMultiplier: 35,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "KE", "ZA", "CA", "NG"],
-    },
-    {
-      topic: "safe words y palabras de seguridad",
-      subcategory: "Relationship Knowledge",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "SA", "US", "LS", "PH"],
-    },
-    {
       topic: "Football-inspired mindset and mentality",
       subcategory: "Psychology",
       growthMultiplier: 18,
       trust: "high",
       videoNum: null,
       topCountries: ["MY", "BN", "SG", "ID", "EG"],
+    },
+    {
+      topic: "themed holiday gift exchange ideas",
+      subcategory: "Gifts/Presents",
+      growthMultiplier: 18,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PE", "MX", "EC", "VE", "JP"],
+    },
+    {
+      topic: "Teorías populares sobre las relaciones amorosas",
+      subcategory: "Relationship Knowledge",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "ZA", "DE"],
     },
   ],
   methodologyNote:

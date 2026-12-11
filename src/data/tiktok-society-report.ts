@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "HurricaneSeason",
+      subcategory: "Society News",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 992,
+      topCountries: ["US", "PH", "GB", "MX"],
+    },
     {
       topic: "SocialMediaSafety",
       subcategory: "Society News",
@@ -87,19 +95,11 @@ export const societyReport: TikTokReport = {
       videoNum: null,
       topCountries: ["US", "PH", "CA", "ID", "AU"],
     },
-    {
-      topic: "StreetVendor",
-      subcategory: "Society News",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "SocialMediaSafety",
-    audience: "unknown 25-34, Italy (dominant segment, snapshot at collection date)",
+    topic: "HurricaneSeason",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

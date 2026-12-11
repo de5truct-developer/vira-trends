@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "dingo animal definition and meaning",
@@ -26,10 +26,18 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "electronic musical instruments and gear",
       subcategory: "Music Teaching",
-      growthMultiplier: 2691,
+      growthMultiplier: 3895,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "GB", "MY"],
+    },
+    {
+      topic: "pigeon nursery rhyme videos",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 1247,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "BR", "ID", "MX"],
     },
     {
       topic: "Snow and Tigris relationship and actions",
@@ -40,12 +48,12 @@ export const scienceFactsReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "CA", "IE"],
     },
     {
-      topic: "pigeon nursery rhyme videos",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 1161,
+      topic: "predictions for life in 2030",
+      subcategory: "Prophecies",
+      growthMultiplier: 328,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "BR", "ID", "MX"],
+      videoNum: 184,
+      topCountries: ["ZA", "MX", "CO", "AR"],
     },
     {
       topic: "pop music celebrity profiles",
@@ -58,10 +66,18 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "Russian rock song recordings",
       subcategory: "Shopping",
-      growthMultiplier: 183,
+      growthMultiplier: 186,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "VN", "PH", "MY", "TH"],
+    },
+    {
+      topic: "duendes in real life",
+      subcategory: "Unresolved Mysteries",
+      growthMultiplier: 180,
+      trust: "high",
+      videoNum: 1027,
+      topCountries: ["US", "ZA", "NG", "CA", "KE"],
     },
     {
       topic: "Shark eyes",
@@ -70,22 +86,6 @@ export const scienceFactsReport: TikTokReport = {
       trust: "high",
       videoNum: 916,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
-      topic: "duendes in real life",
-      subcategory: "Unresolved Mysteries",
-      growthMultiplier: 155,
-      trust: "high",
-      videoNum: 1027,
-      topCountries: ["US", "ZA", "NG", "CA", "KE"],
-    },
-    {
-      topic: "imágenes reales de olas gigantes",
-      subcategory: "Geology Knowledge",
-      growthMultiplier: 154,
-      trust: "high",
-      videoNum: 607,
-      topCountries: ["US", "PH", "CA", "AU", "ZA"],
     },
     {
       topic: "skin ulcer causes and symptoms",

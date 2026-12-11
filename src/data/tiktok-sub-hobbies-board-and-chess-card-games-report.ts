@@ -14,10 +14,10 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "king mechanics in strategy board games",
@@ -42,17 +42,10 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "chess insights content creation trends",
-      growthMultiplier: 141,
+      growthMultiplier: 145,
       trust: "high",
       videoNum: 346,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
-    },
-    {
-      topic: "viral streamer chess gameplay trend",
-      growthMultiplier: 59,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "MY", "ID"],
     },
     {
       topic: "Danish Gambit chess opening",
@@ -60,6 +53,13 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "US", "PH", "MY", "GB"],
+    },
+    {
+      topic: "viral streamer chess gameplay trend",
+      growthMultiplier: 47,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "ID"],
     },
     {
       topic: "chess openings strategies and rankings",
@@ -83,11 +83,11 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "VN", "BR"],
     },
     {
-      topic: "chess openings and playing strategies",
-      growthMultiplier: 21,
+      topic: "chess effects on brain function",
+      growthMultiplier: 20,
       trust: "high",
-      videoNum: 435,
-      topCountries: ["ID", "PH", "US", "MY", "BR"],
+      videoNum: null,
+      topCountries: ["PH", "US", "MY", "ID", "CA"],
     },
   ],
   methodologyNote:

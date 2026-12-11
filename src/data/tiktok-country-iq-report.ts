@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const iqCountryReport: TikTokCountryReport = {
   country: "Iraq",
   countryCode: "IQ",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "gta 6 night club",
@@ -97,13 +97,13 @@ export const iqCountryReport: TikTokCountryReport = {
       topCountries: ["SA", "IQ", "EG", "TR", "DZ"],
     },
     {
-      topic: "How i test perfume longevity",
+      topic: "style planning hacks for busy days",
       category: "Fashion",
-      subcategory: "Fashion Products",
+      subcategory: "Fashion Tutorials",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 413,
-      topCountries: ["EG", "SA", "IQ", "DZ"],
+      videoNum: null,
+      topCountries: ["FR", "GB", "US", "MX", "IQ"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "where is dad peekaboo messy",
@@ -34,7 +34,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "when i think about having babies",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 140,
+      growthMultiplier: 148,
       trust: "high",
       videoNum: 612,
       topCountries: ["US", "GB", "AU", "BR", "CA"],
@@ -42,7 +42,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "easy feeding finds for parents",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 24,
+      growthMultiplier: 22,
       trust: "high",
       videoNum: 322,
       topCountries: ["PK", "US", "PH", "NP"],
@@ -58,18 +58,10 @@ export const parentingReport: TikTokReport = {
     {
       topic: "children\\'s entertainer videos and viral memes",
       subcategory: "Child Education",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PL", "DE"],
-    },
-    {
-      topic: "christmas ideas for 5 y old boy",
-      subcategory: "Maternal and Infant Care",
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
-      topCountries: ["US"],
+      topCountries: ["US", "GB", "CA", "PL", "DE"],
     },
     {
       topic: "orphanage babies",
@@ -94,6 +86,14 @@ export const parentingReport: TikTokReport = {
       trust: "high",
       videoNum: 867,
       topCountries: ["GB", "US", "FR", "IT", "DE"],
+    },
+    {
+      topic: "Bebe kids",
+      subcategory: "Maternal and Infant Care",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1100,
+      topCountries: ["US", "DZ", "MA", "SN"],
     },
   ],
   methodologyNote:

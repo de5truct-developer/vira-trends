@@ -14,10 +14,10 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "school camp packing essentials",
@@ -37,7 +37,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topic: "Winter camp",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 895,
+      videoNum: 905,
       topCountries: ["MX", "PE", "EC", "GT", "CO"],
     },
     {

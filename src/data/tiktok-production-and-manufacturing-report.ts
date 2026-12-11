@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "worst termite inspection",
@@ -46,6 +46,14 @@ export const productionAndManufacturingReport: TikTokReport = {
       trust: "high",
       videoNum: 1111,
       topCountries: ["PH", "MM", "MY", "TH", "ID"],
+    },
+    {
+      topic: "demo ideas that make products sell",
+      subcategory: "Production and Manufacturing - Others",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 213,
+      topCountries: ["MX", "AR", "PE", "CO", "EC"],
     },
     {
       topic: "how products move through production",
@@ -84,7 +92,7 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Manufacturing Industry",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: 1014,
+      videoNum: 1026,
       topCountries: ["MM", "JP", "PK", "ID", "TH"],
     },
   ],

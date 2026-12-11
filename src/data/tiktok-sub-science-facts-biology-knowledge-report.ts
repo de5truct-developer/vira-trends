@@ -14,10 +14,10 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "dingo animal definition and meaning",
@@ -27,18 +27,18 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "ZA", "DE"],
     },
     {
+      topic: "pigeon nursery rhyme videos",
+      growthMultiplier: 1247,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "BR", "ID", "MX"],
+    },
+    {
       topic: "Snow and Tigris relationship and actions",
       growthMultiplier: 1212,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "CA", "IE"],
-    },
-    {
-      topic: "pigeon nursery rhyme videos",
-      growthMultiplier: 1161,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "BR", "ID", "MX"],
     },
     {
       topic: "pop music celebrity profiles",
@@ -65,7 +65,7 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "giant pop star",
       growthMultiplier: 109,
       trust: "high",
-      videoNum: 683,
+      videoNum: 704,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -83,11 +83,11 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU"],
     },
     {
-      topic: "carnation flower and plant information",
-      growthMultiplier: 74,
+      topic: "axolotl development and changes in appearance",
+      growthMultiplier: 76,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ZA", "MX", "CA"],
+      topCountries: ["US", "CA", "AU", "PH", "GB"],
     },
   ],
   methodologyNote:

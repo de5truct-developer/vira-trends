@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const coCountryReport: TikTokCountryReport = {
   country: "Colombia",
   countryCode: "CO",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "online shopping expectations versus delivered products",
@@ -30,8 +30,17 @@ export const coCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 42,
       trust: "high",
-      videoNum: 862,
+      videoNum: 865,
       topCountries: ["MX", "AR", "VE", "CO"],
+    },
+    {
+      topic: "social media streaks with romantic interests",
+      category: "Relationship and Psychology",
+      subcategory: "Relationship Knowledge",
+      growthMultiplier: 37,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "GT", "AR", "EC"],
     },
     {
       topic: "smart ring review after daily use",
@@ -61,6 +70,15 @@ export const coCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PE", "MX", "ES", "CO"],
     },
     {
+      topic: "prince albret piercing",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 1094,
+      topCountries: ["US", "FR", "MX", "CO", "AR"],
+    },
+    {
       topic: "elderly dancers and folk dance performances",
       category: "Dance",
       subcategory: "Other Dance Content",
@@ -79,25 +97,7 @@ export const coCountryReport: TikTokCountryReport = {
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {
-      topic: "prince albret piercing",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 1087,
-      topCountries: ["US", "FR", "MX", "CO", "AR"],
-    },
-    {
       topic: "Suzuki vehicle models and gaming appearances",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "ES", "CL", "CO"],
-    },
-    {
-      topic: "Suzuki sporty car models",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
       growthMultiplier: 9,

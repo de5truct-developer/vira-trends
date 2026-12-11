@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const untitledReport: TikTokReport = {
   category: "",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "dream face glow up",
@@ -30,14 +30,6 @@ export const untitledReport: TikTokReport = {
       trust: "high",
       videoNum: 725,
       topCountries: ["US", "PH", "AU", "CA", "ID"],
-    },
-    {
-      topic: "content to post on tiktok",
-      subcategory: "Uncategorized",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 327849,
-      topCountries: ["ID", "MY", "PK", "NP", "PH"],
     },
     {
       topic: "carousel app for ig",
@@ -94,6 +86,14 @@ export const untitledReport: TikTokReport = {
       trust: "high",
       videoNum: 450,
       topCountries: ["US", "ZA", "AU", "PH", "CA"],
+    },
+    {
+      topic: "fully furnished apartment",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1155,
+      topCountries: ["ZA", "MY", "GH", "NG", "MM"],
     },
   ],
   methodologyNote:

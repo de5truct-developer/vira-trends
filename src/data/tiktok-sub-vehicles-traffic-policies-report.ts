@@ -14,10 +14,10 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "byd in america",
@@ -28,10 +28,17 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "traffic break",
-      growthMultiplier: 5,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 958,
       topCountries: ["US", "CA", "PH", "MX", "MY"],
+    },
+    {
+      topic: "viral child traffic directing videos",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "GU"],
     },
     {
       topic: "traffic awareness",
@@ -45,7 +52,7 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "IT", "GB", "MY", "FR"],
+      topCountries: ["GB", "MX", "IT", "MY", "TH"],
     },
     {
       topic: "ways to avoid car fraud",
@@ -74,13 +81,6 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["SA", "SD", "KW", "IQ"],
-    },
-    {
-      topic: "fuel economy in everyday driving",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "ZW", "KE", "ZM", "JP"],
     },
     {
       topic: "driver adjustments for more forgiveness",

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "gta 6 night club",
@@ -40,7 +40,7 @@ export const egCountryReport: TikTokCountryReport = {
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
-      topCountries: ["EG", "PH", "ID", "VN", "SA"],
+      topCountries: ["US", "EG", "SA", "BR", "VN"],
     },
     {
       topic: "six seas",
@@ -52,13 +52,13 @@ export const egCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "EG", "PK", "SA"],
     },
     {
-      topic: "Amazon shopping finds and wishlist ideas",
+      topic: "online marketplace shopping and fashion storefronts",
       category: "Science and Technology",
       subcategory: "Internet",
       growthMultiplier: 11,
       trust: "high",
-      videoNum: 348,
-      topCountries: ["EG", "SA", "AE", "TR"],
+      videoNum: 324,
+      topCountries: ["US", "EG", "SA", "AE"],
     },
     {
       topic: "online retail shopping",
@@ -79,15 +79,6 @@ export const egCountryReport: TikTokCountryReport = {
       topCountries: ["EG", "SA", "AE", "TR"],
     },
     {
-      topic: "online marketplace shopping and fashion storefronts",
-      category: "Science and Technology",
-      subcategory: "Internet",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 324,
-      topCountries: ["US", "EG", "SA", "AE"],
-    },
-    {
       topic: "Honda scooter livery designs",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
@@ -104,6 +95,15 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "PH", "MY", "EG"],
+    },
+    {
+      topic: "Amazon shopping finds and wishlist ideas",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 348,
+      topCountries: ["EG", "SA", "AE", "ET"],
     },
   ],
   methodologyNote:

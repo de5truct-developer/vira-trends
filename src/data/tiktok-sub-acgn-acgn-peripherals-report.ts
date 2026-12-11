@@ -14,11 +14,18 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "elsa frozen cosplay dress",
+      growthMultiplier: 150,
+      trust: "high",
+      videoNum: 276,
+      topCountries: ["US", "PH", "MX", "BR", "ID"],
+    },
     {
       topic: "fushiguro costume",
       growthMultiplier: 4,
@@ -45,7 +52,7 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "MY", "PH", "TH"],
+      topCountries: ["US", "TH", "ID", "PH"],
     },
     {
       topic: "cipher cosplay",
@@ -82,18 +89,11 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
-    {
-      topic: "ladybug on shirt original",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 757,
-      topCountries: ["US", "ID", "PH", "BR", "MX"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "fushiguro costume",
+    topic: "elsa frozen cosplay dress",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

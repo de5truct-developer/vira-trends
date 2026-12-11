@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "merilee hunger games",
+      subcategory: "Films and TVs",
+      growthMultiplier: 3561,
+      trust: "high",
+      videoNum: 330,
+      topCountries: ["US", "ES", "PH", "AU", "PR"],
+    },
     {
       topic: "Hunger Games character information",
       subcategory: "Films and TVs",
@@ -24,28 +32,12 @@ export const entertainmentReport: TikTokReport = {
       topCountries: ["US", "GB", "PH", "MX", "FR"],
     },
     {
-      topic: "ClashingThroughTheSnow",
-      subcategory: "Films and TVs",
-      growthMultiplier: 2527,
-      trust: "high",
-      videoNum: 591,
-      topCountries: ["US", "ID", "GB", "PH", "CA"],
-    },
-    {
       topic: "megan and daniel radcliffe",
       subcategory: "Celebrity Entertainment",
-      growthMultiplier: 1280,
+      growthMultiplier: 1276,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "FR", "BR", "ZA"],
-    },
-    {
-      topic: "hailey bieber interview",
-      subcategory: "Celebrity Entertainment",
-      growthMultiplier: 759,
-      trust: "high",
-      videoNum: 14414,
-      topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
       topic: "josh hutcherson whistle memes",
@@ -80,6 +72,14 @@ export const entertainmentReport: TikTokReport = {
       topCountries: ["US", "CA", "PH", "ID", "MX"],
     },
     {
+      topic: "kylie and malia space between",
+      subcategory: "Films and TVs",
+      growthMultiplier: 261,
+      trust: "high",
+      videoNum: 3827,
+      topCountries: ["US", "ZA", "CA", "AU", "GB"],
+    },
+    {
       topic: "wellie hunger games",
       subcategory: "Films and TVs",
       growthMultiplier: 259,
@@ -88,18 +88,18 @@ export const entertainmentReport: TikTokReport = {
       topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
-      topic: "clashing through the snow",
-      subcategory: "Films and TVs",
-      growthMultiplier: 257,
+      topic: "hailey bieber interview",
+      subcategory: "Celebrity Entertainment",
+      growthMultiplier: 203,
       trust: "high",
-      videoNum: 565,
-      topCountries: ["US", "GB", "DE", "ID", "PH"],
+      videoNum: 16940,
+      topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Hunger Games character information",
+    topic: "merilee hunger games",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

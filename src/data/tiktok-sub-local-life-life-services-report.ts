@@ -14,10 +14,10 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "lotus nail style and salons",
@@ -28,17 +28,24 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "celebrity reality show format explained",
-      growthMultiplier: 55,
+      growthMultiplier: 87,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "GT", "PE", "EC"],
     },
     {
       topic: "self-service photo studio trends",
-      growthMultiplier: 39,
+      growthMultiplier: 40,
       trust: "high",
       videoNum: 1971,
-      topCountries: ["ID", "PH", "US", "MY", "VN"],
+      topCountries: ["PH", "ID", "US", "MY", "VN"],
+    },
+    {
+      topic: "self-service portrait photography trends",
+      growthMultiplier: 40,
+      trust: "high",
+      videoNum: 1975,
+      topCountries: ["PH", "ID", "US", "MY", "VN"],
     },
     {
       topic: "photoshoot concepts and inspiration",
@@ -51,7 +58,7 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topic: "Christmas decorations and advent calendar products",
       growthMultiplier: 16,
       trust: "high",
-      videoNum: null,
+      videoNum: 443,
       topCountries: ["US", "MX", "VE", "PH"],
     },
     {
@@ -81,13 +88,6 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 547,
       topCountries: ["ID", "PH", "MM", "MY", "TH"],
-    },
-    {
-      topic: "bedroom birthday decorations and surprise setups",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "NG", "ZA", "AU", "NP"],
     },
   ],
   methodologyNote:

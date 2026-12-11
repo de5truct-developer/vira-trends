@@ -14,11 +14,18 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "merilee hunger games",
+      growthMultiplier: 3561,
+      trust: "high",
+      videoNum: 330,
+      topCountries: ["US", "ES", "PH", "AU", "PR"],
+    },
     {
       topic: "Hunger Games character information",
       growthMultiplier: 2560,
@@ -27,11 +34,11 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "MX", "FR"],
     },
     {
-      topic: "ClashingThroughTheSnow",
-      growthMultiplier: 2527,
+      topic: "kylie and malia space between",
+      growthMultiplier: 261,
       trust: "high",
-      videoNum: 591,
-      topCountries: ["US", "ID", "GB", "PH", "CA"],
+      videoNum: 3827,
+      topCountries: ["US", "ZA", "CA", "AU", "GB"],
     },
     {
       topic: "wellie hunger games",
@@ -42,14 +49,21 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "clashing through the snow",
-      growthMultiplier: 257,
+      growthMultiplier: 186,
       trust: "high",
       videoNum: 565,
       topCountries: ["US", "GB", "DE", "ID", "PH"],
     },
     {
-      topic: "The body ",
+      topic: "nia winning 1st place",
       growthMultiplier: 150,
+      trust: "high",
+      videoNum: 572,
+      topCountries: ["US", "GB", "CA", "AU", "PR"],
+    },
+    {
+      topic: "The body ",
+      growthMultiplier: 145,
       trust: "high",
       videoNum: 1182,
       topCountries: ["US", "GB", "DE", "FR", "CA"],
@@ -75,25 +89,11 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       videoNum: 565,
       topCountries: ["US", "GB", "PH", "MX", "FR"],
     },
-    {
-      topic: "hunger games sunrise on the reaping review",
-      growthMultiplier: 38,
-      trust: "high",
-      videoNum: 507,
-      topCountries: ["US", "GB", "AU", "PH", "ID"],
-    },
-    {
-      topic: "Romantic Urdu gaanon ke bol",
-      growthMultiplier: 30,
-      trust: "high",
-      videoNum: 948,
-      topCountries: ["NP", "US", "PK", "GB", "BD"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Hunger Games character information",
+    topic: "merilee hunger games",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

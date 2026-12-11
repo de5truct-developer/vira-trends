@@ -14,18 +14,11 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
-    {
-      topic: "original song or audio source",
-      growthMultiplier: 9403,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "DE", "AU"],
-    },
     {
       topic: "memes about waiting for fast food",
       growthMultiplier: 8331,
@@ -34,11 +27,18 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "GB", "DE", "PH", "CA"],
     },
     {
-      topic: "original audio identification from quoted lyrics",
-      growthMultiplier: 3264,
+      topic: "original song or audio source",
+      growthMultiplier: 8118,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
+      topic: "2023 trends and recap",
+      growthMultiplier: 349,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "PE", "CL", "CO"],
     },
     {
       topic: "original pop song recordings",
@@ -77,7 +77,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "thats la peace original",
-      growthMultiplier: 38,
+      growthMultiplier: 41,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "FR", "ID"],
@@ -93,7 +93,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "original song or audio source",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "memes about waiting for fast food",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

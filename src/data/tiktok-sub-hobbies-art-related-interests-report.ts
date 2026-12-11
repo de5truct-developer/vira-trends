@@ -14,16 +14,16 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
-      topic: "color combination ideas and palettes",
-      growthMultiplier: 3108,
+      topic: "color palette combinations and inspiration",
+      growthMultiplier: 3440,
       trust: "high",
-      videoNum: null,
+      videoNum: 455,
       topCountries: ["US", "GB", "DE", "IT", "FR"],
     },
     {
@@ -37,7 +37,7 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topic: "personalized color palettes and styling inspiration",
       growthMultiplier: 803,
       trust: "high",
-      videoNum: null,
+      videoNum: 674,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -46,6 +46,13 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "PH", "GU", "CA"],
+    },
+    {
+      topic: "female musician portrait drawing tutorials",
+      growthMultiplier: 684,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "IT", "ID"],
     },
     {
       topic: "color combination ideas and tools",
@@ -63,7 +70,7 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "car drawing tutorials and ideas",
-      growthMultiplier: 510,
+      growthMultiplier: 459,
       trust: "high",
       videoNum: 352,
       topCountries: ["US", "VN", "PH", "PK"],
@@ -76,13 +83,6 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MX", "RU", "BR"],
     },
     {
-      topic: "how to draw sza original",
-      growthMultiplier: 384,
-      trust: "high",
-      videoNum: 765,
-      topCountries: ["US", "PH", "GB", "IT", "ID"],
-    },
-    {
       topic: "oil painting artworks",
       growthMultiplier: 304,
       trust: "high",
@@ -93,7 +93,7 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "color combination ideas and palettes",
+    topic: "color palette combinations and inspiration",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

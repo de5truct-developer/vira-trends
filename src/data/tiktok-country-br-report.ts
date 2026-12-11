@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "cute cartoon character calendars",
@@ -34,13 +34,13 @@ export const brCountryReport: TikTokCountryReport = {
       topCountries: ["US", "BR", "DE", "FR", "PH"],
     },
     {
-      topic: "student funding and early career opportunities",
-      category: "Workplace",
-      subcategory: "Special Work Types",
-      growthMultiplier: 119,
+      topic: "returning to school stories",
+      category: "Education",
+      subcategory: "Campus Life",
+      growthMultiplier: 123,
       trust: "high",
       videoNum: null,
-      topCountries: ["BR", "TR", "SA", "MX", "US"],
+      topCountries: ["US", "BR", "DE", "PH", "FR"],
     },
     {
       topic: "CampusDriver platform information",
@@ -79,6 +79,15 @@ export const brCountryReport: TikTokCountryReport = {
       topCountries: ["US", "BR", "ID", "VN", "TH"],
     },
     {
+      topic: "lunch my in city",
+      category: "Gourmet",
+      subcategory: "Offline Catering",
+      growthMultiplier: 63,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VN", "ID", "BR", "ZA", "PH"],
+    },
+    {
       topic: "dance tutorial choreography lessons",
       category: "Dance",
       subcategory: "Dance Tutorial",
@@ -95,15 +104,6 @@ export const brCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 237,
       topCountries: ["PH", "US", "MX", "ID", "BR"],
-    },
-    {
-      topic: "the frame",
-      category: "Household",
-      subcategory: "House Decoration",
-      growthMultiplier: 37,
-      trust: "high",
-      videoNum: 997,
-      topCountries: ["BR", "TH", "FR", "US", "MX"],
     },
   ],
   methodologyNote:

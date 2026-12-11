@@ -14,38 +14,31 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-20",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
-      topic: "behind-the-scenes video content",
-      growthMultiplier: 1106,
-      trust: "high",
-      videoNum: 677,
-      topCountries: ["US", "KE", "UG", "PK"],
-    },
-    {
       topic: "results of behind the scenes video",
-      growthMultiplier: 883,
+      growthMultiplier: 1066,
       trust: "high",
       videoNum: 728,
       topCountries: ["US", "BE", "DE", "NL"],
     },
     {
+      topic: "behind-the-scenes video content",
+      growthMultiplier: 1012,
+      trust: "high",
+      videoNum: 610,
+      topCountries: ["US", "KE", "UG", "PK"],
+    },
+    {
       topic: "tutorial efek video cinematic",
       growthMultiplier: 273,
       trust: "high",
-      videoNum: 421,
+      videoNum: 446,
       topCountries: ["ID", "MY", "EG", "TL"],
-    },
-    {
-      topic: "recording my face while using rose",
-      growthMultiplier: 178,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "MX", "BR"],
     },
     {
       topic: "cardboard camera craft ideas",
@@ -53,6 +46,20 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "GB", "SE", "PL", "US"],
+    },
+    {
+      topic: "men's photo pose ideas",
+      growthMultiplier: 109,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "MY", "VN"],
+    },
+    {
+      topic: "creating TikTok videos with viral potential",
+      growthMultiplier: 60,
+      trust: "high",
+      videoNum: 654,
+      topCountries: ["MX", "AR", "ID", "CO", "ES"],
     },
     {
       topic: "film book keeep",
@@ -76,13 +83,6 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "AU", "ZA"],
     },
     {
-      topic: "creative production process and finished results",
-      growthMultiplier: 27,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "GT", "CO"],
-    },
-    {
       topic: "photoshoot and picture pose ideas",
       growthMultiplier: 14,
       trust: "high",
@@ -93,7 +93,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "behind-the-scenes video content",
+    topic: "results of behind the scenes video",
     audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

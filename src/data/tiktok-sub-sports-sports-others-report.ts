@@ -14,10 +14,10 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "sports themed advertisement clips",
@@ -30,15 +30,22 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       topic: "holiday gift ideas for running enthusiasts",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: null,
+      videoNum: 292,
       topCountries: ["US", "PR", "PH", "CA", "AU"],
     },
     {
+      topic: "Christmas gift ideas for running enthusiasts",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: 300,
+      topCountries: ["US", "PR", "CA", "PH", "AU"],
+    },
+    {
       topic: "runner christmas gifts",
-      growthMultiplier: 9,
+      growthMultiplier: 12,
       trust: "high",
       videoNum: 292,
-      topCountries: ["US", "PR", "AU", "CA", "PH"],
+      topCountries: ["US", "PR", "AU", "PH", "CA"],
     },
     {
       topic: "FunnySports",
@@ -81,13 +88,6 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "IQ", "ID", "BD"],
-    },
-    {
-      topic: "sports themed social media content",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "CA", "NZ", "PH"],
     },
   ],
   methodologyNote:

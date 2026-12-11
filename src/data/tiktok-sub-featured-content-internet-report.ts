@@ -14,24 +14,24 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
-    {
-      topic: "Ben A Critic hotel review in Lumberton",
-      growthMultiplier: 548,
-      trust: "high",
-      videoNum: 1032,
-      topCountries: ["PK", "MM", "ID"],
-    },
     {
       topic: "Stream with Tako",
       growthMultiplier: 522,
       trust: "high",
       videoNum: null,
       topCountries: ["BJ", "JP", "TH"],
+    },
+    {
+      topic: "Ben A Critic hotel review in Lumberton",
+      growthMultiplier: 441,
+      trust: "high",
+      videoNum: 1032,
+      topCountries: ["PK", "MM", "ID"],
     },
     {
       topic: "brainstorm with tako",
@@ -69,13 +69,6 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "NP", "MM", "BD", "TH"],
     },
     {
-      topic: "laredo accent examples",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 2975,
-      topCountries: ["CA", "AU", "KZ", "RU", "SA"],
-    },
-    {
       topic: "understand trends with tako",
       growthMultiplier: 0,
       trust: "high",
@@ -89,11 +82,18 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       videoNum: 4942,
       topCountries: ["PK", "BD", "AF", "ID", "TW"],
     },
+    {
+      topic: "Choose with Tako",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 11655,
+      topCountries: ["PK", "BD", "MM", "LK", "BY"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Ben A Critic hotel review in Lumberton",
+    topic: "Stream with Tako",
     audience: "not enough audience data for this topic",
   },
 };

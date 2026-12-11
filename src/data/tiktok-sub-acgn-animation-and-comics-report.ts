@@ -14,10 +14,10 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "comic book collection appraisals on Pawn Stars",
@@ -48,15 +48,8 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "FR", "GB"],
     },
     {
-      topic: "godzila minus zero",
-      growthMultiplier: 614,
-      trust: "high",
-      videoNum: 1039,
-      topCountries: ["US", "DE", "MX", "GB", "PH"],
-    },
-    {
       topic: "Disney prince and princess personality matches",
-      growthMultiplier: 443,
+      growthMultiplier: 391,
       trust: "high",
       videoNum: 1094,
       topCountries: ["US", "PH", "GB", "ID", "DE"],
@@ -77,10 +70,17 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "season 7 episode 4 miraculous",
-      growthMultiplier: 219,
+      growthMultiplier: 255,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MX", "BR", "PL"],
+    },
+    {
+      topic: "jingle bells spongebob",
+      growthMultiplier: 160,
+      trust: "high",
+      videoNum: 292,
+      topCountries: ["US", "MX", "PH", "GB", "BR"],
     },
     {
       topic: "buddha vs 7 gods",

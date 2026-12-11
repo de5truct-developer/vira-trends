@@ -14,24 +14,31 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
-      topic: "sylvia plath oven explained",
-      growthMultiplier: 49,
+      topic: "significado y concepto de verity",
+      growthMultiplier: 11309,
       trust: "high",
-      videoNum: 2088,
-      topCountries: ["US", "GB", "CA", "DE", "PH"],
+      videoNum: 405,
+      topCountries: ["US", "BR", "PH", "MX", "VN"],
     },
     {
       topic: "odysseus strings the bow",
-      growthMultiplier: 48,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: 486,
       topCountries: ["US", "GB", "DE", "NL", "FR"],
+    },
+    {
+      topic: "sylvia plath oven explained",
+      growthMultiplier: 53,
+      trust: "high",
+      videoNum: 2088,
+      topCountries: ["US", "GB", "CA", "DE", "PH"],
     },
     {
       topic: "The Hunger Games character death scenes",
@@ -66,7 +73,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: 1211,
-      topCountries: ["PH", "US", "AU", "CA"],
+      topCountries: ["PH", "CA", "AU", "ID"],
     },
     {
       topic: "trystsixvenom",
@@ -82,18 +89,11 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "GB"],
     },
-    {
-      topic: "personalized books and book-themed gifts",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "sylvia plath oven explained",
-    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "significado y concepto de verity",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

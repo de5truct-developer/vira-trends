@@ -14,10 +14,10 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "AI tools and interactions in job interviews",
@@ -69,6 +69,13 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
+      topic: "AI job interview practice tools",
+      growthMultiplier: 101,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
+    },
+    {
       topic: "final interview questions and preparation",
       growthMultiplier: 86,
       trust: "high",
@@ -81,13 +88,6 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["FR", "GB", "DE", "IT", "ES"],
-    },
-    {
-      topic: "flight attendant announcement scripts",
-      growthMultiplier: 59,
-      trust: "high",
-      videoNum: 112,
-      topCountries: ["PH", "MM", "ID", "MY"],
     },
   ],
   methodologyNote:

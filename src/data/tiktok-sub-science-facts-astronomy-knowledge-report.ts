@@ -14,10 +14,10 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "retrograde in november 2026",
@@ -28,17 +28,10 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "knocking in space",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 389,
       topCountries: ["US", "PH", "GB", "ID", "MY"],
-    },
-    {
-      topic: "astronomy and astrology",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1413,
-      topCountries: ["US", "PH", "GB", "PL", "MM"],
     },
     {
       topic: "The moon?",
@@ -88,6 +81,13 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "PK", "ZA"],
+    },
+    {
+      topic: "200 million years ago",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 4073,
+      topCountries: ["PH", "ID", "MY", "US"],
     },
   ],
   methodologyNote:

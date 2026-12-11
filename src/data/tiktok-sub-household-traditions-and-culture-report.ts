@@ -14,16 +14,23 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "Christmas decoration trends and ideas",
+      growthMultiplier: 1251,
+      trust: "high",
+      videoNum: 1215,
+      topCountries: ["US", "PH", "MX", "CA"],
+    },
     {
       topic: "Christmas decoration shopping ideas",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: null,
+      videoNum: 221,
       topCountries: ["US", "PH", "GB", "ID", "AU"],
     },
     {
@@ -41,11 +48,18 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GE", "PH", "AM", "CA"],
     },
     {
-      topic: "Christmas homeware and festive decorating inspiration",
+      topic: "funny christmas decorations",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "AU", "CA", "PR"],
+      videoNum: 463,
+      topCountries: ["US", "PH", "CA", "AU"],
+    },
+    {
+      topic: "Creative Christmas ornaments and decorations",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 176,
+      topCountries: ["US", "BR", "RU", "MX", "PH"],
     },
     {
       topic: "Creative Christmas tree designs and decorations",
@@ -59,13 +73,13 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 0,
       trust: "high",
       videoNum: 558,
-      topCountries: ["PH", "MY", "ID", "CA", "SG"],
+      topCountries: ["US", "CA", "MX", "PH"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Christmas decoration shopping ideas",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Christmas decoration trends and ideas",
+    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
   },
 };

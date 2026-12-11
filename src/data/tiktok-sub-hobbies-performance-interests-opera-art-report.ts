@@ -14,11 +14,18 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-22",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "bottle floating trick",
+      growthMultiplier: 39,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "IT", "PH", "GB", "RO"],
+    },
     {
       topic: "connor coin trick",
       growthMultiplier: 8,
@@ -69,31 +76,24 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["ID", "MX", "PK", "BR"],
     },
     {
-      topic: "reading your mind",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 602,
-      topCountries: ["PH", "ZA", "MY", "ID"],
-    },
-    {
-      topic: "cardistry meaning",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "VI", "TH"],
-    },
-    {
       topic: "magic is real",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 990,
-      topCountries: ["US", "PH", "CA", "MX", "ZA"],
+      topCountries: ["PH", "CA", "MX", "ZA"],
+    },
+    {
+      topic: "magic trick reaction videos",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["TR", "ID", "MM", "PH"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "connor coin trick",
-    audience: "male 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "bottle floating trick",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

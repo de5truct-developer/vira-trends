@@ -14,23 +14,16 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
-    {
-      topic: "social media personality piercing styles",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "SA", "CA", "PH", "BR"],
-    },
     {
       topic: "hairstyle changes and appearance transformation",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 288,
       topCountries: ["ID", "MY", "MM", "TH"],
     },
     {
@@ -62,18 +55,18 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MY", "EG", "CO"],
     },
     {
-      topic: "stylist social media content ideas",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 519,
-      topCountries: ["US", "NG", "ZA", "MN", "PR"],
-    },
-    {
       topic: "90s minimalism",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 749,
       topCountries: ["BR", "MX", "ID", "PH", "CA"],
+    },
+    {
+      topic: "stylist social media content ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 519,
+      topCountries: ["US", "NG", "ZA", "MN", "PR"],
     },
     {
       topic: "Why signature luxury details matter",
@@ -82,11 +75,18 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["DE", "MX", "ID", "US", "ET"],
     },
+    {
+      topic: "Rating my recent shopping pickups",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 433,
+      topCountries: ["US", "BR", "MX", "VN", "TR"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "social media personality piercing styles",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "hairstyle changes and appearance transformation",
+    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

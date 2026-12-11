@@ -14,11 +14,25 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "Chicago area parks and visitor attractions",
+      growthMultiplier: 811,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "CO", "CA"],
+    },
+    {
+      topic: "birthday trip ideas in november",
+      growthMultiplier: 650,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "GU", "VI"],
+    },
     {
       topic: "Michigan couples getaway ideas",
       growthMultiplier: 445,
@@ -34,13 +48,6 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["RU", "KZ", "BY", "UA"],
     },
     {
-      topic: "city center attractions and exploration",
-      growthMultiplier: 138,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "MX", "ID"],
-    },
-    {
       topic: "Las Vegas activities and attractions",
       growthMultiplier: 130,
       trust: "high",
@@ -49,10 +56,17 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "scenic bridge viewpoints and sightseeing",
-      growthMultiplier: 93,
+      growthMultiplier: 99,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "NP", "PH", "CA"],
+    },
+    {
+      topic: "city center attractions and exploration",
+      growthMultiplier: 77,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "MX", "ID"],
     },
     {
       topic: "romantic destinations for couple outings",
@@ -75,25 +89,11 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["MX", "CO", "CL", "AR"],
     },
-    {
-      topic: "places to visit in cities",
-      growthMultiplier: 33,
-      trust: "high",
-      videoNum: 829,
-      topCountries: ["MY", "BN", "SG", "PH"],
-    },
-    {
-      topic: "Salt Lake City travel activities",
-      growthMultiplier: 25,
-      trust: "high",
-      videoNum: 288,
-      topCountries: ["US", "MX", "CA", "BR"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Michigan couples getaway ideas",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Chicago area parks and visitor attractions",
+    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
   },
 };

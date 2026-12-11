@@ -14,10 +14,10 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "humorous holiday gift ideas",
@@ -31,7 +31,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 868,
-      topCountries: ["US", "PH", "CA", "ID", "AU"],
+      topCountries: ["PH", "CA", "AU", "ID", "MY"],
     },
     {
       topic: "most funny pranks of all time",
@@ -41,13 +41,6 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "KE", "PK", "NG"],
     },
     {
-      topic: "funny viral video ideas",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 12454,
-      topCountries: ["PK", "KH", "ID", "SN"],
-    },
-    {
       topic: "funny video part and 2 and 3 and 4",
       growthMultiplier: 2,
       trust: "high",
@@ -55,10 +48,17 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "NG", "ID", "NP"],
     },
     {
+      topic: "funny viral video ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 12454,
+      topCountries: ["PK", "KH", "ID", "SN"],
+    },
+    {
       topic: "Lipsyncs",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 38577,
+      videoNum: 39965,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {

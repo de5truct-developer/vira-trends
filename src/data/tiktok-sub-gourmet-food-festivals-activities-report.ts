@@ -14,10 +14,10 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "Thanksgiving meal tasting and eating videos",
@@ -87,7 +87,7 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 5,
       trust: "high",
       videoNum: 281,
-      topCountries: ["US", "CA", "AU", "PH", "SG"],
+      topCountries: ["US", "CA", "AU", "PH", "ID"],
     },
   ],
   methodologyNote:

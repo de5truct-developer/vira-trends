@@ -10,26 +10,34 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const danceReport: TikTokReport = {
   category: "Dance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
-    {
-      topic: "Dance 2026 Trend",
-      subcategory: "Dance Trend",
-      growthMultiplier: 4068,
-      trust: "high",
-      videoNum: 870,
-      topCountries: ["ID", "PH", "US", "BR"],
-    },
     {
       topic: "dance choreography and formation ideas",
       subcategory: "Dance Tutorial",
-      growthMultiplier: 2997,
+      growthMultiplier: 2136,
       trust: "high",
       videoNum: 670,
       topCountries: ["US", "GU", "PR", "MP"],
+    },
+    {
+      topic: "Trending TikTok choreography tutorials for 2026",
+      subcategory: "Dance Trend",
+      growthMultiplier: 1498,
+      trust: "high",
+      videoNum: 184,
+      topCountries: ["BR", "MZ", "AO", "CV"],
+    },
+    {
+      topic: "viral dance tutorial steps",
+      subcategory: "Dance Tutorial",
+      growthMultiplier: 1495,
+      trust: "high",
+      videoNum: 559,
+      topCountries: ["ES", "IT", "AR", "CO", "BR"],
     },
     {
       topic: "Judas dance choreography tutorial",
@@ -48,14 +56,6 @@ export const danceReport: TikTokReport = {
       topCountries: ["ES", "MX", "AR", "CO", "CL"],
     },
     {
-      topic: "step by step pop choreography tutorials",
-      subcategory: "Dance Tutorial",
-      growthMultiplier: 1083,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TR", "PH", "BR", "PL"],
-    },
-    {
       topic: "Step-by-step guides to trending TikTok dances",
       subcategory: "Dance Tutorial",
       growthMultiplier: 865,
@@ -66,18 +66,10 @@ export const danceReport: TikTokReport = {
     {
       topic: "Jeep Renegade model year information",
       subcategory: "Dance Trend",
-      growthMultiplier: 754,
+      growthMultiplier: 689,
       trust: "high",
-      videoNum: null,
+      videoNum: 348,
       topCountries: ["US", "BR", "CA", "PR"],
-    },
-    {
-      topic: "salsa dancing steps and turns",
-      subcategory: "Professional Dance",
-      growthMultiplier: 602,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CO", "PE", "MX", "EC", "VE"],
     },
     {
       topic: "dance instruction across styles and songs",
@@ -95,11 +87,19 @@ export const danceReport: TikTokReport = {
       videoNum: null,
       topCountries: ["MX", "US", "GT", "PE"],
     },
+    {
+      topic: "dance routine tutorials and performances",
+      subcategory: "Professional Dance",
+      growthMultiplier: 460,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "FR", "DE", "PH", "CA"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Dance 2026 Trend",
-    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "dance choreography and formation ideas",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

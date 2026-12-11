@@ -14,10 +14,10 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "ambiguity meaning",
@@ -34,13 +34,6 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "GB", "ZA"],
     },
     {
-      topic: "gray rock communication technique",
-      growthMultiplier: 35,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "KE", "ZA", "CA", "NG"],
-    },
-    {
       topic: "Football-inspired mindset and mentality",
       growthMultiplier: 18,
       trust: "high",
@@ -48,11 +41,25 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topCountries: ["MY", "BN", "SG", "ID", "EG"],
     },
     {
+      topic: "gray rock communication technique",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "KE", "ZA", "CA", "NG"],
+    },
+    {
       topic: "My mentality",
       growthMultiplier: 8,
       trust: "high",
       videoNum: 3393,
       topCountries: ["BR", "ID", "MX", "PH", "MY"],
+    },
+    {
+      topic: "motivational messages for building self-confidence",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 591,
+      topCountries: ["PK", "NP", "ET", "ZA"],
     },
     {
       topic: "gray rocking method",
@@ -63,10 +70,17 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "self improvement after a breakup",
-      growthMultiplier: 3,
+      growthMultiplier: 4,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PH", "MY", "AU", "ZA"],
+      topCountries: ["ID", "PH", "MY", "ZA", "AU"],
+    },
+    {
+      topic: "psychological tests and assessments",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 977,
+      topCountries: ["CA", "PH", "RS", "RU", "NZ"],
     },
     {
       topic: "why do i ruin everything",
@@ -74,20 +88,6 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 546,
       topCountries: ["PH", "AU", "CA", "ZA", "MY"],
-    },
-    {
-      topic: "urge to replase",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 467,
-      topCountries: ["US", "GB", "PH", "AU", "CA"],
-    },
-    {
-      topic: "psychological tests and assessments",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 977,
-      topCountries: ["CA", "PH", "RU", "RS", "NZ"],
     },
   ],
   methodologyNote:

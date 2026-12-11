@@ -14,10 +14,10 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "beginner trading guides, strategies and platforms",
@@ -27,11 +27,18 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "KE", "MY"],
     },
     {
-      topic: "trading courses and beginner mentorship",
+      topic: "Trading Strategy",
       growthMultiplier: 2,
       trust: "high",
+      videoNum: 7061,
+      topCountries: ["NG", "KE", "CA", "GH", "UG"],
+    },
+    {
+      topic: "trading courses and beginner mentorship",
+      growthMultiplier: 1,
+      trust: "high",
       videoNum: null,
-      topCountries: ["PK", "US", "ET", "ID"],
+      topCountries: ["PK", "ET", "ID", "PH"],
     },
     {
       topic: "proprietary trading firm guides and comparisons",
@@ -41,11 +48,11 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "KE", "NG"],
     },
     {
-      topic: "trade ",
+      topic: "beginner trading courses and lessons",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 31235,
-      topCountries: ["US", "MY", "PH", "VN", "NG"],
+      videoNum: null,
+      topCountries: ["PK", "ZA", "PH", "ID", "GH"],
     },
     {
       topic: "trading techniques, chart analysis and platform tutorials",
@@ -62,18 +69,11 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "AU", "CA", "PK"],
     },
     {
-      topic: "beginner trading courses and lessons",
+      topic: "trade ",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "ZA", "PH", "ID", "GH"],
-    },
-    {
-      topic: "best indicator",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1005,
-      topCountries: ["ZA", "KH", "PK", "PH", "KE"],
+      videoNum: 31235,
+      topCountries: ["US", "MY", "PH", "VN", "NG"],
     },
     {
       topic: "TradingStrategy",
@@ -83,11 +83,11 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "NG", "IT", "BR"],
     },
     {
-      topic: "trading account types, setup and funding",
+      topic: "best indicator",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "US", "EC", "VE"],
+      videoNum: 1005,
+      topCountries: ["ZA", "KH", "PK", "PH", "KE"],
     },
   ],
   methodologyNote:

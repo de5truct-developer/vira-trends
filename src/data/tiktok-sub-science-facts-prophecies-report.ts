@@ -14,11 +14,18 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "predictions for life in 2030",
+      growthMultiplier: 328,
+      trust: "high",
+      videoNum: 184,
+      topCountries: ["ZA", "MX", "CO", "AR"],
+    },
     {
       topic: "what happens on april 13 2029",
       growthMultiplier: 31,
@@ -42,7 +49,7 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "predictions for life in future decades",
-      growthMultiplier: 3,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: null,
       topCountries: ["VN", "ZA", "PH", "KH"],
@@ -55,11 +62,18 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "NG", "GH", "MW"],
     },
     {
-      topic: "doomsday prophecies and predictions",
+      topic: "the 2026 theory",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "AU", "CA"],
+      topCountries: ["PH", "CA", "AU", "ZA"],
+    },
+    {
+      topic: "predictions and feelings about 2027",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 707,
+      topCountries: ["ZA", "US", "PH", "MW"],
     },
     {
       topic: "calendar-based predictions of the world's end",
@@ -69,31 +83,17 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "KE", "NG", "GH"],
     },
     {
-      topic: "2028 what will happen",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 479,
-      topCountries: ["ZA", "NG", "GH", "PH"],
-    },
-    {
-      topic: "predictions for future world events",
+      topic: "doomsday prophecies and predictions",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "NG", "GH", "ZA"],
-    },
-    {
-      topic: "things happening in 2026",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 2338,
-      topCountries: ["US", "ZA", "PH", "CA"],
+      topCountries: ["US", "GB", "PH", "AU", "CA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "what happens on april 13 2029",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "predictions for life in 2030",
+    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

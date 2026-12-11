@@ -14,10 +14,10 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "quinceañera party planning and traditions",
@@ -62,6 +62,13 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "BR", "MX"],
     },
     {
+      topic: "cumbia dance steps and routines",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 1147,
+      topCountries: ["MX", "AR", "CO", "PE", "GT"],
+    },
+    {
       topic: "SocialDance",
       growthMultiplier: 13,
       trust: "high",
@@ -73,7 +80,7 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 12,
       trust: "high",
       videoNum: 364,
-      topCountries: ["US", "PR", "CA", "GU"],
+      topCountries: ["US", "CA", "KE", "BR", "AU"],
     },
     {
       topic: "georgian dance women",
@@ -81,13 +88,6 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 857,
       topCountries: ["DE", "GE", "ID", "PH", "CA"],
-    },
-    {
-      topic: "brazilian dances 2022",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 583,
-      topCountries: ["PH", "ID", "MM", "MY", "NP"],
     },
   ],
   methodologyNote:

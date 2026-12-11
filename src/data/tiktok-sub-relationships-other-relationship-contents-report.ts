@@ -14,10 +14,10 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "james new girlfriend",
@@ -76,18 +76,18 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["US", "AE", "CA", "PR", "RU"],
     },
     {
+      topic: "wlw women",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 9112,
+      topCountries: ["US", "PH", "BR", "ZA", "SA"],
+    },
+    {
       topic: "عيد ميلاد يارا",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["SA", "IQ", "AE", "EG"],
-    },
-    {
-      topic: "wlw women",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 9112,
-      topCountries: ["US", "PH", "BR", "SA", "ZA"],
     },
   ],
   methodologyNote:

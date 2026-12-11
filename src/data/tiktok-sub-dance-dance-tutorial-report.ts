@@ -14,24 +14,24 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "dance choreography and formation ideas",
-      growthMultiplier: 2997,
+      growthMultiplier: 2136,
       trust: "high",
       videoNum: 670,
       topCountries: ["US", "GU", "PR", "MP"],
     },
     {
-      topic: "step by step pop choreography tutorials",
-      growthMultiplier: 1083,
+      topic: "viral dance tutorial steps",
+      growthMultiplier: 1495,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TR", "PH", "BR", "PL"],
+      videoNum: 559,
+      topCountries: ["ES", "IT", "AR", "CO", "BR"],
     },
     {
       topic: "Step-by-step guides to trending TikTok dances",
@@ -70,9 +70,9 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "easy trending dance tutorials for 2026",
-      growthMultiplier: 154,
+      growthMultiplier: 153,
       trust: "high",
-      videoNum: 378,
+      videoNum: 522,
       topCountries: ["US", "SE", "NL", "GB", "PH"],
     },
     {
@@ -87,7 +87,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 100,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "US", "GB", "TH", "JM"],
+      topCountries: ["ZA", "US", "GB", "JM", "CA"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "passport renewal and application services",
@@ -32,13 +32,6 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "BR", "PH"],
-    },
-    {
-      topic: "immigration process",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 3439,
-      topCountries: ["US", "PH", "PK", "NG"],
     },
     {
       topic: "do you need a passport to go to hawaii",
@@ -59,7 +52,7 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU"],
+      topCountries: [],
     },
     {
       topic: "emigration",
@@ -88,6 +81,13 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "GH", "NG", "AE"],
+    },
+    {
+      topic: "how to prove funds for a uk visa",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 209,
+      topCountries: ["ID", "GB", "PK", "NG"],
     },
   ],
   methodologyNote:

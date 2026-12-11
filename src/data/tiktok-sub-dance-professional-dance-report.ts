@@ -14,10 +14,10 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "partner dance routines and choreography",
@@ -25,13 +25,6 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ES", "MX", "AR", "CO", "CL"],
-    },
-    {
-      topic: "salsa dancing steps and turns",
-      growthMultiplier: 602,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CO", "PE", "MX", "EC", "VE"],
     },
     {
       topic: "dance routine tutorials and performances",
@@ -67,6 +60,13 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB"],
+    },
+    {
+      topic: "Christmas sweets and dessert treats",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "PH", "MX", "ID"],
     },
     {
       topic: "developpe ballet",

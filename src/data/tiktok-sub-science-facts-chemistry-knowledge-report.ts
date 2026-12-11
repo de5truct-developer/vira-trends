@@ -14,17 +14,24 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "Qué explica el crecimiento de Apple",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["VN", "ID", "US", "BR", "MX"],
+      topCountries: ["VN", "ID", "BR", "US", "MX"],
+    },
+    {
+      topic: "Material phase transitions explained",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PE", "MX", "VN", "BR", "ID"],
     },
     {
       topic: "functional groups organic chemistry",

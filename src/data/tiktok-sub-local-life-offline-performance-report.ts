@@ -14,14 +14,14 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "Memorable entrances of performers and fictional characters",
-      growthMultiplier: 716,
+      growthMultiplier: 915,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "US", "GT", "EC"],
@@ -48,6 +48,13 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "US", "MY", "CO"],
     },
     {
+      topic: "major online shopping sale events",
+      growthMultiplier: 198,
+      trust: "high",
+      videoNum: 188,
+      topCountries: ["US", "CA", "GB", "MX", "PH"],
+    },
+    {
       topic: "Krampus festival events",
       growthMultiplier: 103,
       trust: "high",
@@ -56,7 +63,7 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "LIVE FEST",
-      growthMultiplier: 23,
+      growthMultiplier: 22,
       trust: "high",
       videoNum: 1122,
       topCountries: ["ID", "JP", "MY", "BR", "VN"],
@@ -79,15 +86,8 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "musical theater ",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: 2471,
+      videoNum: 2520,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
-    },
-    {
-      topic: "gma id station",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "SA", "CA", "KW"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "jet ski riding and watercraft types",
@@ -41,11 +41,11 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BD", "PK", "PH"],
     },
     {
-      topic: "technology review channels and content",
-      growthMultiplier: 5,
+      topic: "flashlight update",
+      growthMultiplier: 4,
       trust: "high",
-      videoNum: null,
-      topCountries: ["JP", "ID", "BR", "US", "MY"],
+      videoNum: 356,
+      topCountries: ["GB", "CA", "PH", "ZA", "AU"],
     },
     {
       topic: "gps treatment",
@@ -53,13 +53,6 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KE", "SO", "AU", "CA"],
-    },
-    {
-      topic: "flashlight update",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 356,
-      topCountries: ["GB", "CA", "PH", "ZA", "AU"],
     },
     {
       topic: "status queued di drillbit",
@@ -81,6 +74,13 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 413,
       topCountries: ["US", "RO", "IT", "ES", "GB"],
+    },
+    {
+      topic: "streetsweeper",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["AU", "CA", "PH", "MX", "ID"],
     },
     {
       topic: "Top electronics for a first home",

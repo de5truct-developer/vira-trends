@@ -14,10 +14,10 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "buying food through Facebook Marketplace",
@@ -27,11 +27,25 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "ID", "GU", "CA"],
     },
     {
+      topic: "crust offs",
+      growthMultiplier: 567,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "GU", "AS", "MP"],
+    },
+    {
       topic: "Candy themed viral meme origins",
       growthMultiplier: 343,
       trust: "high",
       videoNum: 783,
       topCountries: ["MX", "GB", "PH", "US"],
+    },
+    {
+      topic: "dried and freeze dried fruits",
+      growthMultiplier: 154,
+      trust: "high",
+      videoNum: 152,
+      topCountries: ["US", "PH", "GB", "CA", "GH"],
     },
     {
       topic: "natto definition and taste profile",
@@ -55,20 +69,6 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "ID", "MY"],
     },
     {
-      topic: "nut butter and chocolate spreads",
-      growthMultiplier: 29,
-      trust: "high",
-      videoNum: 192,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
-    {
-      topic: "creamy cooking ingredients and dessert preparations",
-      growthMultiplier: 29,
-      trust: "high",
-      videoNum: 336,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
-    {
       topic: "birthday gift inspiration and recommendations",
       growthMultiplier: 28,
       trust: "high",
@@ -77,7 +77,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "original candy and sweet treat content",
-      growthMultiplier: 21,
+      growthMultiplier: 26,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "MX", "PH", "PL"],

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const usCountryReport: TikTokCountryReport = {
   country: "United States",
   countryCode: "US",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "memes about waiting for fast food",
@@ -30,17 +30,8 @@ export const usCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Tutorials",
       growthMultiplier: 11664,
       trust: "high",
-      videoNum: 1162,
+      videoNum: 1167,
       topCountries: ["US", "PR", "GU", "AS"],
-    },
-    {
-      topic: "Thanksgiving events and celebrations",
-      category: "Local Life",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 7731,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "SA"],
     },
     {
       topic: "lotus nail style and salons",
@@ -95,6 +86,15 @@ export const usCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "ID", "GU", "CA"],
+    },
+    {
+      topic: "Thanksgiving events and celebrations",
+      category: "Local Life",
+      subcategory: "Leisure and Entertainment",
+      growthMultiplier: 3173,
+      trust: "high",
+      videoNum: 1185,
+      topCountries: ["US", "CA", "AU", "GB", "SA"],
     },
     {
       topic: "where is dad peekaboo messy",

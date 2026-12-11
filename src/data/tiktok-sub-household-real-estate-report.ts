@@ -14,18 +14,11 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
-    {
-      topic: "lake house and lakeside residence inspiration",
-      growthMultiplier: 2129,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "ZA", "AU"],
-    },
     {
       topic: "john apartment",
       growthMultiplier: 1240,
@@ -35,9 +28,9 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "public figures' current lives and whereabouts",
-      growthMultiplier: 717,
+      growthMultiplier: 729,
       trust: "high",
-      videoNum: 192,
+      videoNum: 301,
       topCountries: ["GB", "US", "DE", "CA", "PL"],
     },
     {
@@ -52,21 +45,14 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 185,
       trust: "high",
       videoNum: 104,
-      topCountries: ["US", "PH", "GB", "CA", "DE"],
+      topCountries: ["US", "PH", "GB", "MY", "CA"],
     },
     {
       topic: "luxury homes and their prices",
       growthMultiplier: 138,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "GB", "US", "CA", "DE"],
-    },
-    {
-      topic: "1m dollar house in new york",
-      growthMultiplier: 126,
-      trust: "high",
-      videoNum: 1102,
-      topCountries: ["US", "TC", "PH", "LB", "MY"],
+      videoNum: 813,
+      topCountries: ["PH", "US", "GB", "MY", "CA"],
     },
     {
       topic: "haunted houses and eerie historic estates",
@@ -83,17 +69,31 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "DE", "BR", "GB", "RO"],
     },
     {
+      topic: "urban homes within million-dollar budgets",
+      growthMultiplier: 55,
+      trust: "high",
+      videoNum: 156,
+      topCountries: ["US", "CA", "AU", "PH", "TR"],
+    },
+    {
       topic: "United States housing rental listings",
       growthMultiplier: 22,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "GB", "BR", "CA", "PH"],
     },
+    {
+      topic: "USA house and apartment rentals",
+      growthMultiplier: 21,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NG", "GB", "CA", "BR"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "lake house and lakeside residence inspiration",
+    topic: "john apartment",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

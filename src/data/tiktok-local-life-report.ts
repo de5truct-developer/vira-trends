@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "lotus nail style and salons",
@@ -24,14 +24,6 @@ export const localLifeReport: TikTokReport = {
       topCountries: ["US", "CA", "ZA", "PH", "AU"],
     },
     {
-      topic: "Thanksgiving events and celebrations",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 9458,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "SA"],
-    },
-    {
       topic: "Atlanta sports arenas and event venues",
       subcategory: "Sports and Fitness",
       growthMultiplier: 4535,
@@ -40,12 +32,20 @@ export const localLifeReport: TikTokReport = {
       topCountries: ["US", "CL", "BR", "KE"],
     },
     {
+      topic: "Thanksgiving events and celebrations",
+      subcategory: "Leisure and Entertainment",
+      growthMultiplier: 3882,
+      trust: "high",
+      videoNum: 1185,
+      topCountries: ["US", "CA", "AU", "GB", "SA"],
+    },
+    {
       topic: "Family resort room layouts and tours",
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 2403,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA"],
+      topCountries: ["US", "PR", "CA", "AU"],
     },
     {
       topic: "influencer swimming pool stunt videos",
@@ -80,20 +80,20 @@ export const localLifeReport: TikTokReport = {
       topCountries: ["US", "BR", "CA", "AU", "NP"],
     },
     {
-      topic: "Atlanta stadium and arena locations",
-      subcategory: "Sports and Fitness",
-      growthMultiplier: 1113,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "KE", "PR", "VI"],
-    },
-    {
       topic: "business or place location details",
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 1083,
       trust: "high",
       videoNum: null,
       topCountries: ["VE", "CO", "MX", "EC"],
+    },
+    {
+      topic: "Memorable entrances of performers and fictional characters",
+      subcategory: "Offline Performance",
+      growthMultiplier: 915,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "US", "GT", "EC"],
     },
   ],
   methodologyNote:

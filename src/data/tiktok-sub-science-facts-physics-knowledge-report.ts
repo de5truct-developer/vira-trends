@@ -14,17 +14,31 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "turning graphite into graphene",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 902,
+      topCountries: ["US", "PH", "CA", "AU", "MY"],
+    },
     {
       topic: "atoms lining up perfectly",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 507,
       topCountries: ["GB", "PH", "CA", "DE", "IT"],
+    },
+    {
+      topic: "MYCHEMICALROMANCE",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1374,
+      topCountries: ["US", "ID", "MY", "PH", "CA"],
     },
     {
       topic: "40 Hz gamma audio for meditation",
@@ -34,18 +48,11 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "CA", "GB", "PK", "KE"],
     },
     {
-      topic: "MYCHEMICALROMANCE",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1374,
-      topCountries: ["US", "ID", "MY", "CA", "PH"],
-    },
-    {
       topic: "Hemi-Sync audio and meditation",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "ZA", "CA", "PH", "CO"],
+      topCountries: ["US", "ZA", "CA", "PH", "MX"],
     },
     {
       topic: "atoms perfectly lining up footage",
@@ -59,7 +66,7 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 498,
-      topCountries: ["PH", "US", "ID", "VN", "GB"],
+      topCountries: ["PH", "ID", "VN", "GB", "MY"],
     },
     {
       topic: "nikola tesla time machine",
@@ -69,31 +76,24 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "FR", "GB", "DE"],
     },
     {
+      topic: "steganography clancy",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 708,
+      topCountries: ["US", "AT"],
+    },
+    {
       topic: "explaining step-powered energy",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ES", "GB", "ID"],
     },
-    {
-      topic: "how energy harvesting really works",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ES", "GB", "ID"],
-    },
-    {
-      topic: "steganography clancy",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 708,
-      topCountries: ["US", "PR", "GU", "AT"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "atoms lining up perfectly",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "turning graphite into graphene",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

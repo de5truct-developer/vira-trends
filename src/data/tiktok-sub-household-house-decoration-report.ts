@@ -14,10 +14,10 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "swimming pool attractions and viral clips",
@@ -27,25 +27,25 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "ZA", "NG", "LK"],
     },
     {
-      topic: "window curtain product options",
-      growthMultiplier: 2268,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "PH", "AU"],
-    },
-    {
       topic: "IKEA kitchen design and accessories",
-      growthMultiplier: 1278,
+      growthMultiplier: 1279,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SE", "CA", "NO", "DK"],
     },
     {
       topic: "lighting products and light effects",
-      growthMultiplier: 913,
+      growthMultiplier: 947,
       trust: "high",
       videoNum: 667,
       topCountries: ["US", "PH", "ID", "CA", "MY"],
+    },
+    {
+      topic: "NICETOWN curtain styles and materials",
+      growthMultiplier: 854,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "AU", "MY"],
     },
     {
       topic: "skirted toilet design comparison",
@@ -69,6 +69,13 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "CA", "GB", "AU"],
     },
     {
+      topic: "window curtains and blinds options",
+      growthMultiplier: 518,
+      trust: "high",
+      videoNum: 539,
+      topCountries: ["PH", "MX", "CO", "AR", "PE"],
+    },
+    {
       topic: "K-pop inspired social media trends",
       growthMultiplier: 487,
       trust: "high",
@@ -81,13 +88,6 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 180,
       topCountries: ["US", "PH", "PR", "BR"],
-    },
-    {
-      topic: "square flat bathroom sinks",
-      growthMultiplier: 324,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI", "MP"],
     },
   ],
   methodologyNote:

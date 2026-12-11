@@ -14,23 +14,23 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "career types and personal job fit",
       growthMultiplier: 1387,
       trust: "high",
-      videoNum: null,
+      videoNum: 409,
       topCountries: ["PK", "BD", "ZA", "LK"],
     },
     {
       topic: "dream job discovery and ideas",
-      growthMultiplier: 1094,
+      growthMultiplier: 1030,
       trust: "high",
-      videoNum: 213,
+      videoNum: 276,
       topCountries: ["US", "PH", "CA", "AU", "VN"],
     },
     {
@@ -49,14 +49,14 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "actuary career information",
-      growthMultiplier: 235,
+      growthMultiplier: 249,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA", "NL"],
     },
     {
       topic: "dream career exploration and aspirations",
-      growthMultiplier: 223,
+      growthMultiplier: 227,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "CO", "PE"],
@@ -67,13 +67,6 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 501,
       topCountries: ["PH", "NG", "US", "ZA", "MY"],
-    },
-    {
-      topic: "XTorch company valuation",
-      growthMultiplier: 83,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MY", "ID", "CA", "SG"],
     },
     {
       topic: "understanding freelance and remote work",
@@ -88,6 +81,13 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "CA", "KE"],
+    },
+    {
+      topic: "future job trends and career fit",
+      growthMultiplier: 46,
+      trust: "high",
+      videoNum: 651,
+      topCountries: ["US", "MY", "LK", "ID", "PH"],
     },
   ],
   methodologyNote:

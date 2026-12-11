@@ -14,11 +14,18 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "English test preparation and practice",
+      growthMultiplier: 524,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA"],
+    },
     {
       topic: "ilt 2026 schedule",
       growthMultiplier: 7,
@@ -31,7 +38,7 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "IT", "PH"],
+      topCountries: ["US", "GB", "DE", "PH", "IT"],
     },
     {
       topic: "soal dan jawaban tka sejarah 2026",
@@ -79,21 +86,14 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topic: "ged exam help",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1126,
+      videoNum: 1129,
       topCountries: ["KE", "US", "PK", "JP", "CM"],
-    },
-    {
-      topic: "nclex exam",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1245,
-      topCountries: ["PH", "NP", "NG", "CA", "GH"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "ilt 2026 schedule",
-    audience: "male 25-34, Pakistan (dominant segment, snapshot at collection date)",
+    topic: "English test preparation and practice",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

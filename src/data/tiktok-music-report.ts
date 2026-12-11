@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const musicReport: TikTokReport = {
   category: "Music",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "Bagyo Healed Version cover trend",
@@ -44,7 +44,7 @@ export const musicReport: TikTokReport = {
       subcategory: "Singles",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 459,
+      videoNum: 558,
       topCountries: ["SA", "CA", "ID", "KW", "AE"],
     },
     {
@@ -72,20 +72,20 @@ export const musicReport: TikTokReport = {
       topCountries: ["US", "ZA", "AU", "CA", "NG"],
     },
     {
-      topic: "whatoncewas",
+      topic: "runawayrunaway",
       subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 100,
-      topCountries: ["CA", "AU", "ZA", "NG", "GB"],
+      videoNum: 548,
+      topCountries: ["MX", "BR", "US", "AR", "PE"],
     },
     {
-      topic: "WindowsDown",
-      subcategory: "Singles",
+      topic: "pop out songs ideas",
+      subcategory: "Music Recommendations",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "BR", "PH"],
+      videoNum: 2461,
+      topCountries: ["US", "GB", "CA", "JM", "ZA"],
     },
     {
       topic: "Troublemaker",
@@ -93,7 +93,7 @@ export const musicReport: TikTokReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 584,
-      topCountries: ["JP", "ID", "GB", "US", "VN"],
+      topCountries: ["JP", "ID", "GB", "VN", "PH"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "traditional folklore stories and legends",
@@ -48,6 +48,13 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["IQ", "SA", "KW", "JO", "AE"],
     },
     {
+      topic: "poetry about loyalty and faithfulness",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 471,
+      topCountries: ["YE", "SA", "IQ", "EG"],
+    },
+    {
       topic: "things & such",
       growthMultiplier: 1,
       trust: "high",
@@ -55,11 +62,11 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ZA", "CA", "ID", "AU"],
     },
     {
-      topic: "poetry about loyalty and faithfulness",
+      topic: "wisdom and reproach poetry",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 471,
-      topCountries: ["YE", "SA", "IQ", "EG"],
+      videoNum: 904,
+      topCountries: ["SA", "IQ", "YE", "EG"],
     },
     {
       topic: "ابيات شعر",
@@ -81,13 +88,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["IQ", "SA", "YE", "TR"],
-    },
-    {
-      topic: "Moon water",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 784,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
   ],
   methodologyNote:

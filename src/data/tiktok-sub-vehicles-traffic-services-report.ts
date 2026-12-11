@@ -14,10 +14,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "lane campus driver",
@@ -34,6 +34,13 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "AU", "CA", "NL"],
     },
     {
+      topic: "maritime disasters and vessel sinking accounts",
+      growthMultiplier: 86,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "US", "DE", "MY", "SE"],
+    },
+    {
       topic: "Christmas tree train decorations and setup",
       growthMultiplier: 31,
       trust: "high",
@@ -46,6 +53,13 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 124,
       topCountries: ["US", "PH", "CA", "MY", "ID"],
+    },
+    {
+      topic: "fantasy depictions of cars in space",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: 908,
+      topCountries: ["US", "ID", "MY", "KH"],
     },
     {
       topic: "ship sinking accounts and maritime disasters",
@@ -69,25 +83,11 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "VI", "GU"],
     },
     {
-      topic: "s line meaning",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 4602,
-      topCountries: ["MM", "PH", "SO", "TH", "KE"],
-    },
-    {
       topic: "Christmas attractions and festive light displays",
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["HN", "US", "SV", "MX"],
-    },
-    {
-      topic: "red dyed diesel fuel",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "SA"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "pink lamborghini toy car",
@@ -35,10 +35,17 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "clay cracking craft tutorials",
-      growthMultiplier: 722,
+      growthMultiplier: 757,
+      trust: "high",
+      videoNum: 731,
+      topCountries: ["US", "PH", "ID", "CA"],
+    },
+    {
+      topic: "baby simulation dolls",
+      growthMultiplier: 699,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ID", "CA"],
+      topCountries: ["US", "GB", "DE", "PL", "IT"],
     },
     {
       topic: "NeeDoh lava lamp toy",
@@ -49,10 +56,17 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "character dolls and doll collections",
-      growthMultiplier: 316,
+      growthMultiplier: 410,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "PH", "GB", "MY"],
+    },
+    {
+      topic: "ball games and recreational sports toys",
+      growthMultiplier: 388,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "SA", "MX", "CA"],
     },
     {
       topic: "sensory toy Christmas advent calendars",
@@ -74,20 +88,6 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KH", "PH", "RU", "ID"],
-    },
-    {
-      topic: "Marvel character lore and collectible figures",
-      growthMultiplier: 54,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "NG", "MX"],
-    },
-    {
-      topic: "mysterion funko pop",
-      growthMultiplier: 49,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ID", "CA", "MY"],
     },
   ],
   methodologyNote:

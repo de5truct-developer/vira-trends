@@ -14,14 +14,14 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-20",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "8K Effect TikTok Trend",
-      growthMultiplier: 26,
+      growthMultiplier: 11,
       trust: "high",
       videoNum: 1153,
       topCountries: ["NG", "PK", "TZ", "ID"],
@@ -34,13 +34,6 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["DZ", "MA", "IQ", "SA"],
     },
     {
-      topic: "finding anime characters matching personal traits",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "DE", "GB"],
-    },
-    {
       topic: "anime character look-alike finders",
       growthMultiplier: 2,
       trust: "high",
@@ -49,6 +42,13 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
     },
     {
       topic: "anime look-alike filters and comparisons",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 100,
+      topCountries: ["US", "PH", "ID", "DE", "GB"],
+    },
+    {
+      topic: "finding anime characters matching personal traits",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,

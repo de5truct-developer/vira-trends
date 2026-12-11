@@ -14,10 +14,10 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "trench excavation fundamentals",
@@ -55,6 +55,13 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
+      topic: "dna experiment",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 390,
+      topCountries: ["US", "PH", "AU", "CA", "MY"],
+    },
+    {
       topic: "philanthropy meaning",
       growthMultiplier: 4,
       trust: "high",
@@ -81,13 +88,6 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 698,
       topCountries: ["US", "GB", "CA", "ZA", "PH"],
-    },
-    {
-      topic: "Deja Vu Meaning",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 553,
-      topCountries: ["PH", "KH", "AU", "CA"],
     },
   ],
   methodologyNote:

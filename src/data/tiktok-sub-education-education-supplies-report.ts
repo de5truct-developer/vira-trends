@@ -14,10 +14,10 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "back to school routines and hauls",
@@ -25,20 +25,6 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "UG", "GH", "KE"],
-    },
-    {
-      topic: "school essentials shopping hauls",
-      growthMultiplier: 70,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "DE", "NL", "PL", "IT"],
-    },
-    {
-      topic: "school supply hauls and organization",
-      growthMultiplier: 60,
-      trust: "high",
-      videoNum: 1017,
-      topCountries: ["HU", "EG", "TN", "SA"],
     },
     {
       topic: "back to school haul 2026",
@@ -55,8 +41,15 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "MY", "MX", "BR"],
     },
     {
+      topic: "college backpack essentials and contents",
+      growthMultiplier: 21,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "MX", "CA", "MY"],
+    },
+    {
       topic: "school backpack essentials and packing",
-      growthMultiplier: 9,
+      growthMultiplier: 14,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "PH", "ID", "CA", "AU"],
@@ -81,6 +74,13 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["BF", "ID", "TH", "PH"],
+    },
+    {
+      topic: "paper planner styles and customization",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MY", "TR", "BR"],
     },
     {
       topic: "compact erasers for pencils",

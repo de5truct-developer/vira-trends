@@ -14,10 +14,10 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-20",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "video game character jiggle physics",
@@ -37,7 +37,7 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topic: "creators pilot program",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 13057,
+      videoNum: 13423,
       topCountries: ["US", "JM", "ZA", "PH", "NG"],
     },
     {
@@ -55,25 +55,11 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US"],
     },
     {
-      topic: "virtual academic support and lessons",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 409,
-      topCountries: ["US", "ZA", "NG", "ET", "PH"],
-    },
-    {
       topic: "live english class",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 986,
       topCountries: ["ET", "ID", "SO", "NP", "SA"],
-    },
-    {
-      topic: "online business follower growth tutorials",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 855,
-      topCountries: ["ZA", "ET", "NG", "PH", "KE"],
     },
     {
       topic: "free certificate courses",
@@ -88,6 +74,20 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KE", "JM", "CA", "MM"],
+    },
+    {
+      topic: "online tutoring",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 2462,
+      topCountries: ["ZA", "NG", "ET", "PH", "PK"],
+    },
+    {
+      topic: "online business follower growth tutorials",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 855,
+      topCountries: ["ZA", "ET", "NG", "PH", "KE"],
     },
   ],
   methodologyNote:

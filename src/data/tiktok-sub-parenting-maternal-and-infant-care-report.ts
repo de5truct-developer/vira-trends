@@ -14,10 +14,10 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "where is dad peekaboo messy",
@@ -35,14 +35,14 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "when i think about having babies",
-      growthMultiplier: 140,
+      growthMultiplier: 148,
       trust: "high",
       videoNum: 612,
       topCountries: ["US", "GB", "AU", "BR", "CA"],
     },
     {
       topic: "easy feeding finds for parents",
-      growthMultiplier: 24,
+      growthMultiplier: 22,
       trust: "high",
       videoNum: 322,
       topCountries: ["PK", "US", "PH", "NP"],
@@ -53,13 +53,6 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PL", "IT", "PH"],
-    },
-    {
-      topic: "christmas ideas for 5 y old boy",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
     },
     {
       topic: "orphanage babies",
@@ -87,7 +80,14 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 2,
       trust: "high",
       videoNum: 735,
-      topCountries: ["PH", "US", "VN", "CA", "AU"],
+      topCountries: ["US", "PH", "VN", "CA", "AU"],
+    },
+    {
+      topic: "secret.pumping",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 2475,
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
   ],
   methodologyNote:

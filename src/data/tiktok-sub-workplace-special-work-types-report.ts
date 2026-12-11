@@ -14,25 +14,11 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
-    {
-      topic: "CampusDriver",
-      growthMultiplier: 1874,
-      trust: "high",
-      videoNum: 700,
-      topCountries: ["BR", "TR", "SA", "MX", "EG"],
-    },
-    {
-      topic: "student funding and early career opportunities",
-      growthMultiplier: 1262,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BR", "TR", "SA", "MX", "US"],
-    },
     {
       topic: "CampusDriver platform information",
       growthMultiplier: 1261,
@@ -41,18 +27,18 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "TR", "SA", "MX", "EG"],
     },
     {
+      topic: "discovering ideal careers and dream jobs",
+      growthMultiplier: 474,
+      trust: "high",
+      videoNum: 4377,
+      topCountries: ["VN", "US", "PH", "ID", "MX"],
+    },
+    {
       topic: "social media's role in reality casting",
       growthMultiplier: 468,
       trust: "high",
       videoNum: null,
       topCountries: ["KE", "TZ", "ZA", "NG", "AL"],
-    },
-    {
-      topic: "discovering ideal careers and dream jobs",
-      growthMultiplier: 448,
-      trust: "high",
-      videoNum: 4377,
-      topCountries: ["VN", "US", "PH", "ID", "MX"],
     },
     {
       topic: "fast food executive interview insights",
@@ -70,7 +56,7 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Emirates cabin crew careers",
-      growthMultiplier: 262,
+      growthMultiplier: 257,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PH", "ID"],
@@ -89,11 +75,25 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "ES", "DE", "IT", "GB"],
     },
+    {
+      topic: "sitter meaning and responsibilities",
+      growthMultiplier: 190,
+      trust: "high",
+      videoNum: 124,
+      topCountries: ["ZA", "CA", "NG", "MX", "PH"],
+    },
+    {
+      topic: "criminology basics and criminologist roles",
+      growthMultiplier: 172,
+      trust: "high",
+      videoNum: 632,
+      topCountries: ["US", "CA", "ZA", "PH", "AU"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "CampusDriver",
+    topic: "CampusDriver platform information",
     audience: "female 18-24, Brazil (dominant segment, snapshot at collection date)",
   },
 };

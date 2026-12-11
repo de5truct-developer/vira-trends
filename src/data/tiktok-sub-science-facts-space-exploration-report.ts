@@ -14,10 +14,10 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "thefakemoon",
@@ -66,7 +66,7 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 245,
-      topCountries: ["US", "PH", "CA", "BR", "MX"],
+      topCountries: ["PH", "CA", "BR", "MX", "MY"],
     },
     {
       topic: "moonrockhard",
@@ -84,7 +84,7 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "stephenson 218 vs sun",
-      growthMultiplier: 1,
+      growthMultiplier: 0,
       trust: "high",
       videoNum: 160,
       topCountries: ["ID", "ZA", "PH", "TH", "MX"],

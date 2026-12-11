@@ -14,10 +14,10 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "RockSinger",
@@ -30,7 +30,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topic: "WinterNights",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 459,
+      videoNum: 558,
       topCountries: ["SA", "CA", "ID", "KW", "AE"],
     },
     {
@@ -55,6 +55,20 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "AU", "CA", "NG"],
     },
     {
+      topic: "runawayrunaway",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 548,
+      topCountries: ["MX", "BR", "US", "AR", "PE"],
+    },
+    {
+      topic: "Troublemaker",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 584,
+      topCountries: ["JP", "ID", "GB", "VN", "PH"],
+    },
+    {
       topic: "whatoncewas",
       growthMultiplier: 2,
       trust: "high",
@@ -69,25 +83,11 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "MX", "BR", "PH"],
     },
     {
-      topic: "Troublemaker",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 584,
-      topCountries: ["JP", "ID", "GB", "US", "VN"],
-    },
-    {
       topic: "KeepItPushing",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 715,
       topCountries: ["CA", "GB", "AU", "ID", "NZ"],
-    },
-    {
-      topic: "ForTheMoment",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 537,
-      topCountries: ["US", "JP", "BR", "ZA"],
     },
   ],
   methodologyNote:

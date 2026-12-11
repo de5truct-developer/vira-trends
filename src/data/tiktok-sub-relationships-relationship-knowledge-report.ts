@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "social media streaks with romantic interests",
@@ -32,13 +32,6 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: null,
       topCountries: ["ES", "US", "CL", "MX", "CO"],
-    },
-    {
-      topic: "safe words y palabras de seguridad",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "SA", "US", "LS", "PH"],
     },
     {
       topic: "Teorías populares sobre las relaciones amorosas",
@@ -56,7 +49,7 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
     },
     {
       topic: "giving space in relationships",
-      growthMultiplier: 6,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: 285,
       topCountries: ["PH", "ZA", "US", "NG", "KE"],
@@ -67,13 +60,6 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 649,
       topCountries: ["BR", "US", "MM", "PH", "ZA"],
-    },
-    {
-      topic: "us couple videos",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 1109,
-      topCountries: ["SA", "IQ", "US", "PK", "MX"],
     },
     {
       topic: "helping families in crisis at home",
@@ -88,6 +74,20 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 449,
       topCountries: ["US", "PH", "ZA", "CA", "ID"],
+    },
+    {
+      topic: "how to know if she loves you",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 474,
+      topCountries: ["NG", "ZA", "PH", "GH", "EG"],
+    },
+    {
+      topic: "blind date glow up",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 736,
+      topCountries: ["PH", "TR", "GB", "ID", "TH"],
     },
   ],
   methodologyNote:

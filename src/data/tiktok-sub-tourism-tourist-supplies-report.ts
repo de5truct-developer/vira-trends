@@ -14,11 +14,18 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-19",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "camping setup ideas and gear",
+      growthMultiplier: 57,
+      trust: "high",
+      videoNum: 1167,
+      topCountries: ["AU", "PH", "MY", "ID"],
+    },
     {
       topic: "camping chairs and folding seats",
       growthMultiplier: 38,
@@ -48,18 +55,11 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "US", "CA", "MY", "NZ"],
     },
     {
-      topic: "Road trip packing checklists and essentials",
+      topic: "frog themed vehicles and buggies",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "MY", "CA", "ZA", "ID"],
-    },
-    {
-      topic: "trtl travel neck pillow",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 714,
-      topCountries: ["PH", "US", "CA", "AU", "GB"],
+      topCountries: ["NG", "CA", "PH", "GH"],
     },
     {
       topic: "hiking packing list",
@@ -67,6 +67,13 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 486,
       topCountries: ["MY", "CA", "AU", "PH", "SG"],
+    },
+    {
+      topic: "trtl travel neck pillow",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 714,
+      topCountries: ["PH", "US", "CA", "AU", "GB"],
     },
     {
       topic: "what to pre-pack for disney trips",
@@ -82,18 +89,11 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "BR", "MX", "ID", "PH"],
     },
-    {
-      topic: "pack for vacation",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 958,
-      topCountries: ["US", "CA", "AU", "ZA", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "camping chairs and folding seats",
-    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "camping setup ideas and gear",
+    audience: "unknown 25-34, Australia (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "acts of kindness between strangers",
@@ -27,11 +27,18 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "PH", "AU", "MY"],
     },
     {
-      topic: "dance scenes and dance tutorials",
-      growthMultiplier: 61,
+      topic: "social media personality dance clips",
+      growthMultiplier: 22,
       trust: "high",
-      videoNum: 128,
-      topCountries: ["US", "MX", "PE", "CO", "AR"],
+      videoNum: null,
+      topCountries: ["US", "CO", "ES", "PE", "MX"],
+    },
+    {
+      topic: "Dancing Moto Now",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: 497,
+      topCountries: [],
     },
     {
       topic: "elderly dancers and folk dance performances",
@@ -48,6 +55,13 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "BR", "IE", "CA"],
     },
     {
+      topic: "Dance Duo",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: 1181,
+      topCountries: ["AU", "TR", "KE", "TH", "ID"],
+    },
+    {
       topic: "dance scenes in television dramas",
       growthMultiplier: 9,
       trust: "high",
@@ -56,24 +70,17 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "New Year 2026 celebrations and countdown",
-      growthMultiplier: 8,
+      growthMultiplier: 9,
       trust: "high",
       videoNum: null,
-      topCountries: ["KZ", "RU", "BY", "US", "UA"],
+      topCountries: ["KZ", "RU", "US", "BY"],
     },
     {
       topic: "dance performances and trends",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 691,
+      videoNum: 740,
       topCountries: ["JP", "ID", "TR", "BR"],
-    },
-    {
-      topic: "viral Russian creator clips and memes",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "NL", "PH", "PL", "IT"],
     },
     {
       topic: "James choreography by ILLIT",
@@ -81,13 +88,6 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 301,
       topCountries: ["US", "PH", "ID", "MY", "MX"],
-    },
-    {
-      topic: "Dancing Moto Now",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 497,
-      topCountries: ["US", "PH", "CZ", "CY"],
     },
   ],
   methodologyNote:

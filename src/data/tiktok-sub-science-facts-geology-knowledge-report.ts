@@ -14,14 +14,14 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-19",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "imágenes reales de olas gigantes",
-      growthMultiplier: 154,
+      growthMultiplier: 137,
       trust: "high",
       videoNum: 607,
       topCountries: ["US", "PH", "CA", "AU", "ZA"],
@@ -30,7 +30,7 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "california waves",
       growthMultiplier: 118,
       trust: "high",
-      videoNum: 410,
+      videoNum: 449,
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
@@ -39,13 +39,6 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "MM", "PH"],
-    },
-    {
-      topic: "mid terms in 2026 map today",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
     },
     {
       topic: "what is stillwater",
@@ -83,11 +76,18 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "PH", "MX", "ID"],
     },
     {
-      topic: "deepest shipwreck",
+      topic: "volcanoes and volcanic rock formations",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 340,
-      topCountries: ["US", "GB", "PH", "DE", "PL"],
+      videoNum: 483,
+      topCountries: ["US", "GB", "FR", "CA", "PH"],
+    },
+    {
+      topic: "volcanic rock applications in aquariums",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 515,
+      topCountries: ["US", "GB", "FR", "CA", "PH"],
     },
   ],
   methodologyNote:

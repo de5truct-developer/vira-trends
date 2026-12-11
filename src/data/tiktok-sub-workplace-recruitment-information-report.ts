@@ -14,10 +14,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "data center and data entry careers",
@@ -55,6 +55,13 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "ID", "PH", "GB", "CA"],
     },
     {
+      topic: "Luxury car dealership receptionist salaries",
+      growthMultiplier: 23,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
+    },
+    {
       topic: "wrong interview",
       growthMultiplier: 14,
       trust: "high",
@@ -65,8 +72,15 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       topic: "finding and applying for jobs",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 104,
+      videoNum: 783,
       topCountries: ["PH", "SA", "ID", "ZA", "CA"],
+    },
+    {
+      topic: "Job application tips for virtual assistants",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 108,
+      topCountries: ["PH", "CA", "SG", "JP"],
     },
     {
       topic: "police officer recruitment and application",
@@ -74,20 +88,6 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PR", "JM"],
-    },
-    {
-      topic: "self-introduction and personal profile sharing",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BR", "MZ", "AO", "PY", "EG"],
-    },
-    {
-      topic: "tool demo ideas for daily job sites",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 788,
-      topCountries: ["MX", "US", "VN", "TH", "AZ"],
     },
   ],
   methodologyNote:

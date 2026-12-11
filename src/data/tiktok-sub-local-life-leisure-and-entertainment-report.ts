@@ -14,16 +14,16 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "Thanksgiving events and celebrations",
-      growthMultiplier: 9458,
+      growthMultiplier: 3882,
       trust: "high",
-      videoNum: null,
+      videoNum: 1185,
       topCountries: ["US", "CA", "AU", "GB", "SA"],
     },
     {
@@ -31,7 +31,7 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       growthMultiplier: 2403,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA"],
+      topCountries: ["US", "PR", "CA", "AU"],
     },
     {
       topic: "influencer swimming pool stunt videos",
@@ -62,13 +62,6 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
-      topic: "Birthday parties in vacation rentals",
-      growthMultiplier: 959,
-      trust: "high",
-      videoNum: 394,
-      topCountries: ["US", "CA", "KE", "ZW", "PR"],
-    },
-    {
       topic: "swimming pools filled with soft drinks",
       growthMultiplier: 766,
       trust: "high",
@@ -81,6 +74,13 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "PR", "ID", "CA"],
+    },
+    {
+      topic: "Central European tourist attractions and venues",
+      growthMultiplier: 465,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "AU", "AR", "CA"],
     },
     {
       topic: "Fyre Festival information",

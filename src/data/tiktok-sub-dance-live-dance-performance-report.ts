@@ -14,11 +14,18 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-19",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-21",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
+    {
+      topic: "pop-up live music performances",
+      growthMultiplier: 120,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "FR", "NL"],
+    },
     {
       topic: "Snoop Dogg Super Bowl C-Walk performance",
       growthMultiplier: 8,
@@ -32,13 +39,6 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 390,
       topCountries: ["MY", "PH", "PK", "NP", "ID"],
-    },
-    {
-      topic: "best moments at psy summer swag 2026",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MY", "US", "ID", "BR", "PH"],
     },
     {
       topic: "kpop school performance",
@@ -62,6 +62,13 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "FR", "BR", "PH", "ES"],
     },
     {
+      topic: "best moments at psy summer swag 2026",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MY", "US", "ID", "BR", "PH"],
+    },
+    {
       topic: "james brown moonwalk",
       growthMultiplier: 1,
       trust: "high",
@@ -82,18 +89,11 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PR"],
     },
-    {
-      topic: "Gabriela dance performance",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 438,
-      topCountries: ["PH", "ZA", "US", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Snoop Dogg Super Bowl C-Walk performance",
-    audience: "male 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "pop-up live music performances",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

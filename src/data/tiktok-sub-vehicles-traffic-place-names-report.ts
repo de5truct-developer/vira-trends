@@ -14,21 +14,14 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "Australian river crossing visitor information",
-      growthMultiplier: 7950,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "PR", "CA"],
-    },
-    {
-      topic: "Cahills Crossing travel information",
-      growthMultiplier: 7915,
+      growthMultiplier: 10375,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "PR", "CA"],
@@ -38,6 +31,13 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 877,
       trust: "high",
       videoNum: 1012,
+      topCountries: ["US", "AU", "PR", "CA"],
+    },
+    {
+      topic: "Cahills Crossing travel information",
+      growthMultiplier: 660,
+      trust: "high",
+      videoNum: null,
       topCountries: ["US", "AU", "PR", "CA"],
     },
     {

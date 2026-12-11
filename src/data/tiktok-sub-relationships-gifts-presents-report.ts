@@ -14,14 +14,14 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-21",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "gift exchange ideas for gatherings",
-      growthMultiplier: 68,
+      growthMultiplier: 81,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MX", "MY"],
@@ -48,6 +48,13 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       topCountries: ["PE", "MX", "EC", "VE", "JP"],
     },
     {
+      topic: "20 favorite things gift",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
+    },
+    {
       topic: "boyfriend birthday card ideas",
       growthMultiplier: 8,
       trust: "high",
@@ -55,18 +62,18 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "LK", "AU", "PH"],
     },
     {
-      topic: "friend christmas gifts",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 846,
-      topCountries: ["US", "AU", "CA", "PR", "PH"],
-    },
-    {
       topic: "couple gift ideas for christmas",
       growthMultiplier: 6,
       trust: "high",
       videoNum: 561,
       topCountries: ["PH", "US", "CA", "AU", "VN"],
+    },
+    {
+      topic: "friend christmas gifts",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 846,
+      topCountries: ["US", "AU", "CA", "PR", "PH"],
     },
     {
       topic: "boyfriend family holiday gift ideas",
@@ -81,13 +88,6 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "NZ", "PH"],
-    },
-    {
-      topic: "Christmas gift ideas for siblings and in-laws",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 180,
-      topCountries: ["US", "CA", "AU", "PH", "NZ"],
     },
   ],
   methodologyNote:

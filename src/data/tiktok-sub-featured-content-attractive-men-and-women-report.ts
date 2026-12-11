@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
+  computedAt: "2026-12-10T12:13:03Z",
   windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "ethiopianwomen",
@@ -48,18 +48,18 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["SO", "KE", "ZA", "ET", "CA"],
     },
     {
-      topic: "saudi girls",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1008,
-      topCountries: ["UG", "SA", "PK", "AE"],
-    },
-    {
       topic: "police officers and detective characters",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "CA", "AU", "PH"],
+    },
+    {
+      topic: "saudi girls",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1008,
+      topCountries: ["UG", "SA", "PK", "AE"],
     },
     {
       topic: "mexican men",

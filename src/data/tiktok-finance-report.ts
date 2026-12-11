@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-20",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "online money making methods",
@@ -32,9 +32,17 @@ export const financeReport: TikTokReport = {
       topCountries: ["US", "BR", "ZA", "RU"],
     },
     {
+      topic: "property investment and housing insurance",
+      subcategory: "Financial Pan Knowledge",
+      growthMultiplier: 26,
+      trust: "high",
+      videoNum: 5465,
+      topCountries: ["US", "AU", "MY", "PH", "ZA"],
+    },
+    {
       topic: "What corruption means for buyers",
       subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 18,
+      growthMultiplier: 16,
       trust: "high",
       videoNum: 164,
       topCountries: ["ID", "MY", "TL", "KH"],
@@ -64,6 +72,14 @@ export const financeReport: TikTokReport = {
       topCountries: ["ID", "NG", "MW", "ZA", "PH"],
     },
     {
+      topic: "personal money management and financial basics",
+      subcategory: "Financial Pan Knowledge",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "NG", "ID", "ZA"],
+    },
+    {
       topic: "global personal wealth rankings",
       subcategory: "Gossip of Finance Industry",
       growthMultiplier: 3,
@@ -78,22 +94,6 @@ export const financeReport: TikTokReport = {
       trust: "high",
       videoNum: 1364,
       topCountries: ["US", "ZA", "GH", "NG"],
-    },
-    {
-      topic: "small business advertising",
-      subcategory: "Other Finance",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 8002,
-      topCountries: ["US", "ZA", "NG", "GH", "UG"],
-    },
-    {
-      topic: "grant funding",
-      subcategory: "Bank",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1467,
-      topCountries: ["GB", "NG", "BD", "MM", "AE"],
     },
   ],
   methodologyNote:

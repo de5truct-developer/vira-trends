@@ -14,14 +14,14 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-09T12:43:59Z",
-  windowStart: "2026-10-20",
+  computedAt: "2026-12-10T12:13:03Z",
+  windowStart: "2026-10-22",
   windowEnd: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   topics: [
     {
       topic: "small business advertising",
-      growthMultiplier: 3,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 8002,
       topCountries: ["US", "ZA", "NG", "GH", "UG"],
@@ -31,7 +31,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 47600,
-      topCountries: ["US", "NG", "PH", "ZA", "CA"],
+      topCountries: ["US", "NG", "PH", "CA", "ZA"],
     },
     {
       topic: "pajama business",
@@ -52,7 +52,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1057,
-      topCountries: ["US", "NG", "PK", "NP", "ZA"],
+      topCountries: ["US", "NG", "PK", "NP"],
     },
     {
       topic: "money?",
@@ -69,13 +69,6 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "MX", "AU"],
     },
     {
-      topic: "my small business",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 56748,
-      topCountries: ["US", "KH", "PH", "ID", "ZA"],
-    },
-    {
       topic: "Printers and ideas for printing businesses",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +76,18 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "ZA", "MY", "PK"],
     },
     {
-      topic: "young business owner",
+      topic: "my small business",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 988,
-      topCountries: ["PH", "ZA", "MY", "NG"],
+      videoNum: 56748,
+      topCountries: ["US", "KH", "PH", "ID", "MY"],
+    },
+    {
+      topic: "supporting small business",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 8515,
+      topCountries: ["US", "PH", "ID", "MY", "ZA"],
     },
   ],
   methodologyNote:
