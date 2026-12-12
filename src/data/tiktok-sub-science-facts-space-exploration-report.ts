@@ -14,18 +14,11 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-10T12:13:03Z",
-  windowStart: "2026-10-21",
-  windowEnd: "2026-12-02",
-  updatedAt: "2026-12-11",
+  computedAt: "2026-12-11T12:19:07Z",
+  windowStart: "2026-10-27",
+  windowEnd: "2026-12-07",
+  updatedAt: "2026-12-12",
   topics: [
-    {
-      topic: "thefakemoon",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["RU", "MX", "BR", "KZ", "AR"],
-    },
     {
       topic: "nasa found hell in space",
       growthMultiplier: 1,
@@ -34,25 +27,11 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "CA"],
     },
     {
-      topic: "nibiru real footage",
+      topic: "NASA daily astronomy photo archive",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 495,
-      topCountries: ["PH", "MY", "CA", "ZA"],
-    },
-    {
-      topic: "elon musk mars",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1085,
-      topCountries: ["PH", "US", "ID", "ZA", "TR"],
-    },
-    {
-      topic: "Sx9",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 373,
-      topCountries: ["PH", "CA", "RU", "TH", "SA"],
+      videoNum: null,
+      topCountries: ["ZA", "BR", "KE", "ZW", "BW"],
     },
     {
       topic: "stephenson 218",
@@ -62,25 +41,18 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "ID", "PH", "MX"],
     },
     {
-      topic: "captain underparents in space",
+      topic: "Sx9",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 245,
-      topCountries: ["PH", "CA", "BR", "MX", "MY"],
+      videoNum: 373,
+      topCountries: ["PH", "CA", "RU", "TH", "SA"],
     },
     {
-      topic: "moonrockhard",
+      topic: "elon musk mars",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "DE", "JM"],
-    },
-    {
-      topic: "neuralink first human",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 672,
-      topCountries: ["US", "GH", "ZA", "GB", "NG"],
+      videoNum: 1085,
+      topCountries: ["PH", "ZA", "ID", "TR"],
     },
     {
       topic: "stephenson 218 vs sun",
@@ -93,7 +65,7 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "thefakemoon",
-    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "nasa found hell in space",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };
