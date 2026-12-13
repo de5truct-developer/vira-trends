@@ -310,6 +310,16 @@
     "dataFile": "tiktok-sub-fashion-fashion-tutorials-report.ts"
   },
   {
+    "slug": "fashion-films-and-tvs",
+    "subcategory": "Films and TVs",
+    "parentSlug": "fashion",
+    "parentCategory": "Fashion",
+    "catL1": "Fashion",
+    "catL2": "Films and TVs",
+    "exportName": "fashionFilmsAndTvsSubReport",
+    "dataFile": "tiktok-sub-fashion-films-and-tvs-report.ts"
+  },
+  {
     "slug": "fashion-other-fashions",
     "subcategory": "Other Fashions",
     "parentSlug": "fashion",
@@ -540,6 +550,16 @@
     "dataFile": "tiktok-sub-gourmet-other-gourmet-report.ts"
   },
   {
+    "slug": "gourmet-takeaway-services",
+    "subcategory": "Takeaway Services",
+    "parentSlug": "gourmet",
+    "parentCategory": "Gourmet",
+    "catL1": "Gourmet",
+    "catL2": "Takeaway Services",
+    "exportName": "gourmetTakeawayServicesSubReport",
+    "dataFile": "tiktok-sub-gourmet-takeaway-services-report.ts"
+  },
+  {
     "slug": "healthcare-modern-medicine",
     "subcategory": "Modern Medicine",
     "parentSlug": "healthcare",
@@ -608,6 +628,16 @@
     "catL2": "Gardening and Pet",
     "exportName": "hobbiesGardeningAndPetSubReport",
     "dataFile": "tiktok-sub-hobbies-gardening-and-pet-report.ts"
+  },
+  {
+    "slug": "hobbies-kids-interests",
+    "subcategory": "Kids Interests",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Kids Interests",
+    "exportName": "hobbiesKidsInterestsSubReport",
+    "dataFile": "tiktok-sub-hobbies-kids-interests-report.ts"
   },
   {
     "slug": "hobbies-other-hobbies",
@@ -788,6 +818,16 @@
     "catL2": "Singles",
     "exportName": "musicSinglesSubReport",
     "dataFile": "tiktok-sub-music-singles-report.ts"
+  },
+  {
+    "slug": "parenting-child-education",
+    "subcategory": "Child Education",
+    "parentSlug": "parenting",
+    "parentCategory": "Nursing and Parenting",
+    "catL1": "Nursing and Parenting",
+    "catL2": "Child Education",
+    "exportName": "parentingChildEducationSubReport",
+    "dataFile": "tiktok-sub-parenting-child-education-report.ts"
   },
   {
     "slug": "parenting-maternal-and-infant-care",
@@ -1060,6 +1100,16 @@
     "dataFile": "tiktok-sub-tourism-administrative-division-report.ts"
   },
   {
+    "slug": "tourism-other-tourism",
+    "subcategory": "Other-Tourism",
+    "parentSlug": "tourism",
+    "parentCategory": "Tourism",
+    "catL1": "Tourism",
+    "catL2": "Other-Tourism",
+    "exportName": "tourismOtherTourismSubReport",
+    "dataFile": "tiktok-sub-tourism-other-tourism-report.ts"
+  },
+  {
     "slug": "tourism-tourism-related-policies",
     "subcategory": "Tourism Related Policies",
     "parentSlug": "tourism",
@@ -1108,6 +1158,16 @@
     "catL2": "Tourist Supplies",
     "exportName": "tourismTouristSuppliesSubReport",
     "dataFile": "tiktok-sub-tourism-tourist-supplies-report.ts"
+  },
+  {
+    "slug": "tourism-traditions-and-culture",
+    "subcategory": "Traditions and Culture",
+    "parentSlug": "tourism",
+    "parentCategory": "Tourism",
+    "catL1": "Tourism",
+    "catL2": "Traditions and Culture",
+    "exportName": "tourismTraditionsAndCultureSubReport",
+    "dataFile": "tiktok-sub-tourism-traditions-and-culture-report.ts"
   },
   {
     "slug": "vehicles-traffic-place-names",

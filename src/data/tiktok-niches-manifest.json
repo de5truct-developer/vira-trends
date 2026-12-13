@@ -56,6 +56,13 @@
     "dataFile": "tiktok-finance-report.ts"
   },
   {
+    "slug": "fortune-telling",
+    "category": "Fortune telling",
+    "catL1": "Fortune telling",
+    "exportName": "fortuneTellingReport",
+    "dataFile": "tiktok-fortune-telling-report.ts"
+  },
+  {
     "slug": "gourmet",
     "category": "Gourmet",
     "catL1": "Gourmet",

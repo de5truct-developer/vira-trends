@@ -63,6 +63,13 @@
     "dataFile": "tiktok-country-eg-report.ts"
   },
   {
+    "slug": "es",
+    "name": "Spain",
+    "code": "ES",
+    "exportName": "esCountryReport",
+    "dataFile": "tiktok-country-es-report.ts"
+  },
+  {
     "slug": "et",
     "name": "Ethiopia",
     "code": "ET",
@@ -110,6 +117,13 @@
     "code": "IT",
     "exportName": "itCountryReport",
     "dataFile": "tiktok-country-it-report.ts"
+  },
+  {
+    "slug": "jp",
+    "name": "Japan",
+    "code": "JP",
+    "exportName": "jpCountryReport",
+    "dataFile": "tiktok-country-jp-report.ts"
   },
   {
     "slug": "ke",
@@ -175,6 +189,20 @@
     "dataFile": "tiktok-country-pk-report.ts"
   },
   {
+    "slug": "pl",
+    "name": "Poland",
+    "code": "PL",
+    "exportName": "plCountryReport",
+    "dataFile": "tiktok-country-pl-report.ts"
+  },
+  {
+    "slug": "ru",
+    "name": "Russia",
+    "code": "RU",
+    "exportName": "ruCountryReport",
+    "dataFile": "tiktok-country-ru-report.ts"
+  },
+  {
     "slug": "sa",
     "name": "Saudi Arabia",
     "code": "SA",
@@ -208,6 +236,13 @@
     "code": "US",
     "exportName": "usCountryReport",
     "dataFile": "tiktok-country-us-report.ts"
+  },
+  {
+    "slug": "ve",
+    "name": "Venezuela",
+    "code": "VE",
+    "exportName": "veCountryReport",
+    "dataFile": "tiktok-country-ve-report.ts"
   },
   {
     "slug": "vn",
