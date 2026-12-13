@@ -14,14 +14,14 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "traffic break",
-      growthMultiplier: 5,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: 958,
       topCountries: ["US", "CA", "PH", "MX", "MY"],
@@ -32,6 +32,13 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 702,
       topCountries: ["PK", "ID", "TR", "MY"],
+    },
+    {
+      topic: "how to compare uk car insurance",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "CA", "AU", "PH", "ZA"],
     },
     {
       topic: "what to show in a car inspection video",
@@ -81,13 +88,6 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "BR", "MX", "ID", "CA"],
-    },
-    {
-      topic: "byd in america",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 722,
-      topCountries: ["US", "ID", "ET", "TR", "BH"],
     },
   ],
   methodologyNote:

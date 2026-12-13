@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -26,7 +26,7 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "taylor swift vanity fair",
       subcategory: "Celebrity Entertainment",
-      growthMultiplier: 2940,
+      growthMultiplier: 3346,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "BR", "CA", "MX"],
@@ -34,7 +34,7 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "jasons voice actor",
       subcategory: "Films and TVs",
-      growthMultiplier: 1278,
+      growthMultiplier: 1048,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
@@ -42,7 +42,7 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "megan and daniel radcliffe",
       subcategory: "Celebrity Entertainment",
-      growthMultiplier: 1154,
+      growthMultiplier: 1038,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "FR", "BR", "ZA"],
@@ -50,15 +50,15 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "hailey bieber interview",
       subcategory: "Celebrity Entertainment",
-      growthMultiplier: 939,
+      growthMultiplier: 833,
       trust: "high",
-      videoNum: 17065,
+      videoNum: 16748,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
       topic: "kylie jenner\\'s dad now",
       subcategory: "Celebrity Entertainment",
-      growthMultiplier: 511,
+      growthMultiplier: 493,
       trust: "high",
       videoNum: 1071,
       topCountries: ["US", "CA", "PH", "ID", "MX"],
@@ -66,7 +66,7 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "jensen huang and wife",
       subcategory: "Celebrity Entertainment",
-      growthMultiplier: 269,
+      growthMultiplier: 222,
       trust: "high",
       videoNum: 184,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
@@ -74,26 +74,26 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "wellie hunger games",
       subcategory: "Films and TVs",
-      growthMultiplier: 159,
+      growthMultiplier: 155,
       trust: "high",
       videoNum: 923,
       topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
+      topic: "clashing through the snow",
+      subcategory: "Films and TVs",
+      growthMultiplier: 106,
+      trust: "high",
+      videoNum: 565,
+      topCountries: ["US", "GB", "DE", "ID", "PH"],
+    },
+    {
       topic: "The body ",
       subcategory: "Films and TVs",
-      growthMultiplier: 114,
+      growthMultiplier: 89,
       trust: "high",
       videoNum: 1182,
       topCountries: ["US", "GB", "DE", "FR", "CA"],
-    },
-    {
-      topic: "merilee hunger games",
-      subcategory: "Films and TVs",
-      growthMultiplier: 83,
-      trust: "high",
-      videoNum: 330,
-      topCountries: ["US", "ES", "PH", "AU", "PR"],
     },
   ],
   methodologyNote:

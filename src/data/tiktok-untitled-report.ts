@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const untitledReport: TikTokReport = {
   category: "",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-12T15:52:16Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "facebook marketplace finds",
@@ -56,6 +56,14 @@ export const untitledReport: TikTokReport = {
       topCountries: ["PH", "ID", "MY", "VN", "US"],
     },
     {
+      topic: "manifesting methods that work quickly",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 805,
+      topCountries: ["ZA", "KE", "PH", "CA", "UG"],
+    },
+    {
       topic: "wedding frock design for girls",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
@@ -72,28 +80,20 @@ export const untitledReport: TikTokReport = {
       topCountries: ["ZA", "CA", "AU", "PH", "MY"],
     },
     {
-      topic: "teeth routine",
+      topic: "How to cook meatballs",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 974,
-      topCountries: ["US", "PH", "AU", "CA", "ZA"],
+      videoNum: 450,
+      topCountries: ["ZA", "AU", "PH", "CA", "KE"],
     },
     {
-      topic: "vlookup excel",
+      topic: "LowCalorieMeals",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 890,
-      topCountries: ["ID", "TH", "PH", "MY", "VN"],
-    },
-    {
-      topic: "magnesium foods",
-      subcategory: "Uncategorized",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1156,
-      topCountries: ["PH", "ET", "US", "PK", "NG"],
+      videoNum: 695,
+      topCountries: ["US", "AU", "CA", "SA", "MX"],
     },
   ],
   methodologyNote:

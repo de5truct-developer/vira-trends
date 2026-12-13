@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const usCountryReport: TikTokCountryReport = {
   country: "United States",
   countryCode: "US",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "memes about waiting for fast food",
@@ -32,6 +32,15 @@ export const usCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 257,
       topCountries: ["US", "AU", "CA", "PH"],
+    },
+    {
+      topic: "satisfying clay cracking videos and tutorials",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Other Hobbies",
+      growthMultiplier: 8257,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ZA", "PK"],
     },
     {
       topic: "TikTok Shop products, deals and creator tools",
@@ -68,15 +77,6 @@ export const usCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "ID", "CA", "PH"],
-    },
-    {
-      topic: "Atlanta sports arenas and event venues",
-      category: "Local Life",
-      subcategory: "Sports and Fitness",
-      growthMultiplier: 3120,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CL", "BR", "KE"],
     },
     {
       topic: "Oreo cookie snack trends",

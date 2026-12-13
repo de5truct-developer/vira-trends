@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-12T15:52:16Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "alaska native",
@@ -27,11 +27,25 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["US", "CA", "AU", "BR", "ID"],
     },
     {
+      topic: "mexico dangeous",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "VN", "TH", "MY", "CA"],
+    },
+    {
       topic: "Caribbean people",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1147,
+      videoNum: 1154,
       topCountries: ["US", "CA", "TT", "JM", "NG"],
+    },
+    {
+      topic: "evolution of humans",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 811,
+      topCountries: ["PH", "ID", "ZA", "CA"],
     },
     {
       topic: "southsudanese",
@@ -46,6 +60,20 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 8397,
       topCountries: ["BD", "ZA", "CA", "SO", "AU"],
+    },
+    {
+      topic: "Alaska Native peoples and culture",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CA", "AU", "ID", "PH", "BR"],
+    },
+    {
+      topic: "geneology",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 507,
+      topCountries: ["PH", "ID", "CA", "BD", "AU"],
     },
     {
       topic: "south Sudanese",

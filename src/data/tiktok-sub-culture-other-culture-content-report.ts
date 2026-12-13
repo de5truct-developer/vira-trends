@@ -14,24 +14,24 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-12T15:52:16Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
-    {
-      topic: "traditional folklore stories and legends",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 938,
-      topCountries: ["US", "PH", "ZA", "NG"],
-    },
     {
       topic: "Fae Farm",
       growthMultiplier: 4,
       trust: "high",
       videoNum: 545,
       topCountries: ["US", "ID", "PH", "BR", "CA"],
+    },
+    {
+      topic: "traditional folklore stories and legends",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 938,
+      topCountries: ["US", "PH", "ZA", "NG"],
     },
     {
       topic: "poetry about loyalty and faithfulness",
@@ -42,7 +42,7 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "witchtips",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: 845,
       topCountries: ["US", "MX", "CO", "PE"],
@@ -53,13 +53,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 904,
       topCountries: ["SA", "IQ", "YE", "EG"],
-    },
-    {
-      topic: "Moon water",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 784,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "sweet and romantic Arabic poetry",
@@ -73,7 +66,7 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1488,
-      topCountries: ["SA", "IQ", "EG", "TR"],
+      topCountries: ["SA", "IQ", "EG", "YE"],
     },
     {
       topic: "Pakistan people",
@@ -89,11 +82,18 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["IQ", "SA", "YE", "TR"],
     },
+    {
+      topic: "thai people",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["TH", "PH", "MY", "ID", "AU"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "traditional folklore stories and legends",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Fae Farm",
+    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

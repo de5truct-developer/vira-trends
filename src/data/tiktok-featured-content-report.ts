@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "memes about waiting for fast food",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 15706,
+      growthMultiplier: 14622,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "CA"],
@@ -34,15 +34,23 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "Thanksgiving celebrations with friends",
       subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 11525,
+      growthMultiplier: 11419,
       trust: "high",
       videoNum: 100,
       topCountries: ["US", "MX", "GB", "CA", "DE"],
     },
     {
+      topic: "discovering symbolic soul colors by birth month",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 7365,
+      trust: "high",
+      videoNum: 13495,
+      topCountries: ["US", "PH", "ID", "GB", "DE"],
+    },
+    {
       topic: "original song or audio source",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 5642,
+      growthMultiplier: 3903,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
@@ -50,7 +58,7 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "sleep inducing ASMR sounds and tingles",
       subcategory: "Audio/BGM",
-      growthMultiplier: 2989,
+      growthMultiplier: 3003,
       trust: "high",
       videoNum: 792,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -58,7 +66,7 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "American accent perception by foreigners",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 2056,
+      growthMultiplier: 1952,
       trust: "high",
       videoNum: 441,
       topCountries: ["US", "GB", "AU", "CA", "ZA"],
@@ -74,9 +82,9 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "2026 TikTok trends, dances and viral songs",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 973,
+      growthMultiplier: 966,
       trust: "high",
-      videoNum: 839,
+      videoNum: 823,
       topCountries: ["ID", "MY", "TL", "TW"],
     },
     {
@@ -86,14 +94,6 @@ export const featuredContentReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["JP", "ID", "TH", "PH", "MY"],
-    },
-    {
-      topic: "expression of something not working",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 664,
-      trust: "high",
-      videoNum: 164,
-      topCountries: ["US", "ID", "MY", "PH", "GB"],
     },
   ],
   methodologyNote:

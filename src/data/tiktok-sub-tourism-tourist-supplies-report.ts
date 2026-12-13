@@ -14,16 +14,16 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "camping setup ideas and gear",
-      growthMultiplier: 59,
+      growthMultiplier: 55,
       trust: "high",
-      videoNum: null,
+      videoNum: 1167,
       topCountries: ["AU", "PH", "MY", "ID"],
     },
     {
@@ -42,7 +42,7 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "travel neck pillow features and comfort",
-      growthMultiplier: 4,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "GB", "AU"],
@@ -62,13 +62,6 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "US", "CA", "MY", "NZ"],
     },
     {
-      topic: "hiking packing list",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 486,
-      topCountries: ["MY", "CA", "AU", "PH", "SG"],
-    },
-    {
       topic: "what to pack for a valley tour",
       growthMultiplier: 2,
       trust: "high",
@@ -83,11 +76,18 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "MX", "ID", "PH"],
     },
     {
-      topic: "pack my bag for a road trip",
+      topic: "best hiking gear",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 413,
-      topCountries: ["PH", "MY", "AU", "ID", "ZA"],
+      videoNum: 982,
+      topCountries: ["ID", "PK", "MM", "PH", "TH"],
+    },
+    {
+      topic: "pack for vacation",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 958,
+      topCountries: ["CA", "AU", "ZA", "PH"],
     },
   ],
   methodologyNote:

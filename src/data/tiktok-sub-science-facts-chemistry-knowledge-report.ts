@@ -14,10 +14,10 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-12T15:52:16Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "is perpetual stew safe",
@@ -46,6 +46,13 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 288,
       topCountries: ["PH", "CA", "ZA", "PK", "MY"],
+    },
+    {
+      topic: "inorganic chemistry",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 826,
+      topCountries: ["PH", "MY", "ZA", "PK", "KE"],
     },
     {
       topic: "how the paperfuge actually works",
@@ -81,13 +88,6 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 140,
       topCountries: ["US", "AU", "CA", "PH", "ZA"],
-    },
-    {
-      topic: "microscopic structure of ultralight porous materials",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "DE", "PL", "US", "IT"],
     },
   ],
   methodologyNote:

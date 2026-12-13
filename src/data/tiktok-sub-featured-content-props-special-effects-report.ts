@@ -14,17 +14,24 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "8K Effect TikTok Trend",
-      growthMultiplier: 29,
+      growthMultiplier: 26,
       trust: "high",
       videoNum: 1153,
       topCountries: ["NG", "PK", "TZ", "ID"],
+    },
+    {
+      topic: "perfect lip sync",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 3713,
+      topCountries: ["GB", "DE", "PH", "US", "PL"],
     },
     {
       topic: "try pomni filter",
@@ -34,17 +41,10 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ID", "MY", "GB"],
     },
     {
-      topic: "perfect lip sync",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 3651,
-      topCountries: ["GB", "DE", "PH", "US", "PL"],
-    },
-    {
       topic: "anime look-alike filters and comparisons",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 272,
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
@@ -81,6 +81,13 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 736,
       topCountries: ["US", "GB", "BR", "DE", "FR"],
+    },
+    {
+      topic: "filtro effect filter",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 794,
+      topCountries: ["BR", "MX", "ID", "CO"],
     },
   ],
   methodologyNote:

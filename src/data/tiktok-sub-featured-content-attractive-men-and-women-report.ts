@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "ethiopianwomen",
@@ -41,11 +41,11 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["US", "PH", "GB", "MY", "PL"],
     },
     {
-      topic: "MiddleAgedWomen",
+      topic: "mexican men",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1230,
-      topCountries: ["US", "TH", "BR", "SA", "PH"],
+      videoNum: 871,
+      topCountries: ["PH", "MX", "ZA", "ID", "CA"],
     },
     {
       topic: "جمال السعوديات",
@@ -53,6 +53,13 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       trust: "high",
       videoNum: 870,
       topCountries: ["SA", "IQ", "DZ", "EG"],
+    },
+    {
+      topic: "MiddleAgedWomen",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1230,
+      topCountries: ["US", "TH", "BR", "SA", "PH"],
     },
     {
       topic: "Latino men",
@@ -73,7 +80,7 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "ID", "PK", "SA"],
+      topCountries: ["ZA", "PK", "ID", "AU"],
     },
     {
       topic: "dark skinned women",
@@ -81,13 +88,6 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       trust: "high",
       videoNum: 1100,
       topCountries: ["ZA", "CA", "NG", "KE", "AU"],
-    },
-    {
-      topic: "the most beautiful woman in science",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 5378,
-      topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
   ],
   methodologyNote:

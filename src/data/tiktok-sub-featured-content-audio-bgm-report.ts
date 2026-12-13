@@ -14,14 +14,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
-      growthMultiplier: 2989,
+      growthMultiplier: 3003,
       trust: "high",
       videoNum: 792,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -37,14 +37,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topic: "motivation sounds",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 2401,
+      videoNum: 2405,
       topCountries: ["NG", "PK", "KE", "TZ", "UG"],
     },
     {
       topic: "use this sound to go viral",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 195235,
+      videoNum: 195226,
       topCountries: ["US", "NG", "AU", "PH", "CA"],
     },
     {
@@ -55,13 +55,6 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topCountries: ["NG", "JP", "UG", "GH", "ZA"],
     },
     {
-      topic: "viral tiktok sounds 2026",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 52711,
-      topCountries: ["NG", "ID", "ET", "MY", "PK"],
-    },
-    {
       topic: "streak sounds",
       growthMultiplier: 1,
       trust: "high",
@@ -69,11 +62,11 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "EG", "ZA", "GE", "ET"],
     },
     {
-      topic: "Annoying sound",
+      topic: "viral tiktok sounds 2026",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 589,
-      topCountries: ["US", "PH", "AU", "CA", "GB"],
+      videoNum: 52711,
+      topCountries: ["NG", "ID", "ET", "MY", "PK"],
     },
     {
       topic: "sound fixes for more viral videos",
@@ -81,6 +74,13 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["NP", "US", "PK", "LK"],
+    },
+    {
+      topic: "Annoying sound",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 589,
+      topCountries: ["US", "PH", "AU", "CA", "GB"],
     },
     {
       topic: "police radio sound",

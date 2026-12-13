@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gbCountryReport: TikTokCountryReport = {
   country: "United Kingdom",
   countryCode: "GB",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "XXS athletic shorts sizing",
@@ -21,7 +21,7 @@ export const gbCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 382,
       trust: "high",
-      videoNum: null,
+      videoNum: 6050,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
@@ -70,13 +70,13 @@ export const gbCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
-      topic: "Simple comfort food dinner ideas",
-      category: "Gourmet",
-      subcategory: "Food Tutorials",
-      growthMultiplier: 47,
+      topic: "Home Organization Finds That Help",
+      category: "Household",
+      subcategory: "Home Life",
+      growthMultiplier: 57,
       trust: "high",
-      videoNum: 406,
-      topCountries: ["US", "GB", "DE", "CA", "IE"],
+      videoNum: 458,
+      topCountries: ["US", "GB", "AU", "CA", "DE"],
     },
     {
       topic: "dingo animal definition and meaning",

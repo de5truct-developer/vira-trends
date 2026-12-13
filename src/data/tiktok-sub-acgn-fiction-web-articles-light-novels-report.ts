@@ -14,14 +14,14 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "scary and horror content",
-      growthMultiplier: 52,
+      growthMultiplier: 48,
       trust: "high",
       videoNum: 911,
       topCountries: ["MX", "PE", "AR", "EC"],
@@ -45,7 +45,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       growthMultiplier: 1,
       trust: "high",
       videoNum: 229,
-      topCountries: ["PH", "MX", "CA", "AU", "MY"],
+      topCountries: ["US", "PH", "MX", "CA", "AU"],
     },
     {
       topic: "police officer video series episodes",

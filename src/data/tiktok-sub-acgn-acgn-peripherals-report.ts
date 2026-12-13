@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "cosplay characters",
@@ -34,6 +34,20 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "US", "PH", "VN", "MY"],
     },
     {
+      topic: "superior spider man suit",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 506,
+      topCountries: ["PH", "ID", "MY", "CA", "AU"],
+    },
+    {
+      topic: "voxalike",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 442,
+      topCountries: ["RU", "UA", "KZ", "BY", "PH"],
+    },
+    {
       topic: "Cosplay tiktok",
       growthMultiplier: 1,
       trust: "high",
@@ -46,13 +60,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TH", "ID", "PH"],
-    },
-    {
-      topic: "voxalike",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 442,
-      topCountries: ["RU", "UA", "KZ", "BY", "PH"],
     },
     {
       topic: "cipher cosplay",

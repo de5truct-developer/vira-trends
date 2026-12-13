@@ -14,10 +14,10 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-12T15:52:16Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "gift exchange ideas for gatherings",
@@ -35,14 +35,14 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "birthday gifts and present ideas",
-      growthMultiplier: 39,
+      growthMultiplier: 33,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SA", "ID", "MY", "PH"],
     },
     {
       topic: "themed holiday gift exchange ideas",
-      growthMultiplier: 17,
+      growthMultiplier: 18,
       trust: "high",
       videoNum: null,
       topCountries: ["PE", "MX", "EC", "VE", "JP"],
@@ -55,6 +55,20 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       topCountries: ["JP", "VN", "US", "MY"],
     },
     {
+      topic: "20 favorite things gift",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
+    },
+    {
+      topic: "boyfriend Christmas gifts and plans",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["JP", "US", "CA", "ID"],
+    },
+    {
       topic: "boyfriend birthday card ideas",
       growthMultiplier: 7,
       trust: "high",
@@ -63,7 +77,7 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Christmas gift ideas for siblings and in-laws",
-      growthMultiplier: 7,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: 180,
       topCountries: ["US", "CA", "AU", "PH", "NZ"],
@@ -74,20 +88,6 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 308,
       topCountries: ["US", "AU", "CA", "PR"],
-    },
-    {
-      topic: "Christmas gifts and surprises for boyfriends",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "NZ"],
-    },
-    {
-      topic: "gift ideas for partners and friends",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "US", "CA", "AU"],
     },
   ],
   methodologyNote:

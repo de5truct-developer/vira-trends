@@ -14,11 +14,18 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
+    {
+      topic: "magician girl",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 481,
+      topCountries: ["ZA", "US", "ID", "PH", "TH"],
+    },
     {
       topic: "aiとマジック発想の掛け合わせ",
       growthMultiplier: 2,
@@ -39,6 +46,13 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: 257,
       topCountries: ["ID", "PH", "GB", "BR", "TR"],
+    },
+    {
+      topic: "levitation flying tutorial",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 2234,
+      topCountries: ["PH", "US", "MY", "ID"],
     },
     {
       topic: "magictok",
@@ -62,13 +76,6 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["PH", "CA", "MX", "ZA"],
     },
     {
-      topic: "cardistry meaning",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "PR", "VN"],
-    },
-    {
       topic: "the spectacle",
       growthMultiplier: 0,
       trust: "high",
@@ -76,24 +83,17 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["BR", "MX", "PH", "RU", "UA"],
     },
     {
-      topic: "reading your mind",
+      topic: "cardistry meaning",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: 602,
-      topCountries: ["PH", "ZA", "MY", "ID"],
-    },
-    {
-      topic: "magic tricks using paper napkins",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 576,
-      topCountries: ["US", "CA", "PH", "GB", "AU"],
+      videoNum: null,
+      topCountries: ["US", "PH", "AU", "PR", "VN"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "aiとマジック発想の掛け合わせ",
-    audience: "unknown 18-24, Others (dominant segment, snapshot at collection date)",
+    topic: "magician girl",
+    audience: "unknown 18-24, South Africa (dominant segment, snapshot at collection date)",
   },
 };

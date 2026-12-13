@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "archery bows and bow builds",
@@ -28,7 +28,7 @@ export const thCountryReport: TikTokCountryReport = {
       topic: "toyotaprius",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
-      growthMultiplier: 58,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: 620,
       topCountries: ["TH", "MX", "KH", "LK"],
@@ -43,6 +43,15 @@ export const thCountryReport: TikTokCountryReport = {
       topCountries: ["US", "BR", "PH", "TH", "ID"],
     },
     {
+      topic: "soda filled swimming pool experiments",
+      category: "Household",
+      subcategory: "Leisure and Entertainment",
+      growthMultiplier: 31,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ZA", "NG", "TH", "MY"],
+    },
+    {
       topic: "Thai academic and traditional clothing",
       category: "Education",
       subcategory: "Education Supplies",
@@ -50,15 +59,6 @@ export const thCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["TH", "LA", "KR", "MY"],
-    },
-    {
-      topic: "soda filled swimming pool experiments",
-      category: "Household",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ZA", "NG", "TH", "MY"],
     },
     {
       topic: "Disney sea",
@@ -97,13 +97,13 @@ export const thCountryReport: TikTokCountryReport = {
       topCountries: ["TH", "LA", "VN", "MM"],
     },
     {
-      topic: "hazard alan becker",
-      category: "Sports",
-      subcategory: "Physical Sports",
+      topic: "What makes a ride-on car feel real",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 140,
-      topCountries: ["US", "VN", "PH", "ID", "TH"],
+      videoNum: null,
+      topCountries: ["BR", "ID", "TH", "MX", "MY"],
     },
   ],
   methodologyNote:

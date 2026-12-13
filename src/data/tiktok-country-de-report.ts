@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const deCountryReport: TikTokCountryReport = {
   country: "Germany",
   countryCode: "DE",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "XXS athletic shorts sizing",
@@ -21,7 +21,7 @@ export const deCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 167,
       trust: "high",
-      videoNum: null,
+      videoNum: 6050,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
@@ -64,7 +64,7 @@ export const deCountryReport: TikTokCountryReport = {
       topic: "personalized color palettes and styling inspiration",
       category: "Personal Interests and Hobbies",
       subcategory: "Art related Interests",
-      growthMultiplier: 54,
+      growthMultiplier: 50,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
@@ -97,7 +97,7 @@ export const deCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "GB", "DE", "PL"],
     },
     {
-      topic: "themed sticker banner designs and inspiration",
+      topic: "banner sticker design and printing",
       category: "Personal Interests and Hobbies",
       subcategory: "Other Hobbies",
       growthMultiplier: 26,

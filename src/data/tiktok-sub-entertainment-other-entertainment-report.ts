@@ -14,14 +14,14 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "2000s ads",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "SA", "ID", "MX", "BR"],
@@ -41,18 +41,18 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
-      topic: "American pickpocket",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "IT", "GB", "DE", "PH"],
-    },
-    {
       topic: "magic repo man revenge",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1106,
       topCountries: ["US", "PH", "ID", "MY", "BR"],
+    },
+    {
+      topic: "American pickpocket",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "IT", "GB", "DE", "PH"],
     },
     {
       topic: "french show lighting",

@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-12T15:52:16Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "Islamic devotional videos for social sharing",
@@ -37,15 +37,22 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "Christian discipleship and following Jesus",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: null,
+      videoNum: 968,
       topCountries: ["US", "PH", "ZA", "CA"],
     },
     {
       topic: "daily prayers and devotions",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: null,
+      videoNum: 393,
       topCountries: ["ZA", "PH", "NG", "UG", "GH"],
+    },
+    {
+      topic: "dear god thank you for today",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 6439,
+      topCountries: ["US", "ZA", "CO", "NG"],
     },
     {
       topic: "Christian motivation",
@@ -62,6 +69,13 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "MY", "ID", "EG"],
     },
     {
+      topic: "Messianic",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 901,
+      topCountries: ["KE", "ID", "ZA", "NG", "PH"],
+    },
+    {
       topic: "powerful sermons of motivation",
       growthMultiplier: 2,
       trust: "high",
@@ -69,25 +83,11 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "ZW", "KE", "NG"],
     },
     {
-      topic: "abyssinian baptist church harlem",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 237,
-      topCountries: ["US", "GB", "ES", "ID", "DE"],
-    },
-    {
       topic: "Haitian voodoo",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1573,
       topCountries: ["CA", "ZA", "NG", "AU", "PH"],
-    },
-    {
-      topic: "day specific social media status updates",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 140,
-      topCountries: ["US", "PK", "GB", "NG"],
     },
   ],
   methodologyNote:

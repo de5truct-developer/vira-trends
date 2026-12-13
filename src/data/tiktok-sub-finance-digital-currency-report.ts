@@ -14,10 +14,10 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-12T15:52:16Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
       topic: "cryptocurrency today",
@@ -31,7 +31,7 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       growthMultiplier: 0,
       trust: "high",
       videoNum: 156,
-      topCountries: ["ZA", "UG", "KE", "NG"],
+      topCountries: ["ZA", "UG", "NG", "KE"],
     },
     {
       topic: "how much is 1 bitcoin",
@@ -53,6 +53,13 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 906,
       topCountries: ["NG", "KE", "CA", "GH", "UG"],
+    },
+    {
+      topic: "PredictionMarket",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 592,
+      topCountries: ["BR", "US", "IT", "PH", "CA"],
     },
   ],
   methodologyNote:

@@ -14,31 +14,24 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-11T12:19:07Z",
+  computedAt: "2026-12-12T15:52:16Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-13",
   topics: [
     {
-      topic: "cat sounds for attracting cats",
-      growthMultiplier: 1769,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI"],
-    },
-    {
       topic: "Feline vocalizations for drawing cats closer",
-      growthMultiplier: 1758,
+      growthMultiplier: 1623,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "AU", "CA"],
     },
     {
-      topic: "singing chihuahua",
-      growthMultiplier: 1226,
+      topic: "cat sounds for attracting cats",
+      growthMultiplier: 1616,
       trust: "high",
-      videoNum: 548,
-      topCountries: ["US", "GB", "ZA", "CA", "PH"],
+      videoNum: null,
+      topCountries: ["US", "PR", "GU", "VI"],
     },
     {
       topic: "tree irrigation product pricing and valuation",
@@ -55,6 +48,13 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
+      topic: "singing chihuahua",
+      growthMultiplier: 1158,
+      trust: "high",
+      videoNum: 548,
+      topCountries: ["US", "GB", "ZA", "CA", "PH"],
+    },
+    {
       topic: "cane corso barking sound",
       growthMultiplier: 911,
       trust: "high",
@@ -63,7 +63,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "o algo dogwhistle",
-      growthMultiplier: 453,
+      growthMultiplier: 503,
       trust: "high",
       videoNum: 354,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
@@ -77,7 +77,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Beetle-style cars and dune buggies",
-      growthMultiplier: 244,
+      growthMultiplier: 229,
       trust: "high",
       videoNum: 209,
       topCountries: ["US", "CO", "PH", "DO", "MY"],
@@ -93,7 +93,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "cat sounds for attracting cats",
+    topic: "Feline vocalizations for drawing cats closer",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };
