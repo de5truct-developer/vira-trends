@@ -14,11 +14,18 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
+    {
+      topic: "MidasTouch",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 715,
+      topCountries: ["ID", "BR", "JP", "PH", "KR"],
+    },
     {
       topic: "RoleModels",
       growthMultiplier: 2,
@@ -27,11 +34,25 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "AU", "CA", "NG"],
     },
     {
+      topic: "hereforyou",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1809,
+      topCountries: ["ID", "NL", "JP", "MY"],
+    },
+    {
       topic: "Troublemaker",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 584,
       topCountries: ["JP", "ID", "GB", "VN", "PH"],
+    },
+    {
+      topic: "WindowsDown",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "MX", "BR", "PH"],
     },
     {
       topic: "whatoncewas",
@@ -55,11 +76,11 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["SN", "ID", "TR", "PH"],
     },
     {
-      topic: "PrettyGirlie",
+      topic: "WakeUpCall",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 4861,
-      topCountries: ["US", "ZA", "NG", "BR"],
+      videoNum: 537,
+      topCountries: ["US", "PH", "NG", "CA"],
     },
     {
       topic: "StopAndStare",
@@ -68,32 +89,11 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       videoNum: 595,
       topCountries: ["CA", "PH", "ZA", "AU", "BR"],
     },
-    {
-      topic: "honeyhoney",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["JP", "MM", "ID", "PH"],
-    },
-    {
-      topic: "FromTheStart",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 405,
-      topCountries: ["ID", "BR", "PH", "JP", "VN"],
-    },
-    {
-      topic: "WelcomeHome",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VN", "TH", "US", "ID", "BR"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "RoleModels",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "MidasTouch",
+    audience: "female 18-24, Japan (dominant segment, snapshot at collection date)",
   },
 };

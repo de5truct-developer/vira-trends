@@ -14,10 +14,10 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "cryptocurrency today",

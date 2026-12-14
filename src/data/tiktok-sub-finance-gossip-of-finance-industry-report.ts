@@ -14,11 +14,18 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
+    {
+      topic: "nancy grace flipping opinion nolan wells",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
+    },
     {
       topic: "global personal wealth rankings",
       growthMultiplier: 4,
@@ -27,15 +34,8 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
       topCountries: ["MX", "ZA", "CO", "NG"],
     },
     {
-      topic: "nancy grace flipping opinion nolan wells",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
-    },
-    {
       topic: "why spacex inspires future travel",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "MX", "BR"],
@@ -65,7 +65,7 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "global personal wealth rankings",
-    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
+    topic: "nancy grace flipping opinion nolan wells",
+    audience: "not enough audience data for this topic",
   },
 };

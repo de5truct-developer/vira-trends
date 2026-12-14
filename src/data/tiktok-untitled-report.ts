@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const untitledReport: TikTokReport = {
   category: "",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "facebook marketplace finds",
@@ -40,20 +40,20 @@ export const untitledReport: TikTokReport = {
       topCountries: ["PH", "US", "ID", "SA", "BR"],
     },
     {
-      topic: "fully furnished apartment",
-      subcategory: "Uncategorized",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1155,
-      topCountries: ["ZA", "MY", "GH", "PH", "MM"],
-    },
-    {
       topic: "carousel app for ig",
       subcategory: "Uncategorized",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 386,
       topCountries: ["PH", "ID", "MY", "VN", "US"],
+    },
+    {
+      topic: "fully furnished apartment",
+      subcategory: "Uncategorized",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1155,
+      topCountries: ["ZA", "MY", "GH", "PH", "MM"],
     },
     {
       topic: "manifesting methods that work quickly",
@@ -72,6 +72,14 @@ export const untitledReport: TikTokReport = {
       topCountries: ["LK", "PK", "KW", "AE"],
     },
     {
+      topic: "Best Face Oil",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 898,
+      topCountries: ["NG", "KE", "GH", "UG", "TZ"],
+    },
+    {
       topic: "Skin tips",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
@@ -86,14 +94,6 @@ export const untitledReport: TikTokReport = {
       trust: "high",
       videoNum: 450,
       topCountries: ["ZA", "AU", "PH", "CA", "KE"],
-    },
-    {
-      topic: "LowCalorieMeals",
-      subcategory: "Uncategorized",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 695,
-      topCountries: ["US", "AU", "CA", "SA", "MX"],
     },
   ],
   methodologyNote:

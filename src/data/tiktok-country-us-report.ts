@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const usCountryReport: TikTokCountryReport = {
   country: "United States",
   countryCode: "US",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "memes about waiting for fast food",
@@ -34,6 +34,15 @@ export const usCountryReport: TikTokCountryReport = {
       topCountries: ["US", "AU", "CA", "PH"],
     },
     {
+      topic: "cahills crossing australia",
+      category: "Vehicles & Transportation",
+      subcategory: "Traffic Place Names",
+      growthMultiplier: 12537,
+      trust: "high",
+      videoNum: 1012,
+      topCountries: ["US", "AU", "PR", "CA"],
+    },
+    {
       topic: "satisfying clay cracking videos and tutorials",
       category: "Personal Interests and Hobbies",
       subcategory: "Other Hobbies",
@@ -46,19 +55,10 @@ export const usCountryReport: TikTokCountryReport = {
       topic: "TikTok Shop products, deals and creator tools",
       category: "Science and Technology",
       subcategory: "Software",
-      growthMultiplier: 8108,
+      growthMultiplier: 8071,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "SG", "PK"],
-    },
-    {
-      topic: "bentley limousine",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 4994,
-      trust: "high",
-      videoNum: 682,
-      topCountries: ["US", "ID", "PH", "BR", "TH"],
     },
     {
       topic: "comedy film hotel settings and scenes",
@@ -88,15 +88,6 @@ export const usCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "DE", "PL", "NL"],
     },
     {
-      topic: "cahills crossing australia",
-      category: "Vehicles & Transportation",
-      subcategory: "Traffic Place Names",
-      growthMultiplier: 2964,
-      trust: "high",
-      videoNum: 1012,
-      topCountries: ["US", "AU", "PR", "CA"],
-    },
-    {
       topic: "GTA 6 character appearances and storylines",
       category: "ACGN",
       subcategory: "Games",
@@ -104,6 +95,15 @@ export const usCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 490,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
+    },
+    {
+      topic: "birth month food trend content",
+      category: "Gourmet",
+      subcategory: "Food Festivals/Activities",
+      growthMultiplier: 2562,
+      trust: "high",
+      videoNum: 377,
+      topCountries: ["US", "PH", "ZA", "AU"],
     },
   ],
   methodologyNote:

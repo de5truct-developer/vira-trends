@@ -14,17 +14,17 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
-      topic: "traffic break",
-      growthMultiplier: 6,
+      topic: "fl new license plate",
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: 958,
-      topCountries: ["US", "CA", "PH", "MX", "MY"],
+      videoNum: null,
+      topCountries: ["US"],
     },
     {
       topic: "traffic awareness",
@@ -35,10 +35,17 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "how to compare uk car insurance",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "CA", "AU", "PH", "ZA"],
+    },
+    {
+      topic: "viral child traffic directing videos",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "GU"],
     },
     {
       topic: "what to show in a car inspection video",
@@ -62,18 +69,18 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["SA", "SD", "KW", "IQ"],
     },
     {
+      topic: "fuel economy in everyday driving",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "ZW", "KE", "ZM", "JP"],
+    },
+    {
       topic: "emergency stop",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 583,
       topCountries: ["GB", "ID", "PH", "SA", "CA"],
-    },
-    {
-      topic: "qué pasa con la seguridad vial",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 579,
-      topCountries: ["CI", "ML", "CD", "NG"],
     },
     {
       topic: "who pays the price of fuel hikes",
@@ -82,18 +89,11 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       videoNum: 164,
       topCountries: ["PK", "GB", "SA", "AE"],
     },
-    {
-      topic: "driver adjustments for more forgiveness",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "BR", "MX", "ID", "CA"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "traffic break",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "fl new license plate",
+    audience: "not enough audience data for this topic",
   },
 };

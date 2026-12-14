@@ -14,14 +14,14 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "step by step DIY project tutorials",
-      growthMultiplier: 2301,
+      growthMultiplier: 2288,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PK", "ID", "BD"],
@@ -35,7 +35,7 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "accesorios y joyería de Coraline",
-      growthMultiplier: 972,
+      growthMultiplier: 887,
       trust: "high",
       videoNum: 2149,
       topCountries: ["US", "GB", "NL", "CA", "DE"],
@@ -49,14 +49,14 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "scrapbook making tutorials and tips",
-      growthMultiplier: 300,
+      growthMultiplier: 301,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "MY", "CA"],
     },
     {
       topic: "birthday letter and card ideas",
-      growthMultiplier: 194,
+      growthMultiplier: 197,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "PE", "CO", "EC", "VE"],
@@ -77,7 +77,7 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "classic luxury Christmas decorating inspiration",
-      growthMultiplier: 99,
+      growthMultiplier: 86,
       trust: "high",
       videoNum: 136,
       topCountries: ["PH", "US", "CA", "GB", "AU"],

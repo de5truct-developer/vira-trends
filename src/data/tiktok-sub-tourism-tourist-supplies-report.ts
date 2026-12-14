@@ -14,18 +14,11 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
-    {
-      topic: "camping setup ideas and gear",
-      growthMultiplier: 55,
-      trust: "high",
-      videoNum: 1167,
-      topCountries: ["AU", "PH", "MY", "ID"],
-    },
     {
       topic: "camping chairs and folding seats",
       growthMultiplier: 40,
@@ -48,11 +41,32 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
+      topic: "upuan for camping",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 297,
+      topCountries: ["PH", "ID", "JP", "TH"],
+    },
+    {
+      topic: "portable power stations for camping",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MY", "ID", "PH", "TH"],
+    },
+    {
       topic: "camping gear and camper options",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "VN", "TH", "PH"],
+    },
+    {
+      topic: "Practical camping tips and equipment hacks",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "ZA", "PH", "BD"],
     },
     {
       topic: "What to pack for boys on vacation",
@@ -75,25 +89,11 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "BR", "MX", "ID", "PH"],
     },
-    {
-      topic: "best hiking gear",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 982,
-      topCountries: ["ID", "PK", "MM", "PH", "TH"],
-    },
-    {
-      topic: "pack for vacation",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 958,
-      topCountries: ["CA", "AU", "ZA", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "camping setup ideas and gear",
-    audience: "unknown 25-34, Australia (dominant segment, snapshot at collection date)",
+    topic: "camping chairs and folding seats",
+    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

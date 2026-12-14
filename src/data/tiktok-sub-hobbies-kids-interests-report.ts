@@ -14,14 +14,14 @@ export const hobbiesKidsInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "christmas games and gift ideas for kids",
-      growthMultiplier: 10,
+      growthMultiplier: 9,
       trust: "high",
       videoNum: null,
       topCountries: ["US"],
@@ -67,6 +67,13 @@ export const hobbiesKidsInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 623,
       topCountries: ["PH", "US", "ID", "MY"],
+    },
+    {
+      topic: "kids educational toys 3 to 5",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 477,
+      topCountries: ["ID", "MM", "VN", "TR"],
     },
   ],
   methodologyNote:

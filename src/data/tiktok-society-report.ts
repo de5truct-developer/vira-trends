@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "HurricaneSeason",
       subcategory: "Society News",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 993,
+      videoNum: 1011,
       topCountries: ["US", "PH", "GB", "MX"],
     },
     {
@@ -37,14 +37,14 @@ export const societyReport: TikTokReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1148,
-      topCountries: ["PK", "ZA", "NG", "PH"],
+      topCountries: ["US", "PK", "ZA", "NG"],
     },
     {
       topic: "SocialExperiment",
       subcategory: "Society News",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1298,
+      videoNum: 1362,
       topCountries: ["ID", "US", "NG", "PH"],
     },
     {
@@ -54,14 +54,6 @@ export const societyReport: TikTokReport = {
       trust: "high",
       videoNum: 668,
       topCountries: ["US", "ID", "BR", "ZA"],
-    },
-    {
-      topic: "IndustryStandard",
-      subcategory: "Public Opinion",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "ID", "AU"],
     },
     {
       topic: "MexicanLife",
@@ -80,6 +72,14 @@ export const societyReport: TikTokReport = {
       topCountries: ["MX", "BR", "PE", "ID"],
     },
     {
+      topic: "IndustryStandard",
+      subcategory: "Public Opinion",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "ID", "AU"],
+    },
+    {
       topic: "PrideMonth",
       subcategory: "Social Events/Movement",
       growthMultiplier: 1,
@@ -88,12 +88,12 @@ export const societyReport: TikTokReport = {
       topCountries: ["US", "PH", "BR", "ID", "TH"],
     },
     {
-      topic: "StreetVendor",
+      topic: "911Dispatcher",
       subcategory: "Society News",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "ID"],
+      videoNum: 805,
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
   ],
   methodologyNote:

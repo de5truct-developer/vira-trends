@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "standout looks from paris fashion week",
@@ -34,6 +34,13 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["SA", "AE", "KW", "BH", "IQ"],
     },
     {
+      topic: "me as a model",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 898,
+      topCountries: ["PH", "US", "IR", "BR", "BD"],
+    },
+    {
       topic: "pageant headshots",
       growthMultiplier: 2,
       trust: "high",
@@ -48,25 +55,11 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["ID", "VN", "PH", "TH", "MY"],
     },
     {
-      topic: "FashionShow",
+      topic: "FashionDesigners",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1213,
-      topCountries: ["US", "VN", "JP", "SA", "PH"],
-    },
-    {
-      topic: "FashionDesigners",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 21380,
+      videoNum: 21824,
       topCountries: ["NG", "MM", "GH", "US"],
-    },
-    {
-      topic: "me as a model",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 898,
-      topCountries: ["PH", "US", "IR", "BR", "BD"],
     },
     {
       topic: "prada villain runway",
@@ -74,6 +67,13 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 802,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
+    },
+    {
+      topic: "FashionShow",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1213,
+      topCountries: ["US", "VN", "JP", "SA", "PH"],
     },
     {
       topic: "PFW",
@@ -86,8 +86,8 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topic: "Fashion Runway",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1190,
-      topCountries: ["PH", "US", "JP", "NG", "TH"],
+      videoNum: 1191,
+      topCountries: ["PH", "US", "JP", "NG", "BR"],
     },
   ],
   methodologyNote:

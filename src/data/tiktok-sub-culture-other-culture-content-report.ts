@@ -14,11 +14,18 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
+    {
+      topic: "traditional folklore stories and legends",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 938,
+      topCountries: ["US", "PH", "ZA", "NG"],
+    },
     {
       topic: "Fae Farm",
       growthMultiplier: 4,
@@ -27,11 +34,18 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "PH", "BR", "CA"],
     },
     {
-      topic: "traditional folklore stories and legends",
-      growthMultiplier: 4,
+      topic: "يبجي الولد وشكاك ذيالي",
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: 938,
-      topCountries: ["US", "PH", "ZA", "NG"],
+      videoNum: 100,
+      topCountries: ["IQ", "SA", "KW", "JO", "AE"],
+    },
+    {
+      topic: "karma for bad people",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 503,
+      topCountries: ["PH", "MY", "ZA", "ID", "CA"],
     },
     {
       topic: "poetry about loyalty and faithfulness",
@@ -75,25 +89,11 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       videoNum: 46164,
       topCountries: ["PH", "PK", "NG", "ID", "MY"],
     },
-    {
-      topic: "hair strength and styling products",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["IQ", "SA", "YE", "TR"],
-    },
-    {
-      topic: "thai people",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["TH", "PH", "MY", "ID", "AU"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Fae Farm",
-    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "traditional folklore stories and legends",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

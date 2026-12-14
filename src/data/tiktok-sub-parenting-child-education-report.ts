@@ -14,18 +14,11 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
-    {
-      topic: "children's entertainer videos and viral memes",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PL", "DE"],
-    },
     {
       topic: "The kindergarten theory",
       growthMultiplier: 2,
@@ -34,11 +27,11 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "CA", "AU"],
     },
     {
-      topic: "children's entertainer videos and parody memes",
+      topic: "kidslearningvideos",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PL", "DE", "NL"],
+      videoNum: 1509,
+      topCountries: ["PH", "NG", "ID", "PK"],
     },
     {
       topic: "sensory pages for fine motor play",
@@ -48,11 +41,25 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "CO", "PE", "VE", "EC"],
     },
     {
+      topic: "Kindke",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 935,
+      topCountries: ["BR", "MX", "PH", "TR", "CA"],
+    },
+    {
       topic: "Kids reading",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1252,
+      videoNum: 1256,
       topCountries: ["PH", "CA", "ZA", "AU", "GH"],
+    },
+    {
+      topic: "montessori toddler",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1057,
+      topCountries: ["ID", "PH", "MX", "CA", "AU"],
     },
     {
       topic: "programming learning resources for children",
@@ -60,6 +67,13 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1245,
       topCountries: ["ID", "MY", "TH", "MM", "NG"],
+    },
+    {
+      topic: "children's sensory play activities",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 292,
+      topCountries: ["MX", "US", "CA", "GT"],
     },
     {
       topic: "Abc for Clever Kids Trend",
@@ -72,7 +86,7 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "children's entertainer videos and viral memes",
+    topic: "The kindergarten theory",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

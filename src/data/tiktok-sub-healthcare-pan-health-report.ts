@@ -14,17 +14,24 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "what is a dry robe",
-      growthMultiplier: 917,
+      growthMultiplier: 791,
       trust: "high",
       videoNum: 401,
       topCountries: ["US", "CA", "AU", "GB"],
+    },
+    {
+      topic: "Building an energized early morning routine",
+      growthMultiplier: 302,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "PH", "CA", "ZW"],
     },
     {
       topic: "ferratin face",
@@ -32,13 +39,6 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 140,
       topCountries: ["DE", "US", "IT", "PL", "FR"],
-    },
-    {
-      topic: "Cracking lucia",
-      growthMultiplier: 79,
-      trust: "high",
-      videoNum: 461,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
       topic: "skincare treatments for post-acne discoloration",
@@ -49,7 +49,7 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "meaning of proper tooth alignment",
-      growthMultiplier: 24,
+      growthMultiplier: 25,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "DE", "PL"],
@@ -69,11 +69,11 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "PK", "US", "NP", "MY"],
     },
     {
-      topic: "personal hygiene practices",
-      growthMultiplier: 8,
+      topic: "wellness influencer",
+      growthMultiplier: 7,
       trust: "high",
-      videoNum: 100,
-      topCountries: ["PH", "BR", "GH", "ZA", "KE"],
+      videoNum: 3490,
+      topCountries: ["DO", "CA", "PH", "ID", "AU"],
     },
     {
       topic: "xxl back pain treatment xxl",

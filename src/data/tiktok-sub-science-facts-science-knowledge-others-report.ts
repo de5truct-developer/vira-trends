@@ -14,14 +14,14 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "adult animated comedy scenes",
-      growthMultiplier: 100,
+      growthMultiplier: 167,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
@@ -41,11 +41,11 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
-      topic: "what is the 19 theory",
+      topic: "scientifically perfect human",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 698,
-      topCountries: ["US", "GB", "CA", "ZA", "DE"],
+      videoNum: 655,
+      topCountries: ["US", "GB", "IT", "PH", "DE"],
     },
     {
       topic: "polarity",
@@ -62,6 +62,13 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       topCountries: ["PH", "CA", "ZA", "AU", "MY"],
     },
     {
+      topic: "what is the 19 theory",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 698,
+      topCountries: ["US", "GB", "CA", "ZA", "DE"],
+    },
+    {
       topic: "19 theory trend explanations",
       growthMultiplier: 2,
       trust: "high",
@@ -74,13 +81,6 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 553,
       topCountries: ["PH", "KH", "AU", "CA"],
-    },
-    {
-      topic: "scientifically perfect human",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 655,
-      topCountries: ["US", "GB", "IT", "PH", "DE"],
     },
     {
       topic: "matrix meaning",

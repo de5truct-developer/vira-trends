@@ -14,10 +14,10 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "what i’d order again on delivery",
@@ -30,7 +30,7 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
       topic: "Food promotion",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 14623,
+      videoNum: 14647,
       topCountries: ["KH", "PH", "ID", "US", "MY"],
     },
     {

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const esCountryReport: TikTokCountryReport = {
   country: "Spain",
   countryCode: "ES",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "Oreo products and flavor variants",
@@ -30,7 +30,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 659,
+      videoNum: 674,
       topCountries: ["ES", "MX", "AR", "IT", "FR"],
     },
     {
@@ -39,7 +39,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Real Estate",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: null,
+      videoNum: 120,
       topCountries: ["ES", "MX", "PE", "VE", "US"],
     },
     {
@@ -66,7 +66,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: null,
+      videoNum: 494,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {
@@ -76,7 +76,7 @@ export const esCountryReport: TikTokCountryReport = {
       growthMultiplier: 10,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "ES", "PL", "FR"],
+      topCountries: ["US", "GB", "FR", "ES", "PL"],
     },
     {
       topic: "dragon flags",
@@ -84,7 +84,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Fitness",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 8993,
+      videoNum: 8987,
       topCountries: ["US", "GB", "FR", "ES", "PL"],
     },
     {

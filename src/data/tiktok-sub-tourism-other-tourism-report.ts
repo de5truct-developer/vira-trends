@@ -14,24 +14,24 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
-    {
-      topic: "يعد برج المملكه واحد من ابرز المعالم المعماريه كلام نسخ",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 630,
-      topCountries: ["SA", "IQ", "EG", "LY"],
-    },
     {
       topic: "#camping",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 7853,
       topCountries: ["ID", "US", "MY", "PH", "BR"],
+    },
+    {
+      topic: "يعد برج المملكه واحد من ابرز المعالم المعماريه كلام نسخ",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 630,
+      topCountries: ["SA", "IQ", "EG", "LY"],
     },
     {
       topic: "travel invitation captions and quotes",
@@ -41,24 +41,24 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       topCountries: ["PE", "CO", "MX", "BO", "GT"],
     },
     {
-      topic: "tracking international reach of uploaded videos",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BD", "SA", "MY", "AE"],
-    },
-    {
       topic: "landmark status and conditions in 2026",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["RU", "KZ", "BY", "UA", "KR"],
     },
+    {
+      topic: "tracking international reach of uploaded videos",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BD", "SA", "MY", "AE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "يعد برج المملكه واحد من ابرز المعالم المعماريه كلام نسخ",
-    audience: "unknown 25-34, Saudi Arabia (dominant segment, snapshot at collection date)",
+    topic: "#camping",
+    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

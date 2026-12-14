@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "alaska native",
@@ -25,6 +25,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "BR", "ID"],
+    },
+    {
+      topic: "asian look younger than their age",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MY", "TH", "VN"],
     },
     {
       topic: "mexico dangeous",
@@ -37,7 +44,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topic: "Caribbean people",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1154,
+      videoNum: 1156,
       topCountries: ["US", "CA", "TT", "JM", "NG"],
     },
     {
@@ -55,13 +62,6 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["SS", "US", "UG", "SD"],
     },
     {
-      topic: "Somalians",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 8397,
-      topCountries: ["BD", "ZA", "CA", "SO", "AU"],
-    },
-    {
       topic: "Alaska Native peoples and culture",
       growthMultiplier: 1,
       trust: "high",
@@ -69,11 +69,11 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["CA", "AU", "ID", "PH", "BR"],
     },
     {
-      topic: "geneology",
+      topic: "Somalians",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 507,
-      topCountries: ["PH", "ID", "CA", "BD", "AU"],
+      videoNum: 8397,
+      topCountries: ["BD", "ZA", "CA", "SO", "AU"],
     },
     {
       topic: "south Sudanese",

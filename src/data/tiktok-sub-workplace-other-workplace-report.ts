@@ -14,10 +14,10 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "ATM internal structure and components",
@@ -27,11 +27,11 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "CO", "CL", "AR", "PE"],
     },
     {
-      topic: "work life memes and captions",
-      growthMultiplier: 113,
+      topic: "work from home humor content",
+      growthMultiplier: 196,
       trust: "high",
-      videoNum: 1112,
-      topCountries: ["MX", "CO", "PE", "GT", "EC"],
+      videoNum: null,
+      topCountries: ["MX", "AR", "CO", "ES", "PE"],
     },
     {
       topic: "WhatABossWants",
@@ -52,7 +52,7 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 14,
       trust: "high",
       videoNum: null,
-      topCountries: ["MM", "UG", "KE", "ZA"],
+      topCountries: ["UG", "KE", "MM", "ZA"],
     },
     {
       topic: "Professional wedding objection services explained",
@@ -62,11 +62,18 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "PH", "IT"],
     },
     {
-      topic: "family concepts and living arrangements explained",
+      topic: "Walgreens custom photo cutouts for parties",
       growthMultiplier: 9,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "CO", "AR", "VE"],
+      topCountries: ["US", "CA", "AU", "NZ", "ZA"],
+    },
+    {
+      topic: "laid off before holidays",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "JM", "PH", "PE"],
     },
     {
       topic: "career change through hidden talents",
@@ -81,13 +88,6 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 523,
       topCountries: ["US", "CA", "PH", "MX", "JM"],
-    },
-    {
-      topic: "laid off before holidays",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "JM", "PH", "PE"],
     },
   ],
   methodologyNote:

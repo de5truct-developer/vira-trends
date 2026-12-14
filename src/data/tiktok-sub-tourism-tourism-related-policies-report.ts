@@ -14,10 +14,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "travel safety and insurance guidance",
@@ -27,18 +27,18 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "MY", "AU", "ID"],
     },
     {
+      topic: "best passports by global ranking",
+      growthMultiplier: 28,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "AE"],
+    },
+    {
       topic: "passport eligibility and application requirements",
       growthMultiplier: 19,
       trust: "high",
       videoNum: 671,
       topCountries: ["BR", "AE", "GE", "PH", "TH"],
-    },
-    {
-      topic: "passport renewal and application services",
-      growthMultiplier: 15,
-      trust: "high",
-      videoNum: 606,
-      topCountries: ["US", "PR", "PH", "MP"],
     },
     {
       topic: "student visa tips for beginners",
@@ -62,6 +62,13 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "ES", "IE", "RO", "KE"],
     },
     {
+      topic: "international dating trend explanations",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 284,
+      topCountries: ["NG", "KE", "US", "ZA", "PH"],
+    },
+    {
       topic: "do you need a passport to go to hawaii",
       growthMultiplier: 2,
       trust: "high",
@@ -74,13 +81,6 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "PH", "AE", "TR", "US"],
-    },
-    {
-      topic: "Visa prep with simple travel tips",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 332,
-      topCountries: ["VN", "JP", "KR", "US"],
     },
     {
       topic: "restrictions",

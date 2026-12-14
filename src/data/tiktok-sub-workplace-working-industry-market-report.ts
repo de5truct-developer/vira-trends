@@ -14,24 +14,24 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
+      topic: "dream job discovery and ideas",
+      growthMultiplier: 1712,
+      trust: "high",
+      videoNum: 357,
+      topCountries: ["US", "PH", "CA", "AU", "VN"],
+    },
+    {
       topic: "career types and personal job fit",
-      growthMultiplier: 1643,
+      growthMultiplier: 1642,
       trust: "high",
       videoNum: 409,
       topCountries: ["PK", "BD", "ZA", "LK"],
-    },
-    {
-      topic: "dream job discovery and ideas",
-      growthMultiplier: 1492,
-      trust: "high",
-      videoNum: 276,
-      topCountries: ["US", "PH", "CA", "AU", "VN"],
     },
     {
       topic: "job titles and role definitions",
@@ -42,14 +42,14 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "dream career exploration and aspirations",
-      growthMultiplier: 199,
+      growthMultiplier: 192,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "CO", "PE"],
     },
     {
       topic: "actuary career information",
-      growthMultiplier: 143,
+      growthMultiplier: 187,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA", "NL"],
@@ -63,21 +63,21 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "XTorch company valuation",
-      growthMultiplier: 114,
+      growthMultiplier: 116,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MY", "ID", "CA", "SG"],
     },
     {
       topic: "accounting careers and employment opportunities",
-      growthMultiplier: 57,
+      growthMultiplier: 54,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "CA", "KE"],
     },
     {
       topic: "freelancing jobs and platforms",
-      growthMultiplier: 51,
+      growthMultiplier: 52,
       trust: "high",
       videoNum: 128,
       topCountries: ["PH", "ZA", "KE", "DE", "US"],
@@ -93,7 +93,7 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "career types and personal job fit",
-    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
+    topic: "dream job discovery and ideas",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "magician girl",
@@ -41,18 +41,18 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["ID", "MX", "PK", "BR"],
     },
     {
-      topic: "connor coin trick",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 257,
-      topCountries: ["ID", "PH", "GB", "BR", "TR"],
-    },
-    {
       topic: "levitation flying tutorial",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 2234,
       topCountries: ["PH", "US", "MY", "ID"],
+    },
+    {
+      topic: "connor coin trick",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 257,
+      topCountries: ["ID", "PH", "GB", "BR", "TR"],
     },
     {
       topic: "magictok",

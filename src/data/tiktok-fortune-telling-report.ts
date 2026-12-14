@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fortuneTellingReport: TikTokReport = {
   category: "Fortune telling",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "ColorOfTheYear2027",
       subcategory: "Uncategorized",
-      growthMultiplier: 5,
+      growthMultiplier: 4,
       trust: "high",
       videoNum: 180,
       topCountries: ["PH", "CA", "AU", "GB", "NZ"],
@@ -28,7 +28,7 @@ export const fortuneTellingReport: TikTokReport = {
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 28628,
+      videoNum: 29075,
       topCountries: ["ID", "US", "MX", "CO"],
     },
     {
@@ -36,7 +36,7 @@ export const fortuneTellingReport: TikTokReport = {
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 24727,
+      videoNum: 25335,
       topCountries: ["US", "TZ", "ID", "MX"],
     },
     {
@@ -46,6 +46,14 @@ export const fortuneTellingReport: TikTokReport = {
       trust: "high",
       videoNum: 1136,
       topCountries: ["PH", "ID", "MX", "ZA"],
+    },
+    {
+      topic: "UniverseMessage",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 928,
+      topCountries: ["MM", "PK", "US", "FR"],
     },
     {
       topic: "SagittariusZodiac",

@@ -14,17 +14,31 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
+      topic: "Ben A Critic hotel review in Lumberton",
+      growthMultiplier: 137,
+      trust: "high",
+      videoNum: 1032,
+      topCountries: ["PK", "MM", "ID"],
+    },
+    {
       topic: "Stream with Tako",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["BJ", "JP", "TH"],
+    },
+    {
+      topic: "brainstorm with tako",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 19879,
+      topCountries: ["PK", "ID", "LA", "LB", "IL"],
     },
     {
       topic: "Translate with Tako",
@@ -41,11 +55,32 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PK", "BD", "MM", "SO"],
     },
     {
+      topic: "rolo picture museum",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "NP", "MM", "BD", "TH"],
+    },
+    {
       topic: "amelie desai peptide review",
       growthMultiplier: 0,
       trust: "high",
       videoNum: 10845,
       topCountries: ["CA", "AU", "SO", "NZ", "MX"],
+    },
+    {
+      topic: "understand trends with tako",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 414281,
+      topCountries: ["PK", "MM", "BD", "NP", "MY"],
+    },
+    {
+      topic: "emily grace barn review",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 945,
+      topCountries: ["US", "PK"],
     },
     {
       topic: "Choose with Tako",
@@ -54,18 +89,11 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       videoNum: 11655,
       topCountries: ["PK", "BD", "MM", "LK", "BY"],
     },
-    {
-      topic: "reach new fans with tako",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 10823,
-      topCountries: ["PK", "JP", "SA", "ET", "NP"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Stream with Tako",
+    topic: "Ben A Critic hotel review in Lumberton",
     audience: "not enough audience data for this topic",
   },
 };

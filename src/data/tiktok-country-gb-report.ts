@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gbCountryReport: TikTokCountryReport = {
   country: "United Kingdom",
   countryCode: "GB",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "XXS athletic shorts sizing",
@@ -21,7 +21,7 @@ export const gbCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 382,
       trust: "high",
-      videoNum: 6050,
+      videoNum: 6865,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {

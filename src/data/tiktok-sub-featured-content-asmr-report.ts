@@ -14,24 +14,17 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "relaxing ASMR sounds for deep sleep",
-      growthMultiplier: 1493,
+      growthMultiplier: 1500,
       trust: "high",
       videoNum: 300,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
-    },
-    {
-      topic: "PackingASMR",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 421,
-      topCountries: ["ID", "TH", "JP", "VN"],
     },
     {
       topic: "Suara ASMR untuk ketenangan dan relaksasi",
@@ -41,11 +34,11 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "JP", "MX", "BR"],
     },
     {
-      topic: "relaxing reiki for sleep",
+      topic: "PackingASMR",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "BR", "EG", "CA"],
+      videoNum: 421,
+      topCountries: ["ID", "TH", "JP", "VN"],
     },
     {
       topic: "fast aggressive ASMR sounds",
@@ -69,6 +62,13 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MX", "ID"],
     },
     {
+      topic: "cork asmr",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "AU", "ID"],
+    },
+    {
       topic: "ironing clothes asmr",
       growthMultiplier: 1,
       trust: "high",
@@ -76,11 +76,11 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "PH", "MY", "ZA"],
     },
     {
-      topic: "cork asmr",
+      topic: "relaxing reiki for sleep",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "ID"],
+      topCountries: ["US", "PH", "BR", "EG", "CA"],
     },
     {
       topic: "soothing ASMR for sleep and relaxation",

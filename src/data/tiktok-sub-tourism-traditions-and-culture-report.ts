@@ -14,10 +14,10 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "Christmas advent calendars and holiday inspiration",
@@ -34,18 +34,18 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "GB", "PH", "ID"],
     },
     {
-      topic: "Christmas decorations and festive tree displays",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "PR"],
-    },
-    {
       topic: "18th birthday party planning ideas",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "CA"],
+    },
+    {
+      topic: "Christmas decorations and festive tree displays",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "MX", "PR"],
     },
     {
       topic: "Christmas celebrations and seasonal shopping",

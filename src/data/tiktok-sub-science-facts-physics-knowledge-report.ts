@@ -14,11 +14,18 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
+    {
+      topic: "Hemi-Sync effects and benefits",
+      growthMultiplier: 57,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR"],
+    },
     {
       topic: "turning graphite into graphene",
       growthMultiplier: 6,
@@ -69,11 +76,11 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "VN", "GB", "MY"],
     },
     {
-      topic: "how dredging ships move sand fast",
+      topic: "steganography clancy",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["DZ", "MX", "BR", "US", "CO"],
+      videoNum: 708,
+      topCountries: ["US", "AT"],
     },
     {
       topic: "simple science demos with real lessons",
@@ -82,18 +89,11 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       videoNum: 180,
       topCountries: ["PK", "SA", "AE", "AF"],
     },
-    {
-      topic: "nikola tesla time machine",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 706,
-      topCountries: ["US", "PH", "FR", "GB", "DE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "turning graphite into graphene",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Hemi-Sync effects and benefits",
+    audience: "not enough audience data for this topic",
   },
 };

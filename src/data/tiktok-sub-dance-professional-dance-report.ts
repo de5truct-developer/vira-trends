@@ -14,14 +14,14 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "salsa dancing steps and turns",
-      growthMultiplier: 626,
+      growthMultiplier: 642,
       trust: "high",
       videoNum: null,
       topCountries: ["CO", "PE", "MX", "EC", "VE"],
@@ -35,14 +35,14 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Nutcracker themed collectibles and costumes",
-      growthMultiplier: 119,
+      growthMultiplier: 121,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MM", "GB"],
     },
     {
       topic: "dew drop nutcracker",
-      growthMultiplier: 113,
+      growthMultiplier: 105,
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "MX", "GB", "AU", "DE"],
@@ -51,7 +51,7 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topic: "Christmas movies and holiday entertainment",
       growthMultiplier: 47,
       trust: "high",
-      videoNum: 374,
+      videoNum: 437,
       topCountries: ["US", "CA", "AU", "GB", "MX"],
     },
     {

@@ -14,24 +14,24 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
-      topic: "Sweatmates meaning and explanation",
-      growthMultiplier: 333,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "NL", "PH", "CA"],
-    },
-    {
       topic: "digital marketing and banner tutorials",
-      growthMultiplier: 330,
+      growthMultiplier: 358,
       trust: "high",
       videoNum: 469,
       topCountries: ["US", "PH", "DE", "GB", "ID"],
+    },
+    {
+      topic: "Sweatmates meaning and explanation",
+      growthMultiplier: 345,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "NL", "PH", "CA"],
     },
     {
       topic: "understanding online activity traces",
@@ -42,7 +42,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "YouTube channel and content recommendations",
-      growthMultiplier: 316,
+      growthMultiplier: 278,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "PE", "AR", "EC"],
@@ -55,18 +55,18 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
     {
-      topic: "fictional character real world counterparts",
-      growthMultiplier: 186,
-      trust: "high",
-      videoNum: 519,
-      topCountries: ["US", "DE", "FR", "GB", "IT"],
-    },
-    {
       topic: "creator analytics for viral growth",
-      growthMultiplier: 186,
+      growthMultiplier: 193,
       trust: "high",
       videoNum: 241,
       topCountries: ["UG", "NG", "PK", "NP", "ID"],
+    },
+    {
+      topic: "fictional character real world counterparts",
+      growthMultiplier: 164,
+      trust: "high",
+      videoNum: 519,
+      topCountries: ["US", "DE", "FR", "GB", "IT"],
     },
     {
       topic: "content creator growth and content ideas 2026",
@@ -77,14 +77,14 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Selling on Vinted",
-      growthMultiplier: 139,
+      growthMultiplier: 136,
       trust: "high",
       videoNum: 1102,
       topCountries: ["GB", "AU", "PH", "NG", "MA"],
     },
     {
       topic: "smart bm real account",
-      growthMultiplier: 95,
+      growthMultiplier: 86,
       trust: "high",
       videoNum: 885,
       topCountries: ["NG", "GH", "GB", "DE"],
@@ -93,7 +93,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Sweatmates meaning and explanation",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "digital marketing and banner tutorials",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

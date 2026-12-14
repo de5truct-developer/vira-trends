@@ -14,14 +14,14 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-13T15:13:48Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "james new girlfriend",
-      growthMultiplier: 16,
+      growthMultiplier: 14,
       trust: "high",
       videoNum: 473,
       topCountries: ["PH", "ZA", "AU", "SA"],
@@ -55,6 +55,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["CA", "AE", "TH", "BR", "ZA"],
     },
     {
+      topic: "juliano valdi and his girlfriend",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 132,
+      topCountries: ["ZA", "PH", "CA", "AU"],
+    },
+    {
       topic: "Mums flowers",
       growthMultiplier: 1,
       trust: "high",
@@ -62,11 +69,11 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["CA", "AU", "SA", "MX", "ZA"],
     },
     {
-      topic: "juliano valdi and his girlfriend",
+      topic: "my life has been better since i met you",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 132,
-      topCountries: ["ZA", "PH", "CA", "AU"],
+      videoNum: 773,
+      topCountries: ["PH", "MY", "ID", "KH", "ZA"],
     },
     {
       topic: "mom...",
@@ -81,13 +88,6 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 269,
       topCountries: ["AU", "CA", "ZA", "PH"],
-    },
-    {
-      topic: "hailey and kenneth sweet moments",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MY", "ID", "NP"],
     },
   ],
   methodologyNote:

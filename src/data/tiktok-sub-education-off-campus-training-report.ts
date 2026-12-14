@@ -14,17 +14,24 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-12T15:52:16Z",
+  computedAt: "2026-12-13T15:13:48Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   topics: [
     {
       topic: "school camp packing essentials",
-      growthMultiplier: 11,
+      growthMultiplier: 10,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "AU", "ZA", "NL", "IE"],
+    },
+    {
+      topic: "school excursion packing checklists and essentials",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 292,
+      topCountries: ["PH", "ID", "CA", "AE"],
     },
     {
       topic: "Winter camp",
@@ -39,6 +46,13 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 712,
       topCountries: ["US", "GB", "PH", "MX", "BR"],
+    },
+    {
+      topic: "pack for school camp",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["AU", "NZ", "ZA", "ID"],
     },
     {
       topic: "Life at US summer camps",
