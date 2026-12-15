@@ -17,27 +17,27 @@ export const youtubeSoulMusicSubReport: YoutubeSubgenreReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  dataAsOf: "2026-12-14",
-  updatedAt: "2026-12-14",
+  dataAsOf: "2026-12-15",
+  updatedAt: "2026-12-15",
   channels: [
     {
       channelName: "GEEDKA NABADA",
       channelUrl: "https://www.youtube.com/channel/UCjNzf03XZCchtuJ9qczm-sQ",
       topic: "Soul music, Music",
-      subscribers: 91200,
-      subsGained30d: 7200,
-      growthPct: 8.6,
-      viewsGained30d: 5153074,
+      subscribers: 91400,
+      subsGained30d: 7000,
+      growthPct: 8.3,
+      viewsGained30d: 5050944,
       channelCreatedAt: "2018-09-02",
     },
     {
       channelName: "Interviews with Yaya Diamond",
       channelUrl: "https://www.youtube.com/channel/UC0ZheeukoEoNFA9omEKoaIg",
-      topic: "Soul music, Music",
+      topic: "Music, Soul music",
       subscribers: 79800,
       subsGained30d: 2200,
       growthPct: 2.8,
-      viewsGained30d: 42038,
+      viewsGained30d: 41790,
       channelCreatedAt: "2011-11-30",
     },
     {
@@ -67,7 +67,7 @@ export const youtubeSoulMusicSubReport: YoutubeSubgenreReport = {
       subscribers: 59900,
       subsGained30d: 400,
       growthPct: 0.7,
-      viewsGained30d: 157556,
+      viewsGained30d: 163138,
       channelCreatedAt: "2024-06-25",
     },
     {
@@ -83,11 +83,11 @@ export const youtubeSoulMusicSubReport: YoutubeSubgenreReport = {
     {
       channelName: "afrosunny",
       channelUrl: "https://www.youtube.com/channel/UCLGJ7_fQVIsK4uS-AvNvNtg",
-      topic: "Soul music, Music",
+      topic: "Music, Soul music",
       subscribers: 73300,
-      subsGained30d: 300,
-      growthPct: 0.4,
-      viewsGained30d: 157822,
+      subsGained30d: 200,
+      growthPct: 0.3,
+      viewsGained30d: 156674,
       channelCreatedAt: "2020-02-27",
     },
     {
@@ -125,6 +125,6 @@ export const youtubeSoulMusicSubReport: YoutubeSubgenreReport = {
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline, filtered to this one subgenre tag nested inside the broader Music niche. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the match tight.",
   highlightChannel: {
     channelName: "GEEDKA NABADA",
-    note: "an established channel (created 2018) that gained 7,200 subscribers in 30 days, a 8.6% increase over its subscriber base a month earlier",
+    note: "an established channel (created 2018) that gained 7,000 subscribers in 30 days, a 8.3% increase over its subscriber base a month earlier",
   },
 };
