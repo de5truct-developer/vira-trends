@@ -14,10 +14,10 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "sports themed advertisement clips",
@@ -44,14 +44,14 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       topic: "holiday gift ideas for running enthusiasts",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 292,
+      videoNum: null,
       topCountries: ["US", "PR", "PH", "CA", "AU"],
     },
     {
       topic: "Christmas gift ideas for running enthusiasts",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 300,
+      videoNum: null,
       topCountries: ["US", "PR", "CA", "PH", "AU"],
     },
     {
@@ -86,7 +86,7 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       topic: "Marlon gym videos and appearances",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 152,
+      videoNum: null,
       topCountries: ["US", "ID", "PH", "GB", "BR"],
     },
   ],

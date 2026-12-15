@@ -14,10 +14,10 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "MidasTouch",
@@ -25,6 +25,13 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 715,
       topCountries: ["ID", "BR", "JP", "PH", "KR"],
+    },
+    {
+      topic: "WindowsDown",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "MX", "BR", "PH"],
     },
     {
       topic: "RoleModels",
@@ -48,18 +55,18 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["JP", "ID", "GB", "VN", "PH"],
     },
     {
-      topic: "WindowsDown",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "BR", "PH"],
-    },
-    {
       topic: "whatoncewas",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 100,
       topCountries: ["CA", "AU", "ZA", "NG", "GB"],
+    },
+    {
+      topic: "KeepItPushing",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 715,
+      topCountries: ["AU", "CA", "NZ", "ID", "ZA"],
     },
     {
       topic: "ForTheMoment",
@@ -76,18 +83,11 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["SN", "ID", "TR", "PH"],
     },
     {
-      topic: "WakeUpCall",
+      topic: "TheBestIsYetToCome",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 537,
-      topCountries: ["US", "PH", "NG", "CA"],
-    },
-    {
-      topic: "StopAndStare",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 595,
-      topCountries: ["CA", "PH", "ZA", "AU", "BR"],
+      videoNum: null,
+      topCountries: ["US", "BD", "ZA", "ZW", "MM"],
     },
   ],
   methodologyNote:

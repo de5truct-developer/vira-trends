@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const jpCountryReport: TikTokCountryReport = {
   country: "Japan",
   countryCode: "JP",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "cowmakeup",
@@ -23,6 +23,15 @@ export const jpCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1177,
       topCountries: ["JP", "ID", "BR", "PH", "TH"],
+    },
+    {
+      topic: "angel bang hairstyle tutorials",
+      category: "Dance",
+      subcategory: "Pop Dance",
+      growthMultiplier: 23,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["JP", "EG", "TH", "KR"],
     },
     {
       topic: "one piece 1199",
@@ -88,22 +97,13 @@ export const jpCountryReport: TikTokCountryReport = {
       topCountries: ["JP", "KR", "VN", "HK"],
     },
     {
-      topic: "high school student background information",
+      topic: "n4 jlpt questions 2026",
       category: "Education",
-      subcategory: "Campus Life",
-      growthMultiplier: 6,
+      subcategory: "Language Learning",
+      growthMultiplier: 5,
       trust: "high",
-      videoNum: null,
-      topCountries: ["JP", "TW"],
-    },
-    {
-      topic: "skin brightening creams and usage guidance",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VN", "JP", "KR", "MY", "TW"],
+      videoNum: 241,
+      topCountries: ["NP", "JP", "MM", "ID", "PH"],
     },
   ],
   methodologyNote:

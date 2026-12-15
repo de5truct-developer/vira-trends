@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "online money making methods",
@@ -52,7 +52,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: 100,
+      videoNum: null,
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
     },
     {
@@ -60,7 +60,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 213,
+      videoNum: null,
       topCountries: ["US", "AU", "MY", "PH", "ZA"],
     },
     {
@@ -68,7 +68,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 571,
+      videoNum: null,
       topCountries: ["ET", "MX", "PE", "CO", "AR"],
     },
     {

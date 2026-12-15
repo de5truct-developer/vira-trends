@@ -14,10 +14,10 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "solo dance tutorials and choreography",
@@ -27,10 +27,17 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "GU", "AU", "CA"],
     },
     {
+      topic: "Videos de creadoras de contenido bailando",
+      growthMultiplier: 301,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "PE", "EC", "AR"],
+    },
+    {
       topic: "videos of people dancing",
       growthMultiplier: 103,
       trust: "high",
-      videoNum: 1207,
+      videoNum: null,
       topCountries: ["MX", "CO", "AR", "GT", "PE"],
     },
     {
@@ -81,13 +88,6 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "JM", "ID", "ZA"],
-    },
-    {
-      topic: "dark romantic fiction recommendations",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "US", "AR", "VE"],
     },
   ],
   methodologyNote:

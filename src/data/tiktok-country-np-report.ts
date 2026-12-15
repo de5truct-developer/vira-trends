@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const npCountryReport: TikTokCountryReport = {
   country: "Nepal",
   countryCode: "NP",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "chess insights content creation trends",
@@ -21,7 +21,7 @@ export const npCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 97,
       trust: "high",
-      videoNum: 346,
+      videoNum: null,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {

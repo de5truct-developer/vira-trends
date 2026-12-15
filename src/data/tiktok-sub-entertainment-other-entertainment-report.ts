@@ -14,10 +14,10 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "2000s ads",
@@ -41,13 +41,6 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
-      topic: "magic repo man revenge",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1106,
-      topCountries: ["US", "PH", "ID", "MY", "BR"],
-    },
-    {
       topic: "YG Entertainment salary and pay",
       growthMultiplier: 1,
       trust: "high",
@@ -60,6 +53,13 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "IT", "GB", "DE", "PH"],
+    },
+    {
+      topic: "magic repo man revenge",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1106,
+      topCountries: ["US", "PH", "ID", "MY", "BR"],
     },
     {
       topic: "actions and stuff etiquetas",

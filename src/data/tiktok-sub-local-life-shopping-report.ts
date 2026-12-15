@@ -14,10 +14,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "luxury convenience store concept and origins",
@@ -28,7 +28,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "luxury bodegas and upscale convenience stores",
-      growthMultiplier: 588,
+      growthMultiplier: 476,
       trust: "high",
       videoNum: 1188,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
@@ -41,11 +41,11 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "BR", "ZA"],
     },
     {
-      topic: "food market shopping and dining",
-      growthMultiplier: 423,
+      topic: "packaged foods and snack packaging",
+      growthMultiplier: 218,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MY", "PH", "AU", "ID"],
+      topCountries: ["MX", "GT", "HN", "SV"],
     },
     {
       topic: "shopping wishlists and product picks",
@@ -80,14 +80,14 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 107,
       trust: "high",
       videoNum: 364,
-      topCountries: ["US", "EG", "UG", "PH", "SA"],
+      topCountries: ["US", "EG", "UG", "PH"],
     },
     {
-      topic: "Target shopping in the United States",
-      growthMultiplier: 81,
+      topic: "Walter White clothing style outfits",
+      growthMultiplier: 101,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "PE", "AR", "EC"],
+      topCountries: ["US", "PR", "GU", "AS"],
     },
   ],
   methodologyNote:

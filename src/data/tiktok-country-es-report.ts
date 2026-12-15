@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const esCountryReport: TikTokCountryReport = {
   country: "Spain",
   countryCode: "ES",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Oreo products and flavor variants",
@@ -39,17 +39,8 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Real Estate",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: 120,
-      topCountries: ["ES", "MX", "PE", "VE", "US"],
-    },
-    {
-      topic: "Suzuki car styling and themed edits",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 13,
-      trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "ES", "CL", "CO"],
+      topCountries: ["ES", "MX", "PE", "VE", "US"],
     },
     {
       topic: "Suzuki vehicle models and gaming appearances",
@@ -67,6 +58,15 @@ export const esCountryReport: TikTokCountryReport = {
       growthMultiplier: 13,
       trust: "high",
       videoNum: 494,
+      topCountries: ["US", "MX", "ES", "CL", "CO"],
+    },
+    {
+      topic: "Suzuki car styling and themed edits",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {

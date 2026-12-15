@@ -14,10 +14,10 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "is perpetual stew safe",
@@ -52,7 +52,7 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 1,
       trust: "high",
       videoNum: 826,
-      topCountries: ["PH", "MY", "ZA", "PK", "KE"],
+      topCountries: ["PH", "MY", "ZA", "CA", "PK"],
     },
     {
       topic: "how the paperfuge actually works",
@@ -69,11 +69,11 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "ID", "MX", "PH", "PE"],
     },
     {
-      topic: "everyday items linked to microplastics",
+      topic: "gene expression and protein synthesis mechanisms",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 537,
-      topCountries: ["MX", "AR", "PE", "CO", "CL"],
+      videoNum: 140,
+      topCountries: ["US", "AU", "CA", "PH", "ZA"],
     },
     {
       topic: "gene expression mechanisms and protein synthesis",
@@ -83,11 +83,11 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "AU", "CA", "PH", "ZA"],
     },
     {
-      topic: "gene expression and protein synthesis mechanisms",
+      topic: "everyday items linked to microplastics",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 140,
-      topCountries: ["US", "AU", "CA", "PH", "ZA"],
+      videoNum: 537,
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
   ],
   methodologyNote:

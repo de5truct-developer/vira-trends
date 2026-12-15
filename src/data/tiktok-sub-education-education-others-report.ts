@@ -14,24 +14,17 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
-      topic: "iona bell bulletin board",
-      growthMultiplier: 678,
+      topic: "study motiviation",
+      growthMultiplier: 432,
       trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "CA", "AU", "IE"],
-    },
-    {
-      topic: "Iona Bell bulletin board information",
-      growthMultiplier: 672,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "CA", "AU", "IE"],
+      videoNum: 1005,
+      topCountries: ["US", "AU", "RS", "KW", "EG"],
     },
     {
       topic: "YouTube video discovery and viewing",
@@ -72,7 +65,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topic: "teacher anger and student responses",
       growthMultiplier: 59,
       trust: "high",
-      videoNum: 188,
+      videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
@@ -89,11 +82,18 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "CA", "AU", "BR", "VN"],
     },
+    {
+      topic: "Propeller school information",
+      growthMultiplier: 45,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["RU", "BY", "UA", "US", "KZ"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "iona bell bulletin board",
-    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "study motiviation",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "school camp packing essentials",
@@ -55,6 +55,13 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topCountries: ["AU", "NZ", "ZA", "ID"],
     },
     {
+      topic: "summer camp programs and events",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CA", "AU", "AR", "PE"],
+    },
+    {
       topic: "Life at US summer camps",
       growthMultiplier: 1,
       trust: "high",
@@ -65,7 +72,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topic: "nysc camp essentials i wish i packed",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 579,
+      videoNum: null,
       topCountries: ["MX", "CL", "CO", "AR", "PE"],
     },
   ],

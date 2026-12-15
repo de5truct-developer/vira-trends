@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const veCountryReport: TikTokCountryReport = {
   country: "Venezuela",
   countryCode: "VE",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -28,7 +28,7 @@ export const veCountryReport: TikTokCountryReport = {
       topic: "Toyota 2013",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
-      growthMultiplier: 59,
+      growthMultiplier: 79,
       trust: "high",
       videoNum: 873,
       topCountries: ["MX", "AR", "VE", "CO"],
@@ -84,14 +84,14 @@ export const veCountryReport: TikTokCountryReport = {
       subcategory: "Real Estate",
       growthMultiplier: 7,
       trust: "high",
-      videoNum: 120,
+      videoNum: null,
       topCountries: ["ES", "MX", "PE", "VE", "US"],
     },
     {
       topic: "home renovation part two videos",
       category: "Household",
       subcategory: "House Decoration",
-      growthMultiplier: 7,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "VE", "PE"],

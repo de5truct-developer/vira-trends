@@ -14,10 +14,10 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "elementary school information and classrooms",
@@ -48,20 +48,6 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
-      topic: "Riemann hypothesis explanations and implications",
-      growthMultiplier: 972,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "ID", "AU"],
-    },
-    {
-      topic: "unsolved conjectures on prime number distribution",
-      growthMultiplier: 965,
-      trust: "high",
-      videoNum: 491,
-      topCountries: ["US", "CA", "PH", "ID", "AU"],
-    },
-    {
       topic: "reimman hypothesis",
       growthMultiplier: 818,
       trust: "high",
@@ -69,11 +55,25 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "PH", "ID", "AU"],
     },
     {
+      topic: "beauty and cosmetology vocational education",
+      growthMultiplier: 558,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "IT", "MY", "AU"],
+    },
+    {
       topic: "elementary school information and background",
-      growthMultiplier: 469,
+      growthMultiplier: 389,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "BR", "CA"],
+    },
+    {
+      topic: "school shorter",
+      growthMultiplier: 334,
+      trust: "high",
+      videoNum: 292,
+      topCountries: ["US", "PR", "GU", "PH"],
     },
     {
       topic: "elementary school identity and status",

@@ -14,10 +14,10 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "8K Effect TikTok Trend",
@@ -30,7 +30,7 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topic: "perfect lip sync",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 3815,
+      videoNum: 3890,
       topCountries: ["GB", "DE", "PH", "US", "PL"],
     },
     {
@@ -44,7 +44,14 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topic: "anime look-alike filters and comparisons",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 503,
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "DE", "GB"],
+    },
+    {
+      topic: "finding anime characters matching personal traits",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 2608,
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
@@ -55,13 +62,6 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
-      topic: "finding anime characters matching personal traits",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 2523,
-      topCountries: ["US", "PH", "ID", "DE", "GB"],
-    },
-    {
       topic: "8k effect on tiktok viral 2026",
       growthMultiplier: 1,
       trust: "high",
@@ -69,18 +69,18 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["NG", "CD", "CI", "FR", "KE"],
     },
     {
-      topic: "filter flado sigma",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 616,
-      topCountries: ["ID", "MY", "EG", "PH"],
-    },
-    {
       topic: "Funny AI trend videos to try",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1141,
       topCountries: ["ID", "BD", "BR", "MM"],
+    },
+    {
+      topic: "filter flado sigma",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 616,
+      topCountries: ["ID", "MY", "EG", "PH"],
     },
     {
       topic: "trying viral face analysis trends",

@@ -14,10 +14,10 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Christmas themed profile picture inspiration",
@@ -30,7 +30,7 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       topic: "banner background design inspiration",
       growthMultiplier: 564,
       trust: "high",
-      videoNum: 927,
+      videoNum: null,
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
@@ -53,6 +53,13 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PH"],
+    },
+    {
+      topic: "paper covers and wrapping materials",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "ID", "GB"],
     },
     {
       topic: "BlackPhoto",
@@ -81,13 +88,6 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       trust: "high",
       videoNum: 582,
       topCountries: ["ET", "PK", "BD", "MM"],
-    },
-    {
-      topic: "audio ringtone download",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["PK", "BD", "AF", "NP"],
     },
   ],
   methodologyNote:

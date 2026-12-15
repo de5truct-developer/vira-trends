@@ -14,10 +14,10 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "james new girlfriend",
@@ -48,13 +48,6 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["GB", "CA", "AU", "PH", "ZA"],
     },
     {
-      topic: "marlon proposed",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 822,
-      topCountries: ["CA", "AE", "TH", "BR", "ZA"],
-    },
-    {
       topic: "juliano valdi and his girlfriend",
       growthMultiplier: 1,
       trust: "high",
@@ -74,6 +67,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 773,
       topCountries: ["PH", "MY", "ID", "KH", "ZA"],
+    },
+    {
+      topic: "عيد ميلاد يارا",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "IQ", "AE", "EG"],
     },
     {
       topic: "mom...",

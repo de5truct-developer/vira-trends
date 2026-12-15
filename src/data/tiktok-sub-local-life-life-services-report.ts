@@ -14,10 +14,10 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "lip makeup inspiration and care",
@@ -34,39 +34,25 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "US", "NL", "SE", "IE"],
     },
     {
-      topic: "mansionVIP",
-      growthMultiplier: 30,
-      trust: "high",
-      videoNum: 937,
-      topCountries: ["MX", "CL", "CO", "PE", "GT"],
-    },
-    {
       topic: "self-service photo studio trends",
       growthMultiplier: 26,
       trust: "high",
-      videoNum: 152,
+      videoNum: null,
       topCountries: ["PH", "ID", "US", "MY", "VN"],
     },
     {
       topic: "self-service portrait photography trends",
       growthMultiplier: 26,
       trust: "high",
-      videoNum: 249,
+      videoNum: null,
       topCountries: ["PH", "ID", "US", "MY", "VN"],
     },
     {
       topic: "Christmas decorations and advent calendar products",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: 369,
-      topCountries: ["US", "MX", "VE", "PH"],
-    },
-    {
-      topic: "trendy haircut styles and techniques",
-      growthMultiplier: 9,
-      trust: "high",
       videoNum: null,
-      topCountries: ["US", "PL", "ZA", "DE", "GB"],
+      topCountries: ["US", "MX", "VE", "PH"],
     },
     {
       topic: "men get their head shaved in new york",
@@ -74,6 +60,13 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "NL", "SE", "IT"],
+    },
+    {
+      topic: "trendy haircut styles and techniques",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PL", "ZA", "DE", "GB"],
     },
     {
       topic: "Funny salon talks during transformation",
@@ -88,6 +81,13 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 651,
       topCountries: ["US", "GB", "NG", "PK", "CA"],
+    },
+    {
+      topic: "tattoo studios in Australian cities",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 547,
+      topCountries: ["ID", "PH", "MM", "MY", "TH"],
     },
   ],
   methodologyNote:

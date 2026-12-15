@@ -14,10 +14,10 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "california waves",
@@ -28,7 +28,7 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "imágenes reales de olas gigantes",
-      growthMultiplier: 115,
+      growthMultiplier: 112,
       trust: "high",
       videoNum: 607,
       topCountries: ["US", "PH", "CA", "AU", "ZA"],
@@ -39,6 +39,13 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GB", "PH", "GU"],
+    },
+    {
+      topic: "water freezing experiments and methods",
+      growthMultiplier: 32,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "PH", "DE", "MY", "CA"],
     },
     {
       topic: "what is burning sun",
@@ -62,13 +69,6 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
-      topic: "deepest shipwreck",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 340,
-      topCountries: ["US", "GB", "PH", "DE", "PL"],
-    },
-    {
       topic: "FeverDream",
       growthMultiplier: 3,
       trust: "high",
@@ -83,11 +83,11 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
-      topic: "the rainbow",
+      topic: "boiling water freeze in air",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1146,
-      topCountries: ["SA", "MM", "BD", "PH", "ID"],
+      videoNum: null,
+      topCountries: ["GB", "PH", "PL", "DE", "IT"],
     },
   ],
   methodologyNote:

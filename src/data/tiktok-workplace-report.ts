@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "dream job discovery and ideas",
       subcategory: "Working Industry Market",
-      growthMultiplier: 1712,
+      growthMultiplier: 1742,
       trust: "high",
-      videoNum: 357,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "VN"],
     },
     {
@@ -28,7 +28,7 @@ export const workplaceReport: TikTokReport = {
       subcategory: "Working Industry Market",
       growthMultiplier: 1642,
       trust: "high",
-      videoNum: 409,
+      videoNum: null,
       topCountries: ["PK", "BD", "ZA", "LK"],
     },
     {
@@ -72,20 +72,20 @@ export const workplaceReport: TikTokReport = {
       topCountries: ["US", "CA", "AU", "PR"],
     },
     {
-      topic: "discovering ideal careers and dream jobs",
-      subcategory: "Special Work Types",
-      growthMultiplier: 464,
-      trust: "high",
-      videoNum: 4377,
-      topCountries: ["VN", "US", "PH", "ID", "MX"],
-    },
-    {
       topic: "AI tools and interactions in job interviews",
       subcategory: "Workplace Skills",
       growthMultiplier: 443,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
+      topic: "discovering ideal careers and dream jobs",
+      subcategory: "Special Work Types",
+      growthMultiplier: 438,
+      trust: "high",
+      videoNum: 4377,
+      topCountries: ["VN", "US", "PH", "ID", "MX"],
     },
     {
       topic: "data center and data entry careers",

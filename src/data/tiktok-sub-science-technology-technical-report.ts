@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "jet ski riding and watercraft types",
@@ -76,18 +76,18 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "RO", "IT", "ES", "GB"],
     },
     {
+      topic: "robot nosey",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 610,
+      topCountries: ["ID", "MX", "AR", "CL"],
+    },
+    {
       topic: "real diamond light test",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "PH", "CA", "NG"],
-    },
-    {
-      topic: "rapper news, style, and viral moments",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "PH", "ZA", "RU", "AU"],
     },
   ],
   methodologyNote:

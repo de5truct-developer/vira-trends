@@ -14,14 +14,14 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Overgeared web novel and manhwa",
-      growthMultiplier: 4036,
+      growthMultiplier: 3880,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "PH", "BR", "TH"],
@@ -42,7 +42,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Disney prince and princess personality matches",
-      growthMultiplier: 439,
+      growthMultiplier: 411,
       trust: "high",
       videoNum: 1094,
       topCountries: ["US", "PH", "GB", "ID", "DE"],
@@ -55,11 +55,11 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topCountries: ["VN", "US", "BR", "FR", "IT"],
     },
     {
-      topic: "comic book collection appraisals on television",
-      growthMultiplier: 130,
+      topic: "Bendy Thanksgiving kid original clip",
+      growthMultiplier: 125,
       trust: "high",
-      videoNum: 401,
-      topCountries: ["US", "GB", "NL", "IE", "MY"],
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "SE", "IE"],
     },
     {
       topic: "Naruto live",
@@ -67,6 +67,13 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 894,
       topCountries: ["US", "PH", "CA", "AU", "ID"],
+    },
+    {
+      topic: "Itachi character theme music",
+      growthMultiplier: 94,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "BR", "PH", "MX", "CA"],
     },
     {
       topic: "movie recommendations and suggestions",
@@ -81,13 +88,6 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "ZA"],
-    },
-    {
-      topic: "classroom teacher video content",
-      growthMultiplier: 50,
-      trust: "high",
-      videoNum: 184,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
   ],
   methodologyNote:

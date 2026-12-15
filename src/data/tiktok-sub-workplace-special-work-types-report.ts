@@ -14,10 +14,10 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "content creator career development programs",
@@ -49,7 +49,7 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "discovering ideal careers and dream jobs",
-      growthMultiplier: 464,
+      growthMultiplier: 438,
       trust: "high",
       videoNum: 4377,
       topCountries: ["VN", "US", "PH", "ID", "MX"],

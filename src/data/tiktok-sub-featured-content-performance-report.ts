@@ -14,10 +14,10 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "humorous holiday gift ideas",
@@ -72,7 +72,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "Lipsyncs",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 40396,
+      videoNum: 39401,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
@@ -86,7 +86,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "funny time videos",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 12835,
+      videoNum: 12824,
       topCountries: ["MM", "ID", "ZA", "PK"],
     },
   ],

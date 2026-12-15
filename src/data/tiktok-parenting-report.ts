@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "where is dad peekaboo",
@@ -42,7 +42,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "easy feeding finds for parents",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 28,
+      growthMultiplier: 24,
       trust: "high",
       videoNum: 322,
       topCountries: ["PK", "US", "PH", "NP"],
@@ -72,6 +72,14 @@ export const parentingReport: TikTokReport = {
       topCountries: ["PH", "AE", "SA", "CA", "TW"],
     },
     {
+      topic: "children\\'s entertainer videos and viral memes",
+      subcategory: "Child Education",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PL", "DE"],
+    },
+    {
       topic: "life with kids",
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 4,
@@ -86,14 +94,6 @@ export const parentingReport: TikTokReport = {
       trust: "high",
       videoNum: 390,
       topCountries: ["ID", "PH", "MX", "BR", "MY"],
-    },
-    {
-      topic: "orphanage babies",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 1021,
-      topCountries: ["GB", "NG", "PH", "ZA", "ID"],
     },
   ],
   methodologyNote:

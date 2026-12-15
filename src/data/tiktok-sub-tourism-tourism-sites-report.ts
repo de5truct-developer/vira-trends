@@ -14,17 +14,24 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Disney parks attractions hotels shopping",
-      growthMultiplier: 3053,
+      growthMultiplier: 3429,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "ID", "CA", "PH"],
+    },
+    {
+      topic: "comparación entre parques Disney",
+      growthMultiplier: 1749,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MX", "ID", "AU"],
     },
     {
       topic: "bridge landmarks and structures",
@@ -55,13 +62,6 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "MX", "PH"],
     },
     {
-      topic: "comparación entre parques Disney",
-      growthMultiplier: 1031,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MX", "ID", "AU"],
-    },
-    {
       topic: "Disney park comparisons",
       growthMultiplier: 957,
       trust: "high",
@@ -70,7 +70,7 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "famous bridge landmarks and architecture",
-      growthMultiplier: 936,
+      growthMultiplier: 940,
       trust: "high",
       videoNum: 640,
       topCountries: ["US", "GB", "ID", "RO", "NL"],
@@ -83,11 +83,11 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GT", "VI"],
     },
     {
-      topic: "sea glass beach travel information",
-      growthMultiplier: 766,
+      topic: "Universal Studios Flying Dinosaur ride",
+      growthMultiplier: 789,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA"],
+      topCountries: ["US", "IS", "GB", "ID", "AU"],
     },
   ],
   methodologyNote:

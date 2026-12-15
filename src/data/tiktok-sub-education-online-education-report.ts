@@ -14,10 +14,10 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "video game character jiggle physics",
@@ -49,7 +49,7 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "online business follower growth tutorials",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: 855,
       topCountries: ["ZA", "ET", "NG", "PH", "KE"],

@@ -14,10 +14,10 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Regional Mexican music songs and performances",
@@ -55,13 +55,6 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "BR", "GB", "MY"],
     },
     {
-      topic: "concert tour transition video trends",
-      growthMultiplier: 145,
-      trust: "high",
-      videoNum: 694,
-      topCountries: ["PK", "BD", "EG", "IQ"],
-    },
-    {
       topic: "horror and fright festivals",
       growthMultiplier: 122,
       trust: "high",
@@ -79,15 +72,22 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "horror themed festivals and celebrations",
       growthMultiplier: 122,
       trust: "high",
-      videoNum: 120,
+      videoNum: null,
       topCountries: ["US", "MX", "ID", "AR", "PH"],
     },
     {
-      topic: "Krampus festival events",
-      growthMultiplier: 122,
+      topic: "Alpine winter folklore festivals",
+      growthMultiplier: 114,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "ID", "MY", "AR"],
+      topCountries: ["US", "MX", "ID", "PH", "MY"],
+    },
+    {
+      topic: "Halloween horror theme park festivals",
+      growthMultiplier: 113,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "ID", "PH", "AR"],
     },
   ],
   methodologyNote:

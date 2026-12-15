@@ -14,10 +14,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "car driving license test preparation",
@@ -27,6 +27,13 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "ZA", "AU", "PH"],
     },
     {
+      topic: "severe turbulence",
+      growthMultiplier: 54,
+      trust: "high",
+      videoNum: 945,
+      topCountries: ["US", "GB", "AU", "CA", "NL"],
+    },
+    {
       topic: "maritime disasters and vessel sinking accounts",
       growthMultiplier: 45,
       trust: "high",
@@ -34,18 +41,18 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "US", "DE", "MY", "SE"],
     },
     {
-      topic: "severe turbulence",
-      growthMultiplier: 36,
-      trust: "high",
-      videoNum: 945,
-      topCountries: ["US", "GB", "AU", "CA", "NL"],
-    },
-    {
       topic: "private jets and personal aircraft",
       growthMultiplier: 21,
       trust: "high",
       videoNum: 124,
       topCountries: ["US", "PH", "CA", "MY", "ID"],
+    },
+    {
+      topic: "bus tiktok ideas",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: 269,
+      topCountries: ["GB", "DE", "NL", "IE", "BE"],
     },
     {
       topic: "Christmas tree train decorations and setup",
@@ -81,13 +88,6 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 607,
       topCountries: ["US", "CA", "BS", "AU", "PH"],
-    },
-    {
-      topic: "restoring boat",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 665,
-      topCountries: ["AU", "PH", "MY", "CA", "NZ"],
     },
   ],
   methodologyNote:

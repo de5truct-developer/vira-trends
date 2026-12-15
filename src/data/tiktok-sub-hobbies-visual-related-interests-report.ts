@@ -14,10 +14,10 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "behind-the-scenes video content",
@@ -28,7 +28,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "results of behind the scenes video",
-      growthMultiplier: 681,
+      growthMultiplier: 751,
       trust: "high",
       videoNum: 728,
       topCountries: ["US", "BE", "DE", "NL"],
@@ -48,15 +48,8 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "MY", "VN"],
     },
     {
-      topic: "creative production process and finished results",
-      growthMultiplier: 56,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "GT", "CO"],
-    },
-    {
       topic: "film book keeep",
-      growthMultiplier: 53,
+      growthMultiplier: 55,
       trust: "high",
       videoNum: 693,
       topCountries: ["ID", "MY", "SA", "TW"],
@@ -65,7 +58,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topic: "creating TikTok videos with viral potential",
       growthMultiplier: 45,
       trust: "high",
-      videoNum: 686,
+      videoNum: null,
       topCountries: ["MX", "AR", "ID", "CO", "ES"],
     },
     {
@@ -88,6 +81,13 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1112,
       topCountries: ["PH", "MY", "PK", "CA"],
+    },
+    {
+      topic: "behind the scenes footage",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 951,
+      topCountries: ["NG", "ID", "PH", "GH", "ZA"],
     },
   ],
   methodologyNote:

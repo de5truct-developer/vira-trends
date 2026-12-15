@@ -14,11 +14,18 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
+    {
+      topic: "overseas travel emotional videos",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BD", "SA", "MY", "AE"],
+    },
     {
       topic: "#camping",
       growthMultiplier: 1,
@@ -42,7 +49,7 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "landmark status and conditions in 2026",
-      growthMultiplier: 1,
+      growthMultiplier: 0,
       trust: "high",
       videoNum: null,
       topCountries: ["RU", "KZ", "BY", "UA", "KR"],
@@ -58,7 +65,7 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "#camping",
-    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "overseas travel emotional videos",
+    audience: "unknown 18-24, Bangladesh (dominant segment, snapshot at collection date)",
   },
 };

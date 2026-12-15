@@ -14,10 +14,10 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "volleyball shorts and spandex",
@@ -25,13 +25,6 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
-    },
-    {
-      topic: "Tom Pearl references and explanations",
-      growthMultiplier: 2641,
-      trust: "high",
-      videoNum: 971,
-      topCountries: ["US", "PL", "GB", "DE", "NL"],
     },
     {
       topic: "PSG logo redesign",
@@ -42,7 +35,7 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Personal identification with Formula 1 drivers",
-      growthMultiplier: 2145,
+      growthMultiplier: 1812,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "MY", "ID", "IT", "DE"],
@@ -63,17 +56,10 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Celebrity fashion brand campaign appearances",
-      growthMultiplier: 1589,
+      growthMultiplier: 1578,
       trust: "high",
       videoNum: 164,
       topCountries: ["US", "MX", "TR", "ID", "BR"],
-    },
-    {
-      topic: "fifa world cup 2026 hotels",
-      growthMultiplier: 1499,
-      trust: "high",
-      videoNum: 5438,
-      topCountries: ["US", "RU", "SA", "ID"],
     },
     {
       topic: "inviting someone to a sports event",
@@ -88,6 +74,20 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "FI", "GU", "PR", "CA"],
+    },
+    {
+      topic: "musiala retired",
+      growthMultiplier: 1295,
+      trust: "high",
+      videoNum: 825,
+      topCountries: ["ZA", "GB", "MY", "NG", "DE"],
+    },
+    {
+      topic: "Formula One driver fan preferences",
+      growthMultiplier: 1143,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "MY", "IT", "DE", "ID"],
     },
   ],
   methodologyNote:

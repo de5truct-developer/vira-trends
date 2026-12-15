@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "magician girl",
@@ -39,6 +39,13 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: 845,
       topCountries: ["ID", "MX", "PK", "BR"],
+    },
+    {
+      topic: "hair trick and styling tutorials",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MX", "AU", "CA"],
     },
     {
       topic: "levitation flying tutorial",
@@ -81,13 +88,6 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: 687,
       topCountries: ["BR", "MX", "PH", "RU", "UA"],
-    },
-    {
-      topic: "cardistry meaning",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "PR", "VN"],
     },
   ],
   methodologyNote:

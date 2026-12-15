@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Regional Mexican music songs and performances",
@@ -44,7 +44,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 1083,
       trust: "high",
-      videoNum: 124,
+      videoNum: null,
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
@@ -52,7 +52,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 991,
       trust: "high",
-      videoNum: 684,
+      videoNum: 640,
       topCountries: ["US", "MX", "PR", "GT", "EC"],
     },
     {
@@ -72,28 +72,28 @@ export const localLifeReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
-      topic: "luxury bodegas and upscale convenience stores",
-      subcategory: "Shopping",
-      growthMultiplier: 588,
-      trust: "high",
-      videoNum: 1188,
-      topCountries: ["US", "GB", "DE", "NL", "SE"],
-    },
-    {
-      topic: "Villas y mansiones con jacuzzi y sauna",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 524,
-      trust: "high",
-      videoNum: 433,
-      topCountries: ["US", "MX", "PR", "PE", "CO"],
-    },
-    {
       topic: "glass architecture and interior installations",
       subcategory: "Galleries and Exhibitions",
       growthMultiplier: 498,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
+    },
+    {
+      topic: "luxury bodegas and upscale convenience stores",
+      subcategory: "Shopping",
+      growthMultiplier: 476,
+      trust: "high",
+      videoNum: 1188,
+      topCountries: ["US", "GB", "DE", "NL", "SE"],
+    },
+    {
+      topic: "Miami shopping malls and outlets",
+      subcategory: "Shopping",
+      growthMultiplier: 451,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "BR", "ZA"],
     },
   ],
   methodologyNote:

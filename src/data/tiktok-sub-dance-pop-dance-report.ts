@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -41,6 +41,13 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PH", "VN", "BR", "MY"],
     },
     {
+      topic: "santa tell me dance choreography",
+      growthMultiplier: 67,
+      trust: "high",
+      videoNum: 429,
+      topCountries: ["PH", "ID", "CA", "TH"],
+    },
+    {
       topic: "Viral TikTok dance trends and choreography",
       growthMultiplier: 64,
       trust: "high",
@@ -56,17 +63,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "group dance choreography ideas",
-      growthMultiplier: 44,
+      growthMultiplier: 43,
       trust: "high",
       videoNum: 711,
       topCountries: ["US", "MM", "PH", "MX", "ID"],
-    },
-    {
-      topic: "santa tell me dance choreography",
-      growthMultiplier: 43,
-      trust: "high",
-      videoNum: 503,
-      topCountries: ["PH", "ID", "CA", "TH"],
     },
     {
       topic: "viral food tutorial videos",

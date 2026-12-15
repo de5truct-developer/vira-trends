@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const dzCountryReport: TikTokCountryReport = {
   country: "Algeria",
   countryCode: "DZ",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "soft aesthetic and style trends",
@@ -97,13 +97,13 @@ export const dzCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "MY", "BR", "DZ"],
     },
     {
-      topic: "Behind a small fashion business",
-      category: "Fashion",
-      subcategory: "Fashion Products",
+      topic: "Budget beauty room makeover ideas",
+      category: "Household",
+      subcategory: "House Decoration",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 346,
-      topCountries: ["SA", "IQ", "DZ", "MA"],
+      videoNum: null,
+      topCountries: ["ET", "EG", "NP", "ZA"],
     },
   ],
   methodologyNote:

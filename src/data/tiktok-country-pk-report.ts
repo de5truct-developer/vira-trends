@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const pkCountryReport: TikTokCountryReport = {
   country: "Pakistan",
   countryCode: "PK",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
-    {
-      topic: "multipart DIY project tutorials",
-      category: "Personal Interests and Hobbies",
-      subcategory: "DIY",
-      growthMultiplier: 456,
-      trust: "high",
-      videoNum: 673,
-      topCountries: ["US", "PK", "ID", "BD"],
-    },
     {
       topic: "gris xxl full bed",
       category: "Household",
@@ -48,8 +39,17 @@ export const pkCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 97,
       trust: "high",
-      videoNum: 346,
+      videoNum: null,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
+    },
+    {
+      topic: "extra large sofa bed designs",
+      category: "Household",
+      subcategory: "Home Life",
+      growthMultiplier: 78,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "PK", "ID", "NP"],
     },
     {
       topic: "creator analytics for viral growth",
@@ -66,7 +66,7 @@ export const pkCountryReport: TikTokCountryReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 57,
       trust: "high",
-      videoNum: 997,
+      videoNum: 988,
       topCountries: ["NP", "US", "PK", "GB", "BD"],
     },
     {
@@ -97,19 +97,19 @@ export const pkCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "BD", "NP", "ET"],
     },
     {
-      topic: "diy tropical wall decor ideas",
-      category: "Household",
-      subcategory: "House Decoration",
+      topic: "practical shampoo tips for soft hair",
+      category: "Fashion",
+      subcategory: "Fashion Products",
       growthMultiplier: 48,
       trust: "high",
-      videoNum: null,
+      videoNum: 422,
       topCountries: ["PK", "BD", "NP", "ET"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "multipart DIY project tutorials",
-    audience: "unknown 35+, United States of America (dominant segment, snapshot at collection date)",
+    topic: "gris xxl full bed",
+    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
   },
 };

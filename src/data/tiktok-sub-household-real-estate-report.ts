@@ -14,18 +14,11 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
-    {
-      topic: "Luxury mansions and stately homes",
-      growthMultiplier: 1212,
-      trust: "high",
-      videoNum: 124,
-      topCountries: ["US", "ID", "PR", "NG"],
-    },
     {
       topic: "john apartment",
       growthMultiplier: 1118,
@@ -35,16 +28,16 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "public figures' current lives and whereabouts",
-      growthMultiplier: 796,
+      growthMultiplier: 757,
       trust: "high",
-      videoNum: 445,
+      videoNum: null,
       topCountries: ["GB", "US", "DE", "CA", "PL"],
     },
     {
       topic: "house and home tour videos",
       growthMultiplier: 494,
       trust: "high",
-      videoNum: null,
+      videoNum: 973,
       topCountries: ["US", "PR", "AU", "BR"],
     },
     {
@@ -69,15 +62,8 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
     {
-      topic: "luxury homes and their prices",
-      growthMultiplier: 209,
-      trust: "high",
-      videoNum: 534,
-      topCountries: ["PH", "US", "GB", "MY", "CA"],
-    },
-    {
       topic: "luxury homes across purchase budgets",
-      growthMultiplier: 193,
+      growthMultiplier: 270,
       trust: "high",
       videoNum: 104,
       topCountries: ["US", "PH", "GB", "MY", "CA"],
@@ -89,11 +75,25 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       videoNum: 525,
       topCountries: ["US", "PR", "GU", "VN"],
     },
+    {
+      topic: "luxury homes and their prices",
+      growthMultiplier: 184,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "GB", "MY", "CA"],
+    },
+    {
+      topic: "real estate video series episodes",
+      growthMultiplier: 149,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ES", "PR", "VE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Luxury mansions and stately homes",
+    topic: "john apartment",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

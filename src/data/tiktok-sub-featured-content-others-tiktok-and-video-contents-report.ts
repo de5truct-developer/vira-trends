@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Thanksgiving celebrations with friends",
@@ -49,10 +49,17 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
     },
     {
       topic: "expression of something not working",
-      growthMultiplier: 559,
+      growthMultiplier: 460,
       trust: "high",
       videoNum: 164,
       topCountries: ["US", "ID", "MY", "PH", "GB"],
+    },
+    {
+      topic: "animal and internet meme content",
+      growthMultiplier: 333,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "TH", "MX", "BR", "ID"],
     },
     {
       topic: "we just felt the mog",
@@ -69,25 +76,18 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       topCountries: ["PK", "ID", "NP", "BD"],
     },
     {
+      topic: "ve dem re original",
+      growthMultiplier: 220,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "SO", "BR", "ID", "NP"],
+    },
+    {
       topic: "significado y uso de bare minimum",
       growthMultiplier: 216,
       trust: "high",
       videoNum: null,
       topCountries: ["VN", "MX", "US", "SO"],
-    },
-    {
-      topic: "emotional serialized story recaps and continuations",
-      growthMultiplier: 184,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "GB", "ZA"],
-    },
-    {
-      topic: "character screaming clips",
-      growthMultiplier: 153,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "DE", "RU", "UA"],
     },
   ],
   methodologyNote:

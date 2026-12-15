@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "ethiopianwomen",
@@ -27,18 +27,18 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["ET", "SA", "CA", "ZA"],
     },
     {
-      topic: "east african beauty",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 903,
-      topCountries: ["SO", "KE", "ZA", "ET", "CA"],
-    },
-    {
       topic: "the most handsome man according to science",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 4948,
       topCountries: ["US", "PH", "GB", "MY", "PL"],
+    },
+    {
+      topic: "east african beauty",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 903,
+      topCountries: ["SO", "KE", "ZA", "ET", "CA"],
     },
     {
       topic: "norwegian woman",
@@ -58,7 +58,7 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topic: "hair color transformation and maintenance",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 521,
+      videoNum: null,
       topCountries: ["MX", "CO", "AR", "PE", "VE"],
     },
     {

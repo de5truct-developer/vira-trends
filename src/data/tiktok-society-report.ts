@@ -10,18 +10,26 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "HurricaneSeason",
       subcategory: "Society News",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 1011,
+      videoNum: 993,
       topCountries: ["US", "PH", "GB", "MX"],
+    },
+    {
+      topic: "LakeLanier",
+      subcategory: "Society News",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 786,
+      topCountries: ["US", "CA", "PH", "AU", "GB"],
     },
     {
       topic: "SocialMediaSafety",
@@ -86,14 +94,6 @@ export const societyReport: TikTokReport = {
       trust: "high",
       videoNum: 11284,
       topCountries: ["US", "PH", "BR", "ID", "TH"],
-    },
-    {
-      topic: "911Dispatcher",
-      subcategory: "Society News",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 805,
-      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const hobbiesKidsInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "christmas games and gift ideas for kids",
@@ -27,6 +27,13 @@ export const hobbiesKidsInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US"],
     },
     {
+      topic: "chicken tenderloin cooking tutorials",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SN", "CI", "CD", "ID", "ET"],
+    },
+    {
       topic: "fish finger meals for children",
       growthMultiplier: 1,
       trust: "high",
@@ -34,14 +41,14 @@ export const hobbiesKidsInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["GT", "MX", "PE", "BO"],
     },
     {
-      topic: "wedding songs and marriage traditions",
+      topic: "wedding ceremony traditions and ideas",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PE", "MX", "GT", "CO"],
     },
     {
-      topic: "wedding ceremony traditions and ideas",
+      topic: "wedding songs and marriage traditions",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,

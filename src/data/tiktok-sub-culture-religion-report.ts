@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "what we waited for has come to pass",
@@ -55,10 +55,24 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "BD", "SA", "SN"],
     },
     {
+      topic: "Messianic",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 901,
+      topCountries: ["KE", "ID", "ZA", "PH", "NG"],
+    },
+    {
+      topic: "what is sunnah in islam",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 1029,
+      topCountries: ["NG", "PH", "NE", "GH"],
+    },
+    {
       topic: "daily prayers and devotions",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 611,
+      videoNum: null,
       topCountries: ["ZA", "PH", "NG", "UG", "GH"],
     },
     {
@@ -74,20 +88,6 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1171,
       topCountries: ["PK", "MY", "ID", "EG"],
-    },
-    {
-      topic: "Haitian voodoo",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1573,
-      topCountries: ["CA", "ZA", "NG", "AU", "PH"],
-    },
-    {
-      topic: "dear god thank you for today",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 6668,
-      topCountries: ["US", "ZA", "CO", "NG"],
     },
   ],
   methodologyNote:

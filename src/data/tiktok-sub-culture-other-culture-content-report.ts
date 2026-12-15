@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "traditional folklore stories and legends",
@@ -83,11 +83,11 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["SA", "IQ", "EG", "YE"],
     },
     {
-      topic: "Pakistan people",
+      topic: "mystery story with local beliefs",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 46164,
-      topCountries: ["PH", "PK", "NG", "ID", "MY"],
+      videoNum: 749,
+      topCountries: ["ID", "MY", "BD", "US"],
     },
   ],
   methodologyNote:

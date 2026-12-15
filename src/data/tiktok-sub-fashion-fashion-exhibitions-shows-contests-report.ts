@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "standout looks from paris fashion week",
@@ -58,7 +58,7 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topic: "FashionDesigners",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 21824,
+      videoNum: 21380,
       topCountries: ["NG", "MM", "GH", "US"],
     },
     {
@@ -76,18 +76,18 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["US", "VN", "JP", "SA", "PH"],
     },
     {
-      topic: "PFW",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 917,
-      topCountries: ["ID", "TH", "FR", "VN", "SA"],
-    },
-    {
       topic: "Fashion Runway",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1191,
+      videoNum: 1190,
       topCountries: ["PH", "US", "JP", "NG", "BR"],
+    },
+    {
+      topic: "Get ready with me for a film premiere",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 277,
+      topCountries: ["ID", "GB", "BD", "PK"],
     },
   ],
   methodologyNote:

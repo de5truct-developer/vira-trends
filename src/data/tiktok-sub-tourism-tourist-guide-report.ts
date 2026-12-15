@@ -14,10 +14,10 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Chicago area parks and visitor attractions",
@@ -30,8 +30,15 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topic: "birthday trip ideas in november",
       growthMultiplier: 615,
       trust: "high",
-      videoNum: 192,
+      videoNum: null,
       topCountries: ["US", "PR", "GU", "VI"],
+    },
+    {
+      topic: "Michigan couples getaway ideas",
+      growthMultiplier: 494,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
     },
     {
       topic: "qué ver en osheaga 2026",
@@ -39,13 +46,6 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 100,
       topCountries: ["PK", "BD", "SO", "ET"],
-    },
-    {
-      topic: "Michigan couples getaway ideas",
-      growthMultiplier: 400,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
     },
     {
       topic: "October future location predictions",
@@ -76,18 +76,18 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "MX", "PH", "AU"],
     },
     {
+      topic: "scenic travel destinations and beautiful viewpoints",
+      growthMultiplier: 118,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["KR", "PH", "ID", "ZA", "NG"],
+    },
+    {
       topic: "city center attractions and exploration",
       growthMultiplier: 109,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "MX", "ID"],
-    },
-    {
-      topic: "October fortune prediction quizzes",
-      growthMultiplier: 105,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["RU", "KZ", "BY", "UA"],
     },
   ],
   methodologyNote:

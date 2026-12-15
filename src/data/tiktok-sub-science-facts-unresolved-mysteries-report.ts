@@ -14,10 +14,10 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "giant ocean animals and creatures",
@@ -35,7 +35,7 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "duendes in real life",
-      growthMultiplier: 73,
+      growthMultiplier: 64,
       trust: "high",
       videoNum: 1027,
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
@@ -55,6 +55,13 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["GB", "CA", "PH", "PL", "DE"],
     },
     {
+      topic: "signs alien walks by alley",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
+    },
+    {
       topic: "Eventos y actividades de noviembre de 2026",
       growthMultiplier: 3,
       trust: "high",
@@ -65,7 +72,7 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topic: "horror movie titles and information",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 498,
+      videoNum: null,
       topCountries: ["MX", "AR", "CO", "PE", "US"],
     },
     {
@@ -74,13 +81,6 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "CA", "IT"],
-    },
-    {
-      topic: "russian sleeps experiment",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "IT", "AU"],
     },
     {
       topic: "mimics caught on camera",

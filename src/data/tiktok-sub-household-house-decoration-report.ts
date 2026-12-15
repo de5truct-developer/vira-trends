@@ -14,10 +14,10 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "swimming pool attractions and viral clips",
@@ -34,18 +34,18 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "CA", "PR", "PH"],
     },
     {
+      topic: "lighting products and light effects",
+      growthMultiplier: 913,
+      trust: "high",
+      videoNum: 667,
+      topCountries: ["US", "PH", "ID", "CA", "MY"],
+    },
+    {
       topic: "faux plant decor",
       growthMultiplier: 897,
       trust: "high",
       videoNum: 902,
       topCountries: ["US", "PH", "MY", "ZA", "NG"],
-    },
-    {
-      topic: "lighting products and light effects",
-      growthMultiplier: 864,
-      trust: "high",
-      videoNum: 667,
-      topCountries: ["US", "PH", "ID", "CA", "MY"],
     },
     {
       topic: "IKEA kitchen design and accessories",
@@ -62,15 +62,8 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "BD", "NP", "ZA", "SO"],
     },
     {
-      topic: "window curtains and blinds options",
-      growthMultiplier: 510,
-      trust: "high",
-      videoNum: 539,
-      topCountries: ["PH", "MX", "CO", "AR", "PE"],
-    },
-    {
       topic: "celebrity candid video moments",
-      growthMultiplier: 429,
+      growthMultiplier: 438,
       trust: "high",
       videoNum: 490,
       topCountries: ["US", "NL", "GB", "RO", "SE"],
@@ -83,11 +76,18 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "CO", "AR", "PE", "VE"],
     },
     {
-      topic: "tile corner cutting",
-      growthMultiplier: 265,
+      topic: "Metal tube door design inspiration",
+      growthMultiplier: 264,
       trust: "high",
-      videoNum: 156,
-      topCountries: ["US", "GB", "DE", "CA", "NL"],
+      videoNum: null,
+      topCountries: ["GB", "US", "PL", "DE", "NL"],
+    },
+    {
+      topic: "houses built into hillsides",
+      growthMultiplier: 227,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "ID", "MY", "CA"],
     },
   ],
   methodologyNote:

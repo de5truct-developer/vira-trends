@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fortuneTellingReport: TikTokReport = {
   category: "Fortune telling",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "ColorOfTheYear2027",
@@ -24,11 +24,35 @@ export const fortuneTellingReport: TikTokReport = {
       topCountries: ["PH", "CA", "AU", "GB", "NZ"],
     },
     {
+      topic: "CapricornZodiac",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1049,
+      topCountries: ["PH", "ID", "ZA", "CA", "AU"],
+    },
+    {
+      topic: "TarotCardReading",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 9735,
+      topCountries: ["US", "JP", "MX", "AR"],
+    },
+    {
+      topic: "AriesRising",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 611,
+      topCountries: ["TH", "PH", "ID", "SA", "BR"],
+    },
+    {
       topic: "TarotReading",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 29075,
+      videoNum: 28628,
       topCountries: ["ID", "US", "MX", "CO"],
     },
     {
@@ -36,7 +60,7 @@ export const fortuneTellingReport: TikTokReport = {
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 25335,
+      videoNum: 24727,
       topCountries: ["US", "TZ", "ID", "MX"],
     },
     {
@@ -48,20 +72,20 @@ export const fortuneTellingReport: TikTokReport = {
       topCountries: ["PH", "ID", "MX", "ZA"],
     },
     {
-      topic: "UniverseMessage",
-      subcategory: "Uncategorized",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 928,
-      topCountries: ["MM", "PK", "US", "FR"],
-    },
-    {
       topic: "SagittariusZodiac",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 972,
       topCountries: ["PH", "ID", "ZA", "CA", "AU"],
+    },
+    {
+      topic: "UniverseMessage",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 928,
+      topCountries: ["MM", "PK", "US", "FR"],
     },
   ],
   methodologyNote:

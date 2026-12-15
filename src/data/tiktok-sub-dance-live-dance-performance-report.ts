@@ -14,10 +14,10 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "pop-up live music performances",
@@ -25,6 +25,13 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "FR", "NL"],
+    },
+    {
+      topic: "shakira dance performance",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: 390,
+      topCountries: ["MY", "PH", "PK", "NP", "ID"],
     },
     {
       topic: "Snoop Dogg Super Bowl C-Walk performance",
@@ -65,7 +72,7 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "babymonster summer performance vibe",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 802,
+      videoNum: 805,
       topCountries: ["ID", "TH", "VN", "MY"],
     },
     {
@@ -81,13 +88,6 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "PR", "AS", "GU"],
-    },
-    {
-      topic: "Omarion dance performances",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "ZA", "AU", "NG"],
     },
   ],
   methodologyNote:

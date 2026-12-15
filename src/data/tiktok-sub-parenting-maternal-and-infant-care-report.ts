@@ -14,10 +14,10 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "where is dad peekaboo",
@@ -42,7 +42,7 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "easy feeding finds for parents",
-      growthMultiplier: 28,
+      growthMultiplier: 24,
       trust: "high",
       videoNum: 322,
       topCountries: ["PK", "US", "PH", "NP"],
@@ -87,7 +87,7 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 4,
       trust: "high",
       videoNum: 1021,
-      topCountries: ["GB", "NG", "PH", "ZA", "ID"],
+      topCountries: ["NG", "PH", "ZA", "ID", "CA"],
     },
   ],
   methodologyNote:

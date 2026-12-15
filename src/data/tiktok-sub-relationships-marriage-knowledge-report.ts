@@ -14,11 +14,18 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
+    {
+      topic: "reality of marriage",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 1565,
+      topCountries: ["ZA", "NG", "ZM", "PH", "KE"],
+    },
     {
       topic: "dream wedding inspiration and moments",
       growthMultiplier: 1,
@@ -37,7 +44,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       topic: "easy engagement tips that work",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1068,
+      videoNum: 1070,
       topCountries: ["PH", "BD", "US", "BR"],
     },
     {
@@ -58,7 +65,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "dream wedding inspiration and moments",
-    audience: "unknown 18-24, Nigeria (dominant segment, snapshot at collection date)",
+    topic: "reality of marriage",
+    audience: "female 18-24, South Africa (dominant segment, snapshot at collection date)",
   },
 };

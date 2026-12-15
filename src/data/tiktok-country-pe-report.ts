@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const peCountryReport: TikTokCountryReport = {
   country: "Peru",
   countryCode: "PE",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "monogram wallet and handbag styles",
@@ -32,15 +32,6 @@ export const peCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "PE", "GT", "CO"],
-    },
-    {
-      topic: "snoopy burger king",
-      category: "Gourmet",
-      subcategory: "Offline Catering",
-      growthMultiplier: 88,
-      trust: "high",
-      videoNum: 300,
-      topCountries: ["US", "MX", "BR", "PE", "GT"],
     },
     {
       topic: "flared jeans styles and outfits",
@@ -79,15 +70,6 @@ export const peCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "US", "CO", "VE", "PE"],
     },
     {
-      topic: "home renovation part two videos",
-      category: "Household",
-      subcategory: "House Decoration",
-      growthMultiplier: 20,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "VE", "PE"],
-    },
-    {
       topic: "professional car washing and foam treatments",
       category: "Vehicles & Transportation",
       subcategory: "Traffic Services",
@@ -97,6 +79,15 @@ export const peCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "GT", "PE", "CO", "EC"],
     },
     {
+      topic: "home renovation part two videos",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "VE", "PE"],
+    },
+    {
       topic: "skyscraper tuned mass damper engineering",
       category: "Sports",
       subcategory: "Transport Equipment",
@@ -104,6 +95,15 @@ export const peCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "MX", "DE", "PE"],
+    },
+    {
+      topic: "smart ring review after daily use",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "PE", "GT", "VE"],
     },
   ],
   methodologyNote:

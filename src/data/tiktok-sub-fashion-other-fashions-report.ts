@@ -14,10 +14,10 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "haircuts suited to hair and face types",
@@ -30,7 +30,7 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       topic: "hairstyle changes and appearance transformation",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 288,
+      videoNum: null,
       topCountries: ["ID", "MY", "MM", "TH"],
     },
     {

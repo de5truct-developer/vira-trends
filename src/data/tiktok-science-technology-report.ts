@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceTechnologyReport: TikTokReport = {
   category: "Science and Technology",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "learning piano through apps and virtual keyboards",
       subcategory: "Software",
-      growthMultiplier: 9407,
+      growthMultiplier: 8090,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "PH", "ID", "MY"],
@@ -34,7 +34,7 @@ export const scienceTechnologyReport: TikTokReport = {
     {
       topic: "piano playing tutorials through apps and games",
       subcategory: "Software",
-      growthMultiplier: 7319,
+      growthMultiplier: 7190,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "PH", "ID", "MY"],
@@ -42,10 +42,18 @@ export const scienceTechnologyReport: TikTokReport = {
     {
       topic: "piano learning apps and tutorials",
       subcategory: "Software",
-      growthMultiplier: 7203,
+      growthMultiplier: 7187,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "PH", "ID", "MY"],
+    },
+    {
+      topic: "creating and adding social media banners",
+      subcategory: "Software",
+      growthMultiplier: 2868,
+      trust: "high",
+      videoNum: 735,
+      topCountries: ["US", "ID", "PH", "MY", "MX"],
     },
     {
       topic: "Google Pixel smartphone models and features",
@@ -58,18 +66,10 @@ export const scienceTechnologyReport: TikTokReport = {
     {
       topic: "foldable iPhone Duo reviews and features",
       subcategory: "Digital",
-      growthMultiplier: 1897,
+      growthMultiplier: 1858,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "MX", "VN", "BR"],
-    },
-    {
-      topic: "TikTok updates and creator tutorials",
-      subcategory: "Software",
-      growthMultiplier: 1830,
-      trust: "high",
-      videoNum: 919,
-      topCountries: ["US", "NP", "PK", "ET", "BD"],
     },
     {
       topic: "Xbox console models and features",

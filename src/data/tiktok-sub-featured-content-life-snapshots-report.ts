@@ -14,14 +14,14 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "nature video clip",
-      growthMultiplier: 55,
+      growthMultiplier: 64,
       trust: "high",
       videoNum: 1869,
       topCountries: ["PH", "PK", "ID", "BD"],

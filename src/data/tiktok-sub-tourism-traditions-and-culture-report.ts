@@ -14,10 +14,10 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Christmas advent calendars and holiday inspiration",
@@ -32,6 +32,13 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "NG", "GB", "PH", "ID"],
+    },
+    {
+      topic: "Christmas attractions and activities in New York",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "CA", "PH", "ID", "AU"],
     },
     {
       topic: "18th birthday party planning ideas",

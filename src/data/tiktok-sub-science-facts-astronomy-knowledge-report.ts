@@ -14,10 +14,10 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "what is a nebula",
@@ -55,11 +55,11 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["ID", "MY", "MM", "PH"],
     },
     {
-      topic: "3 stars in the sky",
+      topic: "GravityMotion",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 542,
-      topCountries: ["PH", "PK", "TN", "MY", "ZA"],
+      videoNum: 120,
+      topCountries: ["TH", "ID", "MY", "JP"],
     },
     {
       topic: "mars planet footage",
@@ -67,13 +67,6 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 688,
       topCountries: ["PH", "CA", "MY", "AU", "PK"],
-    },
-    {
-      topic: "GravityMotion",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 120,
-      topCountries: ["TH", "ID", "MY", "JP"],
     },
     {
       topic: "future vision and trend forecasting",
@@ -88,6 +81,13 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "PK", "BD", "ID", "MM"],
+    },
+    {
+      topic: "200 million years ago",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 4073,
+      topCountries: ["PH", "ID", "MY", "US"],
     },
   ],
   methodologyNote:

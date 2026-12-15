@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "cosplay characters",
@@ -34,6 +34,13 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "US", "PH", "VN", "MY"],
     },
     {
+      topic: "anime cosplay costume ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "TH", "ID", "PH"],
+    },
+    {
       topic: "superior spider man suit",
       growthMultiplier: 1,
       trust: "high",
@@ -44,7 +51,7 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topic: "voxalike",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 442,
+      videoNum: 463,
       topCountries: ["RU", "UA", "KZ", "BY", "PH"],
     },
     {
@@ -60,13 +67,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 617,
       topCountries: ["ID", "PH", "TH", "VN", "MY"],
-    },
-    {
-      topic: "anime cosplay costume ideas",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TH", "ID", "PH"],
     },
     {
       topic: "bella cosplay",

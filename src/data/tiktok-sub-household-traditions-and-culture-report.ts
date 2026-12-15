@@ -14,10 +14,10 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Christmas decoration trends and ideas",
@@ -30,7 +30,7 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas decoration shopping ideas",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 221,
+      videoNum: null,
       topCountries: ["US", "PH", "GB", "ID", "AU"],
     },
     {
@@ -58,7 +58,7 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Creative Christmas ornaments and decorations",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 176,
+      videoNum: null,
       topCountries: ["US", "BR", "PH", "MX", "RU"],
     },
     {

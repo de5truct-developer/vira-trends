@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const educationReport: TikTokReport = {
   category: "Education",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "elementary school information and classrooms",
@@ -34,7 +34,7 @@ export const educationReport: TikTokReport = {
     {
       topic: "English language learning and translation",
       subcategory: "Language Learning",
-      growthMultiplier: 2220,
+      growthMultiplier: 2221,
       trust: "high",
       videoNum: 824,
       topCountries: ["US", "PH", "GB", "CA"],
@@ -72,28 +72,28 @@ export const educationReport: TikTokReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
-      topic: "Riemann hypothesis explanations and implications",
-      subcategory: "School Education",
-      growthMultiplier: 972,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "ID", "AU"],
-    },
-    {
-      topic: "unsolved conjectures on prime number distribution",
-      subcategory: "School Education",
-      growthMultiplier: 965,
-      trust: "high",
-      videoNum: 491,
-      topCountries: ["US", "CA", "PH", "ID", "AU"],
-    },
-    {
       topic: "speaking people\\'s language",
       subcategory: "Language Learning",
-      growthMultiplier: 944,
+      growthMultiplier: 892,
       trust: "high",
       videoNum: 650,
       topCountries: ["US", "ID", "MY", "PH", "ZA"],
+    },
+    {
+      topic: "Student life and imagery in France",
+      subcategory: "Campus Life",
+      growthMultiplier: 864,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "RS", "SO"],
+    },
+    {
+      topic: "reimman hypothesis",
+      subcategory: "School Education",
+      growthMultiplier: 818,
+      trust: "high",
+      videoNum: 523,
+      topCountries: ["US", "CA", "PH", "ID", "AU"],
     },
   ],
   methodologyNote:

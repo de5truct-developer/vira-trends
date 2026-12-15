@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const frCountryReport: TikTokCountryReport = {
   country: "France",
   countryCode: "FR",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "personalized color palettes and styling inspiration",
@@ -34,21 +34,30 @@ export const frCountryReport: TikTokCountryReport = {
       topCountries: ["FR", "BR", "GB", "MX", "DE"],
     },
     {
-      topic: "easy grammar that improves fluency fast",
-      category: "Education",
-      subcategory: "Language Learning",
-      growthMultiplier: 25,
-      trust: "high",
-      videoNum: 381,
-      topCountries: ["PH", "ID", "MY", "US", "FR"],
-    },
-    {
       topic: "best night vision camera features",
       category: "Science and Technology",
       subcategory: "Digital",
       growthMultiplier: 24,
       trust: "high",
       videoNum: 293,
+      topCountries: ["PH", "ID", "MY", "US", "FR"],
+    },
+    {
+      topic: "How to pick party audio gear",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MY", "US", "FR"],
+    },
+    {
+      topic: "easy grammar that improves fluency fast",
+      category: "Education",
+      subcategory: "Language Learning",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: 381,
       topCountries: ["PH", "ID", "MY", "US", "FR"],
     },
     {
@@ -95,15 +104,6 @@ export const frCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 741,
       topCountries: ["US", "FR", "PH", "SA", "GB"],
-    },
-    {
-      topic: "cinna hunger games",
-      category: "Entertainment",
-      subcategory: "Films and TVs",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 475,
-      topCountries: ["US", "GB", "PH", "FR", "MX"],
     },
   ],
   methodologyNote:

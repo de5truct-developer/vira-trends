@@ -14,10 +14,10 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "school friendships and shared experiences",
@@ -25,13 +25,6 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 595,
       topCountries: ["GB", "US", "IE", "AU", "CA"],
-    },
-    {
-      topic: "high school point of view videos",
-      growthMultiplier: 889,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "FI", "SE"],
     },
     {
       topic: "Student life and imagery in France",
@@ -46,6 +39,20 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "RS", "PH"],
+    },
+    {
+      topic: "high school point of view videos",
+      growthMultiplier: 629,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "FI", "SE"],
+    },
+    {
+      topic: "college and university graduation events",
+      growthMultiplier: 347,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "US", "MY", "CA"],
     },
     {
       topic: "going to college and moving in",
@@ -70,24 +77,17 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "resuming school life after breaks",
-      growthMultiplier: 134,
+      growthMultiplier: 125,
       trust: "high",
       videoNum: 358,
       topCountries: ["US", "BR", "DE", "FR", "PH"],
     },
     {
       topic: "returning to school stories",
-      growthMultiplier: 134,
+      growthMultiplier: 125,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "BR", "DE", "PH", "FR"],
-    },
-    {
-      topic: "graduation video transition tutorials",
-      growthMultiplier: 118,
-      trust: "high",
-      videoNum: 261,
-      topCountries: ["AR", "CO", "PE", "CL", "NI"],
     },
   ],
   methodologyNote:

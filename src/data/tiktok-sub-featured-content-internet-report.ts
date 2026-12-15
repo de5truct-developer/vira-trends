@@ -14,10 +14,10 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Ben A Critic hotel review in Lumberton",
@@ -76,18 +76,18 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "MM", "BD", "NP", "MY"],
     },
     {
+      topic: "james harrison diamond gym review",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 1030,
+      topCountries: ["US"],
+    },
+    {
       topic: "emily grace barn review",
       growthMultiplier: 0,
       trust: "high",
       videoNum: 945,
       topCountries: ["US", "PK"],
-    },
-    {
-      topic: "Choose with Tako",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 11655,
-      topCountries: ["PK", "BD", "MM", "LK", "BY"],
     },
   ],
   methodologyNote:

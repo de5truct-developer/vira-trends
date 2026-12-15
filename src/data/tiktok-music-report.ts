@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const musicReport: TikTokReport = {
   category: "Music",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
+    {
+      topic: "trombone plastic",
+      subcategory: "Music Teaching",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 374,
+      topCountries: ["US", "PH", "MY", "ID", "MX"],
+    },
     {
       topic: "MidasTouch",
       subcategory: "Singles",
@@ -28,8 +36,16 @@ export const musicReport: TikTokReport = {
       subcategory: "Music Recommendations",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 129677,
+      videoNum: 122070,
       topCountries: ["MM", "ID", "US", "BD"],
+    },
+    {
+      topic: "WindowsDown",
+      subcategory: "Singles",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "MX", "BR", "PH"],
     },
     {
       topic: "RoleModels",
@@ -52,7 +68,7 @@ export const musicReport: TikTokReport = {
       subcategory: "Music Recommendations",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 9551,
+      videoNum: 9243,
       topCountries: ["NG", "US", "ZA", "GH"],
     },
     {
@@ -64,12 +80,12 @@ export const musicReport: TikTokReport = {
       topCountries: ["JP", "ID", "GB", "VN", "PH"],
     },
     {
-      topic: "WindowsDown",
+      topic: "whatoncewas",
       subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "BR", "PH"],
+      videoNum: 100,
+      topCountries: ["CA", "AU", "ZA", "NG", "GB"],
     },
     {
       topic: "ClassicRock",
@@ -79,27 +95,11 @@ export const musicReport: TikTokReport = {
       videoNum: 1095,
       topCountries: ["BR", "ID", "MX", "PH"],
     },
-    {
-      topic: "whatoncewas",
-      subcategory: "Singles",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 100,
-      topCountries: ["CA", "AU", "ZA", "NG", "GB"],
-    },
-    {
-      topic: "ForTheMoment",
-      subcategory: "Singles",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 537,
-      topCountries: ["JP", "BR", "ZA", "NP"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "MidasTouch",
-    audience: "female 18-24, Japan (dominant segment, snapshot at collection date)",
+    topic: "trombone plastic",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

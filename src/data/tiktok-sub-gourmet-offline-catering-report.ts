@@ -14,10 +14,10 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "pizza en Roma y reseñas de pizzerías",
@@ -32,13 +32,6 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PL", "NL"],
-    },
-    {
-      topic: "Starbucks cheese menu items",
-      growthMultiplier: 651,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "GB", "AU"],
     },
     {
       topic: "Disneyland food menu items",
@@ -81,6 +74,13 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 880,
       topCountries: ["GB", "MX", "US", "DE", "IT"],
+    },
+    {
+      topic: "Swedish and IKEA breakfast foods",
+      growthMultiplier: 109,
+      trust: "high",
+      videoNum: 807,
+      topCountries: ["US", "SE", "NO", "FI", "GB"],
     },
     {
       topic: "Burger King Snoopy themed promotions",

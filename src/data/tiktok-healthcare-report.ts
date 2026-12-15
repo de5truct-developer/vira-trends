@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const healthcareReport: TikTokReport = {
   category: "Healthcare",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "common ADHD behavior patterns",
@@ -26,7 +26,7 @@ export const healthcareReport: TikTokReport = {
     {
       topic: "ADHD trap meme content",
       subcategory: "Modern Medicine",
-      growthMultiplier: 1001,
+      growthMultiplier: 1002,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "SE", "NL"],
@@ -34,7 +34,7 @@ export const healthcareReport: TikTokReport = {
     {
       topic: "what is a dry robe",
       subcategory: "Pan-health",
-      growthMultiplier: 791,
+      growthMultiplier: 736,
       trust: "high",
       videoNum: 401,
       topCountries: ["US", "CA", "AU", "GB"],
@@ -42,7 +42,7 @@ export const healthcareReport: TikTokReport = {
     {
       topic: "The Strongest Battlegrounds movement mechanics",
       subcategory: "Modern Medicine",
-      growthMultiplier: 607,
+      growthMultiplier: 624,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "SE", "NL"],
@@ -58,7 +58,7 @@ export const healthcareReport: TikTokReport = {
     {
       topic: "negative personality trait meanings",
       subcategory: "Modern Medicine",
-      growthMultiplier: 239,
+      growthMultiplier: 244,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "AU", "ZA"],
@@ -74,7 +74,7 @@ export const healthcareReport: TikTokReport = {
     {
       topic: "muscle insertions and physique anatomy",
       subcategory: "Modern Medicine",
-      growthMultiplier: 220,
+      growthMultiplier: 226,
       trust: "high",
       videoNum: 560,
       topCountries: ["US", "GB", "PH", "DE", "PL"],

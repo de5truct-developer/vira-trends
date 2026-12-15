@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "electronic musical instruments and gear",
       subcategory: "Music Teaching",
-      growthMultiplier: 4165,
+      growthMultiplier: 3978,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "GB", "MY"],
@@ -34,7 +34,7 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "dingo animal definition and meaning",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 2745,
+      growthMultiplier: 2387,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "ZA", "DE"],
@@ -42,7 +42,7 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "Snow and Tigris relationship and actions",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 1186,
+      growthMultiplier: 1374,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "CA", "NL"],
@@ -72,20 +72,20 @@ export const scienceFactsReport: TikTokReport = {
       topCountries: ["US", "PH", "ID", "MY", "BR"],
     },
     {
-      topic: "Shark eyes",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 196,
-      trust: "high",
-      videoNum: 916,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
       topic: "Russian rock song recordings",
       subcategory: "Shopping",
       growthMultiplier: 183,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "VN", "PH", "MY", "TH"],
+      topCountries: ["ID", "US", "VN", "PH", "MY"],
+    },
+    {
+      topic: "Shark eyes",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 178,
+      trust: "high",
+      videoNum: 916,
+      topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {
       topic: "giant aquatic creatures facts and footage",

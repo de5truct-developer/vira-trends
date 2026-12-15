@@ -14,10 +14,10 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "small business advertising",
@@ -25,6 +25,13 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 8002,
       topCountries: ["US", "ZA", "NG", "GH", "UG"],
+    },
+    {
+      topic: "support my small business",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 154982,
+      topCountries: ["ZA", "JM", "US", "NG", "KE"],
     },
     {
       topic: "money?",
@@ -55,13 +62,6 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "NG", "LK", "ZA"],
     },
     {
-      topic: "young business owner",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 988,
-      topCountries: ["PH", "ZA", "MY", "NG"],
-    },
-    {
       topic: "Printers and ideas for printing businesses",
       growthMultiplier: 1,
       trust: "high",
@@ -76,18 +76,18 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["TH", "LA", "MM", "VN"],
     },
     {
+      topic: "young business owner",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 988,
+      topCountries: ["PH", "ZA", "MY", "NG"],
+    },
+    {
       topic: "small business ",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 92491,
+      videoNum: 90703,
       topCountries: ["US", "ZA", "PK", "PH"],
-    },
-    {
-      topic: "private money lender",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 587,
-      topCountries: ["ZA", "US", "TT", "NG", "UG"],
     },
   ],
   methodologyNote:

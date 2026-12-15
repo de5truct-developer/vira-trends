@@ -14,10 +14,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Google Pixel smartphone models and features",
@@ -28,7 +28,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "foldable iPhone Duo reviews and features",
-      growthMultiplier: 1897,
+      growthMultiplier: 1858,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "MX", "VN", "BR"],
@@ -49,24 +49,17 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "broken iPhone damage and repair",
-      growthMultiplier: 656,
+      growthMultiplier: 655,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "GB", "MY"],
     },
     {
       topic: "gaming PCs and laptops",
-      growthMultiplier: 228,
+      growthMultiplier: 221,
       trust: "high",
-      videoNum: 498,
+      videoNum: 519,
       topCountries: ["PH", "MM", "MY", "DE", "GB"],
-    },
-    {
-      topic: "MacBook Air models and specifications",
-      growthMultiplier: 185,
-      trust: "high",
-      videoNum: 534,
-      topCountries: ["US", "ID", "VN", "TH", "PH"],
     },
     {
       topic: "eyewear styles and lens features",
@@ -74,6 +67,13 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TR", "CA", "AU", "MX"],
+    },
+    {
+      topic: "MacBook Air models and specifications",
+      growthMultiplier: 180,
+      trust: "high",
+      videoNum: 534,
+      topCountries: ["US", "ID", "VN", "TH", "PH"],
     },
     {
       topic: "handheld gaming consoles and comparisons",

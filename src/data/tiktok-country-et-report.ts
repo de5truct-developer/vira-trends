@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const etCountryReport: TikTokCountryReport = {
   country: "Ethiopia",
   countryCode: "ET",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "features fans want in football games",
@@ -30,14 +30,14 @@ export const etCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 65,
       trust: "high",
-      videoNum: 346,
+      videoNum: null,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
       topic: "simple ways to make your home safer",
       category: "Household",
       subcategory: "Home Life",
-      growthMultiplier: 34,
+      growthMultiplier: 38,
       trust: "high",
       videoNum: 470,
       topCountries: ["ID", "PH", "DZ", "ET"],
@@ -70,6 +70,15 @@ export const etCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "ID", "UG", "NG"],
     },
     {
+      topic: "step-by-step sensitivity setup guide",
+      category: "ACGN",
+      subcategory: "Games",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 164,
+      topCountries: ["ID", "NG", "ZA", "KE", "ET"],
+    },
+    {
       topic: "content creator guidance and creator insights",
       category: "TikTok's Featured Content",
       subcategory: "Others TikTok and Video Contents",
@@ -86,15 +95,6 @@ export const etCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 176,
       topCountries: ["PK", "NP", "ET", "SA", "UG"],
-    },
-    {
-      topic: "my real age",
-      category: "TikTok's Featured Content",
-      subcategory: "Trends/Challenges",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ET", "PH", "SA", "SO"],
     },
     {
       topic: "AI video creation for viral content",

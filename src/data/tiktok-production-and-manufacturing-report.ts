@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "worst termite inspection",
       subcategory: "Production and Manufacturing - Others",
-      growthMultiplier: 39,
+      growthMultiplier: 37,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "AU"],
@@ -36,7 +36,7 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Agriculture",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 7913,
+      videoNum: 7872,
       topCountries: ["PH", "ZA", "MY", "US", "NG"],
     },
     {
@@ -60,7 +60,7 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Manufacturing Industry",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1111,
+      videoNum: 1126,
       topCountries: ["PH", "US", "MM", "MY", "TH"],
     },
     {
@@ -88,12 +88,12 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["ID", "BD", "NG", "SN"],
     },
     {
-      topic: "offshore rig",
-      subcategory: "Manufacturing Industry",
+      topic: "a skid steer",
+      subcategory: "Production and Manufacturing - Others",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: 915,
-      topCountries: ["ID", "PH", "MY", "NG", "ZA"],
+      videoNum: 2571,
+      topCountries: ["US", "AU", "CA", "SA", "MX"],
     },
   ],
   methodologyNote:

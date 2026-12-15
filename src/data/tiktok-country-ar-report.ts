@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "graduation video transition tutorials",
@@ -28,7 +28,7 @@ export const arCountryReport: TikTokCountryReport = {
       topic: "easy audio care for your phone",
       category: "Science and Technology",
       subcategory: "Digital",
-      growthMultiplier: 213,
+      growthMultiplier: 204,
       trust: "high",
       videoNum: 288,
       topCountries: ["US", "AR", "MX", "VE"],
@@ -37,9 +37,9 @@ export const arCountryReport: TikTokCountryReport = {
       topic: "Testing viral sound cleaning hacks",
       category: "Household",
       subcategory: "Home Life",
-      growthMultiplier: 92,
+      growthMultiplier: 85,
       trust: "high",
-      videoNum: 617,
+      videoNum: 643,
       topCountries: ["PK", "ET", "US", "AR"],
     },
     {
@@ -57,7 +57,7 @@ export const arCountryReport: TikTokCountryReport = {
       subcategory: "Digital",
       growthMultiplier: 85,
       trust: "high",
-      videoNum: null,
+      videoNum: 188,
       topCountries: ["PK", "ET", "AR", "US"],
     },
     {
@@ -79,6 +79,15 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "GT", "CO", "AR", "EC"],
     },
     {
+      topic: "home interior and room makeover",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "GT", "CO", "AR"],
+    },
+    {
       topic: "squishy haul 10000000000000",
       category: "Personal Interests and Hobbies",
       subcategory: "Toys",
@@ -95,15 +104,6 @@ export const arCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "BR", "US", "CL", "AR"],
-    },
-    {
-      topic: "Ideas de transiciones de video para graduaciones",
-      category: "Education",
-      subcategory: "Campus Life",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["AR", "CO", "PE", "CL", "NI"],
     },
   ],
   methodologyNote:

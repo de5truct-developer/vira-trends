@@ -14,16 +14,16 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Positive Thinking Motivation",
       growthMultiplier: 16,
       trust: "high",
-      videoNum: 7551,
+      videoNum: 7495,
       topCountries: ["US", "NP", "TR", "MX", "DE"],
     },
     {
@@ -34,10 +34,17 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "KE", "NG", "BW"],
     },
     {
+      topic: "decision making thought processes",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "KE", "NG", "BW"],
+    },
+    {
       topic: "self prioritization and personal growth",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 583,
+      videoNum: null,
       topCountries: ["MX", "PE", "CO", "AR", "GT"],
     },
     {
@@ -46,13 +53,6 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1044,
       topCountries: ["NG", "ZA", "GH", "KE", "PH"],
-    },
-    {
-      topic: "Thanksgiving celebration and holiday meal ideas",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 1135,
-      topCountries: ["US", "GB", "DE", "CA", "NG"],
     },
     {
       topic: "daily motivation and inspiration",
@@ -65,7 +65,7 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "self love and personal growth motivation",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 1074,
+      videoNum: null,
       topCountries: ["MX", "US", "CO", "AR", "PE"],
     },
     {

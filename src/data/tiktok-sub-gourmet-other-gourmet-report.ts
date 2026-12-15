@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "continuation episodes of serialized stories",
@@ -55,18 +55,18 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "SA", "PH", "CA", "AE"],
     },
     {
+      topic: "FoodieCouple",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "BD", "IQ", "PK"],
+    },
+    {
       topic: "scandinavian chocolate toon space drama reel short",
       growthMultiplier: 10,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "EG", "MA"],
-    },
-    {
-      topic: "FoodieCouple",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "BD", "IQ", "PK"],
     },
     {
       topic: "im so hungry i could eat",

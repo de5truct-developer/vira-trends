@@ -14,10 +14,10 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "ATM internal structure and components",
@@ -42,10 +42,17 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Closing",
-      growthMultiplier: 23,
+      growthMultiplier: 31,
       trust: "high",
       videoNum: 988,
-      topCountries: ["FR", "BE", "CA", "ID", "SN"],
+      topCountries: ["FR", "BE", "ID", "SN", "CA"],
+    },
+    {
+      topic: "Professional wedding objection services explained",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "PH", "IT"],
     },
     {
       topic: "strategies for getting hired quickly",
@@ -55,18 +62,18 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topCountries: ["UG", "KE", "MM", "ZA"],
     },
     {
-      topic: "Professional wedding objection services explained",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 469,
-      topCountries: ["US", "GB", "DE", "PH", "IT"],
-    },
-    {
       topic: "Walgreens custom photo cutouts for parties",
       growthMultiplier: 9,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "NZ", "ZA"],
+    },
+    {
+      topic: "fuel stations and self service options",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "RO", "PH", "CA"],
     },
     {
       topic: "laid off before holidays",
@@ -81,13 +88,6 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 507,
       topCountries: ["US", "PH", "CA", "MY", "AU"],
-    },
-    {
-      topic: "working on thanksgiving",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 523,
-      topCountries: ["US", "CA", "PH", "MX", "JM"],
     },
   ],
   methodologyNote:

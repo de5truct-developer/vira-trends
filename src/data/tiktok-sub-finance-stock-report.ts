@@ -14,10 +14,10 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "beginner trading guides, strategies and platforms",
@@ -28,7 +28,7 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "how investing works",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 1123,
       topCountries: ["ZA", "PH", "MY", "CA", "AU"],
@@ -48,17 +48,17 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "US", "PH", "ZA", "MY"],
     },
     {
-      topic: "How to do trading",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 7570,
-      topCountries: ["US", "PH", "AU", "CA", "PK"],
-    },
-    {
       topic: "trading techniques, chart analysis and platform tutorials",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 7566,
+      topCountries: ["US", "PH", "AU", "CA", "PK"],
+    },
+    {
+      topic: "How to do trading",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 7570,
       topCountries: ["US", "PH", "AU", "CA", "PK"],
     },
     {
@@ -76,18 +76,18 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MY", "PH", "VN", "NG"],
     },
     {
+      topic: "trading lessons",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 3510,
+      topCountries: ["ZA", "US", "KE", "UG", "ZW"],
+    },
+    {
       topic: "TradingStrategy",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1158,
       topCountries: ["US", "ID", "NG", "IT", "BR"],
-    },
-    {
-      topic: "proprietary trading firm guides and comparisons",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "KE", "NG"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "adult animated comedy scenes",
@@ -28,7 +28,7 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
     },
     {
       topic: "microscope views of glass materials",
-      growthMultiplier: 17,
+      growthMultiplier: 21,
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "GB", "NL", "CZ", "PH"],
@@ -39,6 +39,13 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 777,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
+      topic: "prehistoric themed paper folding crafts",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "VN", "PE", "ID", "BR"],
     },
     {
       topic: "scientifically perfect human",
@@ -69,25 +76,18 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "GB", "CA", "ZA", "DE"],
     },
     {
-      topic: "19 theory trend explanations",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 626,
-      topCountries: ["US", "GB", "CA", "ZA", "DE"],
-    },
-    {
-      topic: "Deja Vu Meaning",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 553,
-      topCountries: ["PH", "KH", "AU", "CA"],
-    },
-    {
       topic: "matrix meaning",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 838,
       topCountries: ["PH", "ZA", "KE", "GH", "NG"],
+    },
+    {
+      topic: "19 theory trend explanations",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 626,
+      topCountries: ["US", "GB", "CA", "ZA", "DE"],
     },
   ],
   methodologyNote:

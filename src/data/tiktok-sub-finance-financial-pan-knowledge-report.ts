@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "first-time home buying guidance",
@@ -37,21 +37,21 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "UAE residential properties and investment opportunities",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: 100,
+      videoNum: null,
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
     },
     {
       topic: "property investment and housing insurance",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 213,
+      videoNum: null,
       topCountries: ["US", "AU", "MY", "PH", "ZA"],
     },
     {
       topic: "online income opportunities for beginners",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 571,
+      videoNum: null,
       topCountries: ["ET", "MX", "PE", "CO", "AR"],
     },
     {
@@ -60,13 +60,6 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1267,
       topCountries: ["US", "ID", "CA", "PH", "AU"],
-    },
-    {
-      topic: "how to become an affiliate marketer",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 1226,
-      topCountries: ["ID", "NG", "MW", "ZA", "PH"],
     },
     {
       topic: "personal money management and financial basics",
@@ -79,7 +72,7 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "What Is Digital Marketing",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 2270,
+      videoNum: 2258,
       topCountries: ["NG", "KE", "ZA", "GH", "UG"],
     },
     {
@@ -88,6 +81,13 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "ID", "TH"],
+    },
+    {
+      topic: "cash flow business",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 954,
+      topCountries: ["PH", "MY", "ZA", "KE", "NG"],
     },
   ],
   methodologyNote:

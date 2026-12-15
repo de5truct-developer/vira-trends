@@ -14,11 +14,18 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
+    {
+      topic: "gym and recreation center locations",
+      growthMultiplier: 4544,
+      trust: "high",
+      videoNum: 700,
+      topCountries: ["FR", "GB", "DE", "IT", "PL"],
+    },
     {
       topic: "advanced core strength exercise techniques",
       growthMultiplier: 2720,
@@ -34,13 +41,6 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "DE", "PL", "GB", "AT"],
     },
     {
-      topic: "GOATA movement method explanation",
-      growthMultiplier: 2228,
-      trust: "high",
-      videoNum: 128,
-      topCountries: ["US", "GB", "DE", "CA", "AU"],
-    },
-    {
       topic: "handgrip strength test result evaluation",
       growthMultiplier: 1766,
       trust: "high",
@@ -49,7 +49,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "back extension exercises and technique",
-      growthMultiplier: 1536,
+      growthMultiplier: 1602,
       trust: "high",
       videoNum: 537,
       topCountries: ["US", "PR", "SA", "PH", "GU"],
@@ -86,14 +86,14 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topic: "dead bug exercise technique",
       growthMultiplier: 253,
       trust: "high",
-      videoNum: 1274,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "advanced core strength exercise techniques",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "gym and recreation center locations",
+    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

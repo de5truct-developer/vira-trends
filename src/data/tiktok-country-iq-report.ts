@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const iqCountryReport: TikTokCountryReport = {
   country: "Iraq",
   countryCode: "IQ",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "2026 Nissan vehicles and models",
@@ -34,15 +34,6 @@ export const iqCountryReport: TikTokCountryReport = {
       topCountries: ["DZ", "IQ", "SA", "LY", "MA"],
     },
     {
-      topic: "glowy face",
-      category: "Fashion",
-      subcategory: "Fashion Tutorials",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: 1054,
-      topCountries: ["IQ", "US", "PH", "DZ"],
-    },
-    {
       topic: "six seas",
       category: "Tourism",
       subcategory: "Tourism Sites",
@@ -52,6 +43,15 @@ export const iqCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "EG", "PK", "SA", "IQ"],
     },
     {
+      topic: "glowy face",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 21,
+      trust: "high",
+      videoNum: 1013,
+      topCountries: ["IQ", "PH", "DZ", "PK"],
+    },
+    {
       topic: "A short Albania escape guide",
       category: "Tourism",
       subcategory: "Tourist Guide",
@@ -59,6 +59,15 @@ export const iqCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["IT", "IQ", "US", "EG", "ID"],
+    },
+    {
+      topic: "coffee name in Persian language",
+      category: "Gourmet",
+      subcategory: "Offline Catering",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["IQ", "SA", "EG", "LY"],
     },
     {
       topic: "gta 6 night club",
@@ -95,15 +104,6 @@ export const iqCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["IQ", "EG", "SA", "VN"],
-    },
-    {
-      topic: "unusual fruits from different regions",
-      category: "Gourmet",
-      subcategory: "Food Ingredients/Fresh Food",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EG", "IQ", "SA", "DZ"],
     },
   ],
   methodologyNote:

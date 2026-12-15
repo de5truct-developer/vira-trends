@@ -14,14 +14,14 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Oreo cookie snack trends",
-      growthMultiplier: 5450,
+      growthMultiplier: 10310,
       trust: "high",
       videoNum: 192,
       topCountries: ["US", "GB", "DE", "PL", "NL"],
@@ -34,13 +34,6 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "ID", "GU", "CA"],
     },
     {
-      topic: "snaggle tooths",
-      growthMultiplier: 583,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA", "MY"],
-    },
-    {
       topic: "dried and freeze dried fruits",
       growthMultiplier: 166,
       trust: "high",
@@ -48,8 +41,15 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "CA", "GH"],
     },
     {
+      topic: "Freedom water",
+      growthMultiplier: 81,
+      trust: "high",
+      videoNum: 342,
+      topCountries: ["NG", "ZA", "GB", "GH", "CA"],
+    },
+    {
       topic: "Louis Vuitton chocolate themed products",
-      growthMultiplier: 60,
+      growthMultiplier: 71,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "EC", "GT", "CL"],

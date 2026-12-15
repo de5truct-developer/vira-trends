@@ -14,10 +14,10 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "juicy roast turkey recipes",
@@ -42,7 +42,7 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "juicy and flavorful turkey preparation",
-      growthMultiplier: 113,
+      growthMultiplier: 110,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "ID", "MY"],
@@ -53,13 +53,6 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "BR"],
-    },
-    {
-      topic: "egg cracking techniques and variations",
-      growthMultiplier: 61,
-      trust: "high",
-      videoNum: 245,
-      topCountries: ["US", "CA", "PH", "AU", "MY"],
     },
     {
       topic: "c id for coconut",
@@ -88,6 +81,13 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "MY", "FR"],
+    },
+    {
+      topic: "tigernuts",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ZA", "NG", "CA", "KE"],
     },
   ],
   methodologyNote:

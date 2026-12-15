@@ -14,10 +14,10 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "Hemi-Sync effects and benefits",
@@ -25,13 +25,6 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR"],
-    },
-    {
-      topic: "turning graphite into graphene",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 902,
-      topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
     {
       topic: "Hemi-Sync audio and meditation",
@@ -46,6 +39,13 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 507,
       topCountries: ["US", "GB", "PH", "CA", "DE"],
+    },
+    {
+      topic: "turning graphite into graphene",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 902,
+      topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
     {
       topic: "MYCHEMICALROMANCE",

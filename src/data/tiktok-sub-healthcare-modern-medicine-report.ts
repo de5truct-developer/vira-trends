@@ -14,10 +14,10 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
+  computedAt: "2026-12-14T14:20:32Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
       topic: "common ADHD behavior patterns",
@@ -28,21 +28,21 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "ADHD trap meme content",
-      growthMultiplier: 1001,
+      growthMultiplier: 1002,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "SE", "NL"],
     },
     {
       topic: "The Strongest Battlegrounds movement mechanics",
-      growthMultiplier: 607,
+      growthMultiplier: 624,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "SE", "NL"],
     },
     {
       topic: "negative personality trait meanings",
-      growthMultiplier: 239,
+      growthMultiplier: 244,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "AU", "ZA"],
@@ -56,7 +56,7 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "muscle insertions and physique anatomy",
-      growthMultiplier: 220,
+      growthMultiplier: 226,
       trust: "high",
       videoNum: 560,
       topCountries: ["US", "GB", "PH", "DE", "PL"],
@@ -67,6 +67,13 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 938,
       topCountries: ["US", "CA", "AU", "PH", "ZA"],
+    },
+    {
+      topic: "POTS syndrome symptoms and signs",
+      growthMultiplier: 79,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "mental health and emotional wellbeing",
@@ -81,13 +88,6 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 724,
       topCountries: ["DE"],
-    },
-    {
-      topic: "skin care products and topical treatments",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: 741,
-      topCountries: ["US", "FR", "PH", "SA", "GB"],
     },
   ],
   methodologyNote:

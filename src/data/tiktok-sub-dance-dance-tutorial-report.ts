@@ -14,24 +14,24 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-13T15:13:48Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-14T14:20:32Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   topics: [
     {
-      topic: "freestyle rap performance tutorials",
-      growthMultiplier: 919,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "PE", "IT", "AR"],
-    },
-    {
       topic: "viral dance tutorial steps",
-      growthMultiplier: 904,
+      growthMultiplier: 1125,
       trust: "high",
       videoNum: 559,
       topCountries: ["ES", "IT", "AR", "CO", "BR"],
+    },
+    {
+      topic: "freestyle rap performance tutorials",
+      growthMultiplier: 883,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "PE", "IT", "AR"],
     },
     {
       topic: "easy trending dances to learn in 2026",
@@ -53,13 +53,6 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "BR", "PH", "NG"],
-    },
-    {
-      topic: "easy trending dance tutorials for 2026",
-      growthMultiplier: 200,
-      trust: "high",
-      videoNum: 551,
-      topCountries: ["US", "SE", "NL", "GB", "PH"],
     },
     {
       topic: "it's a damn cold night tutorial",
@@ -89,11 +82,18 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["ZA", "US", "GB", "JM", "CA"],
     },
+    {
+      topic: "rock and roll dance styles",
+      growthMultiplier: 71,
+      trust: "high",
+      videoNum: 421,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "freestyle rap performance tutorials",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "viral dance tutorial steps",
+    audience: "unknown 18-24, Spain (dominant segment, snapshot at collection date)",
   },
 };
