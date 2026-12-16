@@ -17,8 +17,8 @@ export const youtubeElectronicMusicSubReport: YoutubeSubgenreReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  dataAsOf: "2026-12-15",
-  updatedAt: "2026-12-15",
+  dataAsOf: "2026-12-16",
+  updatedAt: "2026-12-16",
   channels: [
     {
       channelName: "UNFINISH",
@@ -43,11 +43,11 @@ export const youtubeElectronicMusicSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Sleep Dreamer",
       channelUrl: "https://www.youtube.com/channel/UCgG3pLqUXp0mUQniIHUBDaQ",
-      topic: "Music, Electronic music",
-      subscribers: 65800,
-      subsGained30d: 18100,
-      growthPct: 37.9,
-      viewsGained30d: 129848,
+      topic: "Electronic music, Music",
+      subscribers: 66300,
+      subsGained30d: 18000,
+      growthPct: 37.3,
+      viewsGained30d: 129927,
       channelCreatedAt: "2025-12-17",
     },
     {
@@ -63,11 +63,11 @@ export const youtubeElectronicMusicSubReport: YoutubeSubgenreReport = {
     {
       channelName: "New World Chill",
       channelUrl: "https://www.youtube.com/channel/UC6UrnaqPVITxHA36kaImMAA",
-      topic: "Music, Electronic music",
-      subscribers: 91200,
+      topic: "Electronic music, Music",
+      subscribers: 91700,
       subsGained30d: 22000,
-      growthPct: 31.8,
-      viewsGained30d: 102106,
+      growthPct: 31.6,
+      viewsGained30d: 101455,
       channelCreatedAt: "2025-09-11",
     },
     {
@@ -103,11 +103,11 @@ export const youtubeElectronicMusicSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Moral Music",
       channelUrl: "https://www.youtube.com/channel/UCOHHBqRHqfnHaCsOIHImpeg",
-      topic: "Music, Electronic music",
-      subscribers: 60100,
-      subsGained30d: 11300,
+      topic: "Electronic music, Music",
+      subscribers: 60500,
+      subsGained30d: 11400,
       growthPct: 23.2,
-      viewsGained30d: 10337286,
+      viewsGained30d: 10479452,
       channelCreatedAt: "2019-02-11",
     },
     {
