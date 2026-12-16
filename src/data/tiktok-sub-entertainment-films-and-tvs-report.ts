@@ -14,10 +14,10 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -37,14 +37,14 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "glimmer hunger games",
       growthMultiplier: 486,
       trust: "high",
-      videoNum: 15722,
+      videoNum: 20730,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {
       topic: "Hunger Games tribute character profiles",
       growthMultiplier: 486,
       trust: "high",
-      videoNum: null,
+      videoNum: 853,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {
@@ -63,7 +63,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "The body ",
-      growthMultiplier: 87,
+      growthMultiplier: 103,
       trust: "high",
       videoNum: 1182,
       topCountries: ["US", "GB", "DE", "FR", "CA"],
@@ -73,7 +73,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 72,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PH", "GB", "ZA", "CA"],
+      topCountries: ["ID", "PH", "GB", "ZA", "MY"],
     },
     {
       topic: "clashing through the snow",
@@ -83,11 +83,11 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "ID", "PH"],
     },
     {
-      topic: "merilee hunger games",
-      growthMultiplier: 63,
+      topic: "in this town everyone has a monster",
+      growthMultiplier: 52,
       trust: "high",
-      videoNum: 583,
-      topCountries: ["US", "ES", "PH", "AU", "PR"],
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "IT", "DE"],
     },
   ],
   methodologyNote:

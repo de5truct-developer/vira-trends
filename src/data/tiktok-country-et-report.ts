@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const etCountryReport: TikTokCountryReport = {
   country: "Ethiopia",
   countryCode: "ET",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "features fans want in football games",
@@ -30,7 +30,7 @@ export const etCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 65,
       trust: "high",
-      videoNum: null,
+      videoNum: 346,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
@@ -41,6 +41,15 @@ export const etCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 470,
       topCountries: ["ID", "PH", "DZ", "ET"],
+    },
+    {
+      topic: "theme park ticket installment plans",
+      category: "Workplace",
+      subcategory: "Recruitment Information",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ET", "EG", "SA", "YE"],
     },
     {
       topic: "ContentCreationTips",
@@ -59,6 +68,15 @@ export const etCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ET", "SA", "AE", "ID"],
+    },
+    {
+      topic: "photo hacks that boost engagement",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Visual related Interests",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NG", "ET", "KZ", "UG", "SA"],
     },
     {
       topic: "car features that help daily driving",
@@ -86,24 +104,6 @@ export const etCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 991,
       topCountries: ["PK", "NP", "ET", "NG"],
-    },
-    {
-      topic: "chess content creation ideas",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Board and Chess/Card Games",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 176,
-      topCountries: ["PK", "NP", "ET", "SA", "UG"],
-    },
-    {
-      topic: "AI video creation for viral content",
-      category: "Science and Technology",
-      subcategory: "Internet",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 389,
-      topCountries: ["ET", "SA", "AE", "LB", "ZA"],
     },
   ],
   methodologyNote:

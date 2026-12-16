@@ -14,10 +14,10 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "ATM internal structure and components",
@@ -41,6 +41,13 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "TH", "MY", "PH"],
     },
     {
+      topic: "friday vibes at work",
+      growthMultiplier: 63,
+      trust: "high",
+      videoNum: 904,
+      topCountries: ["US", "ZA", "PH", "CA", "ID"],
+    },
+    {
       topic: "Closing",
       growthMultiplier: 31,
       trust: "high",
@@ -60,13 +67,6 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["UG", "KE", "MM", "ZA"],
-    },
-    {
-      topic: "Walgreens custom photo cutouts for parties",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "NZ", "ZA"],
     },
     {
       topic: "fuel stations and self service options",

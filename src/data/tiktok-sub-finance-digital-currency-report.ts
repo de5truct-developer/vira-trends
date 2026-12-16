@@ -14,10 +14,10 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "cryptocurrency today",
@@ -52,7 +52,7 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       growthMultiplier: 0,
       trust: "high",
       videoNum: 906,
-      topCountries: ["NG", "KE", "CA", "GH", "UG"],
+      topCountries: ["US", "NG", "KE", "CA", "GH"],
     },
     {
       topic: "PredictionMarket",

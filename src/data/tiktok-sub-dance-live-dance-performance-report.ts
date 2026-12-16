@@ -14,17 +14,17 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "pop-up live music performances",
       growthMultiplier: 247,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "FR", "NL"],
+      topCountries: ["GB", "DE", "FR", "NL", "SE"],
     },
     {
       topic: "shakira dance performance",
@@ -34,18 +34,18 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MY", "PH", "PK", "NP", "ID"],
     },
     {
+      topic: "best moments at psy summer swag 2026",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 132,
+      topCountries: ["MY", "US", "ID", "BR", "PH"],
+    },
+    {
       topic: "Snoop Dogg Super Bowl C-Walk performance",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "GB", "FR", "DE", "CA"],
-    },
-    {
-      topic: "best moments at psy summer swag 2026",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MY", "US", "ID", "BR", "PH"],
     },
     {
       topic: "kpop school performance",
@@ -62,13 +62,6 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "ZW", "SZ", "BW"],
     },
     {
-      topic: "majorette live",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 350,
-      topCountries: ["PH", "TT", "JM", "CI", "CG"],
-    },
-    {
       topic: "babymonster summer performance vibe",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +76,18 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "FR", "BR", "PH", "ES"],
     },
     {
-      topic: "1MILLION dance performance videos",
+      topic: "Omarion dance performances",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "PR", "AS", "GU"],
+      topCountries: ["US", "GB", "ZA", "AU", "NG"],
+    },
+    {
+      topic: "majorette live",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 350,
+      topCountries: ["PH", "TT", "JM", "CI", "CG"],
     },
   ],
   methodologyNote:

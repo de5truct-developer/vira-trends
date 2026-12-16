@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceTechnologyReport: TikTokReport = {
   category: "Science and Technology",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "learning piano through apps and virtual keyboards",
@@ -48,6 +48,14 @@ export const scienceTechnologyReport: TikTokReport = {
       topCountries: ["US", "VN", "PH", "ID", "MY"],
     },
     {
+      topic: "height comparisons between men and women",
+      subcategory: "Software",
+      growthMultiplier: 3537,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ZA", "ID", "TR"],
+    },
+    {
       topic: "creating and adding social media banners",
       subcategory: "Software",
       growthMultiplier: 2868,
@@ -64,20 +72,20 @@ export const scienceTechnologyReport: TikTokReport = {
       topCountries: ["MM", "KH", "PK", "BD"],
     },
     {
+      topic: "Xbox console models and features",
+      subcategory: "Digital",
+      growthMultiplier: 1951,
+      trust: "high",
+      videoNum: 301,
+      topCountries: ["US", "MX", "ID", "BR", "DZ"],
+    },
+    {
       topic: "foldable iPhone Duo reviews and features",
       subcategory: "Digital",
       growthMultiplier: 1858,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "VN", "BR"],
-    },
-    {
-      topic: "Xbox console models and features",
-      subcategory: "Digital",
-      growthMultiplier: 1678,
-      trust: "high",
-      videoNum: 301,
-      topCountries: ["US", "MX", "ID", "BR", "DZ"],
+      topCountries: ["US", "ID", "MX", "VN", "GB"],
     },
     {
       topic: "apple 20 iphone",
@@ -86,14 +94,6 @@ export const scienceTechnologyReport: TikTokReport = {
       trust: "high",
       videoNum: 531,
       topCountries: ["US", "ZA", "PK", "PH", "PR"],
-    },
-    {
-      topic: "Christmas themed profile picture inspiration",
-      subcategory: "Web Recources Download",
-      growthMultiplier: 1267,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "MM", "ZA", "GB"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "haircuts suited to hair and face types",
@@ -52,21 +52,21 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 933,
-      topCountries: ["DE", "US", "GB", "IT", "FR"],
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
       topic: "imagining oneself as a fashion model",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["DE", "US", "GB", "IT", "FR"],
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
       topic: "being a model fantasies",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["DE", "US", "GB", "IT", "FR"],
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
       topic: "boyfriend behavior and personality change",

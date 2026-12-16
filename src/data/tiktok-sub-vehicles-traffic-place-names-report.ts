@@ -14,10 +14,10 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Australian river crossing visitor guides",
@@ -48,18 +48,18 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "PR", "CA"],
     },
     {
+      topic: "Norse Atlantic airline information",
+      growthMultiplier: 46,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "TH", "GB", "ID", "PH"],
+    },
+    {
       topic: "Cahills Crossing travel information",
       growthMultiplier: 41,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "PR", "CA"],
-    },
-    {
-      topic: "Norse Atlantic airline information",
-      growthMultiplier: 30,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TH", "GB", "ID", "PH"],
+      topCountries: ["US", "AU", "CA", "NZ"],
     },
     {
       topic: "janakpur to ayodhya train",
@@ -76,14 +76,14 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "VI"],
     },
     {
-      topic: "Denver airport flight information",
+      topic: "airport flights and nearby accommodation",
       growthMultiplier: 7,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "VI"],
     },
     {
-      topic: "airport flights and nearby accommodation",
+      topic: "Denver airport flight information",
       growthMultiplier: 7,
       trust: "high",
       videoNum: null,

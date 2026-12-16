@@ -14,10 +14,10 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "viral dance tutorial steps",
@@ -34,13 +34,6 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "PE", "IT", "AR"],
     },
     {
-      topic: "easy trending dances to learn in 2026",
-      growthMultiplier: 305,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI"],
-    },
-    {
       topic: "dance instruction across styles and songs",
       growthMultiplier: 258,
       trust: "high",
@@ -49,17 +42,31 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "dance tutorial and cover trends",
-      growthMultiplier: 209,
+      growthMultiplier: 218,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "BR", "PH", "NG"],
     },
     {
       topic: "it's a damn cold night tutorial",
-      growthMultiplier: 180,
+      growthMultiplier: 200,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "MY", "CA", "AE"],
+    },
+    {
+      topic: "leg and glute workout tutorials",
+      growthMultiplier: 146,
+      trust: "high",
+      videoNum: 599,
+      topCountries: ["US", "GB", "FR", "NG", "DE"],
+    },
+    {
+      topic: "easy dance tutorial routines",
+      growthMultiplier: 144,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BR", "PH", "NG", "KE"],
     },
     {
       topic: "Football player signature dance tutorials",
@@ -69,18 +76,11 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "TR", "ID", "MY"],
     },
     {
-      topic: "leg and glute workout tutorials",
-      growthMultiplier: 111,
-      trust: "high",
-      videoNum: 599,
-      topCountries: ["US", "GB", "FR", "NG", "DE"],
-    },
-    {
       topic: "Barbie tutorials and DIY ideas",
-      growthMultiplier: 82,
+      growthMultiplier: 85,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "US", "GB", "JM", "CA"],
+      topCountries: ["ZA", "GB", "JM", "CA", "AU"],
     },
     {
       topic: "rock and roll dance styles",

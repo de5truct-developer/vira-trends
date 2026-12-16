@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "My Alter Ego game access",
       subcategory: "Psychology",
       growthMultiplier: 263,
       trust: "high",
-      videoNum: null,
+      videoNum: 955,
       topCountries: ["US", "BR", "MX", "ID", "TH"],
     },
     {
@@ -28,13 +28,13 @@ export const relationshipsReport: TikTokReport = {
       subcategory: "Psychology",
       growthMultiplier: 261,
       trust: "high",
-      videoNum: null,
+      videoNum: 898,
       topCountries: ["US", "BR", "MX", "ID", "TH"],
     },
     {
       topic: "social media streaks with romantic interests",
       subcategory: "Relationship Knowledge",
-      growthMultiplier: 192,
+      growthMultiplier: 180,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "GT", "CO", "AR", "EC"],
@@ -56,14 +56,6 @@ export const relationshipsReport: TikTokReport = {
       topCountries: ["PH", "US", "MX", "MY"],
     },
     {
-      topic: "holiday gift swapping ideas among friends",
-      subcategory: "Gifts/Presents",
-      growthMultiplier: 52,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["AU", "ZA", "NP", "CA", "PH"],
-    },
-    {
       topic: "safe words y palabras de seguridad",
       subcategory: "Relationship Knowledge",
       growthMultiplier: 44,
@@ -72,12 +64,12 @@ export const relationshipsReport: TikTokReport = {
       topCountries: ["ZA", "SA", "US", "LS", "PH"],
     },
     {
-      topic: "gray rock communication technique",
-      subcategory: "Psychology",
-      growthMultiplier: 40,
+      topic: "holiday gift swapping ideas among friends",
+      subcategory: "Gifts/Presents",
+      growthMultiplier: 38,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "KE", "ZA", "CA", "NG"],
+      topCountries: ["AU", "ZA", "NP", "CA", "PH"],
     },
     {
       topic: "birthday gifts and present ideas",
@@ -94,6 +86,14 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 442,
       topCountries: ["MX", "AR", "PE", "PH", "CO"],
+    },
+    {
+      topic: "making new friends and social connections",
+      subcategory: "Relationship Knowledge",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: 680,
+      topCountries: ["US", "CA", "AU", "ZA", "PH"],
     },
   ],
   methodologyNote:

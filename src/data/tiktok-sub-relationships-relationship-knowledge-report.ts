@@ -14,14 +14,14 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "social media streaks with romantic interests",
-      growthMultiplier: 192,
+      growthMultiplier: 180,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "GT", "CO", "AR", "EC"],

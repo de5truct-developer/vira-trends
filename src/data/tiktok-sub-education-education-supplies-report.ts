@@ -14,24 +14,24 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
-      topic: "back to school routines and hauls",
-      growthMultiplier: 530,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NG", "UG", "GH", "KE"],
-    },
-    {
       topic: "Free libraries and book borrowing services",
-      growthMultiplier: 516,
+      growthMultiplier: 551,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MY", "CA", "AU"],
+    },
+    {
+      topic: "back to school routines and hauls",
+      growthMultiplier: 533,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NG", "UG", "GH", "KE"],
     },
     {
       topic: "School supply shopping hauls for 2026",
@@ -55,17 +55,24 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "DE", "NL", "PL", "CA"],
     },
     {
+      topic: "binder notebooks and organizers",
+      growthMultiplier: 59,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "PH", "MY", "BR"],
+    },
+    {
       topic: "school supply hauls and organization",
       growthMultiplier: 57,
       trust: "high",
       videoNum: 1017,
-      topCountries: ["HU", "TN", "EG", "GB"],
+      topCountries: ["HU", "US", "TN", "EG"],
     },
     {
       topic: "back to school haul 2026",
       growthMultiplier: 57,
       trust: "high",
-      videoNum: 1016,
+      videoNum: 1018,
       topCountries: ["HU", "TN", "EG", "GB"],
     },
     {
@@ -82,18 +89,11 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["PH", "ID", "MY", "MX", "BR"],
     },
-    {
-      topic: "college backpack essentials and contents",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "MX", "PH", "CA", "MY"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "back to school routines and hauls",
-    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
+    topic: "Free libraries and book borrowing services",
+    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

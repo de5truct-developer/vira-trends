@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "when i think about having babies",
+      subcategory: "Maternal and Infant Care",
+      growthMultiplier: 263,
+      trust: "high",
+      videoNum: 742,
+      topCountries: ["US", "GB", "AU", "BR", "CA"],
+    },
     {
       topic: "where is dad peekaboo",
       subcategory: "Maternal and Infant Care",
@@ -30,14 +38,6 @@ export const parentingReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PL", "IT", "PH"],
-    },
-    {
-      topic: "when i think about having babies",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 43,
-      trust: "high",
-      videoNum: 612,
-      topCountries: ["US", "GB", "AU", "BR", "CA"],
     },
     {
       topic: "easy feeding finds for parents",
@@ -80,14 +80,6 @@ export const parentingReport: TikTokReport = {
       topCountries: ["US", "GB", "CA", "PL", "DE"],
     },
     {
-      topic: "life with kids",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 27301,
-      topCountries: ["ID", "SA", "MY", "EG"],
-    },
-    {
       topic: "let downs",
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 4,
@@ -95,11 +87,19 @@ export const parentingReport: TikTokReport = {
       videoNum: 390,
       topCountries: ["ID", "PH", "MX", "BR", "MY"],
     },
+    {
+      topic: "orphanage babies",
+      subcategory: "Maternal and Infant Care",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 1021,
+      topCountries: ["NG", "PH", "ZA", "ID", "CA"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "where is dad peekaboo",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "when i think about having babies",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

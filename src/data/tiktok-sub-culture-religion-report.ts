@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "what we waited for has come to pass",
@@ -31,7 +31,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 12,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "BD", "AE", "NG"],
+      topCountries: ["PK", "NG", "BD", "AE"],
     },
     {
       topic: "signs of being chosen by god",
@@ -46,6 +46,13 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 990,
       topCountries: ["US", "PH", "ZA", "CA"],
+    },
+    {
+      topic: "Christian expressions of God's love",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 245,
+      topCountries: ["BR", "MX", "ES", "CL", "PH"],
     },
     {
       topic: "islamic video اللهtiktoktiktok",
@@ -72,7 +79,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "daily prayers and devotions",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
+      videoNum: 543,
       topCountries: ["ZA", "PH", "NG", "UG", "GH"],
     },
     {
@@ -81,13 +88,6 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 29347,
       topCountries: ["US", "ZA", "NG", "CA", "PH"],
-    },
-    {
-      topic: "quran verses for me",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1171,
-      topCountries: ["PK", "MY", "ID", "EG"],
     },
   ],
   methodologyNote:

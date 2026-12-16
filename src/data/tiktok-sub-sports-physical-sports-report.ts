@@ -14,11 +14,18 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "jj gabriel back at united",
+      growthMultiplier: 3615,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "IT", "PL"],
+    },
     {
       topic: "volleyball shorts and spandex",
       growthMultiplier: 3311,
@@ -31,7 +38,7 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2425,
       trust: "high",
       videoNum: null,
-      topCountries: ["NL", "GB", "FR", "PL", "BE"],
+      topCountries: ["NL", "FR", "GB", "PL", "BE"],
     },
     {
       topic: "Personal identification with Formula 1 drivers",
@@ -45,7 +52,7 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1732,
       trust: "high",
       videoNum: null,
-      topCountries: ["NL", "GB", "FR", "BE", "SE"],
+      topCountries: ["FR", "NL", "GB", "BE", "SE"],
     },
     {
       topic: "volleyball shorts sizing and fit",
@@ -82,18 +89,11 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       videoNum: 825,
       topCountries: ["ZA", "GB", "MY", "NG", "DE"],
     },
-    {
-      topic: "Formula One driver fan preferences",
-      growthMultiplier: 1143,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "MY", "IT", "DE", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "volleyball shorts and spandex",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "jj gabriel back at united",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

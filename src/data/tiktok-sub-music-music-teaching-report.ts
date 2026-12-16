@@ -14,10 +14,10 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "trombone plastic",

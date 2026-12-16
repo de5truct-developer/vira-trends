@@ -14,10 +14,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "car driving license test preparation",
@@ -32,13 +32,6 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 945,
       topCountries: ["US", "GB", "AU", "CA", "NL"],
-    },
-    {
-      topic: "maritime disasters and vessel sinking accounts",
-      growthMultiplier: 45,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "DE", "MY", "SE"],
     },
     {
       topic: "private jets and personal aircraft",
@@ -56,7 +49,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Christmas tree train decorations and setup",
-      growthMultiplier: 18,
+      growthMultiplier: 17,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
@@ -88,6 +81,13 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 607,
       topCountries: ["US", "CA", "BS", "AU", "PH"],
+    },
+    {
+      topic: "Christmas attractions and festive light displays",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["HN", "US", "MX", "SV"],
     },
   ],
   methodologyNote:

@@ -14,31 +14,24 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "My Alter Ego game access",
       growthMultiplier: 263,
       trust: "high",
-      videoNum: null,
+      videoNum: 955,
       topCountries: ["US", "BR", "MX", "ID", "TH"],
     },
     {
       topic: "alter ego identity and persona",
       growthMultiplier: 261,
       trust: "high",
-      videoNum: null,
+      videoNum: 898,
       topCountries: ["US", "BR", "MX", "ID", "TH"],
-    },
-    {
-      topic: "gray rock communication technique",
-      growthMultiplier: 40,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "KE", "ZA", "CA", "NG"],
     },
     {
       topic: "My mentality",
@@ -51,7 +44,7 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topic: "motivational messages for building self-confidence",
       growthMultiplier: 11,
       trust: "high",
-      videoNum: null,
+      videoNum: 696,
       topCountries: ["PK", "NP", "ET", "ZA"],
     },
     {
@@ -72,7 +65,7 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topic: "self-confidence and believing in yourself",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: null,
+      videoNum: 672,
       topCountries: ["PH", "US", "ZA", "NG"],
     },
     {
@@ -88,6 +81,13 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 821,
       topCountries: ["US", "PH", "CA", "GB", "ZA"],
+    },
+    {
+      topic: "21 days of fear",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 144,
+      topCountries: ["PH", "VN", "ID", "MY", "MX"],
     },
   ],
   methodologyNote:

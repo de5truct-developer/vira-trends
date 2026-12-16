@@ -14,10 +14,10 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Feline vocalizations for drawing cats closer",
@@ -25,13 +25,6 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "AU", "CA"],
-    },
-    {
-      topic: "cat sounds for attracting cats",
-      growthMultiplier: 1556,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI"],
     },
     {
       topic: "singing chihuahua",
@@ -60,6 +53,13 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 312,
       topCountries: ["US", "KH", "PH", "ID", "DO"],
+    },
+    {
+      topic: "Cookware types and kitchen organization",
+      growthMultiplier: 364,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "SA", "AE"],
     },
     {
       topic: "electrical wire supplies and connections",

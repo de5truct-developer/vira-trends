@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fashionReport: TikTokReport = {
   category: "Fashion",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Honest body soap reviews and skincare results",
@@ -40,6 +40,14 @@ export const fashionReport: TikTokReport = {
       topCountries: ["US", "ZA", "GB", "CA"],
     },
     {
+      topic: "fashion sneaker brands and styles",
+      subcategory: "Fashion Products",
+      growthMultiplier: 4729,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "NL"],
+    },
+    {
       topic: "branded pants and leggings style inspiration",
       subcategory: "Fashion Products",
       growthMultiplier: 3119,
@@ -52,8 +60,16 @@ export const fashionReport: TikTokReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 3052,
       trust: "high",
-      videoNum: null,
+      videoNum: 650,
       topCountries: ["US", "CA", "GB", "FR", "AU"],
+    },
+    {
+      topic: "glam no makeup makeup looks",
+      subcategory: "Fashion News",
+      growthMultiplier: 2933,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "CA", "AE", "JP"],
     },
     {
       topic: "Luxury lip balm reviews and features",
@@ -78,22 +94,6 @@ export const fashionReport: TikTokReport = {
       trust: "high",
       videoNum: 727,
       topCountries: ["US", "GB", "DE", "NL", "AU"],
-    },
-    {
-      topic: "Inspirasi gaun dan outfit wanita",
-      subcategory: "Fashion Products",
-      growthMultiplier: 2629,
-      trust: "high",
-      videoNum: 280,
-      topCountries: ["ID", "MY", "EG", "JP"],
-    },
-    {
-      topic: "glam no makeup makeup looks",
-      subcategory: "Fashion News",
-      growthMultiplier: 2486,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "CA", "AE", "JP"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "taylor swift vanity fair",
@@ -44,7 +44,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topic: "hailey bieber interview",
       growthMultiplier: 772,
       trust: "high",
-      videoNum: 16748,
+      videoNum: 17209,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -56,7 +56,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
     },
     {
       topic: "jensen huang and wife",
-      growthMultiplier: 222,
+      growthMultiplier: 269,
       trust: "high",
       videoNum: 184,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
@@ -76,18 +76,18 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topCountries: ["US", "AU", "ZA", "CA", "PH"],
     },
     {
-      topic: "tia kemp and rick ross",
-      growthMultiplier: 24,
-      trust: "high",
-      videoNum: 261,
-      topCountries: ["US", "ZA", "JM", "CA", "NG"],
-    },
-    {
       topic: "what happened with russell brand",
       growthMultiplier: 20,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "CA", "TH"],
+    },
+    {
+      topic: "olivia rodrigo stage incident",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "PH", "SE"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "content creator career development programs",
@@ -35,14 +35,14 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "delivery driver criminal case coverage",
-      growthMultiplier: 796,
+      growthMultiplier: 514,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "MP"],
     },
     {
       topic: "fast food executive interview insights",
-      growthMultiplier: 489,
+      growthMultiplier: 493,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PR"],
@@ -69,6 +69,13 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       topCountries: ["CA", "AU", "US", "PH", "ID"],
     },
     {
+      topic: "Emirates cabin crew careers",
+      growthMultiplier: 228,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH", "ID"],
+    },
+    {
       topic: "data science and analytical computing fundamentals",
       growthMultiplier: 185,
       trust: "high",
@@ -81,13 +88,6 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "MX", "CA"],
-    },
-    {
-      topic: "sitter meaning and responsibilities",
-      growthMultiplier: 132,
-      trust: "high",
-      videoNum: 124,
-      topCountries: ["ZA", "CA", "NG", "MX", "PH"],
     },
   ],
   methodologyNote:

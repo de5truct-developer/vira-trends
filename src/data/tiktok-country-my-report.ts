@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const myCountryReport: TikTokCountryReport = {
   country: "Malaysia",
   countryCode: "MY",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "sir is this your car",
@@ -43,15 +43,6 @@ export const myCountryReport: TikTokCountryReport = {
       topCountries: ["US", "MY", "PH", "GB", "ID"],
     },
     {
-      topic: "gardening startup valuation and business performance",
-      category: "Local Life",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 81,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "CA"],
-    },
-    {
       topic: "women's education and etiquette",
       category: "Education",
       subcategory: "Education - Others",
@@ -70,6 +61,15 @@ export const myCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "ID", "MY", "BR"],
     },
     {
+      topic: "Longhorn mango sound effect",
+      category: "Science Knowledge",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 63,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "MY", "BR"],
+    },
+    {
       topic: "Albert Einstein brain museum exhibits",
       category: "Local Life",
       subcategory: "Galleries and Exhibitions",
@@ -79,15 +79,6 @@ export const myCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "US", "MY", "GB", "DE"],
     },
     {
-      topic: "Longhorn mango sound effect",
-      category: "Science Knowledge",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 59,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "BR"],
-    },
-    {
       topic: "Ronaldo Spain 2018 match reactions",
       category: "Sports",
       subcategory: "Physical Sports",
@@ -95,6 +86,15 @@ export const myCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 628,
       topCountries: ["ID", "US", "MY", "VN", "GB"],
+    },
+    {
+      topic: "footballer dance routines and tutorials",
+      category: "Dance",
+      subcategory: "Dance Trend",
+      growthMultiplier: 49,
+      trust: "high",
+      videoNum: 1072,
+      topCountries: ["ID", "MY", "TH", "PH", "VN"],
     },
     {
       topic: "footballer dance moves and routines",

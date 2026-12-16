@@ -14,10 +14,10 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "family-friendly beach resort stays",
@@ -42,7 +42,7 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "family-friendly beach resort accommodations",
-      growthMultiplier: 2845,
+      growthMultiplier: 2827,
       trust: "high",
       videoNum: 482,
       topCountries: ["US", "TH", "AU", "PR", "GU"],
@@ -62,6 +62,13 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MD", "PR", "GU"],
     },
     {
+      topic: "Oregon destinations and vacation accommodations",
+      growthMultiplier: 1843,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "GU", "AS"],
+    },
+    {
       topic: "hotel named Umbrella",
       growthMultiplier: 1492,
       trust: "high",
@@ -69,22 +76,15 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "NG", "PR", "NP"],
     },
     {
-      topic: "Caribe and Caravelle beach resorts",
-      growthMultiplier: 1144,
+      topic: "Hotels and accommodation in Matera",
+      growthMultiplier: 1484,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MM", "KH", "SA", "PK"],
+      topCountries: ["US", "PR", "GU", "MP"],
     },
     {
-      topic: "Hotel recommendations and distinctive accommodation",
-      growthMultiplier: 935,
-      trust: "high",
-      videoNum: 261,
-      topCountries: ["US", "PR", "GU", "PH"],
-    },
-    {
-      topic: "Hotels and accommodation in Matera",
-      growthMultiplier: 897,
+      topic: "Italy hotel options in major cities",
+      growthMultiplier: 1484,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "MP"],

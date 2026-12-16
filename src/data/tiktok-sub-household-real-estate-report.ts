@@ -14,10 +14,10 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "john apartment",
@@ -30,21 +30,14 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       topic: "public figures' current lives and whereabouts",
       growthMultiplier: 757,
       trust: "high",
-      videoNum: null,
+      videoNum: 445,
       topCountries: ["GB", "US", "DE", "CA", "PL"],
-    },
-    {
-      topic: "house and home tour videos",
-      growthMultiplier: 494,
-      trust: "high",
-      videoNum: 973,
-      topCountries: ["US", "PR", "AU", "BR"],
     },
     {
       topic: "Residential property listings for homebuyers",
       growthMultiplier: 478,
       trust: "high",
-      videoNum: null,
+      videoNum: 156,
       topCountries: ["ES", "US", "VE", "MX"],
     },
     {
@@ -52,7 +45,7 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 429,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "KE", "NG", "GM", "GH"],
+      topCountries: ["US", "KE", "GM", "NG", "GH"],
     },
     {
       topic: "high end residential property listings",
@@ -88,6 +81,13 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ES", "PR", "VE"],
+    },
+    {
+      topic: "homes across different price ranges",
+      growthMultiplier: 113,
+      trust: "high",
+      videoNum: 108,
+      topCountries: ["US", "DE", "ZA", "GB", "PH"],
     },
   ],
   methodologyNote:

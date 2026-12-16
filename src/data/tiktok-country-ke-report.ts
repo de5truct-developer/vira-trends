@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const keCountryReport: TikTokCountryReport = {
   country: "Kenya",
   countryCode: "KE",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "imara mall christmas decorations",
@@ -82,10 +82,19 @@ export const keCountryReport: TikTokCountryReport = {
       topic: "powerful and useful website recommendations",
       category: "Science and Technology",
       subcategory: "Internet",
-      growthMultiplier: 10,
+      growthMultiplier: 11,
       trust: "high",
       videoNum: 357,
       topCountries: ["PH", "ZA", "US", "KE"],
+    },
+    {
+      topic: "Easy flatbread with simple ingredients",
+      category: "Gourmet",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "FR", "KE"],
     },
     {
       topic: "идеи монтажа под гимн copa 2026",
@@ -95,15 +104,6 @@ export const keCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "FR", "KE"],
-    },
-    {
-      topic: "iphone 20 leak design",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 184,
-      topCountries: ["PK", "KE", "ZA", "PH", "MY"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "soap squishy videos and products",
@@ -62,6 +62,13 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "ID", "MY"],
     },
     {
+      topic: "clay cracking slime tutorials",
+      growthMultiplier: 1228,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "GU"],
+    },
+    {
       topic: "lava lamps and NeeDoh variants",
       growthMultiplier: 1010,
       trust: "high",
@@ -70,7 +77,7 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "animal egg varieties and culinary uses",
-      growthMultiplier: 808,
+      growthMultiplier: 823,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "JP"],
@@ -79,15 +86,8 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       topic: "clay cracking craft tutorials",
       growthMultiplier: 757,
       trust: "high",
-      videoNum: null,
+      videoNum: 759,
       topCountries: ["US", "PH", "ID", "CA"],
-    },
-    {
-      topic: "soap squishy making and sensory play",
-      growthMultiplier: 741,
-      trust: "high",
-      videoNum: 845,
-      topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
   ],
   methodologyNote:

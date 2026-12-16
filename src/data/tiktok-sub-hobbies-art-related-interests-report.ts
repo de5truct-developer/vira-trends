@@ -14,23 +14,23 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "color palette combinations and inspiration",
       growthMultiplier: 4327,
       trust: "high",
-      videoNum: null,
+      videoNum: 455,
       topCountries: ["US", "GB", "DE", "IT", "FR"],
     },
     {
       topic: "color combination ideas and palettes",
       growthMultiplier: 3732,
       trust: "high",
-      videoNum: null,
+      videoNum: 682,
       topCountries: ["US", "GB", "DE", "IT", "FR"],
     },
     {
@@ -38,7 +38,7 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1055,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "US", "AR", "CO"],
+      topCountries: ["US", "MX", "AR", "CO"],
     },
     {
       topic: "color combination ideas and tools",
@@ -63,9 +63,9 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "personalized color palettes and styling inspiration",
-      growthMultiplier: 842,
+      growthMultiplier: 865,
       trust: "high",
-      videoNum: null,
+      videoNum: 696,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -84,10 +84,10 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Bridgerton cast fan art drawings",
-      growthMultiplier: 551,
+      growthMultiplier: 534,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "CA", "PH"],
+      topCountries: ["US", "CA", "PH", "BR", "CR"],
     },
   ],
   methodologyNote:

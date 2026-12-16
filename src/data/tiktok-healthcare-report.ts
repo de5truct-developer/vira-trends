@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const healthcareReport: TikTokReport = {
   category: "Healthcare",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "common ADHD behavior patterns",
@@ -77,7 +77,7 @@ export const healthcareReport: TikTokReport = {
       growthMultiplier: 226,
       trust: "high",
       videoNum: 560,
-      topCountries: ["US", "GB", "PH", "DE", "PL"],
+      topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
       topic: "ferratin face",
@@ -88,12 +88,12 @@ export const healthcareReport: TikTokReport = {
       topCountries: ["DE", "US", "IT", "PL", "FR"],
     },
     {
-      topic: "pots syndrome symptoms",
+      topic: "POTS syndrome symptoms and signs",
       subcategory: "Modern Medicine",
-      growthMultiplier: 87,
+      growthMultiplier: 79,
       trust: "high",
-      videoNum: 938,
-      topCountries: ["US", "CA", "AU", "PH", "ZA"],
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
   ],
   methodologyNote:

@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ngCountryReport: TikTokCountryReport = {
   country: "Nigeria",
   countryCode: "NG",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "viral food video source identification",
+      category: "Gourmet",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 241,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BR", "NG", "MX", "ID"],
+    },
     {
       topic: "features fans want in football games",
       category: "Sports",
@@ -28,7 +37,7 @@ export const ngCountryReport: TikTokCountryReport = {
       topic: "Third installments of interview videos",
       category: "Workplace",
       subcategory: "Workplace Skills",
-      growthMultiplier: 116,
+      growthMultiplier: 118,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "NG", "GB"],
@@ -61,6 +70,15 @@ export const ngCountryReport: TikTokCountryReport = {
       topCountries: ["UG", "NG", "PK", "NP", "ID"],
     },
     {
+      topic: "Toyota Camry model year information",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 50,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "NG", "GH", "JM", "CA"],
+    },
+    {
       topic: "soda filled swimming pool experiments",
       category: "Household",
       subcategory: "Leisure and Entertainment",
@@ -68,15 +86,6 @@ export const ngCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ZA", "NG", "TH", "MY"],
-    },
-    {
-      topic: "Toyota Camry model year information",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 48,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "NG", "GH", "JM", "CA"],
     },
     {
       topic: "football goals and own goal highlights",
@@ -96,20 +105,11 @@ export const ngCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["PH", "NG", "ZA", "GH", "KE"],
     },
-    {
-      topic: "that one mbappe edit interstellar",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 31,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "GB", "NG", "CA", "AU"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "features fans want in football games",
+    topic: "viral food video source identification",
     audience: "unknown 18-24, Nigeria (dominant segment, snapshot at collection date)",
   },
 };

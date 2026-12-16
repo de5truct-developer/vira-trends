@@ -14,10 +14,10 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "digital marketing and banner tutorials",
@@ -28,7 +28,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "understanding online activity traces",
-      growthMultiplier: 325,
+      growthMultiplier: 296,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "CA"],
@@ -66,7 +66,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 151,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "NL", "PH", "CA"],
+      topCountries: ["US", "GB", "DE", "IT", "NL"],
     },
     {
       topic: "content creator growth and content ideas 2026",

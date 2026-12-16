@@ -14,11 +14,18 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "when i think about having babies",
+      growthMultiplier: 263,
+      trust: "high",
+      videoNum: 742,
+      topCountries: ["US", "GB", "AU", "BR", "CA"],
+    },
     {
       topic: "where is dad peekaboo",
       growthMultiplier: 115,
@@ -32,13 +39,6 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PL", "IT", "PH"],
-    },
-    {
-      topic: "when i think about having babies",
-      growthMultiplier: 43,
-      trust: "high",
-      videoNum: 612,
-      topCountries: ["US", "GB", "AU", "BR", "CA"],
     },
     {
       topic: "easy feeding finds for parents",
@@ -69,13 +69,6 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       topCountries: ["PH", "AE", "SA", "CA", "TW"],
     },
     {
-      topic: "life with kids",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 27301,
-      topCountries: ["ID", "SA", "MY", "EG"],
-    },
-    {
       topic: "let downs",
       growthMultiplier: 4,
       trust: "high",
@@ -89,11 +82,18 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       videoNum: 1021,
       topCountries: ["NG", "PH", "ZA", "ID", "CA"],
     },
+    {
+      topic: "life with kids",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 27301,
+      topCountries: ["ID", "SA", "MY", "EG"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "where is dad peekaboo",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "when i think about having babies",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

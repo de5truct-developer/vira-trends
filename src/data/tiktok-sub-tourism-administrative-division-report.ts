@@ -14,14 +14,14 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Chicago parks and nearby attractions",
-      growthMultiplier: 1324,
+      growthMultiplier: 1213,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "CA", "MX"],
@@ -42,7 +42,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Lapland travel and tourism",
-      growthMultiplier: 515,
+      growthMultiplier: 447,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "AU", "NL", "DE"],
@@ -63,9 +63,9 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "teen drama characters and relationships",
-      growthMultiplier: 132,
+      growthMultiplier: 133,
       trust: "high",
-      videoNum: null,
+      videoNum: 120,
       topCountries: ["US", "GB", "CA", "BR", "DE"],
     },
     {
@@ -79,15 +79,15 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topic: "millstone meaning and uses",
       growthMultiplier: 92,
       trust: "high",
-      videoNum: 879,
+      videoNum: 878,
       topCountries: ["US", "PH", "DE", "CA", "GB"],
     },
     {
-      topic: "Chicago park destinations and attractions",
-      growthMultiplier: 91,
+      topic: "lesser-known problems behind national reputations",
+      growthMultiplier: 88,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "CA", "NG"],
+      topCountries: ["MN", "PH", "ZA", "ID", "KE"],
     },
   ],
   methodologyNote:

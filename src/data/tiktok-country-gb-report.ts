@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gbCountryReport: TikTokCountryReport = {
   country: "United Kingdom",
   countryCode: "GB",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "shorts size options",
@@ -30,7 +30,7 @@ export const gbCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 351,
       trust: "high",
-      videoNum: null,
+      videoNum: 6521,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
@@ -82,7 +82,7 @@ export const gbCountryReport: TikTokCountryReport = {
       topic: "Home Organization Finds That Help",
       category: "Household",
       subcategory: "Home Life",
-      growthMultiplier: 57,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: 458,
       topCountries: ["US", "GB", "AU", "CA", "DE"],

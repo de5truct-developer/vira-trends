@@ -14,10 +14,10 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "what is a nebula",
@@ -52,7 +52,7 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 2,
       trust: "high",
       videoNum: 108,
-      topCountries: ["ID", "MY", "MM", "PH"],
+      topCountries: ["ID", "MY", "US", "MM"],
     },
     {
       topic: "GravityMotion",
@@ -69,13 +69,6 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["PH", "CA", "MY", "AU", "PK"],
     },
     {
-      topic: "future vision and trend forecasting",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CI", "US", "VN", "BF"],
-    },
-    {
       topic: "super earth planet",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +76,18 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["PH", "PK", "BD", "ID", "MM"],
     },
     {
-      topic: "200 million years ago",
+      topic: "astronomy and astrology",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 4073,
-      topCountries: ["PH", "ID", "MY", "US"],
+      videoNum: 1413,
+      topCountries: ["US", "PH", "GB", "PL", "MM"],
+    },
+    {
+      topic: "Terraforming Mars",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "CL", "PE", "CO"],
     },
   ],
   methodologyNote:

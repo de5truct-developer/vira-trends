@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ghCountryReport: TikTokCountryReport = {
   country: "Ghana",
   countryCode: "GH",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "features fans want in football games",
@@ -97,13 +97,13 @@ export const ghCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "NG", "CA", "GH"],
     },
     {
-      topic: "islamic fishery",
-      category: "Gourmet",
-      subcategory: "Offline Catering",
-      growthMultiplier: 6,
+      topic: "e92 m3 modified",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 7,
       trust: "high",
-      videoNum: 828,
-      topCountries: ["NG", "GH", "GB", "CA"],
+      videoNum: 558,
+      topCountries: ["ZA", "NG", "PK", "BD", "GH"],
     },
   ],
   methodologyNote:

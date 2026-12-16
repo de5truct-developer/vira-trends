@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "ethiopianwomen",
@@ -83,11 +83,11 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["SA", "IQ", "DZ", "EG"],
     },
     {
-      topic: "Latino men",
+      topic: "MiddleAgedWomen",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 886,
-      topCountries: ["US", "CA", "PH", "AU", "ZA"],
+      videoNum: 1230,
+      topCountries: ["US", "TH", "BR", "SA", "PH"],
     },
   ],
   methodologyNote:

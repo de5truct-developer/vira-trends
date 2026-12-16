@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const pkCountryReport: TikTokCountryReport = {
   country: "Pakistan",
   countryCode: "PK",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "gris xxl full bed",
@@ -25,21 +25,12 @@ export const pkCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "US", "ZA", "BD"],
     },
     {
-      topic: "video funny video funny video funny video funny video funny video",
-      category: "TikTok's Featured Content",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 193,
-      trust: "high",
-      videoNum: 881,
-      topCountries: ["PK", "ID", "NP", "BD"],
-    },
-    {
       topic: "chess insights content creation trends",
       category: "Personal Interests and Hobbies",
       subcategory: "Board and Chess/Card Games",
-      growthMultiplier: 97,
+      growthMultiplier: 95,
       trust: "high",
-      videoNum: null,
+      videoNum: 346,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
@@ -64,9 +55,9 @@ export const pkCountryReport: TikTokCountryReport = {
       topic: "Romantic Urdu gaanon ke bol",
       category: "Entertainment",
       subcategory: "Films and TVs",
-      growthMultiplier: 57,
+      growthMultiplier: 64,
       trust: "high",
-      videoNum: 988,
+      videoNum: 990,
       topCountries: ["NP", "US", "PK", "GB", "BD"],
     },
     {
@@ -94,6 +85,15 @@ export const pkCountryReport: TikTokCountryReport = {
       growthMultiplier: 52,
       trust: "high",
       videoNum: 304,
+      topCountries: ["PK", "BD", "NP", "ET"],
+    },
+    {
+      topic: "diy tropical wall decor ideas",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 48,
+      trust: "high",
+      videoNum: null,
       topCountries: ["PK", "BD", "NP", "ET"],
     },
     {

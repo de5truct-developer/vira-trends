@@ -14,10 +14,10 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "common ADHD behavior patterns",
@@ -59,14 +59,7 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 226,
       trust: "high",
       videoNum: 560,
-      topCountries: ["US", "GB", "PH", "DE", "PL"],
-    },
-    {
-      topic: "pots syndrome symptoms",
-      growthMultiplier: 87,
-      trust: "high",
-      videoNum: 938,
-      topCountries: ["US", "CA", "AU", "PH", "ZA"],
+      topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
       topic: "POTS syndrome symptoms and signs",
@@ -88,6 +81,13 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 724,
       topCountries: ["DE"],
+    },
+    {
+      topic: "modern and historical medical face coverings",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "SA", "CA", "AU"],
     },
   ],
   methodologyNote:

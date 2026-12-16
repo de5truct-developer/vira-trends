@@ -14,10 +14,10 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "relaxing ASMR sounds for deep sleep",
@@ -31,7 +31,7 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 421,
-      topCountries: ["ID", "TH", "JP", "VN"],
+      topCountries: ["ID", "JP", "TH", "VN"],
     },
     {
       topic: "Suara ASMR untuk ketenangan dan relaksasi",
@@ -46,13 +46,6 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 237,
       topCountries: ["US", "CA", "IR", "ZA", "PH"],
-    },
-    {
-      topic: "asmr vids",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 10553,
-      topCountries: ["US", "PH", "NG", "AU"],
     },
     {
       topic: "pack with me asmr",
@@ -81,6 +74,13 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "EG", "CA"],
+    },
+    {
+      topic: "asmr vids",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 10553,
+      topCountries: ["US", "PH", "NG", "AU"],
     },
     {
       topic: "ASMR relaxation and sleep aid videos",

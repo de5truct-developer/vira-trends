@@ -14,10 +14,10 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "behind-the-scenes video content",
@@ -34,6 +34,13 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BE", "DE", "NL"],
     },
     {
+      topic: "animated photo effects and creation",
+      growthMultiplier: 153,
+      trust: "high",
+      videoNum: 320,
+      topCountries: ["MX", "PE", "CO", "AR", "VE"],
+    },
+    {
       topic: "cardboard camera craft ideas",
       growthMultiplier: 146,
       trust: "high",
@@ -41,8 +48,15 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "GB", "SE", "PL"],
     },
     {
+      topic: "Vortex 300 motorcycle reviews",
+      growthMultiplier: 85,
+      trust: "high",
+      videoNum: 531,
+      topCountries: ["MX", "CO", "GT", "EC", "PE"],
+    },
+    {
       topic: "men's photo pose ideas",
-      growthMultiplier: 72,
+      growthMultiplier: 65,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "VN"],
@@ -58,7 +72,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topic: "creating TikTok videos with viral potential",
       growthMultiplier: 45,
       trust: "high",
-      videoNum: null,
+      videoNum: 168,
       topCountries: ["MX", "AR", "ID", "CO", "ES"],
     },
     {
@@ -70,24 +84,10 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "How to pose better in mirror selfies",
-      growthMultiplier: 29,
+      growthMultiplier: 31,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "AU", "ZA"],
-    },
-    {
-      topic: "photoshoot and picture pose ideas",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: 1112,
-      topCountries: ["PH", "MY", "PK", "CA"],
-    },
-    {
-      topic: "behind the scenes footage",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: 951,
-      topCountries: ["NG", "ID", "PH", "GH", "ZA"],
     },
   ],
   methodologyNote:

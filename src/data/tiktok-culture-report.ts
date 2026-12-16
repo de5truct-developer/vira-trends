@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const cultureReport: TikTokReport = {
   category: "Culture",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "significado y concepto de verity",
@@ -40,7 +40,15 @@ export const cultureReport: TikTokReport = {
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
-      topic: "Odysseus identity reveal scene",
+      topic: "hero identity revelations in epic literature",
+      subcategory: "History",
+      growthMultiplier: 177,
+      trust: "high",
+      videoNum: 778,
+      topCountries: ["US", "PH", "GB", "MY", "AU"],
+    },
+    {
+      topic: "Greek epic hero dialogue and revelations",
       subcategory: "History",
       growthMultiplier: 177,
       trust: "high",
@@ -48,7 +56,7 @@ export const cultureReport: TikTokReport = {
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
-      topic: "Greek epic hero dialogue and revelations",
+      topic: "Odysseus identity reveal scene",
       subcategory: "History",
       growthMultiplier: 177,
       trust: "high",
@@ -66,23 +74,15 @@ export const cultureReport: TikTokReport = {
     {
       topic: "Christmas gift and shopping ideas",
       subcategory: "Traditions and Culture",
-      growthMultiplier: 174,
+      growthMultiplier: 177,
       trust: "high",
-      videoNum: 705,
+      videoNum: 712,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
-    },
-    {
-      topic: "hero identity revelations in epic literature",
-      subcategory: "History",
-      growthMultiplier: 173,
-      trust: "high",
-      videoNum: 778,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
       topic: "Christmas shopping and gift ideas",
       subcategory: "Traditions and Culture",
-      growthMultiplier: 120,
+      growthMultiplier: 117,
       trust: "high",
       videoNum: 841,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
@@ -90,7 +90,7 @@ export const cultureReport: TikTokReport = {
     {
       topic: "Christmas gift ideas and guides",
       subcategory: "Traditions and Culture",
-      growthMultiplier: 92,
+      growthMultiplier: 90,
       trust: "high",
       videoNum: 682,
       topCountries: ["US", "GB", "AU", "CA", "NZ"],

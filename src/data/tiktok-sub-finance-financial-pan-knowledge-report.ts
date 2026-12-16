@@ -14,11 +14,18 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "home purchase and construction budgets",
+      growthMultiplier: 157,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ZA", "US", "GB", "CA"],
+    },
     {
       topic: "first-time home buying guidance",
       growthMultiplier: 130,
@@ -34,24 +41,24 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "AO", "MZ", "VE"],
     },
     {
+      topic: "property investment and housing insurance",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: 5455,
+      topCountries: ["US", "AU", "MY", "PH", "ZA"],
+    },
+    {
       topic: "UAE residential properties and investment opportunities",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: null,
+      videoNum: 100,
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
-    },
-    {
-      topic: "property investment and housing insurance",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "MY", "PH", "ZA"],
     },
     {
       topic: "online income opportunities for beginners",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: null,
+      videoNum: 533,
       topCountries: ["ET", "MX", "PE", "CO", "AR"],
     },
     {
@@ -72,7 +79,7 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "What Is Digital Marketing",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 2258,
+      videoNum: 2276,
       topCountries: ["NG", "KE", "ZA", "GH", "UG"],
     },
     {
@@ -82,18 +89,11 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "VN", "ID", "TH"],
     },
-    {
-      topic: "cash flow business",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 954,
-      topCountries: ["PH", "MY", "ZA", "KE", "NG"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "first-time home buying guidance",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "home purchase and construction budgets",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

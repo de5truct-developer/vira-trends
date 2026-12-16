@@ -14,10 +14,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "data center and data entry careers",
@@ -35,7 +35,7 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "industrial park company information",
-      growthMultiplier: 245,
+      growthMultiplier: 198,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "PH", "GB", "CA"],
@@ -48,11 +48,18 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       topCountries: ["JP", "PH", "AU", "TH", "ID"],
     },
     {
+      topic: "theme park ticket installment plans",
+      growthMultiplier: 27,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ET", "EG", "SA", "YE"],
+    },
+    {
       topic: "finding and applying for jobs",
       growthMultiplier: 22,
       trust: "high",
       videoNum: 783,
-      topCountries: ["SA", "US", "PH", "YE", "ZA"],
+      topCountries: ["PH", "SA", "ID", "ZA", "CA"],
     },
     {
       topic: "my career job",
@@ -62,11 +69,11 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       topCountries: ["IT", "DE", "GB", "PL", "RO"],
     },
     {
-      topic: "adapt cod sponsorship interview",
-      growthMultiplier: 8,
+      topic: "job interview tips and answers",
+      growthMultiplier: 10,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "NZ", "MY"],
+      topCountries: ["US", "ID", "ZA", "PH", "CA"],
     },
     {
       topic: "How to get a job ",
@@ -80,14 +87,7 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["JM", "US", "ZA", "GB", "CA"],
-    },
-    {
-      topic: "Job application tips for virtual assistants",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 108,
-      topCountries: ["PH", "CA", "SG", "JP"],
+      topCountries: ["JM", "ZA", "GB", "CA", "AU"],
     },
   ],
   methodologyNote:

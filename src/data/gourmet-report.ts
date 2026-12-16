@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const gourmetReport: TikTokReport = {
   category: "Gourmet",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Thanksgiving meal tasting and eating videos",
@@ -36,7 +36,7 @@ export const gourmetReport: TikTokReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 7792,
       trust: "high",
-      videoNum: null,
+      videoNum: 58751,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -58,7 +58,7 @@ export const gourmetReport: TikTokReport = {
     {
       topic: "Kardashian celebrity cake designs",
       subcategory: "Food Tutorials",
-      growthMultiplier: 6190,
+      growthMultiplier: 6191,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MY", "CA", "AU"],

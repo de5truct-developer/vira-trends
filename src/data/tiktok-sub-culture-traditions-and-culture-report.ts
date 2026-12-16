@@ -14,10 +14,10 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Japanese mythical creatures and folklore",
@@ -28,21 +28,21 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Christmas gift and shopping ideas",
-      growthMultiplier: 174,
+      growthMultiplier: 177,
       trust: "high",
-      videoNum: 705,
+      videoNum: 712,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
       topic: "Christmas shopping and gift ideas",
-      growthMultiplier: 120,
+      growthMultiplier: 117,
       trust: "high",
       videoNum: 841,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
     {
       topic: "Christmas gift ideas and guides",
-      growthMultiplier: 92,
+      growthMultiplier: 90,
       trust: "high",
       videoNum: 682,
       topCountries: ["US", "GB", "AU", "CA", "NZ"],
@@ -63,16 +63,16 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Christmas card and gift card ideas",
-      growthMultiplier: 44,
+      growthMultiplier: 31,
       trust: "high",
-      videoNum: null,
+      videoNum: 453,
       topCountries: ["US", "PH", "CA", "DE"],
     },
     {
       topic: "holiday present recommendations",
-      growthMultiplier: 20,
+      growthMultiplier: 22,
       trust: "high",
-      videoNum: 305,
+      videoNum: 196,
       topCountries: ["US", "CA", "AU", "PH", "NZ"],
     },
     {
@@ -84,7 +84,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Christmas gift shopping ideas",
-      growthMultiplier: 15,
+      growthMultiplier: 16,
       trust: "high",
       videoNum: 967,
       topCountries: ["US", "GB", "CA", "AU", "PH"],

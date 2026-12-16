@@ -14,10 +14,10 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "california waves",
@@ -56,10 +56,17 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Christmas gift assistance charity programs",
-      growthMultiplier: 4,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "MM", "MX"],
+    },
+    {
+      topic: "character relationship plot details",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PH", "MY", "CA", "AU"],
     },
     {
       topic: "Schumann resonance activity and interpretations",
@@ -81,13 +88,6 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 2036,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
-    {
-      topic: "boiling water freeze in air",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "PH", "PL", "DE", "IT"],
     },
   ],
   methodologyNote:

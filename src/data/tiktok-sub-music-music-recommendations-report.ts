@@ -14,23 +14,23 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "MusicSongs",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 122070,
+      videoNum: 125526,
       topCountries: ["MM", "ID", "US", "BD"],
     },
     {
       topic: "MusicProducers",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 9243,
+      videoNum: 9393,
       topCountries: ["NG", "US", "ZA", "GH"],
     },
     {
@@ -76,18 +76,18 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "NP", "ID", "NG"],
     },
     {
+      topic: "VikingMusic",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 4849,
+      topCountries: ["US", "KR", "DE", "BR"],
+    },
+    {
       topic: "MusicVibes",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 49935,
       topCountries: ["ID", "BR", "PH", "US", "MY"],
-    },
-    {
-      topic: "UndergroundMusic",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 42657,
-      topCountries: ["US", "ZA", "GB", "FR", "CA"],
     },
   ],
   methodologyNote:

@@ -10,25 +10,33 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const hobbiesReport: TikTokReport = {
   category: "Personal Interests and Hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "color palette combinations and inspiration",
       subcategory: "Art related Interests",
       growthMultiplier: 4327,
       trust: "high",
-      videoNum: null,
+      videoNum: 455,
       topCountries: ["US", "GB", "DE", "IT", "FR"],
+    },
+    {
+      topic: "rock and geode cracking videos",
+      subcategory: "Other Hobbies",
+      growthMultiplier: 4002,
+      trust: "high",
+      videoNum: 368,
+      topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
     {
       topic: "color combination ideas and palettes",
       subcategory: "Art related Interests",
       growthMultiplier: 3732,
       trust: "high",
-      videoNum: null,
+      videoNum: 682,
       topCountries: ["US", "GB", "DE", "IT", "FR"],
     },
     {
@@ -60,7 +68,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Other Hobbies",
       growthMultiplier: 1969,
       trust: "high",
-      videoNum: 354,
+      videoNum: 245,
       topCountries: ["US", "MX", "FR", "GB", "CO"],
     },
     {
@@ -86,14 +94,6 @@ export const hobbiesReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PK", "ID", "BD"],
-    },
-    {
-      topic: "Feline vocalizations for drawing cats closer",
-      subcategory: "Gardening and Pet",
-      growthMultiplier: 1607,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA"],
     },
   ],
   methodologyNote:

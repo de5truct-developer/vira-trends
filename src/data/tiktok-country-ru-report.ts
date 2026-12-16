@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ruCountryReport: TikTokCountryReport = {
   country: "Russia",
   countryCode: "RU",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "C://windows/system32",
@@ -40,7 +40,7 @@ export const ruCountryReport: TikTokCountryReport = {
       growthMultiplier: 37,
       trust: "high",
       videoNum: null,
-      topCountries: ["RU", "BY", "UA", "SA", "GB"],
+      topCountries: ["RU", "US", "BY", "UA", "SA"],
     },
     {
       topic: "Propeller school information",
@@ -49,7 +49,7 @@ export const ruCountryReport: TikTokCountryReport = {
       growthMultiplier: 29,
       trust: "high",
       videoNum: null,
-      topCountries: ["RU", "BY", "UA", "US", "KZ"],
+      topCountries: ["RU", "BY", "US", "UA", "KZ"],
     },
     {
       topic: "viral aesthetic and song trends",
@@ -73,7 +73,7 @@ export const ruCountryReport: TikTokCountryReport = {
       topic: "PowerPoint presentation creation tutorials",
       category: "Workplace",
       subcategory: "Workplace Skills",
-      growthMultiplier: 14,
+      growthMultiplier: 15,
       trust: "high",
       videoNum: null,
       topCountries: ["RU", "BY", "US", "KZ", "UA"],

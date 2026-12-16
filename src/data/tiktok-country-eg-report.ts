@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "gta 6 night club",
@@ -41,6 +41,15 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "TN", "MX", "EG", "SA"],
+    },
+    {
+      topic: "iOS update releases, features, and installation",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: 1025,
+      topCountries: ["SA", "PK", "EG", "PH", "IQ"],
     },
     {
       topic: "No white cast SPF for daily wear",
@@ -95,15 +104,6 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1171,
       topCountries: ["PK", "MY", "ID", "EG"],
-    },
-    {
-      topic: "what keeps me training every day",
-      category: "Sports",
-      subcategory: "Fitness",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "US", "EG", "BR", "MX"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const esCountryReport: TikTokCountryReport = {
   country: "Spain",
   countryCode: "ES",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Oreo products and flavor variants",
@@ -22,7 +22,16 @@ export const esCountryReport: TikTokCountryReport = {
       growthMultiplier: 29,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "MX", "US", "ES"],
+      topCountries: ["ID", "MX", "US", "AR"],
+    },
+    {
+      topic: "real estate video series continuations",
+      category: "Household",
+      subcategory: "Real Estate",
+      growthMultiplier: 23,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ES", "MX", "PE", "VE", "US"],
     },
     {
       topic: "tacon gt6",
@@ -32,15 +41,6 @@ export const esCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 674,
       topCountries: ["ES", "MX", "AR", "IT", "FR"],
-    },
-    {
-      topic: "real estate video series continuations",
-      category: "Household",
-      subcategory: "Real Estate",
-      growthMultiplier: 18,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ES", "MX", "PE", "VE", "US"],
     },
     {
       topic: "Suzuki vehicle models and gaming appearances",
@@ -91,7 +91,7 @@ export const esCountryReport: TikTokCountryReport = {
       topic: "workspace electronics and desk accessories",
       category: "Science and Technology",
       subcategory: "Digital",
-      growthMultiplier: 5,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "ES", "PH", "DE", "MY"],

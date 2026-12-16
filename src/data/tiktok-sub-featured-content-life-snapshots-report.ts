@@ -14,10 +14,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "nature video clip",
@@ -49,7 +49,7 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Day In My Life Vlogs",
-      growthMultiplier: 22,
+      growthMultiplier: 24,
       trust: "high",
       videoNum: null,
       topCountries: ["ZA", "NG", "CA", "KE"],
@@ -62,18 +62,18 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       topCountries: ["MM", "TH", "JP", "MX"],
     },
     {
+      topic: "weekend lifestyle vlog videos",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["NG", "ZA", "PH", "CA", "ID"],
+    },
+    {
       topic: "Hawaii flooding and submersion concerns",
       growthMultiplier: 17,
       trust: "high",
       videoNum: 3748,
       topCountries: ["US", "GB", "ZA", "CA"],
-    },
-    {
-      topic: "weekend lifestyle vlog videos",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: 148,
-      topCountries: ["NG", "ZA", "PH", "CA", "ID"],
     },
     {
       topic: "children's Christmas gift ideas",

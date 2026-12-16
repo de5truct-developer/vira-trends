@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const vehiclesReport: TikTokReport = {
   category: "Vehicles & Transportation",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Cybertruck 2019 metal ball test",
@@ -44,7 +44,7 @@ export const vehiclesReport: TikTokReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 3857,
       trust: "high",
-      videoNum: null,
+      videoNum: 304,
       topCountries: ["US", "BR", "BY", "AR", "RU"],
     },
     {
@@ -68,16 +68,16 @@ export const vehiclesReport: TikTokReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 3821,
       trust: "high",
-      videoNum: null,
+      videoNum: 381,
       topCountries: ["US", "PR", "BR", "BY"],
     },
     {
-      topic: "Yamaha motorcycle comparisons and customization",
+      topic: "automotive brand advertising videos",
       subcategory: "Transport Equipment",
-      growthMultiplier: 3510,
+      growthMultiplier: 2833,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PH", "MM"],
+      topCountries: ["US", "PR", "GU", "AS", "MP"],
     },
     {
       topic: "Bentley france",
@@ -88,12 +88,12 @@ export const vehiclesReport: TikTokReport = {
       topCountries: ["US", "PR", "AS", "MX"],
     },
     {
-      topic: "automotive brand advertising videos",
+      topic: "taxi car modification ideas",
       subcategory: "Transport Equipment",
-      growthMultiplier: 2626,
+      growthMultiplier: 2563,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "AS", "MP"],
+      topCountries: ["US", "PR", "BR", "BY"],
     },
   ],
   methodologyNote:

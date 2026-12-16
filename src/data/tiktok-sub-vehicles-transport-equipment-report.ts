@@ -14,10 +14,10 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Cybertruck 2019 metal ball test",
@@ -44,7 +44,7 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
       topic: "modified taxi car showcases",
       growthMultiplier: 3857,
       trust: "high",
-      videoNum: null,
+      videoNum: 304,
       topCountries: ["US", "BR", "BY", "AR", "RU"],
     },
     {
@@ -65,15 +65,15 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
       topic: "modified taxi car showcase videos",
       growthMultiplier: 3821,
       trust: "high",
-      videoNum: null,
+      videoNum: 381,
       topCountries: ["US", "PR", "BR", "BY"],
     },
     {
-      topic: "Yamaha motorcycle comparisons and customization",
-      growthMultiplier: 3510,
+      topic: "automotive brand advertising videos",
+      growthMultiplier: 2833,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PH", "MM"],
+      topCountries: ["US", "PR", "GU", "AS", "MP"],
     },
     {
       topic: "Bentley france",
@@ -83,11 +83,11 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "AS", "MX"],
     },
     {
-      topic: "automotive brand advertising videos",
-      growthMultiplier: 2626,
+      topic: "taxi car modification ideas",
+      growthMultiplier: 2563,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "AS", "MP"],
+      topCountries: ["US", "PR", "BR", "BY"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "sir is this your car chinese man",
@@ -77,7 +77,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "2023 trends and recap",
-      growthMultiplier: 328,
+      growthMultiplier: 324,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "PE", "CL", "CO"],

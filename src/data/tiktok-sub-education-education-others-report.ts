@@ -14,10 +14,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "study motiviation",
@@ -34,13 +34,6 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "GT", "US", "VE"],
     },
     {
-      topic: "school popularity and self-image tips",
-      growthMultiplier: 155,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EG", "SA", "US", "AE"],
-    },
-    {
       topic: "storytelling and aesthetic story videos",
       growthMultiplier: 114,
       trust: "high",
@@ -49,10 +42,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "yearly comparisons and new year anticipation",
-      growthMultiplier: 77,
+      growthMultiplier: 79,
       trust: "high",
       videoNum: 655,
-      topCountries: ["FR", "MM", "US", "ZA", "ID"],
+      topCountries: ["FR", "MM", "PL", "DE", "ZA"],
     },
     {
       topic: "women's education and etiquette",
@@ -65,7 +58,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topic: "teacher anger and student responses",
       growthMultiplier: 59,
       trust: "high",
-      videoNum: null,
+      videoNum: 188,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
@@ -76,18 +69,25 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "PE", "CO", "EC", "AR"],
     },
     {
+      topic: "Propeller school information",
+      growthMultiplier: 45,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["RU", "BY", "US", "UA", "KZ"],
+    },
+    {
       topic: "creative writing prompts and inspiration",
-      growthMultiplier: 46,
+      growthMultiplier: 37,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "BR", "VN"],
     },
     {
-      topic: "Propeller school information",
-      growthMultiplier: 45,
+      topic: "strong study motivation content",
+      growthMultiplier: 36,
       trust: "high",
       videoNum: null,
-      topCountries: ["RU", "BY", "UA", "US", "KZ"],
+      topCountries: ["IQ", "EG", "DZ", "SA"],
     },
   ],
   methodologyNote:

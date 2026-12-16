@@ -14,10 +14,10 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Thanksgiving meal tasting and eating videos",
@@ -45,7 +45,7 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 13,
       trust: "high",
       videoNum: 1004,
-      topCountries: ["GB", "CA", "AU", "PH", "ID"],
+      topCountries: ["GB", "US", "CA", "AU", "PH"],
     },
     {
       topic: "food challenge with extra hot flavors",
@@ -69,6 +69,13 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "PH", "VN", "ID", "MY"],
     },
     {
+      topic: "birthday surprises and dinner ideas",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "EG", "NG", "MY"],
+    },
+    {
       topic: "christmas meal ideas 2026",
       growthMultiplier: 5,
       trust: "high",
@@ -81,13 +88,6 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 196,
       topCountries: ["US", "PH", "CA", "AU", "ID"],
-    },
-    {
-      topic: "Christmas sweets and festive presentation ideas",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
   ],
   methodologyNote:

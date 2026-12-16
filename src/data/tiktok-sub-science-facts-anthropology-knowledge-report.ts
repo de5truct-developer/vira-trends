@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "alaska native",
@@ -44,8 +44,15 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topic: "Caribbean people",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1154,
+      videoNum: 1155,
       topCountries: ["US", "CA", "TT", "JM", "NG"],
+    },
+    {
+      topic: "evolution of humans",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 811,
+      topCountries: ["PH", "ID", "ZA", "CA"],
     },
     {
       topic: "preserved and aged meat foods",
@@ -62,13 +69,6 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["CA", "ID", "TH", "BR", "MX"],
     },
     {
-      topic: "evolution of humans",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 811,
-      topCountries: ["PH", "ID", "ZA", "CA"],
-    },
-    {
       topic: "southsudanese",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +83,11 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["MX", "GB", "CA", "NL", "DE"],
     },
     {
-      topic: "Alaska Native peoples and culture",
+      topic: "Somalians",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "AU", "ID", "PH", "BR"],
+      videoNum: 8397,
+      topCountries: ["BD", "ZA", "CA", "SO", "AU"],
     },
   ],
   methodologyNote:

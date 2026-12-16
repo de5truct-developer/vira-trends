@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const deCountryReport: TikTokCountryReport = {
   country: "Germany",
   countryCode: "DE",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "shorts size options",
@@ -30,7 +30,7 @@ export const deCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 166,
       trust: "high",
-      videoNum: null,
+      videoNum: 6521,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
@@ -66,17 +66,8 @@ export const deCountryReport: TikTokCountryReport = {
       subcategory: "Art related Interests",
       growthMultiplier: 50,
       trust: "high",
-      videoNum: null,
+      videoNum: 696,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
-    },
-    {
-      topic: "decorative sticker collage banner designs",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Other Hobbies",
-      growthMultiplier: 25,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MX", "BR", "DE"],
     },
     {
       topic: "dingo animal definition and meaning",
@@ -103,6 +94,15 @@ export const deCountryReport: TikTokCountryReport = {
       growthMultiplier: 21,
       trust: "high",
       videoNum: null,
+      topCountries: ["US", "GB", "DE", "FR", "IT"],
+    },
+    {
+      topic: "gta 6 cars",
+      category: "ACGN",
+      subcategory: "Games",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: 1558,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
   ],

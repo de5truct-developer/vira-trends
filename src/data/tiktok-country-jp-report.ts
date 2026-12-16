@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const jpCountryReport: TikTokCountryReport = {
   country: "Japan",
   countryCode: "JP",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "FunnyMoment",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 195,
+      trust: "high",
+      videoNum: 6984,
+      topCountries: ["JP", "NG", "NP", "GH"],
+    },
     {
       topic: "cowmakeup",
       category: "Fashion",
@@ -96,20 +105,11 @@ export const jpCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["JP", "KR", "VN", "HK"],
     },
-    {
-      topic: "n4 jlpt questions 2026",
-      category: "Education",
-      subcategory: "Language Learning",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 241,
-      topCountries: ["NP", "JP", "MM", "ID", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "cowmakeup",
+    topic: "FunnyMoment",
     audience: "female 18-24, Japan (dominant segment, snapshot at collection date)",
   },
 };

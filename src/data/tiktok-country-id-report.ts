@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const idCountryReport: TikTokCountryReport = {
   country: "Indonesia",
   countryCode: "ID",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "flaming steak social media trend",
@@ -21,7 +21,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 9778,
       trust: "high",
-      videoNum: null,
+      videoNum: 58751,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -66,7 +66,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Dance Trend",
       growthMultiplier: 1274,
       trust: "high",
-      videoNum: 929,
+      videoNum: 875,
       topCountries: ["ID", "PH", "US", "BR"],
     },
     {

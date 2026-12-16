@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "worst termite inspection",
@@ -32,20 +32,20 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["NG", "CI", "ID", "MM"],
     },
     {
-      topic: "agriculture business",
-      subcategory: "Agriculture",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 7872,
-      topCountries: ["PH", "ZA", "MY", "US", "NG"],
-    },
-    {
       topic: "farm work",
       subcategory: "Livestock Husbandry",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1708,
       topCountries: ["NG", "ZA", "JM", "PH", "GH"],
+    },
+    {
+      topic: "agriculture business",
+      subcategory: "Agriculture",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 7872,
+      topCountries: ["PH", "ZA", "MY", "US", "NG"],
     },
     {
       topic: "homestead farm",
@@ -69,14 +69,14 @@ export const productionAndManufacturingReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 213,
-      topCountries: ["MX", "AR", "PE", "CO", "EC"],
+      topCountries: ["MX", "AR", "PE", "CO", "US"],
     },
     {
       topic: "dubois aura farming",
       subcategory: "Agriculture",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 160,
+      videoNum: null,
       topCountries: ["FR", "GB", "ZA", "TH", "DE"],
     },
     {

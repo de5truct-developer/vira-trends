@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const usCountryReport: TikTokCountryReport = {
   country: "United States",
   countryCode: "US",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "cahills crossing australia",
@@ -37,7 +37,7 @@ export const usCountryReport: TikTokCountryReport = {
       topic: "satisfying clay cracking videos and tutorials",
       category: "Personal Interests and Hobbies",
       subcategory: "Other Hobbies",
-      growthMultiplier: 8257,
+      growthMultiplier: 8260,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ZA", "PK"],
@@ -97,13 +97,13 @@ export const usCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PR", "GU", "AS"],
     },
     {
-      topic: "lotus evora nails",
+      topic: "Desire perfume and fragrance details",
       category: "Fashion",
-      subcategory: "Fashion Tutorials",
-      growthMultiplier: 2224,
+      subcategory: "Fashion Products",
+      growthMultiplier: 3363,
       trust: "high",
-      videoNum: 1167,
-      topCountries: ["US", "PR", "GU", "AS"],
+      videoNum: 132,
+      topCountries: ["US", "ID", "PH", "BR", "CA"],
     },
   ],
   methodologyNote:

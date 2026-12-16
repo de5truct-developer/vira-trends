@@ -14,10 +14,10 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "camping chairs and folding seats",
@@ -62,13 +62,6 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "VN", "TH", "PH"],
     },
     {
-      topic: "Practical camping tips and equipment hacks",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "ZA", "PH", "BD"],
-    },
-    {
       topic: "What to pack for boys on vacation",
       growthMultiplier: 2,
       trust: "high",
@@ -76,11 +69,11 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "US", "CA", "MY", "NZ"],
     },
     {
-      topic: "what to pack for a valley tour",
+      topic: "best hiking gear",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "PH", "GB", "AE"],
+      videoNum: 982,
+      topCountries: ["ID", "PK", "MM", "PH", "TH"],
     },
     {
       topic: "What to buy for vacation packing",
@@ -88,6 +81,13 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "BR", "MX", "ID", "PH"],
+    },
+    {
+      topic: "what to pack for a valley tour",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "PH", "GB", "AE"],
     },
   ],
   methodologyNote:

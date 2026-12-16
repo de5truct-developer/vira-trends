@@ -14,10 +14,10 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "small business advertising",
@@ -30,7 +30,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "support my small business",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 154982,
+      videoNum: 154993,
       topCountries: ["ZA", "JM", "US", "NG", "KE"],
     },
     {
@@ -48,25 +48,11 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "PH", "CA", "ZA"],
     },
     {
-      topic: "pajama business",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1050,
-      topCountries: ["PH", "KE", "SA", "AE", "CA"],
-    },
-    {
       topic: "tshirt business",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 8944,
       topCountries: ["US", "PH", "NG", "LK", "ZA"],
-    },
-    {
-      topic: "Printers and ideas for printing businesses",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ZA", "MY", "PK"],
     },
     {
       topic: "Craft ideas that support local income",
@@ -76,6 +62,20 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["TH", "LA", "MM", "VN"],
     },
     {
+      topic: "Printers and ideas for printing businesses",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "ZA", "MY", "PK"],
+    },
+    {
+      topic: "BlackBusiness",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 794,
+      topCountries: ["US", "ZA", "NG", "CA"],
+    },
+    {
       topic: "young business owner",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +83,11 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ZA", "MY", "NG"],
     },
     {
-      topic: "small business ",
+      topic: "pajama business",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 90703,
-      topCountries: ["US", "ZA", "PK", "PH"],
+      videoNum: 1050,
+      topCountries: ["PH", "KE", "SA", "AE", "CA"],
     },
   ],
   methodologyNote:

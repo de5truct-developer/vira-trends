@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "traditional folklore stories and legends",
@@ -28,10 +28,17 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Fae Farm",
-      growthMultiplier: 4,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 545,
       topCountries: ["US", "ID", "PH", "BR", "CA"],
+    },
+    {
+      topic: "what is illuminati",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 1152,
+      topCountries: ["PH", "GB", "DE", "ZA"],
     },
     {
       topic: "يبجي الولد وشكاك ذيالي",
@@ -66,7 +73,7 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 904,
-      topCountries: ["SA", "IQ", "YE", "EG"],
+      topCountries: ["SA", "IQ", "YE", "EG", "KW"],
     },
     {
       topic: "sweet and romantic Arabic poetry",
@@ -81,13 +88,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1488,
       topCountries: ["SA", "IQ", "EG", "YE"],
-    },
-    {
-      topic: "mystery story with local beliefs",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 749,
-      topCountries: ["ID", "MY", "BD", "US"],
     },
   ],
   methodologyNote:

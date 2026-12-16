@@ -14,10 +14,10 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "sports themed advertisement clips",
@@ -35,24 +35,24 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "runner christmas gifts",
-      growthMultiplier: 5,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: 292,
-      topCountries: ["US", "PR", "AU", "PH", "CA"],
+      topCountries: ["AU", "CA", "PH", "ES", "GB"],
+    },
+    {
+      topic: "Christmas gift ideas for running enthusiasts",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 300,
+      topCountries: ["US", "PR", "CA", "PH", "AU"],
     },
     {
       topic: "holiday gift ideas for running enthusiasts",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: null,
+      videoNum: 229,
       topCountries: ["US", "PR", "PH", "CA", "AU"],
-    },
-    {
-      topic: "Christmas gift ideas for running enthusiasts",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "CA", "PH", "AU"],
     },
     {
       topic: "FunnySports",
@@ -60,6 +60,13 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 507,
       topCountries: ["BD", "ET", "IQ", "BR"],
+    },
+    {
+      topic: "Aksi pukulan viral bernilai ratusan juta",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "KR", "SG"],
     },
     {
       topic: "fitness influencer early workout footage",
@@ -81,13 +88,6 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "IQ", "ID", "BD"],
-    },
-    {
-      topic: "Marlon gym videos and appearances",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "PH", "GB", "BR"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "luxury convenience store concept and origins",
@@ -49,7 +49,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "shopping wishlists and product picks",
-      growthMultiplier: 180,
+      growthMultiplier: 178,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "GB", "CA", "ZA"],
@@ -66,7 +66,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 129,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "CA", "AU", "AE"],
+      topCountries: ["PH", "US", "CA", "AU"],
     },
     {
       topic: "Five Below Christmas and Advent items",

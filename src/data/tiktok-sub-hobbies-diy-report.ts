@@ -14,10 +14,10 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "step by step DIY project tutorials",
@@ -34,11 +34,18 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PK", "ID", "BD"],
     },
     {
+      topic: "birthday letter and card ideas",
+      growthMultiplier: 356,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "CO", "EC", "VE"],
+    },
+    {
       topic: "multipart DIY project tutorials",
       growthMultiplier: 307,
       trust: "high",
       videoNum: 673,
-      topCountries: ["US", "PK", "ID", "BD"],
+      topCountries: ["US", "PK", "BD", "ID"],
     },
     {
       topic: "scrapbook making tutorials and tips",
@@ -48,18 +55,11 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "MY", "CA"],
     },
     {
-      topic: "birthday letter and card ideas",
-      growthMultiplier: 197,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "EC", "VE"],
-    },
-    {
       topic: "step-by-step DIY craft projects",
       growthMultiplier: 175,
       trust: "high",
       videoNum: 334,
-      topCountries: ["US", "PK", "ID", "BD"],
+      topCountries: ["US", "PK", "BD", "ID"],
     },
     {
       topic: "decorative paper craft techniques",

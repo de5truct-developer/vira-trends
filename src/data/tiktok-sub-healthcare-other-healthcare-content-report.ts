@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Caregiving",
@@ -32,6 +32,13 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "AS"],
+    },
+    {
+      topic: "RN to MD",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "AU", "NG"],
     },
     {
       topic: "tolerance break",
@@ -81,13 +88,6 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: 755,
       topCountries: ["US", "ZA", "GB", "CA", "PH"],
-    },
-    {
-      topic: "stop vapinig",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 657,
-      topCountries: ["US", "GB", "PH", "ZA", "DE"],
     },
   ],
   methodologyNote:

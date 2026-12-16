@@ -14,10 +14,10 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "NASA daily astronomy photo archive",
@@ -34,18 +34,18 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "CA", "ZA"],
     },
     {
-      topic: "how spacex plans life on other planets",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "MX", "BR"],
-    },
-    {
       topic: "nasa found hell in space",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1074,
       topCountries: ["US", "PH", "ID", "CA"],
+    },
+    {
+      topic: "how spacex plans life on other planets",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MX", "BR"],
     },
     {
       topic: "thefakemoon",
@@ -69,6 +69,13 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "DE", "JM"],
     },
     {
+      topic: "neuralink first human",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 672,
+      topCountries: ["GH", "GB", "ZA", "NG", "PH"],
+    },
+    {
       topic: "stephenson 218",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 373,
       topCountries: ["PH", "CA", "RU", "TH", "SA"],
-    },
-    {
-      topic: "neuralink first human",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 672,
-      topCountries: ["GH", "GB", "ZA", "NG", "PH"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "pizza en Roma y reseñas de pizzerías",
@@ -28,17 +28,10 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Oversized steak meals and eating challenges",
-      growthMultiplier: 862,
+      growthMultiplier: 859,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PL", "NL"],
-    },
-    {
-      topic: "Disneyland food menu items",
-      growthMultiplier: 604,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "DE", "PH", "IT", "NL"],
     },
     {
       topic: "local restaurant recommendations across Japan",
@@ -83,11 +76,18 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "SE", "NO", "FI", "GB"],
     },
     {
-      topic: "Burger King Snoopy themed promotions",
-      growthMultiplier: 104,
+      topic: "Burger King advertising characters",
+      growthMultiplier: 106,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "PE", "GT", "CO"],
+      topCountries: ["US", "MX", "PE", "GT", "BO"],
+    },
+    {
+      topic: "Burger King Snoopy merchandise availability worldwide",
+      growthMultiplier: 106,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "PE", "GT", "BO"],
     },
   ],
   methodologyNote:

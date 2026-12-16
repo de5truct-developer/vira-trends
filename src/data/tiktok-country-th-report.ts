@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "K-Pop Random Dance Challenge",
@@ -70,6 +70,15 @@ export const thCountryReport: TikTokCountryReport = {
       topCountries: ["TH", "LA", "KR", "MY"],
     },
     {
+      topic: "a shop for kıllers",
+      category: "Local Life",
+      subcategory: "Shopping",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: 814,
+      topCountries: ["ID", "PH", "MY", "TH", "MM"],
+    },
+    {
       topic: "Disney sea",
       category: "Tourism",
       subcategory: "Tourism Sites",
@@ -95,15 +104,6 @@ export const thCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["TH", "LA", "VN", "MM"],
-    },
-    {
-      topic: "Yamal dance",
-      category: "Dance",
-      subcategory: "Dance Trend",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: 1063,
-      topCountries: ["ID", "MY", "TH", "PH", "VN"],
     },
   ],
   methodologyNote:

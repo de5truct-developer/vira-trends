@@ -14,10 +14,10 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Christmas decoration trends and ideas",
@@ -30,7 +30,7 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas decoration shopping ideas",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: null,
+      videoNum: 221,
       topCountries: ["US", "PH", "GB", "ID", "AU"],
     },
     {
@@ -41,11 +41,11 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
-      topic: "Grinch-themed Christmas decorating ideas",
-      growthMultiplier: 4,
+      topic: "Creative Christmas ornaments and decorations",
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "AR", "JM", "CO"],
+      topCountries: ["US", "BR", "PH", "MX", "RU"],
     },
     {
       topic: "Christmas homeware and festive decorating inspiration",
@@ -53,13 +53,6 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "MX", "CA", "LK"],
-    },
-    {
-      topic: "Creative Christmas ornaments and decorations",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "PH", "MX", "RU"],
     },
     {
       topic: "2027 Christmas decoration trends",
@@ -72,8 +65,15 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "funny christmas decorations",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 463,
+      videoNum: 481,
       topCountries: ["US", "PH", "CA", "AU"],
+    },
+    {
+      topic: "Rustic Christmas decorating ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GR", "PH", "CA", "AU"],
     },
     {
       topic: "Creative Christmas tree designs and decorations",

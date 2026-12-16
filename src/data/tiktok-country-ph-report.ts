@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const phCountryReport: TikTokCountryReport = {
   country: "Philippines",
   countryCode: "PH",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "glam no makeup makeup looks",
       category: "Fashion",
       subcategory: "Fashion News",
-      growthMultiplier: 2829,
+      growthMultiplier: 2967,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "CA", "AE", "JP"],

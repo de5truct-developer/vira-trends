@@ -14,10 +14,10 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "juicy roast turkey recipes",
@@ -28,7 +28,7 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "oversized steak meals and challenges",
-      growthMultiplier: 718,
+      growthMultiplier: 716,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PL", "NL"],
@@ -63,7 +63,7 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "psychological visual novel gameplay and story",
-      growthMultiplier: 19,
+      growthMultiplier: 20,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "MY", "DE"],

@@ -14,10 +14,10 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "influencer swimming pool stunt videos",
@@ -48,13 +48,6 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "MX", "PR", "GT", "EC"],
     },
     {
-      topic: "Villas y mansiones con jacuzzi y sauna",
-      growthMultiplier: 419,
-      trust: "high",
-      videoNum: 433,
-      topCountries: ["US", "MX", "PR", "PE", "CO"],
-    },
-    {
       topic: "erewhon thanksgiving",
       growthMultiplier: 359,
       trust: "high",
@@ -83,11 +76,18 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["MX", "PE", "CO", "EC", "GT"],
     },
     {
-      topic: "tree teepee market value",
+      topic: "lantern festival events and attractions",
+      growthMultiplier: 214,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "PH", "US", "TH", "FR"],
+    },
+    {
+      topic: "Prague nightlife venue information",
       growthMultiplier: 205,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "CA"],
+      topCountries: ["US", "GB", "IT", "ES", "DE"],
     },
   ],
   methodologyNote:

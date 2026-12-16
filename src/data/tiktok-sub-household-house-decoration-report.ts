@@ -14,10 +14,10 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "swimming pool attractions and viral clips",
@@ -28,7 +28,7 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Christmas home decorating ideas and products",
-      growthMultiplier: 951,
+      growthMultiplier: 950,
       trust: "high",
       videoNum: 288,
       topCountries: ["US", "MX", "CA", "PR", "PH"],
@@ -56,7 +56,7 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "romantic bedroom styling for couples",
-      growthMultiplier: 617,
+      growthMultiplier: 623,
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "BD", "NP", "ZA", "SO"],

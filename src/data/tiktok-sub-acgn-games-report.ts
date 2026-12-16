@@ -14,10 +14,10 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -37,7 +37,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topic: "GTA 6 release and editions",
       growthMultiplier: 6930,
       trust: "high",
-      videoNum: null,
+      videoNum: 6622,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
@@ -55,6 +55,13 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
+      topic: "streamer scream clips",
+      growthMultiplier: 2064,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "PR", "PH", "CA"],
+    },
+    {
       topic: "TikTok profile graphics and design inspiration",
       growthMultiplier: 1635,
       trust: "high",
@@ -65,7 +72,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topic: "GTA 6 comedy and humorous gameplay clips",
       growthMultiplier: 1398,
       trust: "high",
-      videoNum: null,
+      videoNum: 982,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -77,13 +84,6 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "ball kicking simulator gameplay",
-      growthMultiplier: 323,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
-      topic: "women trying ball-kick pain simulators",
       growthMultiplier: 323,
       trust: "high",
       videoNum: null,

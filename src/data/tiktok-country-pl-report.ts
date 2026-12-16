@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const plCountryReport: TikTokCountryReport = {
   country: "Poland",
   countryCode: "PL",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Cozy winter decor haul ideas",
@@ -32,6 +32,15 @@ export const plCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1223,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
+    },
+    {
+      topic: "Shopping vlog for cozy room upgrades",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 98,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PL", "VE", "CL", "MX", "TR"],
     },
     {
       topic: "women's XXS athletic shorts",
@@ -66,17 +75,8 @@ export const plCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 95,
       trust: "high",
-      videoNum: null,
+      videoNum: 6521,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
-    },
-    {
-      topic: "Shopping vlog for cozy room upgrades",
-      category: "Household",
-      subcategory: "House Decoration",
-      growthMultiplier: 94,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PL", "VE", "CL", "MX", "TR"],
     },
     {
       topic: "iPhone design concepts and previews",
@@ -103,7 +103,7 @@ export const plCountryReport: TikTokCountryReport = {
       growthMultiplier: 10,
       trust: "high",
       videoNum: 560,
-      topCountries: ["US", "GB", "PH", "DE", "PL"],
+      topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
   ],
   methodologyNote:

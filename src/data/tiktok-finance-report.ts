@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "online money making methods",
@@ -22,6 +22,14 @@ export const financeReport: TikTokReport = {
       trust: "high",
       videoNum: 983,
       topCountries: ["US", "GB", "DE", "RO", "GR"],
+    },
+    {
+      topic: "home purchase and construction budgets",
+      subcategory: "Financial Pan Knowledge",
+      growthMultiplier: 157,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ZA", "US", "GB", "CA"],
     },
     {
       topic: "first-time home buying guidance",
@@ -48,27 +56,27 @@ export const financeReport: TikTokReport = {
       topCountries: ["BR", "AO", "MZ", "VE"],
     },
     {
+      topic: "property investment and housing insurance",
+      subcategory: "Financial Pan Knowledge",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: 5455,
+      topCountries: ["US", "AU", "MY", "PH", "ZA"],
+    },
+    {
       topic: "UAE residential properties and investment opportunities",
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: null,
+      videoNum: 100,
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
-    },
-    {
-      topic: "property investment and housing insurance",
-      subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "MY", "PH", "ZA"],
     },
     {
       topic: "online income opportunities for beginners",
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: null,
+      videoNum: 533,
       topCountries: ["ET", "MX", "PE", "CO", "AR"],
     },
     {
@@ -86,14 +94,6 @@ export const financeReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US"],
-    },
-    {
-      topic: "personal finance management advice",
-      subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 1267,
-      topCountries: ["US", "ID", "CA", "PH", "AU"],
     },
   ],
   methodologyNote:

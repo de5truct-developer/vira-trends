@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mmCountryReport: TikTokCountryReport = {
   country: "Myanmar",
   countryCode: "MM",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Burmese language serialized movie recaps",
       category: "Education",
       subcategory: "Language Learning",
-      growthMultiplier: 246,
+      growthMultiplier: 234,
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "TH", "JP", "MY"],
@@ -41,6 +41,15 @@ export const mmCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 601,
       topCountries: ["US", "DE", "GB", "PH", "MM"],
+    },
+    {
+      topic: "ford pinto car",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 45,
+      trust: "high",
+      videoNum: 43093,
+      topCountries: ["MM", "ZA", "UG", "BD", "CA"],
     },
     {
       topic: "men's Henley shirt styles and fit",
@@ -75,7 +84,7 @@ export const mmCountryReport: TikTokCountryReport = {
       subcategory: "Performance",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 20776,
+      videoNum: 19033,
       topCountries: ["PK", "BD", "ID", "MM"],
     },
     {
@@ -95,15 +104,6 @@ export const mmCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 814,
       topCountries: ["ID", "PH", "MY", "TH", "MM"],
-    },
-    {
-      topic: "marketing and sales psychology",
-      category: "Workplace",
-      subcategory: "Special Work Types",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 397,
-      topCountries: ["ZA", "NG", "US", "KE", "PH"],
     },
   ],
   methodologyNote:

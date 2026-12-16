@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const householdReport: TikTokReport = {
   category: "Household",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "cleaning and polishing copper surfaces",
@@ -60,7 +60,7 @@ export const householdReport: TikTokReport = {
       subcategory: "Home Life",
       growthMultiplier: 2538,
       trust: "high",
-      videoNum: null,
+      videoNum: 458,
       topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
     {
@@ -68,7 +68,7 @@ export const householdReport: TikTokReport = {
       subcategory: "Home Life",
       growthMultiplier: 2508,
       trust: "high",
-      videoNum: null,
+      videoNum: 426,
       topCountries: ["US", "PH", "CA", "ID", "GB"],
     },
     {
@@ -85,15 +85,15 @@ export const householdReport: TikTokReport = {
       growthMultiplier: 2290,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "DE"],
+      topCountries: ["US", "CA", "GB", "DE", "AU"],
     },
     {
-      topic: "polygon measuring spoon product information",
+      topic: "streaming and gaming chair styles",
       subcategory: "Home Life",
-      growthMultiplier: 1641,
+      growthMultiplier: 2174,
       trust: "high",
-      videoNum: 136,
-      topCountries: ["US", "GB", "DE", "SE", "NL"],
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const untitledReport: TikTokReport = {
   category: "",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "facebook marketplace finds",
@@ -80,20 +80,20 @@ export const untitledReport: TikTokReport = {
       topCountries: ["LK", "PK", "KW", "AE"],
     },
     {
+      topic: "car loan",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1173,
+      topCountries: ["PH", "US", "MY", "NG"],
+    },
+    {
       topic: "How to cook meatballs",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 450,
       topCountries: ["ZA", "AU", "PH", "CA", "KE"],
-    },
-    {
-      topic: "vlookup excel",
-      subcategory: "Uncategorized",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 890,
-      topCountries: ["ID", "TH", "PH", "MY", "VN"],
     },
   ],
   methodologyNote:

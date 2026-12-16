@@ -14,10 +14,10 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Puma shoes and football boots",
@@ -32,13 +32,6 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "GB"],
-    },
-    {
-      topic: "chess rating systems and player rankings",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "BR", "AR", "CL"],
     },
     {
       topic: "Chess strategies inspired by elite players",

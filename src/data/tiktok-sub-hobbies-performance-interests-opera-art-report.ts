@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "magician girl",
@@ -25,6 +25,13 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: 481,
       topCountries: ["ZA", "US", "ID", "PH", "TH"],
+    },
+    {
+      topic: "Kawasaki Ninja motorcycle colors and parts",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "MX"],
     },
     {
       topic: "aiとマジック発想の掛け合わせ",
@@ -46,6 +53,13 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MX", "AU", "CA"],
+    },
+    {
+      topic: "Best ways to use magnetic powers",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "BR", "VN", "MY"],
     },
     {
       topic: "levitation flying tutorial",
@@ -74,20 +88,6 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: 393,
       topCountries: ["BD", "NG", "EG", "ZA"],
-    },
-    {
-      topic: "magic is real",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 990,
-      topCountries: ["PH", "CA", "MX", "ZA"],
-    },
-    {
-      topic: "the spectacle",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 687,
-      topCountries: ["BR", "MX", "PH", "RU", "UA"],
     },
   ],
   methodologyNote:

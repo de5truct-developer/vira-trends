@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "jet ski riding and watercraft types",
@@ -31,7 +31,7 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 67,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MM", "ID", "BD"],
+      topCountries: ["US", "MM", "PH", "ID", "BD"],
     },
     {
       topic: "decorative crystal clocks and calendars",
@@ -55,6 +55,13 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["FR", "TR", "ID", "IT", "MY"],
     },
     {
+      topic: "real diamond light test",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "PH", "CA", "NG"],
+    },
+    {
       topic: "status queued di drillbit",
       growthMultiplier: 3,
       trust: "high",
@@ -66,7 +73,7 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 1180,
-      topCountries: ["US", "ID", "VN", "TR"],
+      topCountries: ["US", "NG", "ID", "TR"],
     },
     {
       topic: "boiler and radiant heating systems",
@@ -81,13 +88,6 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 610,
       topCountries: ["ID", "MX", "AR", "CL"],
-    },
-    {
-      topic: "real diamond light test",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "PH", "CA", "NG"],
     },
   ],
   methodologyNote:

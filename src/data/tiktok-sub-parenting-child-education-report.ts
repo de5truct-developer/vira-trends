@@ -14,10 +14,10 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "children's entertainer videos and viral memes",
@@ -34,18 +34,25 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "CA", "AU"],
     },
     {
+      topic: "children's educational toys books activities",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1145,
+      topCountries: ["ID", "MY", "TW", "AU"],
+    },
+    {
+      topic: "montessori toddler",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1057,
+      topCountries: ["ID", "PH", "MX", "CA", "AU"],
+    },
+    {
       topic: "kidslearningvideos",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1509,
+      videoNum: 1594,
       topCountries: ["PH", "NG", "ID", "PK"],
-    },
-    {
-      topic: "sensory pages for fine motor play",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "PE", "VE", "EC"],
     },
     {
       topic: "Kindke",
@@ -55,18 +62,18 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "MX", "PH", "TR", "CA"],
     },
     {
+      topic: "sensory pages for fine motor play",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "PE", "VE", "EC"],
+    },
+    {
       topic: "Kids reading",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1253,
       topCountries: ["PH", "CA", "ZA", "AU", "GH"],
-    },
-    {
-      topic: "montessori toddler",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1057,
-      topCountries: ["ID", "PH", "MX", "CA", "AU"],
     },
     {
       topic: "programming learning resources for children",
@@ -81,13 +88,6 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 292,
       topCountries: ["MX", "US", "CA", "GT"],
-    },
-    {
-      topic: "Abc for Clever Kids Trend",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MY", "EG", "ZA", "ID"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "electronic musical instruments and gear",
@@ -26,7 +26,7 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "pigeon nursery rhyme videos",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 3340,
+      growthMultiplier: 3375,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "ID", "MX"],
@@ -53,15 +53,7 @@ export const scienceFactsReport: TikTokReport = {
       growthMultiplier: 339,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "ID", "TH"],
-    },
-    {
-      topic: "Predictions of when Earth will end",
-      subcategory: "Prophecies",
-      growthMultiplier: 215,
-      trust: "high",
-      videoNum: 670,
-      topCountries: ["PH", "US", "MY", "CA", "NG"],
+      topCountries: ["US", "GB", "PH", "ID", "DE"],
     },
     {
       topic: "mango longhorn sound",
@@ -72,12 +64,28 @@ export const scienceFactsReport: TikTokReport = {
       topCountries: ["US", "PH", "ID", "MY", "BR"],
     },
     {
+      topic: "Predictions of when Earth will end",
+      subcategory: "Prophecies",
+      growthMultiplier: 195,
+      trust: "high",
+      videoNum: 670,
+      topCountries: ["PH", "US", "MY", "CA", "NG"],
+    },
+    {
       topic: "Russian rock song recordings",
       subcategory: "Shopping",
-      growthMultiplier: 183,
+      growthMultiplier: 182,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "US", "VN", "PH", "MY"],
+    },
+    {
+      topic: "Twin Peaks owl quote meaning",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 180,
+      trust: "high",
+      videoNum: 446,
+      topCountries: ["GB", "US", "NL", "CA", "DE"],
     },
     {
       topic: "Shark eyes",
@@ -86,14 +94,6 @@ export const scienceFactsReport: TikTokReport = {
       trust: "high",
       videoNum: 916,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
-      topic: "giant aquatic creatures facts and footage",
-      subcategory: "Unresolved Mysteries",
-      growthMultiplier: 169,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "ID", "TH"],
     },
   ],
   methodologyNote:

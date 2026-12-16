@@ -14,10 +14,10 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "English language learning and translation",
@@ -28,7 +28,7 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "French conversation and speaking examples",
-      growthMultiplier: 2011,
+      growthMultiplier: 2057,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "SA"],
@@ -42,7 +42,7 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Meanings of Arabic oath expressions",
-      growthMultiplier: 675,
+      growthMultiplier: 703,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "PL", "ZA"],
@@ -55,25 +55,11 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "CA", "US", "GB"],
     },
     {
-      topic: "sign language learning and communication",
-      growthMultiplier: 406,
-      trust: "high",
-      videoNum: 606,
-      topCountries: ["US", "VN", "PH", "BA"],
-    },
-    {
       topic: "English proficiency exam preparation",
       growthMultiplier: 400,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA"],
-    },
-    {
-      topic: "Burmese language serialized movie recaps",
-      growthMultiplier: 394,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MM", "TH", "JP", "MY"],
     },
     {
       topic: "English test preparation and learning",
@@ -88,6 +74,20 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA"],
+    },
+    {
+      topic: "English learning and proficiency test preparation",
+      growthMultiplier: 338,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA"],
+    },
+    {
+      topic: "Burmese language serialized movie recaps",
+      growthMultiplier: 311,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MM", "TH", "JP", "MY"],
     },
   ],
   methodologyNote:

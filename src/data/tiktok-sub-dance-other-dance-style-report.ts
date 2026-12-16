@@ -14,17 +14,17 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "quinceañera party planning and traditions",
-      growthMultiplier: 523,
+      growthMultiplier: 540,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "GT", "PE", "CO"],
+      topCountries: ["MX", "US", "GT", "PE"],
     },
     {
       topic: "Brazilian dance styles and tutorials",
@@ -42,10 +42,17 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "flamenco dance poses and choreography",
-      growthMultiplier: 89,
+      growthMultiplier: 113,
       trust: "high",
       videoNum: 352,
       topCountries: ["MX", "CL", "AR", "PE", "ES"],
+    },
+    {
+      topic: "1980s and 1990s dance styles",
+      growthMultiplier: 96,
+      trust: "high",
+      videoNum: 986,
+      topCountries: ["PH", "MX", "BR", "VE", "PE"],
     },
     {
       topic: "this generation dance hawaii",
@@ -69,25 +76,18 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "AR", "CO", "PE", "GT"],
     },
     {
+      topic: "Contexto del baile viral del demonio africano",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "CO", "AR", "VE"],
+    },
+    {
       topic: "Balinese dance",
       growthMultiplier: 12,
       trust: "high",
       videoNum: 994,
       topCountries: ["US", "PH", "MY", "BR", "DZ"],
-    },
-    {
-      topic: "the camden bop dance",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: 364,
-      topCountries: ["US", "CA", "KE", "BR", "AU"],
-    },
-    {
-      topic: "georgian dance women",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 857,
-      topCountries: ["DE", "GE", "ID", "PH", "CA"],
     },
   ],
   methodologyNote:

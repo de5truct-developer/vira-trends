@@ -14,10 +14,10 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "English test preparation and practice",
@@ -27,11 +27,18 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "PH", "GB", "CA"],
     },
     {
+      topic: "international relations degree information",
+      growthMultiplier: 247,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "GB", "KH", "MM", "MY"],
+    },
+    {
       topic: "ilt 2026 schedule",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "AE", "SA", "BD"],
+      topCountries: ["PK", "AE", "SA", "GB"],
     },
     {
       topic: "clavicular SAT score meaning",
@@ -41,6 +48,13 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "CA", "ID", "AU", "AE"],
     },
     {
+      topic: "exam prediction questions for 2026",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["KZ", "RU", "UZ", "UA", "KG"],
+    },
+    {
       topic: "language proficiency exam preparation and registration",
       growthMultiplier: 2,
       trust: "high",
@@ -48,17 +62,17 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["PH", "FR", "MX", "KH", "MM"],
     },
     {
-      topic: "study drills that help in let 2026",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "DE", "SE", "FR"],
-    },
-    {
       topic: "best self-review tips for let 2026",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 273,
+      topCountries: ["US", "ID", "DE", "SE", "FR"],
+    },
+    {
+      topic: "study drills that help in let 2026",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
       topCountries: ["US", "ID", "DE", "SE", "FR"],
     },
     {
@@ -69,25 +83,11 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["PH", "BD", "ZA", "MY", "ID"],
     },
     {
-      topic: "nclex exam",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1245,
-      topCountries: ["PH", "NP", "NG", "CA", "GH"],
-    },
-    {
-      topic: "Entrance exam",
+      topic: "2027 NCLEX dates and exam booking",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "MM", "KH", "ET", "NP"],
-    },
-    {
-      topic: "nursing licensure and certification exam preparation",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "NP", "NG", "CA"],
+      topCountries: ["PH", "US", "AE", "SA"],
     },
   ],
   methodologyNote:

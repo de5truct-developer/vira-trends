@@ -14,10 +14,10 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "gift exchange ideas for gatherings",
@@ -28,7 +28,7 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "holiday gift swapping ideas among friends",
-      growthMultiplier: 52,
+      growthMultiplier: 38,
       trust: "high",
       videoNum: null,
       topCountries: ["AU", "ZA", "NP", "CA", "PH"],
@@ -42,7 +42,7 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "themed holiday gift exchange ideas",
-      growthMultiplier: 18,
+      growthMultiplier: 19,
       trust: "high",
       videoNum: null,
       topCountries: ["PE", "MX", "EC", "VE", "JP"],
@@ -62,6 +62,13 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
+      topic: "Christmas gift ideas for siblings and in-laws",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 180,
+      topCountries: ["US", "CA", "AU", "PH", "NZ"],
+    },
+    {
       topic: "20 favorite things gift",
       growthMultiplier: 8,
       trust: "high",
@@ -74,13 +81,6 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["JP", "US", "CA", "ID"],
-    },
-    {
-      topic: "Christmas gift ideas for siblings and in-laws",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 180,
-      topCountries: ["US", "CA", "AU", "PH", "NZ"],
     },
     {
       topic: "boyfriend birthday card ideas",

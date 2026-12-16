@@ -14,10 +14,10 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Overgeared web novel and manhwa",
@@ -76,18 +76,18 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "BR", "PH", "MX", "CA"],
     },
     {
+      topic: "classroom teacher video content",
+      growthMultiplier: 57,
+      trust: "high",
+      videoNum: 184,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
+    },
+    {
       topic: "movie recommendations and suggestions",
       growthMultiplier: 56,
       trust: "high",
       videoNum: 288,
       topCountries: ["GB", "ID", "US", "FR", "PH"],
-    },
-    {
-      topic: "judge realizing patrick did it",
-      growthMultiplier: 50,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "ZA"],
     },
   ],
   methodologyNote:

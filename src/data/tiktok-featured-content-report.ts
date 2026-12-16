@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Thanksgiving celebrations with friends",
@@ -34,7 +34,7 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "discovering symbolic soul colors by birth month",
       subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 7972,
+      growthMultiplier: 7975,
       trust: "high",
       videoNum: 108,
       topCountries: ["US", "PH", "ID", "GB", "DE"],

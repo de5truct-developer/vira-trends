@@ -14,10 +14,10 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "is perpetual stew safe",
@@ -69,6 +69,13 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "ID", "MX", "PH", "PE"],
     },
     {
+      topic: "everyday items linked to microplastics",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 537,
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
+    },
+    {
       topic: "gene expression and protein synthesis mechanisms",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 160,
       topCountries: ["US", "AU", "CA", "PH", "ZA"],
-    },
-    {
-      topic: "everyday items linked to microplastics",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 537,
-      topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
   ],
   methodologyNote:

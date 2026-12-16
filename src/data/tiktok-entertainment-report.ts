@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "taylor swift vanity fair",
@@ -60,7 +60,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 772,
       trust: "high",
-      videoNum: 16748,
+      videoNum: 17209,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -68,7 +68,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 486,
       trust: "high",
-      videoNum: 15722,
+      videoNum: 20730,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {
@@ -76,7 +76,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 486,
       trust: "high",
-      videoNum: null,
+      videoNum: 853,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {

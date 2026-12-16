@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const bdCountryReport: TikTokCountryReport = {
   country: "Bangladesh",
   countryCode: "BD",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "capcut edits for viral filter looks",
@@ -61,6 +61,15 @@ export const bdCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "ID", "MX", "BD"],
     },
     {
+      topic: "i love you 1000000000 words copy paste tutorial how to copy",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "KH", "BD", "MM", "ZA"],
+    },
+    {
       topic: "ai walking effect video",
       category: "Science and Technology",
       subcategory: "Digital",
@@ -70,13 +79,13 @@ export const bdCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "BD", "MM", "NP", "UG"],
     },
     {
-      topic: "i love you 1000000000 words copy paste tutorial how to copy",
-      category: "Science and Technology",
-      subcategory: "Software",
+      topic: "Romantic Urdu gaanon ke bol",
+      category: "Entertainment",
+      subcategory: "Films and TVs",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "KH", "BD", "MM", "ZA"],
+      videoNum: 990,
+      topCountries: ["NP", "US", "PK", "GB", "BD"],
     },
     {
       topic: "sensi geral 198 red dot 200 2x 200 4x 198 2026 com dpi1vs4",
@@ -95,15 +104,6 @@ export const bdCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["BD", "PK", "CI", "IQ", "SA"],
-    },
-    {
-      topic: "Romantic Urdu gaanon ke bol",
-      category: "Entertainment",
-      subcategory: "Films and TVs",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 988,
-      topCountries: ["NP", "US", "PK", "GB", "BD"],
     },
   ],
   methodologyNote:

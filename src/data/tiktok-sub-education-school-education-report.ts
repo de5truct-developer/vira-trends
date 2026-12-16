@@ -14,16 +14,23 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "elementary school information and classrooms",
       growthMultiplier: 9077,
       trust: "high",
       videoNum: 645,
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
+    },
+    {
+      topic: "elementary school classroom and campus scenes",
+      growthMultiplier: 1878,
+      trust: "high",
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
@@ -41,11 +48,11 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["RU", "BY", "US", "UA", "KZ"],
     },
     {
-      topic: "elementary school classroom and campus scenes",
-      growthMultiplier: 1215,
+      topic: "local high school information",
+      growthMultiplier: 1059,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "GB"],
+      topCountries: ["US", "BD", "KW", "SA"],
     },
     {
       topic: "reimman hypothesis",
@@ -81,13 +88,6 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "PR"],
-    },
-    {
-      topic: "elementary school information lookup",
-      growthMultiplier: 218,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "KR"],
     },
   ],
   methodologyNote:

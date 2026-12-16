@@ -14,10 +14,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Google Pixel smartphone models and features",
@@ -27,18 +27,18 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       topCountries: ["MM", "KH", "PK", "BD"],
     },
     {
+      topic: "Xbox console models and features",
+      growthMultiplier: 1951,
+      trust: "high",
+      videoNum: 301,
+      topCountries: ["US", "MX", "ID", "BR", "DZ"],
+    },
+    {
       topic: "foldable iPhone Duo reviews and features",
       growthMultiplier: 1858,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "VN", "BR"],
-    },
-    {
-      topic: "Xbox console models and features",
-      growthMultiplier: 1678,
-      trust: "high",
-      videoNum: 301,
-      topCountries: ["US", "MX", "ID", "BR", "DZ"],
+      topCountries: ["US", "ID", "MX", "VN", "GB"],
     },
     {
       topic: "apple 20 iphone",
@@ -62,11 +62,18 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MM", "MY", "DE", "GB"],
     },
     {
+      topic: "wired and wireless headphone options",
+      growthMultiplier: 205,
+      trust: "high",
+      videoNum: 269,
+      topCountries: ["US", "PH", "GB", "MY", "CA"],
+    },
+    {
       topic: "eyewear styles and lens features",
       growthMultiplier: 181,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "TR", "CA", "AU", "MX"],
+      topCountries: ["TR", "US", "CA", "AU", "MX"],
     },
     {
       topic: "MacBook Air models and specifications",
@@ -77,17 +84,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "handheld gaming consoles and comparisons",
-      growthMultiplier: 118,
+      growthMultiplier: 133,
       trust: "high",
       videoNum: 164,
       topCountries: ["US", "GB", "PH", "DE", "ES"],
-    },
-    {
-      topic: "mini projectors for home use",
-      growthMultiplier: 109,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "MY", "ID", "CA"],
     },
   ],
   methodologyNote:

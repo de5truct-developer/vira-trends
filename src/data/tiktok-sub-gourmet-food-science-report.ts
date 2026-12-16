@@ -14,11 +14,18 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "eating eggs late at night",
+      growthMultiplier: 98,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "NL", "AU", "SE"],
+    },
     {
       topic: "dietary sources of fiber",
       growthMultiplier: 93,
@@ -82,18 +89,11 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "MY", "ID", "MM"],
     },
-    {
-      topic: "chicken vitamins and supplements",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 648,
-      topCountries: ["PH", "KE", "UG", "NG"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "dietary sources of fiber",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "eating eggs late at night",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

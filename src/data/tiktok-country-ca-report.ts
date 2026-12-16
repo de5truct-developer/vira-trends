@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const caCountryReport: TikTokCountryReport = {
   country: "Canada",
   countryCode: "CA",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -34,6 +34,15 @@ export const caCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "GB", "AU", "CA"],
     },
     {
+      topic: "AI interview preparation and assistance",
+      category: "Workplace",
+      subcategory: "Workplace Skills",
+      growthMultiplier: 127,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
+    },
+    {
       topic: "Chrome Hearts furniture and home decor",
       category: "Fashion",
       subcategory: "Fashion Products",
@@ -41,15 +50,6 @@ export const caCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "AU", "ZA"],
-    },
-    {
-      topic: "AI interview preparation and assistance",
-      category: "Workplace",
-      subcategory: "Workplace Skills",
-      growthMultiplier: 91,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "MTM-tuned Audi performance car features",
@@ -66,7 +66,7 @@ export const caCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 85,
       trust: "high",
-      videoNum: 346,
+      videoNum: 237,
       topCountries: ["US", "GB", "PL", "ZA", "IT"],
     },
     {

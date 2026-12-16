@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Thanksgiving celebrations with friends",
@@ -28,7 +28,7 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
     },
     {
       topic: "discovering symbolic soul colors by birth month",
-      growthMultiplier: 7972,
+      growthMultiplier: 7975,
       trust: "high",
       videoNum: 108,
       topCountries: ["US", "PH", "ID", "GB", "DE"],
@@ -55,6 +55,13 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       topCountries: ["US", "ID", "MY", "PH", "GB"],
     },
     {
+      topic: "video funny video funny video funny video funny video funny video",
+      growthMultiplier: 340,
+      trust: "high",
+      videoNum: 881,
+      topCountries: ["PK", "ID", "NP", "BD"],
+    },
+    {
       topic: "animal and internet meme content",
       growthMultiplier: 333,
       trust: "high",
@@ -69,13 +76,6 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {
-      topic: "video funny video funny video funny video funny video funny video",
-      growthMultiplier: 251,
-      trust: "high",
-      videoNum: 881,
-      topCountries: ["PK", "ID", "NP", "BD"],
-    },
-    {
       topic: "ve dem re original",
       growthMultiplier: 220,
       trust: "high",
@@ -84,7 +84,7 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
     },
     {
       topic: "significado y uso de bare minimum",
-      growthMultiplier: 216,
+      growthMultiplier: 217,
       trust: "high",
       videoNum: null,
       topCountries: ["VN", "MX", "US", "SO"],

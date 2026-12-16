@@ -14,14 +14,14 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "adult animated comedy scenes",
-      growthMultiplier: 167,
+      growthMultiplier: 31,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
@@ -76,18 +76,18 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "GB", "CA", "ZA", "DE"],
     },
     {
-      topic: "matrix meaning",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 838,
-      topCountries: ["PH", "ZA", "KE", "GH", "NG"],
-    },
-    {
       topic: "19 theory trend explanations",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 626,
       topCountries: ["US", "GB", "CA", "ZA", "DE"],
+    },
+    {
+      topic: "matrix meaning",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 838,
+      topCountries: ["PH", "ZA", "KE", "GH", "NG"],
     },
   ],
   methodologyNote:

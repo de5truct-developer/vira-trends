@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const sportsReport: TikTokReport = {
   category: "Sports",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "gym and recreation center locations",
@@ -32,6 +32,14 @@ export const sportsReport: TikTokReport = {
       topCountries: ["US", "PR", "GU", "AS", "MX"],
     },
     {
+      topic: "jj gabriel back at united",
+      subcategory: "Physical Sports",
+      growthMultiplier: 3615,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "IT", "PL"],
+    },
+    {
       topic: "volleyball shorts and spandex",
       subcategory: "Physical Sports",
       growthMultiplier: 3311,
@@ -40,20 +48,12 @@ export const sportsReport: TikTokReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
-      topic: "advanced core strength exercise techniques",
-      subcategory: "Fitness",
-      growthMultiplier: 2720,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ES", "FR", "GB", "PL"],
-    },
-    {
       topic: "PSG logo redesign",
       subcategory: "Physical Sports",
       growthMultiplier: 2425,
       trust: "high",
       videoNum: null,
-      topCountries: ["NL", "GB", "FR", "PL", "BE"],
+      topCountries: ["NL", "FR", "GB", "PL", "BE"],
     },
     {
       topic: "HYROX training and competition preparation",
@@ -93,7 +93,7 @@ export const sportsReport: TikTokReport = {
       growthMultiplier: 1732,
       trust: "high",
       videoNum: null,
-      topCountries: ["NL", "GB", "FR", "BE", "SE"],
+      topCountries: ["FR", "NL", "GB", "BE", "SE"],
     },
   ],
   methodologyNote:

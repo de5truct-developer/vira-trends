@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const dzCountryReport: TikTokCountryReport = {
   country: "Algeria",
   countryCode: "DZ",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
-    {
-      topic: "soft aesthetic and style trends",
-      category: "Household",
-      subcategory: "House Decoration",
-      growthMultiplier: 61,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["DZ", "ID", "BR", "MA", "SA"],
-    },
     {
       topic: "Quick core finisher for home workouts",
       category: "Sports",
@@ -105,11 +96,20 @@ export const dzCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["ET", "EG", "NP", "ZA"],
     },
+    {
+      topic: "Winter travel spots with snow",
+      category: "Tourism",
+      subcategory: "Tourist Guide",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["SA", "IQ", "US", "DZ", "BD"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "soft aesthetic and style trends",
-    audience: "female 18-24, Algeria (dominant segment, snapshot at collection date)",
+    topic: "Quick core finisher for home workouts",
+    audience: "male 25-34, Algeria (dominant segment, snapshot at collection date)",
   },
 };

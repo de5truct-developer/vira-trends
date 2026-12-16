@@ -14,10 +14,10 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "gym and recreation center locations",
@@ -25,13 +25,6 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 700,
       topCountries: ["FR", "GB", "DE", "IT", "PL"],
-    },
-    {
-      topic: "advanced core strength exercise techniques",
-      growthMultiplier: 2720,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ES", "FR", "GB", "PL"],
     },
     {
       topic: "HYROX training and competition preparation",
@@ -55,6 +48,27 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "SA", "PH", "GU"],
     },
     {
+      topic: "women's strength training and fitness routines",
+      growthMultiplier: 844,
+      trust: "high",
+      videoNum: 661,
+      topCountries: ["US", "PR", "PH", "ID"],
+    },
+    {
+      topic: "hypopressive exercise tutorials for abdominal strengthening",
+      growthMultiplier: 692,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
+    },
+    {
+      topic: "understanding abdominal muscle asymmetry",
+      growthMultiplier: 553,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "IT", "NG", "PL", "PH"],
+    },
+    {
       topic: "capped shoulder training and aesthetics",
       growthMultiplier: 550,
       trust: "high",
@@ -74,20 +88,6 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "AR", "PE", "CL"],
-    },
-    {
-      topic: "face and jawline slimming exercises",
-      growthMultiplier: 275,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "KE", "PK"],
-    },
-    {
-      topic: "dead bug exercise technique",
-      growthMultiplier: 253,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
   ],
   methodologyNote:

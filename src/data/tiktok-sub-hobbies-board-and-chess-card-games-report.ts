@@ -14,10 +14,10 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "rook moves and castling in chess",
@@ -34,18 +34,11 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "GB", "CA"],
     },
     {
-      topic: "viral chess content creation ideas",
-      growthMultiplier: 944,
-      trust: "high",
-      videoNum: 393,
-      topCountries: ["PK", "NP", "ET", "UG", "SA"],
-    },
-    {
-      topic: "Russian chess style and commentary",
-      growthMultiplier: 457,
+      topic: "chess edit video creation",
+      growthMultiplier: 220,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "RU", "DE", "KZ", "PL"],
+      topCountries: ["MX", "PE", "AR", "CL", "CO"],
     },
     {
       topic: "celebrity Pokemon card interest",
@@ -55,18 +48,25 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "BR", "MX"],
     },
     {
-      topic: "chess edit video creation",
-      growthMultiplier: 191,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "AR", "CL", "CO"],
-    },
-    {
       topic: "chess insights content creation trends",
       growthMultiplier: 134,
       trust: "high",
-      videoNum: null,
+      videoNum: 346,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
+    },
+    {
+      topic: "chess tournament information",
+      growthMultiplier: 78,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "MY", "ID", "MM"],
+    },
+    {
+      topic: "chess puzzles and game scenarios",
+      growthMultiplier: 73,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "DE", "PH", "MY", "CA"],
     },
     {
       topic: "viral streamer chess gameplay trend",
@@ -77,7 +77,7 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Danish Gambit chess opening",
-      growthMultiplier: 47,
+      growthMultiplier: 49,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "US", "PH", "MY", "GB"],

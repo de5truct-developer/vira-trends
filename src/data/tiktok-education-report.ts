@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const educationReport: TikTokReport = {
   category: "Education",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "elementary school information and classrooms",
@@ -22,14 +22,6 @@ export const educationReport: TikTokReport = {
       trust: "high",
       videoNum: 645,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
-    },
-    {
-      topic: "school friendships and shared experiences",
-      subcategory: "Campus Life",
-      growthMultiplier: 2723,
-      trust: "high",
-      videoNum: 595,
-      topCountries: ["GB", "US", "IE", "AU", "CA"],
     },
     {
       topic: "English language learning and translation",
@@ -42,10 +34,18 @@ export const educationReport: TikTokReport = {
     {
       topic: "French conversation and speaking examples",
       subcategory: "Language Learning",
-      growthMultiplier: 2011,
+      growthMultiplier: 2057,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "SA"],
+    },
+    {
+      topic: "elementary school classroom and campus scenes",
+      subcategory: "School Education",
+      growthMultiplier: 1878,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
       topic: "elementary school contact information",
@@ -64,12 +64,12 @@ export const educationReport: TikTokReport = {
       topCountries: ["RU", "BY", "US", "UA", "KZ"],
     },
     {
-      topic: "elementary school classroom and campus scenes",
+      topic: "local high school information",
       subcategory: "School Education",
-      growthMultiplier: 1215,
+      growthMultiplier: 1059,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "GB"],
+      topCountries: ["US", "BD", "KW", "SA"],
     },
     {
       topic: "speaking people\\'s language",
@@ -80,20 +80,20 @@ export const educationReport: TikTokReport = {
       topCountries: ["US", "ID", "MY", "PH", "ZA"],
     },
     {
-      topic: "Student life and imagery in France",
-      subcategory: "Campus Life",
-      growthMultiplier: 864,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "RS", "SO"],
-    },
-    {
       topic: "reimman hypothesis",
       subcategory: "School Education",
       growthMultiplier: 818,
       trust: "high",
       videoNum: 523,
       topCountries: ["US", "CA", "PH", "ID", "AU"],
+    },
+    {
+      topic: "Images of student life in France",
+      subcategory: "Campus Life",
+      growthMultiplier: 768,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "RS", "PH"],
     },
   ],
   methodologyNote:

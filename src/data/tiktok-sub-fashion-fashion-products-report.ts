@@ -14,10 +14,10 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Honest body soap reviews and skincare results",
@@ -34,6 +34,13 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "IT", "US", "PL", "NL"],
     },
     {
+      topic: "fashion sneaker brands and styles",
+      growthMultiplier: 4729,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "NL"],
+    },
+    {
       topic: "branded pants and leggings style inspiration",
       growthMultiplier: 3119,
       trust: "high",
@@ -44,7 +51,7 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
       topic: "intimate body piercing information",
       growthMultiplier: 3052,
       trust: "high",
-      videoNum: null,
+      videoNum: 650,
       topCountries: ["US", "CA", "GB", "FR", "AU"],
     },
     {
@@ -80,14 +87,7 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2421,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "ES", "CO"],
-    },
-    {
-      topic: "backpack and bag product searches",
-      growthMultiplier: 2330,
-      trust: "high",
-      videoNum: 828,
-      topCountries: ["US", "CA", "FR", "ES", "PH"],
+      topCountries: ["US", "ID", "MX", "ZA", "PH"],
     },
   ],
   methodologyNote:

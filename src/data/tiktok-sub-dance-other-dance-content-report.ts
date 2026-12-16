@@ -14,10 +14,10 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "solo dance tutorials and choreography",
@@ -37,12 +37,12 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topic: "videos of people dancing",
       growthMultiplier: 103,
       trust: "high",
-      videoNum: null,
+      videoNum: 1204,
       topCountries: ["MX", "CO", "AR", "GT", "PE"],
     },
     {
       topic: "dance trends to popular songs",
-      growthMultiplier: 60,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: 527,
       topCountries: ["PH", "ID", "US", "BR", "CA"],
@@ -53,6 +53,13 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "MX", "PE", "CO", "AR"],
+    },
+    {
+      topic: "Christmas dance routines and performance choreography",
+      growthMultiplier: 38,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "MX", "VN", "BR"],
     },
     {
       topic: "social media personality dance clips",
@@ -69,13 +76,6 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: [],
     },
     {
-      topic: "Christmas dance routines and performance choreography",
-      growthMultiplier: 28,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "MX", "US", "BR"],
-    },
-    {
       topic: "influencer dance event highlights",
       growthMultiplier: 27,
       trust: "high",
@@ -83,11 +83,11 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "CO", "GT", "CL"],
     },
     {
-      topic: "majorette team and performance content",
-      growthMultiplier: 13,
+      topic: "dark romantic fiction recommendations",
+      growthMultiplier: 14,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "JM", "ID", "ZA"],
+      topCountries: ["MX", "CO", "US", "AR", "VE"],
     },
   ],
   methodologyNote:

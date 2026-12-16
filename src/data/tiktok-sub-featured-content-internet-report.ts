@@ -14,10 +14,10 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Ben A Critic hotel review in Lumberton",
@@ -27,11 +27,25 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "MM", "ID"],
     },
     {
+      topic: "train the algorithm with tako",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1506,
+      topCountries: ["ET", "AE", "CA", "IQ", "SA"],
+    },
+    {
       topic: "Stream with Tako",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["BJ", "JP", "TH"],
+    },
+    {
+      topic: "understand trends with tako",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 414281,
+      topCountries: ["PK", "MM", "BD", "NP", "MY"],
     },
     {
       topic: "brainstorm with tako",
@@ -52,7 +66,7 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 137966,
-      topCountries: ["US", "PK", "BD", "MM", "SO"],
+      topCountries: ["PK", "BD", "MM", "SO", "LA"],
     },
     {
       topic: "rolo picture museum",
@@ -67,20 +81,6 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 10845,
       topCountries: ["CA", "AU", "SO", "NZ", "MX"],
-    },
-    {
-      topic: "understand trends with tako",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 414281,
-      topCountries: ["PK", "MM", "BD", "NP", "MY"],
-    },
-    {
-      topic: "james harrison diamond gym review",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 1030,
-      topCountries: ["US"],
     },
     {
       topic: "emily grace barn review",

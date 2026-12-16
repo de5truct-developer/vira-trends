@@ -14,10 +14,10 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "cleaning and polishing copper surfaces",
@@ -51,14 +51,14 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       topic: "gaming chairs used by Chinese streamers",
       growthMultiplier: 2538,
       trust: "high",
-      videoNum: null,
+      videoNum: 458,
       topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
     {
       topic: "drawbridge opening and lift bridges",
       growthMultiplier: 2508,
       trust: "high",
-      videoNum: null,
+      videoNum: 426,
       topCountries: ["US", "PH", "CA", "ID", "GB"],
     },
     {
@@ -73,7 +73,14 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2290,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "DE"],
+      topCountries: ["US", "CA", "GB", "DE", "AU"],
+    },
+    {
+      topic: "streaming and gaming chair styles",
+      growthMultiplier: 2174,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
     {
       topic: "polygon measuring spoon product information",
@@ -81,13 +88,6 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 136,
       topCountries: ["US", "GB", "DE", "SE", "NL"],
-    },
-    {
-      topic: "bedding and bedroom furnishing products",
-      growthMultiplier: 1225,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "MY", "US", "GB"],
     },
   ],
   methodologyNote:

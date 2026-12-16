@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mxCountryReport: TikTokCountryReport = {
   country: "Mexico",
   countryCode: "MX",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -58,7 +58,7 @@ export const mxCountryReport: TikTokCountryReport = {
       growthMultiplier: 227,
       trust: "high",
       videoNum: 873,
-      topCountries: ["MX", "AR", "VE", "CO"],
+      topCountries: ["MX", "AR", "VE", "US", "CO"],
     },
     {
       topic: "pink toned hair color inspiration",
@@ -79,6 +79,15 @@ export const mxCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
+      topic: "Burger King Snoopy promotion items",
+      category: "Gourmet",
+      subcategory: "Offline Catering",
+      growthMultiplier: 171,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "PE", "GT", "BO"],
+    },
+    {
       topic: "who's my type",
       category: "Relationship and Psychology",
       subcategory: "Relationship Knowledge",
@@ -88,22 +97,13 @@ export const mxCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "MX", "ID", "MY"],
     },
     {
-      topic: "jeans styles and brand collections",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 150,
+      topic: "Burger King advertising characters",
+      category: "Gourmet",
+      subcategory: "Offline Catering",
+      growthMultiplier: 152,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "ES", "PH"],
-    },
-    {
-      topic: "Celebrity fashion brand campaign appearances",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 145,
-      trust: "high",
-      videoNum: 164,
-      topCountries: ["US", "MX", "TR", "ID", "BR"],
+      topCountries: ["US", "MX", "PE", "GT", "BO"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
@@ -37,15 +37,15 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topic: "motivation sounds",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 2405,
+      videoNum: 2404,
       topCountries: ["NG", "PK", "KE", "TZ", "UG"],
     },
     {
       topic: "use this sound to go viral",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 195230,
-      topCountries: ["US", "NG", "AU", "PH", "CA"],
+      videoNum: 195228,
+      topCountries: ["US", "NG", "PH", "KE", "ZA"],
     },
     {
       topic: "sounds trending for content",
@@ -53,6 +53,13 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 36509,
       topCountries: ["NG", "JP", "UG", "GH", "ZA"],
+    },
+    {
+      topic: "most viral sound on tiktok",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 41894,
+      topCountries: ["PK", "NG", "ET", "ID", "NP"],
     },
     {
       topic: "viral tiktok sounds 2026",
@@ -81,13 +88,6 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 589,
       topCountries: ["US", "PH", "AU", "CA", "GB"],
-    },
-    {
-      topic: "audios rock",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 954,
-      topCountries: ["MX", "AR", "PE", "CO", "BR"],
     },
   ],
   methodologyNote:

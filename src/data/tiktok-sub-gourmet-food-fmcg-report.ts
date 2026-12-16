@@ -14,10 +14,10 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Oreo cookie snack trends",
@@ -41,6 +41,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "CA", "GH"],
     },
     {
+      topic: "Haymitch marshmallow scene",
+      growthMultiplier: 138,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CA", "AU", "PH", "US", "MX"],
+    },
+    {
       topic: "Freedom water",
       growthMultiplier: 81,
       trust: "high",
@@ -62,6 +69,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MY", "KE", "US", "PH"],
     },
     {
+      topic: "trippie redd prime",
+      growthMultiplier: 55,
+      trust: "high",
+      videoNum: 716,
+      topCountries: ["GB", "FR", "DE", "PL", "NL"],
+    },
+    {
       topic: "creamy cooking ingredients and dessert preparations",
       growthMultiplier: 53,
       trust: "high",
@@ -69,25 +83,11 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
-      topic: "natto definition and taste profile",
-      growthMultiplier: 49,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "AU", "CA", "US", "ZA"],
-    },
-    {
       topic: "horror character casting and portrayals",
       growthMultiplier: 49,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "ID", "CA", "PH"],
-    },
-    {
-      topic: "nut butter and chocolate spreads",
-      growthMultiplier: 48,
-      trust: "high",
-      videoNum: 192,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
   ],
   methodologyNote:

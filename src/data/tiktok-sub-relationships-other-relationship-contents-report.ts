@@ -14,17 +14,17 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "james new girlfriend",
       growthMultiplier: 14,
       trust: "high",
       videoNum: 473,
-      topCountries: ["PH", "ZA", "AU", "SA"],
+      topCountries: ["PH", "ZA", "AU", "ID"],
     },
     {
       topic: "jackson asking preslee to be his gf",
@@ -41,20 +41,6 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["US", "PH", "BR", "ZA", "SA"],
     },
     {
-      topic: "Marlon relationship status updates",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "CA", "AU", "PH", "ZA"],
-    },
-    {
-      topic: "juliano valdi and his girlfriend",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 132,
-      topCountries: ["ZA", "PH", "CA", "AU"],
-    },
-    {
       topic: "Mums flowers",
       growthMultiplier: 1,
       trust: "high",
@@ -67,6 +53,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 773,
       topCountries: ["PH", "MY", "ID", "KH", "ZA"],
+    },
+    {
+      topic: "juliano valdi and his girlfriend",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 132,
+      topCountries: ["ZA", "PH", "CA", "AU"],
     },
     {
       topic: "عيد ميلاد يارا",
@@ -88,6 +81,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 269,
       topCountries: ["AU", "CA", "ZA", "PH"],
+    },
+    {
+      topic: "Thank u baby",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 884,
+      topCountries: ["US", "ZA", "AU", "CA", "GB"],
     },
   ],
   methodologyNote:

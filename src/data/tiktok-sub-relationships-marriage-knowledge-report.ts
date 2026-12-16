@@ -14,10 +14,10 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "reality of marriage",
@@ -31,7 +31,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 1,
       trust: "high",
       videoNum: 960,
-      topCountries: ["NG", "GH", "ID", "KE", "CA"],
+      topCountries: ["NG", "US", "GH", "ID", "KE"],
     },
     {
       topic: "Wedding proposal",
@@ -44,7 +44,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       topic: "easy engagement tips that work",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1070,
+      videoNum: 1072,
       topCountries: ["PH", "BD", "US", "BR"],
     },
     {

@@ -14,10 +14,10 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Disney parks attractions hotels shopping",
@@ -25,6 +25,20 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "ID", "CA", "PH"],
+    },
+    {
+      topic: "Comparación de parques y castillos Disney",
+      growthMultiplier: 1834,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MX", "ID", "AU"],
+    },
+    {
+      topic: "canyon travel destinations and trails",
+      growthMultiplier: 1810,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "FR", "PR"],
     },
     {
       topic: "comparación entre parques Disney",
@@ -41,18 +55,11 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "DE", "PT", "GB", "RO"],
     },
     {
-      topic: "mummy characters movies and costumes",
-      growthMultiplier: 1274,
-      trust: "high",
-      videoNum: 898,
-      topCountries: ["US", "MX", "BR", "AR"],
-    },
-    {
-      topic: "Comparación de parques y castillos Disney",
-      growthMultiplier: 1243,
+      topic: "Disney park comparisons",
+      growthMultiplier: 1258,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MX", "ID", "AU"],
+      topCountries: ["US", "FR", "GB", "ES", "NL"],
     },
     {
       topic: "Disney park differences and comparisons",
@@ -62,11 +69,11 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "MX", "PH"],
     },
     {
-      topic: "Disney park comparisons",
-      growthMultiplier: 957,
+      topic: "Dubai artificial island attractions",
+      growthMultiplier: 1056,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "FR", "GB", "ES", "NL"],
+      topCountries: ["ID", "US", "MY", "PH", "TH"],
     },
     {
       topic: "famous bridge landmarks and architecture",
@@ -76,18 +83,11 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "ID", "RO", "NL"],
     },
     {
-      topic: "Chicago area neighborhood and park guides",
-      growthMultiplier: 885,
+      topic: "subtropolis underground cities",
+      growthMultiplier: 828,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GT", "VI"],
-    },
-    {
-      topic: "Universal Studios Flying Dinosaur ride",
-      growthMultiplier: 789,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "IS", "GB", "ID", "AU"],
+      topCountries: ["US", "GB", "ZA", "JM"],
     },
   ],
   methodologyNote:

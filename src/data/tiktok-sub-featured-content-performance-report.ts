@@ -14,11 +14,18 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "funny viral meme clips",
+      growthMultiplier: 23,
+      trust: "high",
+      videoNum: 1109,
+      topCountries: ["PH", "MY", "ID", "US", "CA"],
+    },
     {
       topic: "humorous holiday gift ideas",
       growthMultiplier: 7,
@@ -30,7 +37,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "ComedyVideos",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 20776,
+      videoNum: 19033,
       topCountries: ["PK", "BD", "ID", "MM"],
     },
     {
@@ -41,18 +48,18 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "CA", "AU", "ID", "MY"],
     },
     {
-      topic: "funny viral video ideas",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 12454,
-      topCountries: ["PK", "KH", "ID", "SN"],
-    },
-    {
       topic: "most funny pranks of all time",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1067,
       topCountries: ["ZA", "KE", "PK", "NG"],
+    },
+    {
+      topic: "funny viral video ideas",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 12454,
+      topCountries: ["PK", "KH", "ID", "SN"],
     },
     {
       topic: "funny video part and 2 and 3 and 4",
@@ -72,7 +79,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "Lipsyncs",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 39401,
+      videoNum: 39523,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
@@ -82,18 +89,11 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       videoNum: 2237,
       topCountries: ["BD", "US", "SA", "MY"],
     },
-    {
-      topic: "funny time videos",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 12824,
-      topCountries: ["MM", "ID", "ZA", "PK"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "humorous holiday gift ideas",
-    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "funny viral meme clips",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

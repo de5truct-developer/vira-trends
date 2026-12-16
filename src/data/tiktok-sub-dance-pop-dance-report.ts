@@ -14,14 +14,14 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
-      growthMultiplier: 1558,
+      growthMultiplier: 1540,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PL", "PH", "ID", "BR"],
@@ -49,7 +49,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Viral TikTok dance trends and choreography",
-      growthMultiplier: 64,
+      growthMultiplier: 62,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MX", "CO", "AR"],
@@ -69,18 +69,18 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MM", "PH", "MX", "ID"],
     },
     {
+      topic: "Bailes y coreografías navideñas de Santa Claus",
+      growthMultiplier: 35,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "ID", "CA", "TH"],
+    },
+    {
       topic: "viral food tutorial videos",
       growthMultiplier: 32,
       trust: "high",
       videoNum: 491,
       topCountries: ["BR", "MX", "AR", "CL", "PE"],
-    },
-    {
-      topic: "Bailes y coreografías navideñas de Santa Claus",
-      growthMultiplier: 28,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ID", "CA", "TH"],
     },
     {
       topic: "A2O Lite Neon Choreography",

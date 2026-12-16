@@ -14,10 +14,10 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "glass architecture and interior installations",
@@ -38,7 +38,7 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       growthMultiplier: 269,
       trust: "high",
       videoNum: null,
-      topCountries: ["IT", "FR", "ES", "GB", "DE"],
+      topCountries: ["IT", "FR", "ES", "GB", "US"],
     },
     {
       topic: "themed museum exhibits and visitor experiences",
@@ -55,25 +55,25 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "PH", "GB", "ID", "CA"],
     },
     {
-      topic: "Museums and cultural attractions to visit",
-      growthMultiplier: 41,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "FR", "GB", "PH", "ID"],
-    },
-    {
       topic: "film and narrative art museum exhibits",
-      growthMultiplier: 40,
+      growthMultiplier: 46,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "CA", "BR", "AU"],
     },
     {
       topic: "Wax museum portraiture",
-      growthMultiplier: 40,
+      growthMultiplier: 41,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "AS", "MP", "GU"],
+    },
+    {
+      topic: "Museums and cultural attractions to visit",
+      growthMultiplier: 41,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "FR", "GB", "PH", "ID"],
     },
     {
       topic: "Albert Einstein brain museum exhibits",

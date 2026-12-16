@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "HurricaneSeason",
       subcategory: "Society News",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 993,
+      videoNum: 997,
       topCountries: ["US", "PH", "GB", "MX"],
     },
     {
@@ -36,7 +36,7 @@ export const societyReport: TikTokReport = {
       subcategory: "Society News",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 136,
       topCountries: ["US", "VE", "NG", "CO", "PE"],
     },
     {
@@ -52,7 +52,7 @@ export const societyReport: TikTokReport = {
       subcategory: "Society News",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1362,
+      videoNum: 1347,
       topCountries: ["ID", "US", "NG", "PH"],
     },
     {

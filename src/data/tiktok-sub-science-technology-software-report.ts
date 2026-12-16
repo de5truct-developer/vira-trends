@@ -14,10 +14,10 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "learning piano through apps and virtual keyboards",
@@ -48,6 +48,13 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "VN", "PH", "ID", "MY"],
     },
     {
+      topic: "height comparisons between men and women",
+      growthMultiplier: 3537,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ZA", "ID", "TR"],
+    },
+    {
       topic: "creating and adding social media banners",
       growthMultiplier: 2868,
       trust: "high",
@@ -58,7 +65,7 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topic: "TikTok profile and community customization",
       growthMultiplier: 1140,
       trust: "high",
-      videoNum: null,
+      videoNum: 728,
       topCountries: ["US", "PH", "GB", "PK", "ZA"],
     },
     {
@@ -70,7 +77,7 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "software download and installation tutorials",
-      growthMultiplier: 753,
+      growthMultiplier: 782,
       trust: "high",
       videoNum: 156,
       topCountries: ["ID", "MY", "EG", "NG"],
@@ -81,13 +88,6 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 739,
       topCountries: ["MM", "ID", "BR", "NP", "ET"],
-    },
-    {
-      topic: "C://windows/system32",
-      growthMultiplier: 359,
-      trust: "high",
-      videoNum: 373,
-      topCountries: ["RU", "UA", "BY", "US", "DE"],
     },
   ],
   methodologyNote:

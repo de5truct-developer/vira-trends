@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const tourismReport: TikTokReport = {
   category: "Tourism",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
       topic: "family-friendly beach resort stays",
@@ -50,7 +50,7 @@ export const tourismReport: TikTokReport = {
     {
       topic: "family-friendly beach resort accommodations",
       subcategory: "Tourism Service",
-      growthMultiplier: 2845,
+      growthMultiplier: 2827,
       trust: "high",
       videoNum: 482,
       topCountries: ["US", "TH", "AU", "PR", "GU"],
@@ -72,28 +72,28 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "MD", "PR", "GU"],
     },
     {
-      topic: "comparación entre parques Disney",
+      topic: "Oregon destinations and vacation accommodations",
+      subcategory: "Tourism Service",
+      growthMultiplier: 1843,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "GU", "AS"],
+    },
+    {
+      topic: "Comparación de parques y castillos Disney",
       subcategory: "Tourism Sites",
-      growthMultiplier: 1749,
+      growthMultiplier: 1834,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MX", "ID", "AU"],
     },
     {
-      topic: "hotel named Umbrella",
-      subcategory: "Tourism Service",
-      growthMultiplier: 1492,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "NG", "PR", "NP"],
-    },
-    {
-      topic: "bridge landmarks and structures",
+      topic: "canyon travel destinations and trails",
       subcategory: "Tourism Sites",
-      growthMultiplier: 1330,
+      growthMultiplier: 1810,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "DE", "PT", "GB", "RO"],
+      topCountries: ["US", "GB", "FR", "PR"],
     },
   ],
   methodologyNote:

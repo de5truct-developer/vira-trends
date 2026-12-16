@@ -14,17 +14,24 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-14T14:20:32Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-15T12:27:25Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
     {
-      topic: "MidasTouch",
+      topic: "hereforyou",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 1809,
+      topCountries: ["ID", "NL", "JP", "MY"],
+    },
+    {
+      topic: "LifeIsGreat",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 715,
-      topCountries: ["ID", "BR", "JP", "PH", "KR"],
+      videoNum: 977,
+      topCountries: ["US", "ID", "PH", "ZA"],
     },
     {
       topic: "WindowsDown",
@@ -41,11 +48,11 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "AU", "CA", "NG"],
     },
     {
-      topic: "hereforyou",
+      topic: "DidYouHearAboutThem",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1809,
-      topCountries: ["ID", "NL", "JP", "MY"],
+      videoNum: 364,
+      topCountries: ["US", "BR", "MX", "CA", "AR"],
     },
     {
       topic: "Troublemaker",
@@ -62,18 +69,18 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["CA", "AU", "ZA", "NG", "GB"],
     },
     {
-      topic: "KeepItPushing",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 715,
-      topCountries: ["AU", "CA", "NZ", "ID", "ZA"],
-    },
-    {
       topic: "ForTheMoment",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 537,
       topCountries: ["JP", "BR", "ZA", "NP"],
+    },
+    {
+      topic: "KeepItPushing",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 715,
+      topCountries: ["AU", "CA", "NZ", "ID", "ZA"],
     },
     {
       topic: "FaceToFace",
@@ -82,18 +89,11 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       videoNum: 406,
       topCountries: ["SN", "ID", "TR", "PH"],
     },
-    {
-      topic: "TheBestIsYetToCome",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BD", "ZA", "ZW", "MM"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "MidasTouch",
-    audience: "female 18-24, Japan (dominant segment, snapshot at collection date)",
+    topic: "hereforyou",
+    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-14T14:20:32Z",
+  computedAt: "2026-12-15T12:27:25Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   topics: [
+    {
+      topic: "Outlaw rocker casual",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 603,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "BR", "TR", "PE"],
+    },
     {
       topic: "JoJo stands and character abilities",
       category: "ACGN",
@@ -58,7 +67,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 258,
       trust: "high",
       videoNum: 370,
-      topCountries: ["BR", "PY", "US", "BO", "AR"],
+      topCountries: ["BR", "PY", "BO", "AR", "MZ"],
     },
     {
       topic: "resuming school life after breaks",
@@ -96,20 +105,11 @@ export const brCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "ID", "BR", "MY"],
     },
-    {
-      topic: "travis scott gta 6",
-      category: "ACGN",
-      subcategory: "Games",
-      growthMultiplier: 108,
-      trust: "high",
-      videoNum: 841,
-      topCountries: ["FR", "BR", "GB", "MX", "DE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "JoJo stands and character abilities",
-    audience: "unknown 18-24, Vietnam (dominant segment, snapshot at collection date)",
+    topic: "Outlaw rocker casual",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };
