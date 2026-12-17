@@ -14,10 +14,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Google Pixel smartphone models and features",
@@ -45,7 +45,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1505,
       trust: "high",
       videoNum: 531,
-      topCountries: ["US", "ZA", "PK", "PH", "PR"],
+      topCountries: ["US", "ZA", "PH", "PK", "MX"],
     },
     {
       topic: "broken iPhone damage and repair",
@@ -80,7 +80,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 180,
       trust: "high",
       videoNum: 534,
-      topCountries: ["US", "ID", "VN", "TH", "PH"],
+      topCountries: ["ID", "US", "TH", "PH", "VN"],
     },
     {
       topic: "handheld gaming consoles and comparisons",

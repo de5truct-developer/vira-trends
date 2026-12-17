@@ -14,10 +14,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "travel safety and insurance guidance",
@@ -28,7 +28,7 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "best passports by global ranking",
-      growthMultiplier: 28,
+      growthMultiplier: 24,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "CA", "AU", "AE", "MM"],
@@ -38,7 +38,7 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 19,
       trust: "high",
       videoNum: 671,
-      topCountries: ["BR", "AE", "GE", "PH", "US"],
+      topCountries: ["BR", "AE", "GE", "PH", "TH"],
     },
     {
       topic: "international visa options from Nepal",

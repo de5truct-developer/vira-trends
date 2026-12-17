@@ -14,10 +14,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "nature video clip",
@@ -28,7 +28,7 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "creator lifestyle vlog videos",
-      growthMultiplier: 39,
+      growthMultiplier: 57,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PH", "AU", "GB"],
@@ -70,7 +70,7 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Hawaii flooding and submersion concerns",
-      growthMultiplier: 17,
+      growthMultiplier: 15,
       trust: "high",
       videoNum: 3748,
       topCountries: ["US", "GB", "ZA", "CA"],
@@ -87,7 +87,7 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 10,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "AS"],
+      topCountries: ["US", "PR", "AS", "PE"],
     },
   ],
   methodologyNote:

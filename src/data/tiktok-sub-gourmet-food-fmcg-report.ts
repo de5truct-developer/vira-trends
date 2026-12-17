@@ -14,10 +14,10 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Oreo cookie snack trends",
@@ -31,14 +31,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 594,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "ID", "GU", "CA"],
-    },
-    {
-      topic: "dried and freeze dried fruits",
-      growthMultiplier: 166,
-      trust: "high",
-      videoNum: 779,
-      topCountries: ["US", "PH", "GB", "CA", "GH"],
+      topCountries: ["US", "PR", "ID", "CA", "GU"],
     },
     {
       topic: "Haymitch marshmallow scene",
@@ -46,6 +39,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "AU", "PH", "US", "MX"],
+    },
+    {
+      topic: "dried and freeze dried fruits",
+      growthMultiplier: 129,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA", "GH"],
     },
     {
       topic: "Freedom water",
@@ -63,7 +63,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "burgundy and copper hair dye inspiration",
-      growthMultiplier: 58,
+      growthMultiplier: 60,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "KE", "US", "PH"],
@@ -72,15 +72,8 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topic: "trippie redd prime",
       growthMultiplier: 55,
       trust: "high",
-      videoNum: 716,
+      videoNum: 737,
       topCountries: ["GB", "FR", "DE", "PL", "NL"],
-    },
-    {
-      topic: "creamy cooking ingredients and dessert preparations",
-      growthMultiplier: 53,
-      trust: "high",
-      videoNum: 336,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
       topic: "horror character casting and portrayals",
@@ -88,6 +81,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "ID", "CA", "PH"],
+    },
+    {
+      topic: "natto definition and taste profile",
+      growthMultiplier: 48,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "AU", "CA", "US", "ZA"],
     },
   ],
   methodologyNote:

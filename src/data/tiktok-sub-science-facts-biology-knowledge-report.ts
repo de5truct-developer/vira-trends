@@ -14,10 +14,10 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "pigeon nursery rhyme videos",
@@ -41,13 +41,6 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "CA", "NL"],
     },
     {
-      topic: "mango longhorn sound",
-      growthMultiplier: 214,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "BR"],
-    },
-    {
       topic: "Twin Peaks owl quote meaning",
       growthMultiplier: 180,
       trust: "high",
@@ -59,14 +52,7 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 178,
       trust: "high",
       videoNum: 916,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
-      topic: "meme character audio clips",
-      growthMultiplier: 162,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "BR"],
+      topCountries: ["US", "GB", "DE", "CA", "AU"],
     },
     {
       topic: "Longhorn mango sound effect",
@@ -80,7 +66,7 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 161,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "UA", "AU"],
+      topCountries: ["US", "PR", "GU", "VI"],
     },
     {
       topic: "carnation flower and plant information",
@@ -89,11 +75,25 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "ZA", "MX", "CA"],
     },
+    {
+      topic: "Meaning and explanation of Yozma",
+      growthMultiplier: 107,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "DE"],
+    },
+    {
+      topic: "what Yozma means",
+      growthMultiplier: 107,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "DE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "pigeon nursery rhyme videos",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "unknown 25-34, United States of America (dominant segment, snapshot at collection date)",
   },
 };

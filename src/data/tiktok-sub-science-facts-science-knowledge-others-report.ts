@@ -14,11 +14,18 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
+    {
+      topic: "physics tricks and demonstrations",
+      growthMultiplier: 44,
+      trust: "high",
+      videoNum: 241,
+      topCountries: ["PK", "US", "ZA", "ID"],
+    },
     {
       topic: "adult animated comedy scenes",
       growthMultiplier: 31,
@@ -31,7 +38,7 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       growthMultiplier: 21,
       trust: "high",
       videoNum: 128,
-      topCountries: ["US", "GB", "NL", "CZ", "PH"],
+      topCountries: ["US", "PR", "GB", "NL"],
     },
     {
       topic: "philanthropy meaning",
@@ -82,18 +89,11 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       videoNum: 626,
       topCountries: ["US", "GB", "CA", "ZA", "DE"],
     },
-    {
-      topic: "matrix meaning",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 838,
-      topCountries: ["PH", "ZA", "KE", "GH", "NG"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "adult animated comedy scenes",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "physics tricks and demonstrations",
+    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
   },
 };

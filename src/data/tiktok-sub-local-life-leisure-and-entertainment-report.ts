@@ -14,10 +14,10 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "influencer swimming pool stunt videos",
@@ -27,13 +27,6 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["PH", "US", "ZA", "NG", "LK"],
     },
     {
-      topic: "imara mall christmas decorations",
-      growthMultiplier: 1277,
-      trust: "high",
-      videoNum: 497,
-      topCountries: ["KE", "SA", "QA", "AE"],
-    },
-    {
       topic: "business or place location details",
       growthMultiplier: 1083,
       trust: "high",
@@ -41,10 +34,17 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
+      topic: "imara mall christmas decorations",
+      growthMultiplier: 995,
+      trust: "high",
+      videoNum: 497,
+      topCountries: ["KE", "SA", "QA", "AE"],
+    },
+    {
       topic: "cybertruck mansion vip",
       growthMultiplier: 991,
       trust: "high",
-      videoNum: 640,
+      videoNum: 691,
       topCountries: ["US", "MX", "PR", "GT", "EC"],
     },
     {
@@ -56,24 +56,17 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "swimming pools filled with soft drinks",
-      growthMultiplier: 309,
+      growthMultiplier: 350,
       trust: "high",
       videoNum: 378,
-      topCountries: ["US", "PH", "KH", "GB", "MM"],
+      topCountries: ["KH", "PH", "GB", "US", "MM"],
     },
     {
       topic: "Italian caves and underground attractions",
       growthMultiplier: 298,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "AS", "MP"],
-    },
-    {
-      topic: "luxury bathrooms and jacuzzi villas",
-      growthMultiplier: 218,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "EC", "GT"],
+      topCountries: ["US"],
     },
     {
       topic: "lantern festival events and attractions",
@@ -88,6 +81,13 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "IT", "ES", "DE"],
+    },
+    {
+      topic: "tree teepee market value",
+      growthMultiplier: 205,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
   ],
   methodologyNote:

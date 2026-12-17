@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "when i think about having babies",
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 263,
       trust: "high",
-      videoNum: 742,
+      videoNum: 727,
       topCountries: ["US", "GB", "AU", "BR", "CA"],
     },
     {
@@ -34,10 +34,18 @@ export const parentingReport: TikTokReport = {
     {
       topic: "parent conflict stories and discussions",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 54,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PL", "IT", "PH"],
+      topCountries: ["US", "GB", "PL", "IT", "DE"],
+    },
+    {
+      topic: "basic addition calculation",
+      subcategory: "Maternal and Infant Care",
+      growthMultiplier: 26,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CI", "ML", "SN", "NG"],
     },
     {
       topic: "easy feeding finds for parents",
@@ -46,14 +54,6 @@ export const parentingReport: TikTokReport = {
       trust: "high",
       videoNum: 322,
       topCountries: ["PK", "US", "PH", "NP"],
-    },
-    {
-      topic: "basic addition calculation",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CI", "ML", "SN", "NG"],
     },
     {
       topic: "Toddler christmas gift ideas",

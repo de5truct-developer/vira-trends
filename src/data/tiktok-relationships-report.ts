@@ -10,27 +10,11 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-16T11:06:17Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
-    {
-      topic: "My Alter Ego game access",
-      subcategory: "Psychology",
-      growthMultiplier: 263,
-      trust: "high",
-      videoNum: 955,
-      topCountries: ["US", "BR", "MX", "ID", "TH"],
-    },
-    {
-      topic: "alter ego identity and persona",
-      subcategory: "Psychology",
-      growthMultiplier: 261,
-      trust: "high",
-      videoNum: 898,
-      topCountries: ["US", "BR", "MX", "ID", "TH"],
-    },
     {
       topic: "social media streaks with romantic interests",
       subcategory: "Relationship Knowledge",
@@ -54,14 +38,6 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MX", "MY"],
-    },
-    {
-      topic: "safe words y palabras de seguridad",
-      subcategory: "Relationship Knowledge",
-      growthMultiplier: 44,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "SA", "US", "LS", "PH"],
     },
     {
       topic: "holiday gift swapping ideas among friends",
@@ -95,11 +71,35 @@ export const relationshipsReport: TikTokReport = {
       videoNum: 680,
       topCountries: ["US", "CA", "AU", "ZA", "PH"],
     },
+    {
+      topic: "themed holiday gift exchange ideas",
+      subcategory: "Gifts/Presents",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PE", "MX", "EC", "VE", "JP"],
+    },
+    {
+      topic: "how 99 of my decisions are made",
+      subcategory: "Emotional Phrase",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "US", "KE", "NG"],
+    },
+    {
+      topic: "wedding vow inspiration and examples",
+      subcategory: "Other Relationship Contents",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "CA", "PH", "VN"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "My Alter Ego game access",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "social media streaks with romantic interests",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

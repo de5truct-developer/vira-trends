@@ -14,10 +14,10 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -37,7 +37,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topic: "GTA 6 release and editions",
       growthMultiplier: 6930,
       trust: "high",
-      videoNum: 6622,
+      videoNum: null,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
@@ -63,7 +63,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "TikTok profile graphics and design inspiration",
-      growthMultiplier: 1635,
+      growthMultiplier: 1669,
       trust: "high",
       videoNum: 927,
       topCountries: ["RU", "KZ", "UA", "BY", "KG"],
@@ -72,7 +72,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topic: "GTA 6 comedy and humorous gameplay clips",
       growthMultiplier: 1398,
       trust: "high",
-      videoNum: 982,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {

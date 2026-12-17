@@ -14,10 +14,10 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -32,20 +32,6 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
-    },
-    {
-      topic: "glimmer hunger games",
-      growthMultiplier: 486,
-      trust: "high",
-      videoNum: 20730,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
-      topic: "Hunger Games tribute character profiles",
-      growthMultiplier: 486,
-      trust: "high",
-      videoNum: 853,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {
       topic: "Family conflicts during Thanksgiving celebrations",
@@ -69,13 +55,6 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "FR", "CA"],
     },
     {
-      topic: "lost my respect youre not a threat",
-      growthMultiplier: 72,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "GB", "ZA", "MY"],
-    },
-    {
       topic: "clashing through the snow",
       growthMultiplier: 72,
       trust: "high",
@@ -88,6 +67,27 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "IT", "DE"],
+    },
+    {
+      topic: "monique bet awards",
+      growthMultiplier: 34,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "CA", "AU", "NZ", "PH"],
+    },
+    {
+      topic: "hunger games sunrise on the reaping review",
+      growthMultiplier: 34,
+      trust: "high",
+      videoNum: 507,
+      topCountries: ["GB", "PH", "AU", "ID", "CA"],
+    },
+    {
+      topic: "ampert hunger games",
+      growthMultiplier: 27,
+      trust: "high",
+      videoNum: 565,
+      topCountries: ["US", "GB", "PH", "MX", "FR"],
     },
   ],
   methodologyNote:

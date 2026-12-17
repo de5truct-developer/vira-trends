@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const acgnReport: TikTokReport = {
   category: "ACGN (Anime, Comics, Games & Novels)",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -36,7 +36,7 @@ export const acgnReport: TikTokReport = {
       subcategory: "Games",
       growthMultiplier: 6930,
       trust: "high",
-      videoNum: 6622,
+      videoNum: null,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
@@ -61,7 +61,7 @@ export const acgnReport: TikTokReport = {
       growthMultiplier: 3047,
       trust: "high",
       videoNum: 1030,
-      topCountries: ["VN", "US", "BR", "FR", "IT"],
+      topCountries: ["VN", "US", "BR", "FR", "GB"],
     },
     {
       topic: "GTA 6 character appearances and storylines",
@@ -90,7 +90,7 @@ export const acgnReport: TikTokReport = {
     {
       topic: "TikTok profile graphics and design inspiration",
       subcategory: "Games",
-      growthMultiplier: 1635,
+      growthMultiplier: 1669,
       trust: "high",
       videoNum: 927,
       topCountries: ["RU", "KZ", "UA", "BY", "KG"],

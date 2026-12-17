@@ -14,14 +14,14 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "giant ocean animals and creatures",
-      growthMultiplier: 339,
+      growthMultiplier: 338,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "ID", "DE"],
@@ -70,10 +70,10 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "horror movie titles and information",
-      growthMultiplier: 3,
+      growthMultiplier: 2,
       trust: "high",
-      videoNum: 581,
-      topCountries: ["MX", "AR", "CO", "PE", "US"],
+      videoNum: null,
+      topCountries: ["MX", "US", "ID", "AR"],
     },
     {
       topic: "ufo toronto",
@@ -83,11 +83,11 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "GB", "DE", "CA", "IT"],
     },
     {
-      topic: "mimics caught on camera",
+      topic: "leyendas misteriosas de thất sơn",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 385,
-      topCountries: ["US", "PH", "CA", "AU", "ZA"],
+      videoNum: null,
+      topCountries: ["VN", "KH", "KR", "JP"],
     },
   ],
   methodologyNote:

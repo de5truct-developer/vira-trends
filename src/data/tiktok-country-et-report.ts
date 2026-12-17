@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const etCountryReport: TikTokCountryReport = {
   country: "Ethiopia",
   countryCode: "ET",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "features fans want in football games",
@@ -30,7 +30,7 @@ export const etCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 65,
       trust: "high",
-      videoNum: 346,
+      videoNum: null,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
@@ -88,6 +88,15 @@ export const etCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "ID", "UG", "NG"],
     },
     {
+      topic: "content creator guidance and creator insights",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 991,
+      topCountries: ["PK", "NP", "ET", "NG"],
+    },
+    {
       topic: "step-by-step sensitivity setup guide",
       category: "ACGN",
       subcategory: "Games",
@@ -95,15 +104,6 @@ export const etCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 164,
       topCountries: ["ID", "NG", "ZA", "KE", "ET"],
-    },
-    {
-      topic: "content creator guidance and creator insights",
-      category: "TikTok's Featured Content",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 991,
-      topCountries: ["PK", "NP", "ET", "NG"],
     },
   ],
   methodologyNote:

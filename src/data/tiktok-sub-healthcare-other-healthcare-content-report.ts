@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Caregiving",
@@ -66,7 +66,7 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       growthMultiplier: 1,
       trust: "high",
       videoNum: 5727,
-      topCountries: ["PH", "ID", "ZA", "CA"],
+      topCountries: ["US", "PH", "ZA", "ID", "CA"],
     },
     {
       topic: "medical technology",

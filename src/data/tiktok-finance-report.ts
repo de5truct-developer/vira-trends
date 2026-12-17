@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "online money making methods",
@@ -34,10 +34,18 @@ export const financeReport: TikTokReport = {
     {
       topic: "first-time home buying guidance",
       subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 130,
+      growthMultiplier: 92,
       trust: "high",
       videoNum: 680,
       topCountries: ["US", "CA", "AU", "ZA", "NZ"],
+    },
+    {
+      topic: "trading account types and setup",
+      subcategory: "Stock",
+      growthMultiplier: 41,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "KH", "ZA", "PH", "MM"],
     },
     {
       topic: "trading app recommendations and beginner guides",
@@ -60,7 +68,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 22,
       trust: "high",
-      videoNum: 5455,
+      videoNum: null,
       topCountries: ["US", "AU", "MY", "PH", "ZA"],
     },
     {
@@ -68,7 +76,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: 100,
+      videoNum: null,
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
     },
     {
@@ -86,14 +94,6 @@ export const financeReport: TikTokReport = {
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "PH", "ID", "VN", "KH"],
-    },
-    {
-      topic: "nancy grace flipping opinion nolan wells",
-      subcategory: "Gossip of Finance Industry",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
     },
   ],
   methodologyNote:

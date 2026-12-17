@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "HurricaneSeason",
       subcategory: "Society News",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 997,
+      videoNum: 1015,
       topCountries: ["US", "PH", "GB", "MX"],
     },
     {
@@ -44,8 +44,16 @@ export const societyReport: TikTokReport = {
       subcategory: "Society News",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1148,
+      videoNum: 1165,
       topCountries: ["US", "PK", "ZA", "NG"],
+    },
+    {
+      topic: "femmelesbian",
+      subcategory: "Social Events/Movement",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 825,
+      topCountries: ["BR", "ID", "RU", "ZA", "MY"],
     },
     {
       topic: "SocialExperiment",
@@ -86,14 +94,6 @@ export const societyReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "ID", "AU"],
-    },
-    {
-      topic: "PrideMonth",
-      subcategory: "Social Events/Movement",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 11284,
-      topCountries: ["US", "PH", "BR", "ID", "TH"],
     },
   ],
   methodologyNote:

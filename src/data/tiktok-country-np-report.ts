@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const npCountryReport: TikTokCountryReport = {
   country: "Nepal",
   countryCode: "NP",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "chess insights content creation trends",
@@ -21,7 +21,7 @@ export const npCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 97,
       trust: "high",
-      videoNum: 346,
+      videoNum: null,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
@@ -61,6 +61,15 @@ export const npCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "BD", "PK", "NP"],
     },
     {
+      topic: "Nighttime travel and stays in Nepal",
+      category: "Local Life",
+      subcategory: "Leisure and Entertainment",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NP", "JP", "BT", "AU"],
+    },
+    {
       topic: "buying your dream car as a woman",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
@@ -82,7 +91,7 @@ export const npCountryReport: TikTokCountryReport = {
       topic: "Golden foliage and flowering tree varieties",
       category: "Science Knowledge",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 10,
+      growthMultiplier: 11,
       trust: "high",
       videoNum: null,
       topCountries: ["NP", "PH", "MY", "PL", "ZA"],
@@ -95,15 +104,6 @@ export const npCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["NP", "AE", "JP", "IN"],
-    },
-    {
-      topic: "sensi geral 198 red dot 200 2x 200 4x 198 2026 com dpi1vs4",
-      category: "ACGN",
-      subcategory: "Games",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BD", "NP", "PK", "BR"],
     },
   ],
   methodologyNote:

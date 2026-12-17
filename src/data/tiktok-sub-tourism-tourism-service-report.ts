@@ -14,10 +14,10 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "family-friendly beach resort stays",
@@ -30,28 +30,28 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topic: "hotel and villa accommodation",
       growthMultiplier: 3570,
       trust: "high",
-      videoNum: 233,
+      videoNum: null,
       topCountries: ["US", "ID", "GB", "CA", "AU"],
     },
     {
       topic: "Great Wolf Lodge room information",
       growthMultiplier: 3449,
       trust: "high",
-      videoNum: 626,
+      videoNum: null,
       topCountries: ["US", "PR", "GU", "VI"],
     },
     {
       topic: "family-friendly beach resort accommodations",
       growthMultiplier: 2827,
       trust: "high",
-      videoNum: 482,
+      videoNum: null,
       topCountries: ["US", "TH", "AU", "PR", "GU"],
     },
     {
       topic: "comedy film hotel settings and scenes",
       growthMultiplier: 2745,
       trust: "high",
-      videoNum: 156,
+      videoNum: null,
       topCountries: ["US", "PR", "GU", "AS"],
     },
     {
@@ -69,13 +69,6 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "AS"],
     },
     {
-      topic: "hotel named Umbrella",
-      growthMultiplier: 1492,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "NG", "PR", "NP"],
-    },
-    {
       topic: "Hotels and accommodation in Matera",
       growthMultiplier: 1484,
       trust: "high",
@@ -88,6 +81,13 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "MP"],
+    },
+    {
+      topic: "Hotel recommendations and distinctive accommodation",
+      growthMultiplier: 1371,
+      trust: "high",
+      videoNum: 261,
+      topCountries: ["US", "PR", "GU", "PH"],
     },
   ],
   methodologyNote:

@@ -14,17 +14,17 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "camping chairs and folding seats",
       growthMultiplier: 40,
       trust: "high",
       videoNum: 1024,
-      topCountries: ["PH", "MY", "MM", "SG"],
+      topCountries: ["PH", "MY", "MM", "SG", "AE"],
     },
     {
       topic: "trip packing and travel preparation",
@@ -76,18 +76,18 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PK", "MM", "PH", "TH"],
     },
     {
-      topic: "What to buy for vacation packing",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "MX", "ID", "PH"],
-    },
-    {
       topic: "what to pack for a valley tour",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "PH", "GB", "AE"],
+    },
+    {
+      topic: "What to buy for vacation packing",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "MX", "ID", "PH"],
     },
   ],
   methodologyNote:

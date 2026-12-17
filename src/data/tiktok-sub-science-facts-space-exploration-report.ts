@@ -14,17 +14,17 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "NASA daily astronomy photo archive",
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "BR", "KE", "ZW", "BW"],
+      topCountries: ["ZA", "BR", "US", "KE", "ZW"],
     },
     {
       topic: "nibiru real footage",
@@ -52,7 +52,7 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["RU", "MX", "BR", "KZ", "AR"],
+      topCountries: ["US", "RU", "MX", "BR", "KZ"],
     },
     {
       topic: "paranormal and space real footage",
@@ -80,7 +80,7 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "ID", "PH", "MX"],
+      topCountries: ["US", "PH", "ID", "MX", "VN"],
     },
     {
       topic: "Sx9",

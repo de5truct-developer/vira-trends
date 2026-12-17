@@ -14,23 +14,23 @@ export const hobbiesOtherHobbiesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "rock and geode cracking videos",
       growthMultiplier: 4002,
       trust: "high",
-      videoNum: 368,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
     {
       topic: "stickers and sticker collections",
       growthMultiplier: 1969,
       trust: "high",
-      videoNum: 245,
+      videoNum: null,
       topCountries: ["US", "MX", "FR", "GB", "CO"],
     },
     {

@@ -14,17 +14,17 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "8K Effect TikTok Trend",
       growthMultiplier: 10,
       trust: "high",
       videoNum: 1153,
-      topCountries: ["NG", "PK", "TZ", "ID"],
+      topCountries: ["PK", "ET", "BD", "NG"],
     },
     {
       topic: "perfect lip sync",
@@ -44,14 +44,14 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topic: "anime look-alike filters and comparisons",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 515,
+      videoNum: null,
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
       topic: "finding anime characters matching personal traits",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 2627,
+      videoNum: null,
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {

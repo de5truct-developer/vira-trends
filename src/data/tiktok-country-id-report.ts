@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const idCountryReport: TikTokCountryReport = {
   country: "Indonesia",
   countryCode: "ID",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "flaming steak social media trend",
@@ -21,7 +21,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 9778,
       trust: "high",
-      videoNum: 58751,
+      videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -30,14 +30,14 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 9772,
       trust: "high",
-      videoNum: null,
+      videoNum: 783,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
       topic: "viral fire steak social media trend",
       category: "Gourmet",
       subcategory: "Food Tutorials",
-      growthMultiplier: 8735,
+      growthMultiplier: 6714,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW"],
@@ -61,15 +61,6 @@ export const idCountryReport: TikTokCountryReport = {
       topCountries: ["ID", "MY", "EG", "JP"],
     },
     {
-      topic: "Dance 2026 Trend",
-      category: "Dance",
-      subcategory: "Dance Trend",
-      growthMultiplier: 1274,
-      trust: "high",
-      videoNum: 875,
-      topCountries: ["ID", "PH", "US", "BR"],
-    },
-    {
       topic: "Drag Bike 201M Sunmori gameplay tips and bike setups",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
@@ -86,6 +77,15 @@ export const idCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "PH", "ID", "MY"],
+    },
+    {
+      topic: "Dance 2026 Trend",
+      category: "Dance",
+      subcategory: "Dance Trend",
+      growthMultiplier: 671,
+      trust: "high",
+      videoNum: 875,
+      topCountries: ["ID", "PH", "US", "BR"],
     },
     {
       topic: "livery mio drag bike 201 s",

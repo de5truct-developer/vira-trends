@@ -14,14 +14,14 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "glass architecture and interior installations",
-      growthMultiplier: 498,
+      growthMultiplier: 523,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
@@ -35,7 +35,7 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "British Museum visitor information",
-      growthMultiplier: 269,
+      growthMultiplier: 270,
       trust: "high",
       videoNum: null,
       topCountries: ["IT", "FR", "ES", "GB", "US"],

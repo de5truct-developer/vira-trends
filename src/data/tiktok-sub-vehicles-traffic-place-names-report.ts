@@ -14,10 +14,10 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Australian river crossing visitor guides",
@@ -62,6 +62,13 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "CA", "NZ"],
     },
     {
+      topic: "captain steve a380",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "CA", "AU", "KR", "SG"],
+    },
+    {
       topic: "janakpur to ayodhya train",
       growthMultiplier: 10,
       trust: "high",
@@ -70,13 +77,6 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Denver airport flights and hotels",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI"],
-    },
-    {
-      topic: "airport flights and nearby accommodation",
       growthMultiplier: 7,
       trust: "high",
       videoNum: null,

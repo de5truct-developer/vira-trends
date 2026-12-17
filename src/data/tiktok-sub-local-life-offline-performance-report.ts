@@ -14,14 +14,14 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Regional Mexican music songs and performances",
-      growthMultiplier: 5035,
+      growthMultiplier: 5032,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "GT", "SV", "HN"],
@@ -38,7 +38,7 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 246,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AL", "MX", "XK", "MC"],
+      topCountries: ["US", "MX", "AL", "PH", "ID"],
     },
     {
       topic: "major online shopping sale events",

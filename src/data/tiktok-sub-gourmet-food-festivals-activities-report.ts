@@ -14,10 +14,10 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Thanksgiving meal tasting and eating videos",
@@ -31,7 +31,7 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 2527,
       trust: "high",
       videoNum: 377,
-      topCountries: ["US", "PH", "ZA", "AU"],
+      topCountries: ["US", "PH", "ZA", "PR"],
     },
     {
       topic: "Christmas cooking recipes and ideas",
@@ -59,7 +59,7 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 11,
       trust: "high",
       videoNum: null,
-      topCountries: ["CA", "AU", "ZA", "PH"],
+      topCountries: ["CA", "US", "AU", "ZA"],
     },
     {
       topic: "Christmas food ideas and treats",

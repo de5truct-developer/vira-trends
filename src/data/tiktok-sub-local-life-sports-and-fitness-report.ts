@@ -14,18 +14,11 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
-    {
-      topic: "Atlanta stadium and arena locations",
-      growthMultiplier: 810,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "KE", "PR", "VI"],
-    },
     {
       topic: "World Cup stadium venues",
       growthMultiplier: 279,
@@ -41,6 +34,13 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "ZA", "PR"],
     },
     {
+      topic: "gym training and fitness motivation",
+      growthMultiplier: 141,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
+    },
+    {
       topic: "football venues and playing field landmarks",
       growthMultiplier: 140,
       trust: "high",
@@ -53,13 +53,6 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "SA", "AS"],
-    },
-    {
-      topic: "gym training and fitness motivation",
-      growthMultiplier: 115,
-      trust: "high",
-      videoNum: 405,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "sofi stadium now",
@@ -89,11 +82,18 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["CA", "ID", "PH", "ZA", "RU"],
     },
+    {
+      topic: "leii diamond gym",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "AU", "BR"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Atlanta stadium and arena locations",
-    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
+    topic: "World Cup stadium venues",
+    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
   },
 };

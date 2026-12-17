@@ -14,10 +14,10 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "viral dance tutorial steps",
@@ -70,7 +70,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Football player signature dance tutorials",
-      growthMultiplier: 121,
+      growthMultiplier: 103,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "TR", "ID", "MY"],

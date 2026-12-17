@@ -14,10 +14,10 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Chicago area parks and visitor attractions",
@@ -55,13 +55,6 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["RU", "KZ", "BY", "UA"],
     },
     {
-      topic: "Budget birthday getaway ideas",
-      growthMultiplier: 251,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NG", "ZA", "GH", "PK"],
-    },
-    {
       topic: "cheap flight deals and booking",
       growthMultiplier: 159,
       trust: "high",
@@ -88,6 +81,13 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "MX", "ID"],
+    },
+    {
+      topic: "October fortune prediction quizzes",
+      growthMultiplier: 105,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["RU", "KZ", "BY", "UA"],
     },
   ],
   methodologyNote:

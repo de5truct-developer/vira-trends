@@ -14,10 +14,10 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Predictions of when Earth will end",
@@ -73,13 +73,13 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: 493,
-      topCountries: ["ZA", "NG", "GH", "MW"],
+      topCountries: ["ZA", "NG", "GH", "PH"],
     },
     {
       topic: "predictions and feelings about 2027",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 707,
+      videoNum: null,
       topCountries: ["ZA", "US", "PH", "MW"],
     },
     {

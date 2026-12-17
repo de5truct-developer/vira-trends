@@ -14,18 +14,11 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
-    {
-      topic: "behind-the-scenes video content",
-      growthMultiplier: 1116,
-      trust: "high",
-      videoNum: 724,
-      topCountries: ["US", "KE", "PR", "UG"],
-    },
     {
       topic: "results of behind the scenes video",
       growthMultiplier: 751,
@@ -34,18 +27,18 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BE", "DE", "NL"],
     },
     {
+      topic: "behind-the-scenes video content",
+      growthMultiplier: 312,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "KE", "PR", "UG"],
+    },
+    {
       topic: "animated photo effects and creation",
       growthMultiplier: 153,
       trust: "high",
       videoNum: 320,
       topCountries: ["MX", "PE", "CO", "AR", "VE"],
-    },
-    {
-      topic: "cardboard camera craft ideas",
-      growthMultiplier: 146,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "GB", "SE", "PL"],
     },
     {
       topic: "Vortex 300 motorcycle reviews",
@@ -72,7 +65,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topic: "creating TikTok videos with viral potential",
       growthMultiplier: 45,
       trust: "high",
-      videoNum: 168,
+      videoNum: null,
       topCountries: ["MX", "AR", "ID", "CO", "ES"],
     },
     {
@@ -89,11 +82,18 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "GB", "CA", "AU", "ZA"],
     },
+    {
+      topic: "photoshoot and picture pose ideas",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: 1112,
+      topCountries: ["PH", "MY", "PK", "CA"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "behind-the-scenes video content",
+    topic: "results of behind the scenes video",
     audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

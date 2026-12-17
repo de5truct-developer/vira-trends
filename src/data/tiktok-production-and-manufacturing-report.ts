@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "worst termite inspection",
@@ -22,6 +22,14 @@ export const productionAndManufacturingReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "AU"],
+    },
+    {
+      topic: "homestead farm",
+      subcategory: "Livestock Husbandry",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1226,
+      topCountries: ["ZA", "ID", "PH", "CA", "MY"],
     },
     {
       topic: "manufacturing",
@@ -40,6 +48,14 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["NG", "ZA", "JM", "PH", "GH"],
     },
     {
+      topic: "john cooper works",
+      subcategory: "Production and Manufacturing - Others",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 301,
+      topCountries: ["IT", "CL", "BR", "MX", "TR"],
+    },
+    {
       topic: "agriculture business",
       subcategory: "Agriculture",
       growthMultiplier: 1,
@@ -48,19 +64,11 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["PH", "ZA", "MY", "US", "NG"],
     },
     {
-      topic: "homestead farm",
-      subcategory: "Livestock Husbandry",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1224,
-      topCountries: ["ZA", "ID", "PH", "CA", "MY"],
-    },
-    {
       topic: "metal welding",
       subcategory: "Manufacturing Industry",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1126,
+      videoNum: 1125,
       topCountries: ["PH", "US", "MM", "MY", "TH"],
     },
     {
@@ -86,14 +94,6 @@ export const productionAndManufacturingReport: TikTokReport = {
       trust: "high",
       videoNum: 461,
       topCountries: ["ID", "BD", "NG", "SN"],
-    },
-    {
-      topic: "a skid steer",
-      subcategory: "Production and Manufacturing - Others",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 2571,
-      topCountries: ["US", "AU", "CA", "SA", "MX"],
     },
   ],
   methodologyNote:

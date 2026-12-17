@@ -14,11 +14,18 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
+    {
+      topic: "African masquerade dance meanings and traditions",
+      growthMultiplier: 1699,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "AR", "CO", "BR"],
+    },
     {
       topic: "quinceañera party planning and traditions",
       growthMultiplier: 540,
@@ -38,7 +45,7 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 114,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "GT", "US", "PE", "CO"],
+      topCountries: ["MX", "US", "GT", "PE", "CO"],
     },
     {
       topic: "flamenco dance poses and choreography",
@@ -51,8 +58,15 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topic: "1980s and 1990s dance styles",
       growthMultiplier: 96,
       trust: "high",
-      videoNum: 986,
+      videoNum: null,
       topCountries: ["PH", "MX", "BR", "VE", "PE"],
+    },
+    {
+      topic: "Mark and Whitney Samba content",
+      growthMultiplier: 50,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "IE", "CA", "AU"],
     },
     {
       topic: "this generation dance hawaii",
@@ -63,7 +77,7 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "ballroom dance performance clips",
-      growthMultiplier: 40,
+      growthMultiplier: 37,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "ZA"],
@@ -75,25 +89,11 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       videoNum: 1147,
       topCountries: ["MX", "AR", "CO", "PE", "GT"],
     },
-    {
-      topic: "Contexto del baile viral del demonio africano",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "AR", "VE"],
-    },
-    {
-      topic: "Balinese dance",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: 994,
-      topCountries: ["US", "PH", "MY", "BR", "DZ"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "quinceañera party planning and traditions",
-    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "African masquerade dance meanings and traditions",
+    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

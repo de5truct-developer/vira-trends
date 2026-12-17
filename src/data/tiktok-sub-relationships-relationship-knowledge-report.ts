@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "social media streaks with romantic interests",
@@ -32,13 +32,6 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: null,
       topCountries: ["ES", "US", "CL", "MX", "CO"],
-    },
-    {
-      topic: "safe words y palabras de seguridad",
-      growthMultiplier: 44,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "SA", "US", "LS", "PH"],
     },
     {
       topic: "having feelings for a friend",
@@ -88,6 +81,13 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: null,
       topCountries: ["ES", "MX", "CO", "GT", "VE"],
+    },
+    {
+      topic: "us couple videos",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 1109,
+      topCountries: ["SA", "IQ", "PK", "MX", "EG"],
     },
   ],
   methodologyNote:

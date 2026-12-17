@@ -14,10 +14,10 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "significado y concepto de verity",
@@ -28,7 +28,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "sylvia plath oven explained",
-      growthMultiplier: 51,
+      growthMultiplier: 58,
       trust: "high",
       videoNum: 2088,
       topCountries: ["US", "GB", "CA", "DE", "PH"],
@@ -42,10 +42,17 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "The Hunger Games character death scenes",
-      growthMultiplier: 24,
+      growthMultiplier: 23,
       trust: "high",
       videoNum: 261,
       topCountries: ["US", "PH", "CA", "ID", "AU"],
+    },
+    {
+      topic: "Arabic poetry books and poems",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: 1467,
+      topCountries: ["ET", "ID", "SA", "KE", "MY"],
     },
     {
       topic: "odysseus strings the bow",
@@ -58,15 +65,15 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topic: "Dostoevsky books and reading recommendations",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: 365,
+      videoNum: null,
       topCountries: ["PH", "ID", "CA", "ZA", "ET"],
     },
     {
       topic: "book recommendations for engaging reading",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: 530,
-      topCountries: ["BR", "PT", "AO", "MZ"],
+      videoNum: null,
+      topCountries: ["BR", "PT", "AO", "MZ", "US"],
     },
     {
       topic: "expressive poetry and rhyming verse inspiration",
@@ -81,13 +88,6 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 787,
       topCountries: ["ID", "MX", "PH", "MY", "BR"],
-    },
-    {
-      topic: "personalized books and book-themed gifts",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA", "ID"],
     },
   ],
   methodologyNote:

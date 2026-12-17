@@ -14,10 +14,10 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-16T11:06:17Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "sir is this your car chinese man",
@@ -31,7 +31,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       growthMultiplier: 7094,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "CA"],
+      topCountries: ["US", "GB", "PR", "GU"],
     },
     {
       topic: "original audio identification from quoted lyrics",
@@ -52,7 +52,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       growthMultiplier: 2039,
       trust: "high",
       videoNum: 441,
-      topCountries: ["US", "GB", "AU", "CA", "ZA"],
+      topCountries: ["US", "GB", "AU", "CA"],
     },
     {
       topic: "pretending to shower",
@@ -63,7 +63,7 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "2026 TikTok trends, dances and viral songs",
-      growthMultiplier: 973,
+      growthMultiplier: 1000,
       trust: "high",
       videoNum: 850,
       topCountries: ["ID", "MY", "TL", "TW"],
@@ -83,11 +83,11 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["MX", "AR", "PE", "CL", "CO"],
     },
     {
-      topic: "chris why you at that house original",
-      growthMultiplier: 115,
+      topic: "small business weekly promotion posts",
+      growthMultiplier: 164,
       trust: "high",
-      videoNum: 828,
-      topCountries: ["US", "PH", "GB", "ZA", "CA"],
+      videoNum: 712,
+      topCountries: ["US", "CA", "MX", "DO", "AU"],
     },
   ],
   methodologyNote:

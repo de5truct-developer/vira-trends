@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const untitledReport: TikTokReport = {
   category: "",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "facebook marketplace finds",
@@ -21,7 +21,7 @@ export const untitledReport: TikTokReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: 725,
-      topCountries: ["US", "PH", "AU", "CA", "ID"],
+      topCountries: ["PH", "AU", "CA", "MY", "ID"],
     },
     {
       topic: "dream face glow up",
@@ -37,7 +37,7 @@ export const untitledReport: TikTokReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 744,
-      topCountries: ["PH", "US", "ID", "SA", "BR"],
+      topCountries: ["PH", "ID", "SA", "BR", "MY"],
     },
     {
       topic: "carousel app for ig",
@@ -69,7 +69,7 @@ export const untitledReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 3355,
-      topCountries: ["ZA", "CA", "AU", "PH", "MY"],
+      topCountries: ["US", "ZA", "CA", "AU", "PH"],
     },
     {
       topic: "wedding frock design for girls",
@@ -88,12 +88,12 @@ export const untitledReport: TikTokReport = {
       topCountries: ["PH", "US", "MY", "NG"],
     },
     {
-      topic: "How to cook meatballs",
+      topic: "vlookup excel",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 450,
-      topCountries: ["ZA", "AU", "PH", "CA", "KE"],
+      videoNum: 890,
+      topCountries: ["ID", "TH", "PH", "MY", "US"],
     },
   ],
   methodologyNote:

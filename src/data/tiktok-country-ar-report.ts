@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "graduation video transition tutorials",
       category: "Education",
       subcategory: "Campus Life",
-      growthMultiplier: 335,
+      growthMultiplier: 357,
       trust: "high",
       videoNum: 261,
       topCountries: ["AR", "CO", "PE", "CL", "NI"],
@@ -43,12 +43,21 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
     {
+      topic: "free preview",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 90,
+      trust: "high",
+      videoNum: 639,
+      topCountries: ["BR", "MX", "AR", "CL", "PE"],
+    },
+    {
       topic: "Testing viral sound cleaning hacks",
       category: "Household",
       subcategory: "Home Life",
       growthMultiplier: 85,
       trust: "high",
-      videoNum: 665,
+      videoNum: 651,
       topCountries: ["PK", "ET", "US", "AR"],
     },
     {
@@ -58,7 +67,7 @@ export const arCountryReport: TikTokCountryReport = {
       growthMultiplier: 85,
       trust: "high",
       videoNum: 522,
-      topCountries: ["PK", "ET", "AR", "US"],
+      topCountries: ["PK", "ET", "US", "AR"],
     },
     {
       topic: "Easy speaker cleaning with your phone",
@@ -66,7 +75,7 @@ export const arCountryReport: TikTokCountryReport = {
       subcategory: "Digital",
       growthMultiplier: 85,
       trust: "high",
-      videoNum: null,
+      videoNum: 469,
       topCountries: ["PK", "ET", "AR", "US"],
     },
     {
@@ -89,15 +98,6 @@ export const arCountryReport: TikTokCountryReport = {
     },
     {
       topic: "river gorge bridge landmarks",
-      category: "Tourism",
-      subcategory: "Tourism Sites",
-      growthMultiplier: 51,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "AR", "GT"],
-    },
-    {
-      topic: "American river gorge bridge sightseeing",
       category: "Tourism",
       subcategory: "Tourism Sites",
       growthMultiplier: 51,

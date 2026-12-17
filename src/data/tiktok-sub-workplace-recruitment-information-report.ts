@@ -14,10 +14,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "data center and data entry careers",
@@ -42,10 +42,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "living and working in Japan",
-      growthMultiplier: 77,
+      growthMultiplier: 75,
       trust: "high",
       videoNum: 116,
-      topCountries: ["JP", "PH", "AU", "TH", "ID"],
+      topCountries: ["JP", "AU", "PH", "TH", "ID"],
     },
     {
       topic: "theme park ticket installment plans",
@@ -60,6 +60,13 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 783,
       topCountries: ["PH", "SA", "ID", "ZA", "CA"],
+    },
+    {
+      topic: "law enforcement salaries across specialties",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "JP", "EG"],
     },
     {
       topic: "my career job",
@@ -77,17 +84,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "How to get a job ",
-      growthMultiplier: 8,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: 892,
-      topCountries: ["US", "AU", "CA", "ZA", "BD"],
-    },
-    {
-      topic: "casting and agency recruitment opportunities",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["JM", "ZA", "GB", "CA", "AU"],
+      topCountries: ["US", "AU", "CA", "ZA", "PH"],
     },
   ],
   methodologyNote:

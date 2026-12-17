@@ -14,10 +14,10 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "mythological hero identity reveal scenes",
@@ -34,13 +34,6 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
-      topic: "Greek epic hero dialogue and revelations",
-      growthMultiplier: 177,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
-    },
-    {
       topic: "Odysseus identity reveal scene",
       growthMultiplier: 177,
       trust: "high",
@@ -49,6 +42,13 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "hero identity revelation scenes in Greek epics",
+      growthMultiplier: 177,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "AU"],
+    },
+    {
+      topic: "Greek epic hero dialogue and revelations",
       growthMultiplier: 177,
       trust: "high",
       videoNum: null,
@@ -69,18 +69,18 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
-      topic: "Morgan family",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 132,
-      topCountries: ["ZA", "ID", "JM", "GB", "TT"],
-    },
-    {
       topic: "The war",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TR", "GB", "BD", "NG"],
+    },
+    {
+      topic: "Morgan family",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 132,
+      topCountries: ["ZA", "ID", "JM", "GB", "TT"],
     },
     {
       topic: "london british part to 2 3 4 4568 next",

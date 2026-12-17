@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const esCountryReport: TikTokCountryReport = {
   country: "Spain",
   countryCode: "ES",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Oreo products and flavor variants",
@@ -57,7 +57,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 494,
+      videoNum: null,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {
@@ -94,7 +94,7 @@ export const esCountryReport: TikTokCountryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "ES", "PH", "DE", "MY"],
+      topCountries: ["ES", "GB", "PH", "US", "DE"],
     },
     {
       topic: "continued cooking demonstrations and recipe instructions",

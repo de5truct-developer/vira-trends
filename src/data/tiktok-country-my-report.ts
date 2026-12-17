@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const myCountryReport: TikTokCountryReport = {
   country: "Malaysia",
   countryCode: "MY",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "sir is this your car",
@@ -21,7 +21,7 @@ export const myCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 271,
       trust: "high",
-      videoNum: 1050,
+      videoNum: 1042,
       topCountries: ["US", "PH", "MY", "ID", "MX"],
     },
     {
@@ -50,15 +50,6 @@ export const myCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 915,
       topCountries: ["MY", "ID", "PH", "ZA", "MM"],
-    },
-    {
-      topic: "mango longhorn sound",
-      category: "Science Knowledge",
-      subcategory: "Biology Knowledge",
-      growthMultiplier: 72,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "BR"],
     },
     {
       topic: "Longhorn mango sound effect",
@@ -104,6 +95,15 @@ export const myCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1100,
       topCountries: ["ID", "MY", "TH", "PH", "US"],
+    },
+    {
+      topic: "Yamal dance",
+      category: "Dance",
+      subcategory: "Dance Trend",
+      growthMultiplier: 49,
+      trust: "high",
+      videoNum: 1063,
+      topCountries: ["ID", "MY", "TH", "PH", "VN"],
     },
   ],
   methodologyNote:

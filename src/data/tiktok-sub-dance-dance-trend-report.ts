@@ -14,14 +14,14 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Dance 2026 Trend",
-      growthMultiplier: 8136,
+      growthMultiplier: 3343,
       trust: "high",
       videoNum: 875,
       topCountries: ["ID", "PH", "US", "BR"],
@@ -30,7 +30,7 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topic: "viral hand gesture dance choreography",
       growthMultiplier: 2519,
       trust: "high",
-      videoNum: 249,
+      videoNum: null,
       topCountries: ["US", "PH", "MM", "KR"],
     },
     {
@@ -39,6 +39,13 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 184,
       topCountries: ["BR", "MZ", "AO", "CV"],
+    },
+    {
+      topic: "Renegade 2020 film information",
+      growthMultiplier: 842,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "CA", "PH", "ZA"],
     },
     {
       topic: "TikTok love trends and challenges",
@@ -55,24 +62,17 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "CA", "PR"],
     },
     {
-      topic: "Renegade 2020 film information",
-      growthMultiplier: 650,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "CA", "PH", "ZA"],
-    },
-    {
       topic: "70s outfit style inspiration",
       growthMultiplier: 628,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "ES", "GT", "CO", "SA"],
+      topCountries: ["MX", "US", "ES", "GT", "CO"],
     },
     {
       topic: "dance choreography routines and steps",
       growthMultiplier: 341,
       trust: "high",
-      videoNum: 393,
+      videoNum: 467,
       topCountries: ["MX", "AR", "PE", "CO", "EC"],
     },
     {
@@ -83,10 +83,10 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "AU", "PH"],
     },
     {
-      topic: "Renault vehicle models and pickups",
+      topic: "compact SUV information and recalls",
       growthMultiplier: 282,
       trust: "high",
-      videoNum: 368,
+      videoNum: null,
       topCountries: ["US", "BR", "MX", "PR"],
     },
   ],
@@ -94,6 +94,6 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "Dance 2026 Trend",
-    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

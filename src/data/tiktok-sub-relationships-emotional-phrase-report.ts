@@ -14,24 +14,24 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
+    {
+      topic: "how 99 of my decisions are made",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "US", "KE", "NG"],
+    },
     {
       topic: "Positive Thinking Motivation",
       growthMultiplier: 16,
       trust: "high",
-      videoNum: 7508,
+      videoNum: 7598,
       topCountries: ["US", "NP", "TR", "MX", "DE"],
-    },
-    {
-      topic: "how 99 of my decisions are made",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "KE", "NG", "BW"],
     },
     {
       topic: "decision making thought processes",
@@ -51,7 +51,7 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "finding happiness and positive mindset",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: 946,
+      videoNum: null,
       topCountries: ["MX", "ID", "PE", "PH", "GT"],
     },
     {
@@ -72,7 +72,7 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "self love and personal growth motivation",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 1042,
+      videoNum: null,
       topCountries: ["MX", "US", "CO", "AR", "PE"],
     },
     {
@@ -93,7 +93,7 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Positive Thinking Motivation",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "how 99 of my decisions are made",
+    audience: "unknown 18-24, South Africa (dominant segment, snapshot at collection date)",
   },
 };

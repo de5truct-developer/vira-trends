@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ghCountryReport: TikTokCountryReport = {
   country: "Ghana",
   countryCode: "GH",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
+    {
+      topic: "motorcycle content featuring online personalities",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 123,
+      trust: "high",
+      videoNum: 502,
+      topCountries: ["GH", "DE", "NL", "CH"],
+    },
     {
       topic: "features fans want in football games",
       category: "Sports",
@@ -23,15 +32,6 @@ export const ghCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 453,
       topCountries: ["NG", "GH", "ET", "ZA"],
-    },
-    {
-      topic: "motorcycle content featuring online personalities",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 90,
-      trust: "high",
-      videoNum: 502,
-      topCountries: ["GH", "IT", "PL", "NL"],
     },
     {
       topic: "How to prep a steak like a pro",
@@ -109,7 +109,7 @@ export const ghCountryReport: TikTokCountryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "features fans want in football games",
-    audience: "unknown 18-24, Nigeria (dominant segment, snapshot at collection date)",
+    topic: "motorcycle content featuring online personalities",
+    audience: "male 25-34, Ghana (dominant segment, snapshot at collection date)",
   },
 };

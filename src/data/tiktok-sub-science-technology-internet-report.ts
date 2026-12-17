@@ -14,10 +14,10 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "digital marketing and banner tutorials",
@@ -38,7 +38,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 278,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "PE", "AR", "EC"],
+      topCountries: ["MX", "CO", "PE", "AR", "VE"],
     },
     {
       topic: "Chinese streamer chair reviews",
@@ -49,10 +49,10 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "creator analytics for viral growth",
-      growthMultiplier: 193,
+      growthMultiplier: 192,
       trust: "high",
       videoNum: 241,
-      topCountries: ["UG", "NG", "PK", "NP", "ID"],
+      topCountries: ["UG", "PK", "NG", "NP", "ID"],
     },
     {
       topic: "fictional character real world counterparts",
@@ -76,24 +76,24 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PK", "BD", "PH", "NP"],
     },
     {
-      topic: "Selling on Vinted",
-      growthMultiplier: 136,
+      topic: "social media post ideas",
+      growthMultiplier: 86,
       trust: "high",
-      videoNum: 1102,
-      topCountries: ["GB", "AU", "PH", "NG", "MA"],
+      videoNum: 3607,
+      topCountries: ["GB", "AU", "CA", "ZA", "PH"],
     },
     {
       topic: "smart bm real account",
-      growthMultiplier: 86,
+      growthMultiplier: 81,
       trust: "high",
       videoNum: 885,
-      topCountries: ["NG", "GH", "GB", "DE"],
+      topCountries: ["NG", "GH", "US", "GB"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "digital marketing and banner tutorials",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

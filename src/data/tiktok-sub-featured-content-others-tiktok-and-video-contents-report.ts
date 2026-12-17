@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Thanksgiving celebrations with friends",
@@ -34,15 +34,8 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       topCountries: ["US", "PH", "ID", "GB", "DE"],
     },
     {
-      topic: "car sales listings and dealerships",
-      growthMultiplier: 1333,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["US", "ID", "PH", "CA", "AU"],
-    },
-    {
       topic: "bag contents and essentials videos",
-      growthMultiplier: 843,
+      growthMultiplier: 1255,
       trust: "high",
       videoNum: null,
       topCountries: ["JP", "ID", "TH", "PH", "MY"],
@@ -70,7 +63,7 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
     },
     {
       topic: "we just felt the mog",
-      growthMultiplier: 304,
+      growthMultiplier: 258,
       trust: "high",
       videoNum: 707,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
@@ -88,6 +81,13 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       trust: "high",
       videoNum: null,
       topCountries: ["VN", "MX", "US", "SO"],
+    },
+    {
+      topic: "character screaming clips",
+      growthMultiplier: 153,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "DE", "RU", "UA"],
     },
   ],
   methodologyNote:

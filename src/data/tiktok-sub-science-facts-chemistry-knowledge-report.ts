@@ -14,10 +14,10 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "is perpetual stew safe",
@@ -76,17 +76,17 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
     {
-      topic: "gene expression and protein synthesis mechanisms",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 140,
-      topCountries: ["US", "AU", "CA", "PH", "ZA"],
-    },
-    {
       topic: "gene expression mechanisms and protein synthesis",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 160,
+      topCountries: ["US", "AU", "CA", "PH", "ZA"],
+    },
+    {
+      topic: "gene expression and protein synthesis mechanisms",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 140,
       topCountries: ["US", "AU", "CA", "PH", "ZA"],
     },
   ],

@@ -14,10 +14,10 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "partner dance routines and choreography",
@@ -52,13 +52,13 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 148,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ID", "MM", "GB"],
+      topCountries: ["US", "PH", "ID", "GB", "MM"],
     },
     {
       topic: "Christmas movies and holiday entertainment",
       growthMultiplier: 47,
       trust: "high",
-      videoNum: 437,
+      videoNum: null,
       topCountries: ["US", "CA", "AU", "GB", "MX"],
     },
     {

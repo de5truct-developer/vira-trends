@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const mediaAccountsReport: TikTokReport = {
   category: "Media Accounts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "chicagobean",
@@ -60,7 +60,7 @@ export const mediaAccountsReport: TikTokReport = {
       subcategory: "Personal Media Accounts",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 27711,
+      videoNum: 27701,
       topCountries: ["DZ", "ZA", "ZW", "EG"],
     },
     {
@@ -80,20 +80,20 @@ export const mediaAccountsReport: TikTokReport = {
       topCountries: ["ID", "VN", "JP", "MY"],
     },
     {
+      topic: "StudioLife",
+      subcategory: "Personal Media Accounts",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "NG", "ID", "TH"],
+    },
+    {
       topic: "UnknownContact",
       subcategory: "Personal Media Accounts",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "GH", "ZA", "CA"],
-    },
-    {
-      topic: "flamepoint",
-      subcategory: "Personal Media Accounts",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 273,
-      topCountries: ["PH", "BR", "CA", "TH", "MY"],
     },
   ],
   methodologyNote:

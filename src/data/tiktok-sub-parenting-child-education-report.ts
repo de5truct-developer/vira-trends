@@ -14,10 +14,10 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "children's entertainer videos and viral memes",
@@ -37,7 +37,7 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topic: "children's educational toys books activities",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1145,
+      videoNum: null,
       topCountries: ["ID", "MY", "TW", "AU"],
     },
     {
@@ -83,11 +83,11 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MY", "TH", "MM", "NG"],
     },
     {
-      topic: "children's sensory play activities",
+      topic: "educational and creative activities for young children",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: 292,
-      topCountries: ["MX", "US", "CA", "GT"],
+      videoNum: null,
+      topCountries: ["PH", "AU", "CA", "ZA", "MY"],
     },
   ],
   methodologyNote:

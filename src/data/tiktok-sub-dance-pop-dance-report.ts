@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -25,6 +25,13 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PL", "PH", "ID", "BR"],
+    },
+    {
+      topic: "easy popular song dance tutorials",
+      growthMultiplier: 218,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "PH", "NG"],
     },
     {
       topic: "K-pop dance choreography and practice",
@@ -38,7 +45,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 84,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PH", "VN", "BR", "MY"],
+      topCountries: ["ID", "PH", "US", "VN", "BR"],
     },
     {
       topic: "santa tell me dance choreography",
@@ -81,13 +88,6 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 491,
       topCountries: ["BR", "MX", "AR", "CL", "PE"],
-    },
-    {
-      topic: "A2O Lite Neon Choreography",
-      growthMultiplier: 26,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "BR", "MY"],
     },
   ],
   methodologyNote:

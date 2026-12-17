@@ -14,10 +14,10 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-16T11:06:17Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "common ADHD behavior patterns",
@@ -70,24 +70,24 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "mental health and emotional wellbeing",
-      growthMultiplier: 51,
+      growthMultiplier: 60,
       trust: "high",
       videoNum: 1269,
-      topCountries: ["US", "PH", "ZA", "AU", "CA"],
+      topCountries: ["PH", "ZA", "AU", "CA", "MY"],
+    },
+    {
+      topic: "life with multiple limb amputations",
+      growthMultiplier: 18,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "ID"],
     },
     {
       topic: "cutting corners of moith bp",
-      growthMultiplier: 25,
+      growthMultiplier: 17,
       trust: "high",
       videoNum: 724,
       topCountries: ["DE"],
-    },
-    {
-      topic: "modern and historical medical face coverings",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "SA", "CA", "AU"],
     },
   ],
   methodologyNote:

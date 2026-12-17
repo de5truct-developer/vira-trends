@@ -14,10 +14,10 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Hemi-Sync effects and benefits",
@@ -31,7 +31,7 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "CA", "PH", "MX"],
+      topCountries: ["ZA", "PH", "CA", "MX", "NG"],
     },
     {
       topic: "turning graphite into graphene",
@@ -69,13 +69,6 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ES", "GB", "ID"],
     },
     {
-      topic: "faster than light",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 498,
-      topCountries: ["PH", "ID", "VN", "GB", "MY"],
-    },
-    {
       topic: "steganography clancy",
       growthMultiplier: 1,
       trust: "high",
@@ -88,6 +81,13 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 180,
       topCountries: ["PK", "SA", "AE", "AF"],
+    },
+    {
+      topic: "faster than light",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 498,
+      topCountries: ["PH", "ID", "VN", "GB", "MY"],
     },
   ],
   methodologyNote:

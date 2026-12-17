@@ -14,14 +14,14 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "lotus themed nail designs",
-      growthMultiplier: 5065,
+      growthMultiplier: 4866,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "GB", "CA"],
@@ -32,13 +32,6 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "GB", "CA"],
-    },
-    {
-      topic: "lotus evora nails",
-      growthMultiplier: 2171,
-      trust: "high",
-      videoNum: 1169,
-      topCountries: ["US", "PR", "GU", "AS"],
     },
     {
       topic: "Tyler Durden haircut inspiration",
@@ -55,18 +48,18 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "CA", "GB"],
     },
     {
+      topic: "lotus evora nails",
+      growthMultiplier: 1549,
+      trust: "high",
+      videoNum: 1177,
+      topCountries: ["US", "PR", "GU", "AS"],
+    },
+    {
       topic: "lucia hairstyles",
       growthMultiplier: 1496,
       trust: "high",
       videoNum: 350,
       topCountries: ["US", "GB", "BR", "ID", "CA"],
-    },
-    {
-      topic: "pink themed products and aesthetic inspiration",
-      growthMultiplier: 1394,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "PL"],
     },
     {
       topic: "flared denim styling and shopping inspiration",
@@ -76,11 +69,11 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       topCountries: ["DE", "PH", "US", "IT", "ES"],
     },
     {
-      topic: "Duke Dennis haircut and hair transformation",
-      growthMultiplier: 1111,
+      topic: "pink themed products and aesthetic inspiration",
+      growthMultiplier: 1128,
       trust: "high",
-      videoNum: 567,
-      topCountries: ["US", "ZA", "CA", "NG", "AU"],
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "PL"],
     },
     {
       topic: "soap and body wash product reviews",
@@ -88,6 +81,13 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SA", "PH", "CA", "AE"],
+    },
+    {
+      topic: "Duke Dennis haircut and hair transformation",
+      growthMultiplier: 911,
+      trust: "high",
+      videoNum: 567,
+      topCountries: ["US", "ZA", "CA", "NG", "AU"],
     },
   ],
   methodologyNote:

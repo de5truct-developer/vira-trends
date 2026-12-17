@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const iqCountryReport: TikTokCountryReport = {
   country: "Iraq",
   countryCode: "IQ",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "2026 Nissan vehicles and models",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
-      growthMultiplier: 66,
+      growthMultiplier: 42,
       trust: "high",
       videoNum: null,
       topCountries: ["DZ", "IQ", "SA", "LY", "MA"],

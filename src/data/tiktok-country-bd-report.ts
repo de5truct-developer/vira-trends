@@ -10,19 +10,19 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const bdCountryReport: TikTokCountryReport = {
   country: "Bangladesh",
   countryCode: "BD",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "capcut edits for viral filter looks",
       category: "Science and Technology",
       subcategory: "Software",
-      growthMultiplier: 194,
+      growthMultiplier: 192,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PH", "BD", "MY", "PK"],
+      topCountries: ["ID", "PH", "BD", "PK", "MY"],
     },
     {
       topic: "xterm125r",

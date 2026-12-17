@@ -14,10 +14,10 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Free libraries and book borrowing services",
@@ -42,17 +42,10 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "haskell free library",
-      growthMultiplier: 243,
+      growthMultiplier: 278,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MY", "CA", "AU"],
-    },
-    {
-      topic: "school essentials shopping hauls",
-      growthMultiplier: 70,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "DE", "NL", "PL", "CA"],
     },
     {
       topic: "binder notebooks and organizers",
@@ -60,20 +53,6 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "MY", "BR"],
-    },
-    {
-      topic: "school supply hauls and organization",
-      growthMultiplier: 57,
-      trust: "high",
-      videoNum: 1017,
-      topCountries: ["HU", "US", "TN", "EG"],
-    },
-    {
-      topic: "back to school haul 2026",
-      growthMultiplier: 57,
-      trust: "high",
-      videoNum: 1018,
-      topCountries: ["HU", "TN", "EG", "GB"],
     },
     {
       topic: "Thai academic and traditional clothing",
@@ -88,6 +67,27 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "MY", "MX", "BR"],
+    },
+    {
+      topic: "college backpack essentials and contents",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MX", "PH", "CA", "MY"],
+    },
+    {
+      topic: "construction paper packs",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "DE", "GB", "CA"],
+    },
+    {
+      topic: "cute aesthetic pencil cases",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 660,
+      topCountries: ["JP", "MY", "ID", "PH"],
     },
   ],
   methodologyNote:

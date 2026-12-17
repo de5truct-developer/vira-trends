@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const healthcareReport: TikTokReport = {
   category: "Healthcare",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "common ADHD behavior patterns",
@@ -48,14 +48,6 @@ export const healthcareReport: TikTokReport = {
       topCountries: ["US", "DE", "GB", "SE", "NL"],
     },
     {
-      topic: "Building an energized early morning routine",
-      subcategory: "Pan-health",
-      growthMultiplier: 302,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "ZW"],
-    },
-    {
       topic: "negative personality trait meanings",
       subcategory: "Modern Medicine",
       growthMultiplier: 244,
@@ -85,7 +77,7 @@ export const healthcareReport: TikTokReport = {
       growthMultiplier: 88,
       trust: "high",
       videoNum: 140,
-      topCountries: ["DE", "US", "IT", "PL", "FR"],
+      topCountries: ["DE", "US", "IT", "FR", "PL"],
     },
     {
       topic: "POTS syndrome symptoms and signs",
@@ -94,6 +86,14 @@ export const healthcareReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
+    },
+    {
+      topic: "skincare treatments for post-acne discoloration",
+      subcategory: "Pan-health",
+      growthMultiplier: 74,
+      trust: "high",
+      videoNum: 856,
+      topCountries: ["PH", "PK", "US", "NP", "MY"],
     },
   ],
   methodologyNote:

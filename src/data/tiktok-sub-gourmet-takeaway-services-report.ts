@@ -14,10 +14,10 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "What i’d order again on delivery",
@@ -38,7 +38,7 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 4945,
-      topCountries: ["CA", "NG", "GH", "AU", "UA"],
+      topCountries: ["US", "CA", "NG", "UA", "GH"],
     },
     {
       topic: "Trying indian delivery for the first time",

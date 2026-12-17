@@ -14,10 +14,10 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "cleaning and polishing copper surfaces",
@@ -30,7 +30,7 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       topic: "television types and features",
       growthMultiplier: 5960,
       trust: "high",
-      videoNum: 156,
+      videoNum: null,
       topCountries: ["US", "BR", "PH", "FR", "GB"],
     },
     {
@@ -51,29 +51,22 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       topic: "gaming chairs used by Chinese streamers",
       growthMultiplier: 2538,
       trust: "high",
-      videoNum: 458,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
     {
       topic: "drawbridge opening and lift bridges",
       growthMultiplier: 2508,
       trust: "high",
-      videoNum: 426,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "ID", "GB"],
     },
     {
       topic: "movable and opening bridge information",
       growthMultiplier: 2484,
       trust: "high",
-      videoNum: 164,
-      topCountries: ["US", "PH", "CA", "ID", "GB"],
-    },
-    {
-      topic: "sleeping pillow product information",
-      growthMultiplier: 2290,
-      trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "GB", "DE", "AU"],
+      topCountries: ["US", "PH", "CA", "ID", "GB"],
     },
     {
       topic: "streaming and gaming chair styles",
@@ -88,6 +81,13 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 136,
       topCountries: ["US", "GB", "DE", "SE", "NL"],
+    },
+    {
+      topic: "air conditioning preferences and comfort",
+      growthMultiplier: 1334,
+      trust: "high",
+      videoNum: 168,
+      topCountries: ["US", "PH", "GB", "ID", "DE"],
     },
   ],
   methodologyNote:

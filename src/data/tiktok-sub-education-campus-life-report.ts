@@ -14,14 +14,14 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Images of student life in France",
-      growthMultiplier: 768,
+      growthMultiplier: 781,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "RS", "PH"],
@@ -55,18 +55,18 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "PH", "AU", "MY"],
     },
     {
-      topic: "Nursing career placement events",
-      growthMultiplier: 211,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "PH"],
-    },
-    {
       topic: "Ideas de transiciones para videos de graduación",
-      growthMultiplier: 182,
+      growthMultiplier: 193,
       trust: "high",
       videoNum: null,
       topCountries: ["AR", "CO", "PE", "CL", "NI"],
+    },
+    {
+      topic: "Nursing career placement events",
+      growthMultiplier: 160,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
       topic: "resuming school life after breaks",
@@ -84,7 +84,7 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "graduation video transition tutorials",
-      growthMultiplier: 118,
+      growthMultiplier: 125,
       trust: "high",
       videoNum: 261,
       topCountries: ["AR", "CO", "PE", "CL", "NI"],

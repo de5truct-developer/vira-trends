@@ -14,10 +14,10 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-16T11:06:17Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "gift exchange ideas for gatherings",
@@ -55,13 +55,6 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       topCountries: ["JP", "VN", "US", "MY"],
     },
     {
-      topic: "Cute boyfriend gift ideas",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 498,
-      topCountries: ["US", "PH", "CA", "AU", "MX"],
-    },
-    {
       topic: "Christmas gift ideas for siblings and in-laws",
       growthMultiplier: 8,
       trust: "high",
@@ -88,6 +81,13 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 160,
       topCountries: ["US", "CA", "LK", "AU", "PH"],
+    },
+    {
+      topic: "cheap friend christmas gifts",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 308,
+      topCountries: ["US", "AU", "CA", "PR"],
     },
   ],
   methodologyNote:

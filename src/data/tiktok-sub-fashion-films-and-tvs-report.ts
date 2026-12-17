@@ -14,10 +14,10 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Certámenes de belleza y candidatas venezolanas",
@@ -34,10 +34,17 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "US", "AR", "CO", "PE"],
     },
     {
+      topic: "horror movie demon character appearances",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "US", "AU", "CA"],
+    },
+    {
       topic: "film and TV show reviews",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 503,
+      videoNum: null,
       topCountries: ["US", "ZA", "FR", "GB"],
     },
     {
@@ -51,7 +58,7 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "crime drama character highlights",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 140,
+      videoNum: null,
       topCountries: ["US", "MX", "AR", "PE"],
     },
     {

@@ -14,16 +14,16 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "elementary school information and classrooms",
-      growthMultiplier: 9077,
+      growthMultiplier: 5635,
       trust: "high",
-      videoNum: 645,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
@@ -34,17 +34,10 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
-      topic: "elementary school contact information",
-      growthMultiplier: 1389,
-      trust: "high",
-      videoNum: 326,
-      topCountries: ["US", "PH", "CA", "AU", "ID"],
-    },
-    {
       topic: "educational institution information",
       growthMultiplier: 1231,
       trust: "high",
-      videoNum: 954,
+      videoNum: null,
       topCountries: ["RU", "BY", "US", "UA", "KZ"],
     },
     {
@@ -55,11 +48,11 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BD", "KW", "SA"],
     },
     {
-      topic: "reimman hypothesis",
-      growthMultiplier: 818,
+      topic: "elementary school contact information",
+      growthMultiplier: 863,
       trust: "high",
-      videoNum: 523,
-      topCountries: ["US", "CA", "PH", "ID", "AU"],
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "ID"],
     },
     {
       topic: "beauty and cosmetology vocational education",
@@ -88,6 +81,13 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "PR"],
+    },
+    {
+      topic: "elementary school information lookup",
+      growthMultiplier: 218,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "AU", "KR"],
     },
   ],
   methodologyNote:

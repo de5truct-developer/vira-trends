@@ -14,10 +14,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "study motiviation",
@@ -55,18 +55,11 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["MY", "ID", "PH", "ZA", "MM"],
     },
     {
-      topic: "teacher anger and student responses",
-      growthMultiplier: 59,
-      trust: "high",
-      videoNum: 188,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
-    },
-    {
       topic: "academic self-worth and reassurance",
       growthMultiplier: 49,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "PE", "CO", "EC", "AR"],
+      topCountries: ["MX", "PE", "US", "CO", "EC"],
     },
     {
       topic: "Propeller school information",
@@ -88,6 +81,13 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["IQ", "EG", "DZ", "SA"],
+    },
+    {
+      topic: "TV series episode watch order",
+      growthMultiplier: 31,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "KE", "NG", "PH"],
     },
   ],
   methodologyNote:

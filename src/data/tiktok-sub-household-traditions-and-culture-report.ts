@@ -14,10 +14,10 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Christmas decoration trends and ideas",
@@ -30,7 +30,7 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas decoration shopping ideas",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 221,
+      videoNum: 284,
       topCountries: ["US", "PH", "GB", "ID", "AU"],
     },
     {
@@ -55,6 +55,13 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "MX", "CA", "LK"],
     },
     {
+      topic: "whimsical Christmas tree decorating ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DE", "AU", "CA", "PH"],
+    },
+    {
       topic: "2027 Christmas decoration trends",
       growthMultiplier: 1,
       trust: "high",
@@ -65,15 +72,8 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "funny christmas decorations",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 481,
+      videoNum: 463,
       topCountries: ["US", "PH", "CA", "AU"],
-    },
-    {
-      topic: "Rustic Christmas decorating ideas",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GR", "PH", "CA", "AU"],
     },
     {
       topic: "Creative Christmas tree designs and decorations",

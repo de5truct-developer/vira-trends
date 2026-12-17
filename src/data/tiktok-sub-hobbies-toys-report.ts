@@ -14,16 +14,16 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "soap squishy videos and products",
       growthMultiplier: 2975,
       trust: "high",
-      videoNum: 838,
+      videoNum: null,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
@@ -49,7 +49,7 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "pink lamborghini toy car",
-      growthMultiplier: 1603,
+      growthMultiplier: 1833,
       trust: "high",
       videoNum: 873,
       topCountries: ["US", "ID", "PH", "MY"],
@@ -73,7 +73,7 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1010,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ID", "CA", "GB"],
+      topCountries: ["US", "ID", "PH", "GB", "CA"],
     },
     {
       topic: "animal egg varieties and culinary uses",
@@ -86,7 +86,7 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       topic: "clay cracking craft tutorials",
       growthMultiplier: 757,
       trust: "high",
-      videoNum: 759,
+      videoNum: null,
       topCountries: ["US", "PH", "ID", "CA"],
     },
   ],

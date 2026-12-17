@@ -14,14 +14,14 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "lip makeup inspiration and care",
-      growthMultiplier: 206,
+      growthMultiplier: 216,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "CL", "CO", "PE"],
@@ -51,7 +51,7 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topic: "Christmas decorations and advent calendar products",
       growthMultiplier: 19,
       trust: "high",
-      videoNum: 369,
+      videoNum: null,
       topCountries: ["US", "MX", "VE", "PH"],
     },
     {
@@ -66,7 +66,14 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 9,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PL", "ZA", "DE", "GB"],
+      topCountries: ["US", "PL", "GB", "DE", "ZA"],
+    },
+    {
+      topic: "chicago tattoo artists",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 651,
+      topCountries: ["US", "NG", "GB", "CA", "PK"],
     },
     {
       topic: "Funny salon talks during transformation",
@@ -74,13 +81,6 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "MX", "FR", "PL"],
-    },
-    {
-      topic: "chicago tattoo artists",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 651,
-      topCountries: ["US", "GB", "NG", "PK", "CA"],
     },
     {
       topic: "hotel service",

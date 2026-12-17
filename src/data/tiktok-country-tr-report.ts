@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const trCountryReport: TikTokCountryReport = {
   country: "Turkey",
   countryCode: "TR",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Best coffee drinks to try at cafes",
@@ -30,7 +30,7 @@ export const trCountryReport: TikTokCountryReport = {
       subcategory: "Offline Catering",
       growthMultiplier: 73,
       trust: "high",
-      videoNum: 441,
+      videoNum: 466,
       topCountries: ["VN", "TR", "ID", "PH"],
     },
     {
@@ -79,15 +79,6 @@ export const trCountryReport: TikTokCountryReport = {
       topCountries: ["TR", "VN", "ID", "AZ", "TH"],
     },
     {
-      topic: "sterling point edits",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 18,
-      trust: "high",
-      videoNum: 144,
-      topCountries: ["BR", "GB", "DE", "TR", "CA"],
-    },
-    {
       topic: "shake it off dance trend",
       category: "Dance",
       subcategory: "Dance Trend",
@@ -95,6 +86,15 @@ export const trCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 747,
       topCountries: ["PH", "TR", "ID", "ZA"],
+    },
+    {
+      topic: "quidditch in real life",
+      category: "Tourism",
+      subcategory: "Tourism Sites",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 381,
+      topCountries: ["US", "TR", "MX", "PH", "CA"],
     },
     {
       topic: "sydney sweeney workout",

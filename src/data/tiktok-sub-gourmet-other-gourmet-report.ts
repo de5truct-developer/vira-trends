@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "continuation episodes of serialized stories",
@@ -41,18 +41,18 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
-      topic: "world's worst and stinkiest foods",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "AR", "PE", "CO"],
-    },
-    {
       topic: "wealth and class themed social media trends",
       growthMultiplier: 11,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SA", "PH", "CA", "AE"],
+    },
+    {
+      topic: "world's worst and stinkiest foods",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "PE", "CO"],
     },
     {
       topic: "FoodieCouple",
@@ -63,17 +63,24 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "scandinavian chocolate toon space drama reel short",
-      growthMultiplier: 10,
+      growthMultiplier: 8,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "EG", "MA"],
+    },
+    {
+      topic: "creator eating video content",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "ID", "BR"],
     },
     {
       topic: "online personalities' real spouse identities",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "MY", "SA", "AE"],
+      topCountries: ["ID", "MY", "AE", "SA"],
     },
     {
       topic: "identity of creator spouse",
@@ -81,13 +88,6 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "AE", "SA"],
-    },
-    {
-      topic: "social media personality lifestyle clips",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "MY", "US", "CO", "AR"],
     },
   ],
   methodologyNote:

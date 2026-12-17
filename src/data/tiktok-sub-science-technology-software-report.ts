@@ -14,10 +14,10 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
-  windowStart: "2026-10-25",
+  computedAt: "2026-12-16T11:06:17Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "learning piano through apps and virtual keyboards",
@@ -25,13 +25,6 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "PH", "ID", "MY"],
-    },
-    {
-      topic: "TikTok Shop products, deals and creator tools",
-      growthMultiplier: 7522,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "SG", "PK"],
     },
     {
       topic: "piano playing tutorials through apps and games",
@@ -46,6 +39,13 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "PH", "ID", "MY"],
+    },
+    {
+      topic: "TikTok Shop products, deals and creator tools",
+      growthMultiplier: 5229,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "SG", "PK"],
     },
     {
       topic: "height comparisons between men and women",
@@ -65,22 +65,15 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topic: "TikTok profile and community customization",
       growthMultiplier: 1140,
       trust: "high",
-      videoNum: 728,
-      topCountries: ["US", "PH", "GB", "PK", "ZA"],
-    },
-    {
-      topic: "AI hair color editing prompts",
-      growthMultiplier: 1125,
-      trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DZ", "PH"],
+      topCountries: ["US", "PH", "GB", "PK", "ZA"],
     },
     {
       topic: "software download and installation tutorials",
       growthMultiplier: 782,
       trust: "high",
       videoNum: 156,
-      topCountries: ["ID", "MY", "EG", "NG"],
+      topCountries: ["ID", "MY", "EG", "KH"],
     },
     {
       topic: "Creator Insights Tool videos",
@@ -88,6 +81,13 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 739,
       topCountries: ["MM", "ID", "BR", "NP", "ET"],
+    },
+    {
+      topic: "C://windows/system32",
+      growthMultiplier: 404,
+      trust: "high",
+      videoNum: 373,
+      topCountries: ["RU", "UA", "BY", "US", "DE"],
     },
   ],
   methodologyNote:

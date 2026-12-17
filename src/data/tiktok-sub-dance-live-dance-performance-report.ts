@@ -14,14 +14,14 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-16T11:06:17Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "pop-up live music performances",
-      growthMultiplier: 247,
+      growthMultiplier: 297,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "DE", "FR", "NL", "SE"],
@@ -65,7 +65,7 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "babymonster summer performance vibe",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 805,
+      videoNum: 802,
       topCountries: ["ID", "TH", "VN", "MY"],
     },
     {
@@ -80,7 +80,7 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "ZA", "AU", "NG"],
+      topCountries: ["US", "GB", "ZA", "NG", "AU"],
     },
     {
       topic: "majorette live",

@@ -14,21 +14,21 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "rook moves and castling in chess",
-      growthMultiplier: 1496,
+      growthMultiplier: 1465,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "BR", "MY"],
     },
     {
       topic: "king mechanics in strategy board games",
-      growthMultiplier: 1399,
+      growthMultiplier: 1401,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "GB", "CA"],
@@ -51,7 +51,7 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       topic: "chess insights content creation trends",
       growthMultiplier: 134,
       trust: "high",
-      videoNum: 346,
+      videoNum: null,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
@@ -87,7 +87,7 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 32,
       trust: "high",
       videoNum: 865,
-      topCountries: ["PH", "MM", "MY", "TH"],
+      topCountries: ["PH", "US", "MM", "MY"],
     },
   ],
   methodologyNote:

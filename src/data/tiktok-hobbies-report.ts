@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const hobbiesReport: TikTokReport = {
   category: "Personal Interests and Hobbies",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "color palette combinations and inspiration",
       subcategory: "Art related Interests",
       growthMultiplier: 4327,
       trust: "high",
-      videoNum: 455,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "IT", "FR"],
     },
     {
@@ -28,7 +28,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Other Hobbies",
       growthMultiplier: 4002,
       trust: "high",
-      videoNum: 368,
+      videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
     {
@@ -36,7 +36,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Art related Interests",
       growthMultiplier: 3732,
       trust: "high",
-      videoNum: 682,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "IT", "FR"],
     },
     {
@@ -44,7 +44,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Toys",
       growthMultiplier: 2975,
       trust: "high",
-      videoNum: 838,
+      videoNum: null,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
@@ -68,7 +68,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Other Hobbies",
       growthMultiplier: 1969,
       trust: "high",
-      videoNum: 245,
+      videoNum: null,
       topCountries: ["US", "MX", "FR", "GB", "CO"],
     },
     {
@@ -80,17 +80,17 @@ export const hobbiesReport: TikTokReport = {
       topCountries: ["US", "ID", "GB", "PH", "MX"],
     },
     {
+      topic: "pink lamborghini toy car",
+      subcategory: "Toys",
+      growthMultiplier: 1833,
+      trust: "high",
+      videoNum: 873,
+      topCountries: ["US", "ID", "PH", "MY"],
+    },
+    {
       topic: "step by step DIY project tutorials",
       subcategory: "DIY",
       growthMultiplier: 1792,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "ID", "BD"],
-    },
-    {
-      topic: "DIY project tutorial parts",
-      subcategory: "DIY",
-      growthMultiplier: 1789,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PK", "ID", "BD"],

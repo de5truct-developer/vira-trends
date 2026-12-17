@@ -14,10 +14,10 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
@@ -37,14 +37,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topic: "motivation sounds",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 2404,
-      topCountries: ["NG", "PK", "KE", "TZ", "UG"],
+      videoNum: 2440,
+      topCountries: ["NG", "KE", "PK", "TZ", "ZA"],
     },
     {
       topic: "use this sound to go viral",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 195228,
+      videoNum: 195285,
       topCountries: ["US", "NG", "PH", "KE", "ZA"],
     },
     {
@@ -62,6 +62,13 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "NG", "ET", "ID", "NP"],
     },
     {
+      topic: "Annoying sound",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 589,
+      topCountries: ["US", "PH", "AU", "CA", "GB"],
+    },
+    {
       topic: "viral tiktok sounds 2026",
       growthMultiplier: 1,
       trust: "high",
@@ -73,7 +80,7 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1119,
-      topCountries: ["PH", "EG", "ZA", "GE", "ET"],
+      topCountries: ["US", "PH", "EG", "ZA", "GE"],
     },
     {
       topic: "sound fixes for more viral videos",
@@ -82,18 +89,11 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["NP", "US", "PK", "LK"],
     },
-    {
-      topic: "Annoying sound",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 589,
-      topCountries: ["US", "PH", "AU", "CA", "GB"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "sleep inducing ASMR sounds and tingles",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

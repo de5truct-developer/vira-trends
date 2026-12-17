@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "gta 6 night club",
@@ -28,7 +28,7 @@ export const egCountryReport: TikTokCountryReport = {
       topic: "Diamond ring cuts, settings and carat sizes",
       category: "Household",
       subcategory: "Home Life",
-      growthMultiplier: 43,
+      growthMultiplier: 42,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "SA", "EG", "DZ"],
@@ -40,7 +40,7 @@ export const egCountryReport: TikTokCountryReport = {
       growthMultiplier: 28,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "TN", "MX", "EG", "SA"],
+      topCountries: ["ID", "MX", "TN", "EG", "US"],
     },
     {
       topic: "iOS update releases, features, and installation",
@@ -70,15 +70,6 @@ export const egCountryReport: TikTokCountryReport = {
       topCountries: ["US", "EG", "SA", "BR", "VN"],
     },
     {
-      topic: "Amazon shopping finds and wishlist ideas",
-      category: "Science and Technology",
-      subcategory: "Internet",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: 348,
-      topCountries: ["EG", "SA", "AE", "ET"],
-    },
-    {
       topic: "six seas",
       category: "Tourism",
       subcategory: "Tourism Sites",
@@ -97,6 +88,15 @@ export const egCountryReport: TikTokCountryReport = {
       topCountries: ["ID", "PH", "MY", "EG"],
     },
     {
+      topic: "Amazon shopping finds and wishlist ideas",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: 348,
+      topCountries: ["EG", "SA", "AE", "ET"],
+    },
+    {
       topic: "quran verses for me",
       category: "Culture",
       subcategory: "Religion",
@@ -110,6 +110,6 @@ export const egCountryReport: TikTokCountryReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "gta 6 night club",
-    audience: "male 18-24, Italy (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, Italy (dominant segment, snapshot at collection date)",
   },
 };

@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const danceReport: TikTokReport = {
   category: "Dance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Dance 2026 Trend",
       subcategory: "Dance Trend",
-      growthMultiplier: 8136,
+      growthMultiplier: 3343,
       trust: "high",
       videoNum: 875,
       topCountries: ["ID", "PH", "US", "BR"],
@@ -28,7 +28,7 @@ export const danceReport: TikTokReport = {
       subcategory: "Dance Trend",
       growthMultiplier: 2519,
       trust: "high",
-      videoNum: 249,
+      videoNum: null,
       topCountries: ["US", "PH", "MM", "KR"],
     },
     {
@@ -38,6 +38,14 @@ export const danceReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ES", "MX", "AR", "CO", "CL"],
+    },
+    {
+      topic: "African masquerade dance meanings and traditions",
+      subcategory: "Other Dance Style",
+      growthMultiplier: 1699,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "AR", "CO", "BR"],
     },
     {
       topic: "Trending TikTok choreography tutorials for 2026",
@@ -72,6 +80,14 @@ export const danceReport: TikTokReport = {
       topCountries: ["US", "MX", "PE", "IT", "AR"],
     },
     {
+      topic: "Renegade 2020 film information",
+      subcategory: "Dance Trend",
+      growthMultiplier: 842,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "CA", "PH", "ZA"],
+    },
+    {
       topic: "TikTok love trends and challenges",
       subcategory: "Dance Trend",
       growthMultiplier: 776,
@@ -79,27 +95,11 @@ export const danceReport: TikTokReport = {
       videoNum: 474,
       topCountries: ["US", "ET", "EG", "PK"],
     },
-    {
-      topic: "Jeep Renegade model year information",
-      subcategory: "Dance Trend",
-      growthMultiplier: 663,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "CA", "PR"],
-    },
-    {
-      topic: "Renegade 2020 film information",
-      subcategory: "Dance Trend",
-      growthMultiplier: 650,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "CA", "PH", "ZA"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "Dance 2026 Trend",
-    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const plCountryReport: TikTokCountryReport = {
   country: "Poland",
   countryCode: "PL",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Cozy winter decor haul ideas",
@@ -43,7 +43,7 @@ export const plCountryReport: TikTokCountryReport = {
       topCountries: ["PL", "VE", "CL", "MX", "TR"],
     },
     {
-      topic: "women's XXS athletic shorts",
+      topic: "XXS shorts sizing and styles",
       category: "Fashion",
       subcategory: "Fashion Products",
       growthMultiplier: 95,
@@ -52,7 +52,7 @@ export const plCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
-      topic: "XXS shorts sizing and styles",
+      topic: "women's XXS athletic shorts",
       category: "Fashion",
       subcategory: "Fashion Products",
       growthMultiplier: 95,
@@ -75,7 +75,7 @@ export const plCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 95,
       trust: "high",
-      videoNum: 6521,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {

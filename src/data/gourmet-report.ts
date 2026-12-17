@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const gourmetReport: TikTokReport = {
   category: "Gourmet",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Thanksgiving meal tasting and eating videos",
@@ -36,7 +36,7 @@ export const gourmetReport: TikTokReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 7792,
       trust: "high",
-      videoNum: 58751,
+      videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -44,7 +44,7 @@ export const gourmetReport: TikTokReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 7785,
       trust: "high",
-      videoNum: null,
+      videoNum: 783,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -66,7 +66,7 @@ export const gourmetReport: TikTokReport = {
     {
       topic: "viral fire steak social media trend",
       subcategory: "Food Tutorials",
-      growthMultiplier: 6045,
+      growthMultiplier: 5849,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW"],
@@ -76,7 +76,7 @@ export const gourmetReport: TikTokReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 5417,
       trust: "high",
-      videoNum: 1136,
+      videoNum: null,
       topCountries: ["US", "AU", "PR", "CA", "SA"],
     },
     {

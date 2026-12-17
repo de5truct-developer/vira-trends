@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "ethiopianwomen",
@@ -55,11 +55,11 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["PH", "MX", "ZA", "ID", "CA"],
     },
     {
-      topic: "hair color transformation and maintenance",
+      topic: "police officers and detective characters",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "AR", "PE", "VE"],
+      topCountries: ["US", "ZA", "CA", "AU", "PH"],
     },
     {
       topic: "saudi girls",
@@ -69,11 +69,11 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["UG", "SA", "PK", "AE"],
     },
     {
-      topic: "police officers and detective characters",
+      topic: "hair color transformation and maintenance",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "CA", "AU", "PH"],
+      topCountries: ["MX", "CO", "AR", "PE", "VE"],
     },
     {
       topic: "جمال السعوديات",

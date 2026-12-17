@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "home purchase and construction budgets",
@@ -28,7 +28,7 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "first-time home buying guidance",
-      growthMultiplier: 130,
+      growthMultiplier: 92,
       trust: "high",
       videoNum: 680,
       topCountries: ["US", "CA", "AU", "ZA", "NZ"],
@@ -44,14 +44,14 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "property investment and housing insurance",
       growthMultiplier: 22,
       trust: "high",
-      videoNum: 5455,
+      videoNum: null,
       topCountries: ["US", "AU", "MY", "PH", "ZA"],
     },
     {
       topic: "UAE residential properties and investment opportunities",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: 100,
+      videoNum: null,
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
     },
     {
@@ -62,8 +62,15 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["ET", "MX", "PE", "CO", "AR"],
     },
     {
+      topic: "personal budgeting and financial wellbeing",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "MY", "MX", "BR"],
+    },
+    {
       topic: "personal finance management advice",
-      growthMultiplier: 6,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: 1267,
       topCountries: ["US", "ID", "CA", "PH", "AU"],
@@ -76,18 +83,11 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "NG", "ID", "RU"],
     },
     {
-      topic: "What Is Digital Marketing",
+      topic: "virtual home purchasing in simulation games",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 2276,
-      topCountries: ["NG", "KE", "ZA", "GH", "UG"],
-    },
-    {
-      topic: "from startup story to industry leader",
-      growthMultiplier: 2,
-      trust: "high",
       videoNum: null,
-      topCountries: ["US", "VN", "ID", "TH"],
+      topCountries: ["NG", "GH", "GB", "US"],
     },
   ],
   methodologyNote:

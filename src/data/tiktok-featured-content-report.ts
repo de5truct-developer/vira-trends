@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Thanksgiving celebrations with friends",
@@ -45,7 +45,7 @@ export const featuredContentReport: TikTokReport = {
       growthMultiplier: 7094,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "CA"],
+      topCountries: ["US", "GB", "PR", "GU"],
     },
     {
       topic: "original audio identification from quoted lyrics",
@@ -77,7 +77,7 @@ export const featuredContentReport: TikTokReport = {
       growthMultiplier: 2039,
       trust: "high",
       videoNum: 441,
-      topCountries: ["US", "GB", "AU", "CA", "ZA"],
+      topCountries: ["US", "GB", "AU", "CA"],
     },
     {
       topic: "pretending to shower",

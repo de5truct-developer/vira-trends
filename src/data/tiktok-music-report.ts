@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const musicReport: TikTokReport = {
   category: "Music",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "trombone plastic",
@@ -32,20 +32,20 @@ export const musicReport: TikTokReport = {
       topCountries: ["ID", "NL", "JP", "MY"],
     },
     {
+      topic: "LifeIsGreat",
+      subcategory: "Singles",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 981,
+      topCountries: ["US", "ID", "PH", "ZA"],
+    },
+    {
       topic: "MusicSongs",
       subcategory: "Music Recommendations",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 125526,
-      topCountries: ["MM", "ID", "US", "BD"],
-    },
-    {
-      topic: "LifeIsGreat",
-      subcategory: "Singles",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 977,
-      topCountries: ["US", "ID", "PH", "ZA"],
+      topCountries: ["MM", "ID", "BR", "US"],
     },
     {
       topic: "WindowsDown",
@@ -60,16 +60,8 @@ export const musicReport: TikTokReport = {
       subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1158,
+      videoNum: 1167,
       topCountries: ["ZA", "AU", "CA", "NG"],
-    },
-    {
-      topic: "MusicProducers",
-      subcategory: "Music Recommendations",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 9393,
-      topCountries: ["NG", "US", "ZA", "GH"],
     },
     {
       topic: "DidYouHearAboutThem",
@@ -93,7 +85,15 @@ export const musicReport: TikTokReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 100,
-      topCountries: ["CA", "AU", "ZA", "NG", "GB"],
+      topCountries: ["US", "AU", "CA", "ZA", "GB"],
+    },
+    {
+      topic: "ClassicRock",
+      subcategory: "Music Recommendations",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1095,
+      topCountries: ["BR", "ID", "MX", "PH"],
     },
   ],
   methodologyNote:

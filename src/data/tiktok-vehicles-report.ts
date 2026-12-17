@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const vehiclesReport: TikTokReport = {
   category: "Vehicles & Transportation",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
+    {
+      topic: "wrangler vs gladiator",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 13848,
+      trust: "high",
+      videoNum: 975,
+      topCountries: ["US", "TH", "UA", "RU", "VN"],
+    },
     {
       topic: "Cybertruck 2019 metal ball test",
       subcategory: "Transport Equipment",
@@ -44,7 +52,7 @@ export const vehiclesReport: TikTokReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 3857,
       trust: "high",
-      videoNum: 304,
+      videoNum: null,
       topCountries: ["US", "BR", "BY", "AR", "RU"],
     },
     {
@@ -60,7 +68,7 @@ export const vehiclesReport: TikTokReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 3821,
       trust: "high",
-      videoNum: 441,
+      videoNum: null,
       topCountries: ["US", "PR", "CO", "PA"],
     },
     {
@@ -68,7 +76,7 @@ export const vehiclesReport: TikTokReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 3821,
       trust: "high",
-      videoNum: 381,
+      videoNum: null,
       topCountries: ["US", "PR", "BR", "BY"],
     },
     {
@@ -87,19 +95,11 @@ export const vehiclesReport: TikTokReport = {
       videoNum: 914,
       topCountries: ["US", "PR", "AS", "MX"],
     },
-    {
-      topic: "taxi car modification ideas",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 2563,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "BR", "BY"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Cybertruck 2019 metal ball test",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "wrangler vs gladiator",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

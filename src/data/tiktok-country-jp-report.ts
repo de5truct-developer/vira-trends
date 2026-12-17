@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const jpCountryReport: TikTokCountryReport = {
   country: "Japan",
   countryCode: "JP",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "FunnyMoment",
@@ -43,22 +43,13 @@ export const jpCountryReport: TikTokCountryReport = {
       topCountries: ["JP", "EG", "TH", "KR"],
     },
     {
-      topic: "one piece 1199",
-      category: "ACGN",
-      subcategory: "Animation and Comics",
-      growthMultiplier: 15,
-      trust: "high",
-      videoNum: 728,
-      topCountries: ["US", "ID", "BR", "JP", "MX"],
-    },
-    {
       topic: "living and working in Japan",
       category: "Workplace",
       subcategory: "Recruitment Information",
-      growthMultiplier: 14,
+      growthMultiplier: 13,
       trust: "high",
       videoNum: 116,
-      topCountries: ["JP", "PH", "AU", "TH", "ID"],
+      topCountries: ["JP", "AU", "PH", "TH", "ID"],
     },
     {
       topic: "Christmas party ideas for female friends",
@@ -68,6 +59,15 @@ export const jpCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["JP", "CA", "MY", "CN"],
+    },
+    {
+      topic: "one piece 1199",
+      category: "ACGN",
+      subcategory: "Animation and Comics",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: 728,
+      topCountries: ["US", "ID", "BR", "JP", "MX"],
     },
     {
       topic: "boyfriend gift ideas across budgets and occasions",

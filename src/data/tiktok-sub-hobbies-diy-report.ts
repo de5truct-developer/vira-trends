@@ -14,10 +14,10 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "step by step DIY project tutorials",
@@ -31,7 +31,14 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1789,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PK", "ID", "BD"],
+      topCountries: ["US", "PK", "BD", "ID"],
+    },
+    {
+      topic: "DIY craft and handmade ideas",
+      growthMultiplier: 436,
+      trust: "high",
+      videoNum: 1048,
+      topCountries: ["MX", "AR", "CL", "CO"],
     },
     {
       topic: "birthday letter and card ideas",
@@ -52,21 +59,14 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       growthMultiplier: 301,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ID", "MY", "CA"],
+      topCountries: ["PH", "ID", "US", "MY"],
     },
     {
       topic: "step-by-step DIY craft projects",
       growthMultiplier: 175,
       trust: "high",
-      videoNum: 334,
-      topCountries: ["US", "PK", "BD", "ID"],
-    },
-    {
-      topic: "decorative paper craft techniques",
-      growthMultiplier: 120,
-      trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PH", "US", "VN", "CA"],
+      topCountries: ["US", "PK", "BD", "ID"],
     },
     {
       topic: "classic luxury Christmas decorating inspiration",

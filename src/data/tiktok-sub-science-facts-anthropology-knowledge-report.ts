@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "alaska native",
@@ -34,17 +34,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["PH", "ID", "MY", "TH", "VN"],
     },
     {
-      topic: "mexico dangeous",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "VN", "TH", "MY", "CA"],
-    },
-    {
       topic: "Caribbean people",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1155,
+      videoNum: 1157,
       topCountries: ["US", "CA", "TT", "JM", "NG"],
     },
     {
@@ -67,6 +60,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "ID", "TH", "BR", "MX"],
+    },
+    {
+      topic: "mexico dangeous",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "VN", "TH", "MY", "CA"],
     },
     {
       topic: "southsudanese",

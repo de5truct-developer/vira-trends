@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const vnCountryReport: TikTokCountryReport = {
   country: "Vietnam",
   countryCode: "VN",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "JoJo stands and character abilities",
@@ -22,7 +22,7 @@ export const vnCountryReport: TikTokCountryReport = {
       growthMultiplier: 150,
       trust: "high",
       videoNum: 1034,
-      topCountries: ["VN", "US", "BR", "FR", "IT"],
+      topCountries: ["VN", "US", "BR", "FR", "GB"],
     },
     {
       topic: "new product launches and arrivals",
@@ -102,7 +102,7 @@ export const vnCountryReport: TikTokCountryReport = {
       subcategory: "Working Industry Market",
       growthMultiplier: 25,
       trust: "high",
-      videoNum: 941,
+      videoNum: 942,
       topCountries: ["PH", "US", "VN", "GB", "MX"],
     },
   ],

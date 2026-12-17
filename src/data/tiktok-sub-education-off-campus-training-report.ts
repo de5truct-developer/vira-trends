@@ -14,14 +14,14 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "school camp packing essentials",
-      growthMultiplier: 10,
+      growthMultiplier: 8,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "AU", "ZA", "NL", "IE"],
@@ -38,7 +38,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 905,
-      topCountries: ["MX", "EC", "PE", "GT", "CO"],
+      topCountries: ["MX", "US", "EC", "PE", "GT"],
     },
     {
       topic: "quick guide to summer camp update",

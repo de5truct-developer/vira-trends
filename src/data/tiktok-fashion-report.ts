@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fashionReport: TikTokReport = {
   category: "Fashion",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Honest body soap reviews and skincare results",
@@ -29,12 +29,12 @@ export const fashionReport: TikTokReport = {
       growthMultiplier: 8584,
       trust: "high",
       videoNum: 772,
-      topCountries: ["GB", "IT", "US", "PL", "NL"],
+      topCountries: ["GB", "IT", "PL", "US", "NL"],
     },
     {
       topic: "lotus themed nail designs",
       subcategory: "Fashion Tutorials",
-      growthMultiplier: 5065,
+      growthMultiplier: 4866,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "GB", "CA"],
@@ -60,8 +60,8 @@ export const fashionReport: TikTokReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 3052,
       trust: "high",
-      videoNum: 650,
-      topCountries: ["US", "CA", "GB", "FR", "AU"],
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "FR", "AU"],
     },
     {
       topic: "glam no makeup makeup looks",
@@ -77,7 +77,7 @@ export const fashionReport: TikTokReport = {
       growthMultiplier: 2834,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CA", "US", "PH", "AU"],
+      topCountries: ["CA", "MX", "US", "PH", "AU"],
     },
     {
       topic: "JLo lip balm reviews and launches",
@@ -85,7 +85,7 @@ export const fashionReport: TikTokReport = {
       growthMultiplier: 2812,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CA", "US", "PH", "AU"],
+      topCountries: ["CA", "MX", "PH", "US", "AU"],
     },
     {
       topic: "women\\'s hats and caps styles",
@@ -93,7 +93,7 @@ export const fashionReport: TikTokReport = {
       growthMultiplier: 2672,
       trust: "high",
       videoNum: 727,
-      topCountries: ["US", "GB", "DE", "NL", "AU"],
+      topCountries: ["US", "GB", "DE", "NL", "CA"],
     },
   ],
   methodologyNote:

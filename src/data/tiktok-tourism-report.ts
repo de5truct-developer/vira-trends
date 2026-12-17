@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const tourismReport: TikTokReport = {
   category: "Tourism",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "family-friendly beach resort stays",
@@ -28,7 +28,7 @@ export const tourismReport: TikTokReport = {
       subcategory: "Tourism Service",
       growthMultiplier: 3570,
       trust: "high",
-      videoNum: 233,
+      videoNum: null,
       topCountries: ["US", "ID", "GB", "CA", "AU"],
     },
     {
@@ -36,7 +36,7 @@ export const tourismReport: TikTokReport = {
       subcategory: "Tourism Service",
       growthMultiplier: 3449,
       trust: "high",
-      videoNum: 626,
+      videoNum: null,
       topCountries: ["US", "PR", "GU", "VI"],
     },
     {
@@ -45,14 +45,14 @@ export const tourismReport: TikTokReport = {
       growthMultiplier: 3429,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "ID", "CA", "PH"],
+      topCountries: ["US", "PR", "ID", "PH", "CA"],
     },
     {
       topic: "family-friendly beach resort accommodations",
       subcategory: "Tourism Service",
       growthMultiplier: 2827,
       trust: "high",
-      videoNum: 482,
+      videoNum: null,
       topCountries: ["US", "TH", "AU", "PR", "GU"],
     },
     {
@@ -60,7 +60,7 @@ export const tourismReport: TikTokReport = {
       subcategory: "Tourism Service",
       growthMultiplier: 2745,
       trust: "high",
-      videoNum: 156,
+      videoNum: null,
       topCountries: ["US", "PR", "GU", "AS"],
     },
     {

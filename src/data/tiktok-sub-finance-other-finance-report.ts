@@ -14,23 +14,23 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "small business advertising",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 8002,
-      topCountries: ["US", "ZA", "NG", "GH", "UG"],
+      topCountries: ["ZA", "US", "NG", "BW", "UG"],
     },
     {
       topic: "support my small business",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 154993,
+      videoNum: 155618,
       topCountries: ["ZA", "JM", "US", "NG", "KE"],
     },
     {
@@ -72,7 +72,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "BlackBusiness",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 794,
+      videoNum: 810,
       topCountries: ["US", "ZA", "NG", "CA"],
     },
     {

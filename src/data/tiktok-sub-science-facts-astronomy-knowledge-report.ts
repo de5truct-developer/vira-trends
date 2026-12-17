@@ -14,10 +14,10 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "what is a nebula",
@@ -41,18 +41,11 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["MX", "CA", "PH", "BR", "AU"],
     },
     {
-      topic: "holographic universe theory",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "BR", "US", "AR"],
-    },
-    {
       topic: "cloud layer",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 108,
-      topCountries: ["ID", "MY", "US", "MM"],
+      topCountries: ["ID", "MY", "MM", "PH"],
     },
     {
       topic: "GravityMotion",
@@ -88,6 +81,13 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "CL", "PE", "CO"],
+    },
+    {
+      topic: "what was before the bigbang",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 338,
+      topCountries: ["US", "PH", "CA", "ID", "AU"],
     },
   ],
   methodologyNote:

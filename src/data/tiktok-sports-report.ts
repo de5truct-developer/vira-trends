@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const sportsReport: TikTokReport = {
   category: "Sports",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
+    {
+      topic: "PSG logo and mascot",
+      subcategory: "Physical Sports",
+      growthMultiplier: 5214,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["NL", "FR", "GB", "BE", "PL"],
+    },
     {
       topic: "gym and recreation center locations",
       subcategory: "Fitness",
@@ -48,9 +56,17 @@ export const sportsReport: TikTokReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
+      topic: "football club logo updates",
+      subcategory: "Physical Sports",
+      growthMultiplier: 2695,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["FR", "NL", "GB", "BE", "SE"],
+    },
+    {
       topic: "PSG logo redesign",
       subcategory: "Physical Sports",
-      growthMultiplier: 2425,
+      growthMultiplier: 2607,
       trust: "high",
       videoNum: null,
       topCountries: ["NL", "FR", "GB", "PL", "BE"],
@@ -68,7 +84,7 @@ export const sportsReport: TikTokReport = {
       subcategory: "Other Finance",
       growthMultiplier: 2183,
       trust: "high",
-      videoNum: 1182,
+      videoNum: null,
       topCountries: ["PK", "ET", "BD", "PH", "NG"],
     },
     {
@@ -79,27 +95,11 @@ export const sportsReport: TikTokReport = {
       videoNum: null,
       topCountries: ["GB", "MY", "ID", "IT", "DE"],
     },
-    {
-      topic: "handgrip strength test result evaluation",
-      subcategory: "Fitness",
-      growthMultiplier: 1766,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "TT", "PK"],
-    },
-    {
-      topic: "football club logo updates",
-      subcategory: "Physical Sports",
-      growthMultiplier: 1732,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["FR", "NL", "GB", "BE", "SE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "gym and recreation center locations",
-    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "PSG logo and mascot",
+    audience: "unknown 18-24, Netherlands (dominant segment, snapshot at collection date)",
   },
 };

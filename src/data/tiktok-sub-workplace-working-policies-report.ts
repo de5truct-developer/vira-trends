@@ -14,10 +14,10 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "fantasy football waiver wire recommendations",
@@ -59,7 +59,7 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "VI", "AS"],
+      topCountries: ["US", "PR", "VI", "GU"],
     },
     {
       topic: "live incentive program videos",
@@ -76,18 +76,18 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["NP", "JP", "AU", "AE"],
     },
     {
+      topic: "Boston area home buying assistance",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MM", "ID", "EG", "NG"],
+    },
+    {
       topic: "متى تترك الوظيفة للعمل الحر",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 265,
       topCountries: ["SA", "IQ", "DZ", "MA"],
-    },
-    {
-      topic: "petition signing link access",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "CL", "HN"],
     },
   ],
   methodologyNote:

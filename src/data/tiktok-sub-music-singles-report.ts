@@ -14,10 +14,10 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "hereforyou",
@@ -30,7 +30,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topic: "LifeIsGreat",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 977,
+      videoNum: 981,
       topCountries: ["US", "ID", "PH", "ZA"],
     },
     {
@@ -44,7 +44,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topic: "RoleModels",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1158,
+      videoNum: 1167,
       topCountries: ["ZA", "AU", "CA", "NG"],
     },
     {
@@ -66,14 +66,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 100,
-      topCountries: ["CA", "AU", "ZA", "NG", "GB"],
-    },
-    {
-      topic: "ForTheMoment",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 537,
-      topCountries: ["JP", "BR", "ZA", "NP"],
+      topCountries: ["US", "AU", "CA", "ZA", "GB"],
     },
     {
       topic: "KeepItPushing",
@@ -81,6 +74,13 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 715,
       topCountries: ["AU", "CA", "NZ", "ID", "ZA"],
+    },
+    {
+      topic: "ForTheMoment",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 537,
+      topCountries: ["JP", "BR", "ZA", "NP"],
     },
     {
       topic: "FaceToFace",

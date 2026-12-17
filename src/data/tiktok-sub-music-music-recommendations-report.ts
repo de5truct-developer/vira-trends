@@ -14,24 +14,17 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "MusicSongs",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 125526,
-      topCountries: ["MM", "ID", "US", "BD"],
-    },
-    {
-      topic: "MusicProducers",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 9393,
-      topCountries: ["NG", "US", "ZA", "GH"],
+      topCountries: ["MM", "ID", "BR", "US"],
     },
     {
       topic: "ClassicRock",
@@ -39,6 +32,13 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1095,
       topCountries: ["BR", "ID", "MX", "PH"],
+    },
+    {
+      topic: "MusicProducers",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 9725,
+      topCountries: ["NG", "US", "ZA", "GH"],
     },
     {
       topic: "rnbclassics",
@@ -66,7 +66,7 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 8765,
-      topCountries: ["US", "NG", "ZA", "BR"],
+      topCountries: ["US", "NG", "ZA", "BR", "CA"],
     },
     {
       topic: "TrendingSong",

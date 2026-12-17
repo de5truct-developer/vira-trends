@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const veCountryReport: TikTokCountryReport = {
   country: "Venezuela",
   countryCode: "VE",
-  computedAt: "2026-12-15T12:27:25Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-16T11:06:17Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -37,7 +37,7 @@ export const veCountryReport: TikTokCountryReport = {
       topic: "precious metal recovery from spark plugs",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
-      growthMultiplier: 18,
+      growthMultiplier: 34,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "EC", "VE", "PE", "CO"],
@@ -59,6 +59,15 @@ export const veCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "PE", "CO", "AR", "VE"],
+    },
+    {
+      topic: "How to make viral teary eyes",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 782,
+      topCountries: ["MX", "CO", "VE", "PE", "AR"],
     },
     {
       topic: "continued cooking demonstrations and recipe instructions",
@@ -95,15 +104,6 @@ export const veCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "VE", "PE"],
-    },
-    {
-      topic: "Simple fantasy character drawing",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Art related Interests",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 338,
-      topCountries: ["MX", "PE", "VE", "CO"],
     },
   ],
   methodologyNote:

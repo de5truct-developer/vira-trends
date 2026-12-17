@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "K-Pop Random Dance Challenge",
@@ -37,7 +37,7 @@ export const thCountryReport: TikTokCountryReport = {
       topic: "toyotaprius",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
-      growthMultiplier: 53,
+      growthMultiplier: 58,
       trust: "high",
       videoNum: 620,
       topCountries: ["TH", "MX", "KH", "LK"],
@@ -94,7 +94,7 @@ export const thCountryReport: TikTokCountryReport = {
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "TH", "ID", "VN", "BR"],
+      topCountries: ["PH", "VN", "TH", "ID", "BR"],
     },
     {
       topic: "Golden Mount temple fair information",

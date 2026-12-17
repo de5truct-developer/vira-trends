@@ -14,10 +14,10 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "john apartment",
@@ -27,18 +27,18 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "PH", "CA", "NG"],
     },
     {
+      topic: "Residential property listings for homebuyers",
+      growthMultiplier: 859,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ES", "US", "VE", "MX"],
+    },
+    {
       topic: "public figures' current lives and whereabouts",
       growthMultiplier: 757,
       trust: "high",
-      videoNum: 445,
+      videoNum: null,
       topCountries: ["GB", "US", "DE", "CA", "PL"],
-    },
-    {
-      topic: "Residential property listings for homebuyers",
-      growthMultiplier: 478,
-      trust: "high",
-      videoNum: 156,
-      topCountries: ["ES", "US", "VE", "MX"],
     },
     {
       topic: "three bedroom rental homes and apartments",

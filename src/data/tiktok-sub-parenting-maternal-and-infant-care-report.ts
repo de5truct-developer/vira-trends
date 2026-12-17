@@ -14,16 +14,16 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "when i think about having babies",
       growthMultiplier: 263,
       trust: "high",
-      videoNum: 742,
+      videoNum: 727,
       topCountries: ["US", "GB", "AU", "BR", "CA"],
     },
     {
@@ -35,10 +35,17 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "parent conflict stories and discussions",
-      growthMultiplier: 54,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PL", "IT", "PH"],
+      topCountries: ["US", "GB", "PL", "IT", "DE"],
+    },
+    {
+      topic: "basic addition calculation",
+      growthMultiplier: 26,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CI", "ML", "SN", "NG"],
     },
     {
       topic: "easy feeding finds for parents",
@@ -46,13 +53,6 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 322,
       topCountries: ["PK", "US", "PH", "NP"],
-    },
-    {
-      topic: "basic addition calculation",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CI", "ML", "SN", "NG"],
     },
     {
       topic: "Toddler christmas gift ideas",
@@ -87,7 +87,7 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 3,
       trust: "high",
       videoNum: 27301,
-      topCountries: ["ID", "SA", "MY", "EG"],
+      topCountries: ["US", "SA", "ID", "MY"],
     },
   ],
   methodologyNote:

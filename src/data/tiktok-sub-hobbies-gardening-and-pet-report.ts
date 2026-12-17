@@ -14,10 +14,10 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Feline vocalizations for drawing cats closer",
@@ -25,6 +25,13 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "AU", "CA"],
+    },
+    {
+      topic: "JapaneseCat",
+      growthMultiplier: 1411,
+      trust: "high",
+      videoNum: 421,
+      topCountries: ["US", "KH", "PH", "ID", "DO"],
     },
     {
       topic: "singing chihuahua",
@@ -35,7 +42,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "cane corso barking sound",
-      growthMultiplier: 916,
+      growthMultiplier: 911,
       trust: "high",
       videoNum: 265,
       topCountries: ["US", "ZA", "CA", "JM", "TT"],
@@ -46,13 +53,6 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "ID", "PH"],
-    },
-    {
-      topic: "JapaneseCat",
-      growthMultiplier: 563,
-      trust: "high",
-      videoNum: 312,
-      topCountries: ["US", "KH", "PH", "ID", "DO"],
     },
     {
       topic: "Cookware types and kitchen organization",
@@ -66,7 +66,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 229,
       trust: "high",
       videoNum: 939,
-      topCountries: ["US", "CA", "GB", "AU", "ID"],
+      topCountries: ["ID", "GB", "CA", "AU", "US"],
     },
     {
       topic: "Puma Speedcat styles and variants",

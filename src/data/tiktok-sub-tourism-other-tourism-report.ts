@@ -14,10 +14,10 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "overseas travel emotional videos",
@@ -48,11 +48,18 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       topCountries: ["PE", "CO", "MX", "BO", "GT"],
     },
     {
+      topic: "international video reach analytics",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BD", "SA", "AE", "MY"],
+    },
+    {
       topic: "landmark status and conditions in 2026",
       growthMultiplier: 0,
       trust: "high",
       videoNum: null,
-      topCountries: ["RU", "KZ", "BY", "UA", "KR"],
+      topCountries: ["US", "RU", "KZ", "BY"],
     },
     {
       topic: "tracking international reach of uploaded videos",

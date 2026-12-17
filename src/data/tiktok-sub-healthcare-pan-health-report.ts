@@ -14,10 +14,10 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "what is a dry robe",
@@ -27,18 +27,11 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "GB"],
     },
     {
-      topic: "Building an energized early morning routine",
-      growthMultiplier: 302,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "ZW"],
-    },
-    {
       topic: "ferratin face",
       growthMultiplier: 88,
       trust: "high",
       videoNum: 140,
-      topCountries: ["DE", "US", "IT", "PL", "FR"],
+      topCountries: ["DE", "US", "IT", "FR", "PL"],
     },
     {
       topic: "skincare treatments for post-acne discoloration",
@@ -51,7 +44,7 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topic: "gut health improvement and nutritional support",
       growthMultiplier: 30,
       trust: "high",
-      videoNum: 188,
+      videoNum: null,
       topCountries: ["PH", "ID", "NG", "KE", "MY"],
     },
     {
@@ -88,6 +81,13 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 698,
       topCountries: ["US", "PH", "CA", "MY", "ID"],
+    },
+    {
+      topic: "facial skin concerns and appearance",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ZA", "ID", "MY", "PK"],
     },
   ],
   methodologyNote:

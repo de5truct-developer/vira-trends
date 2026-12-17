@@ -14,10 +14,10 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Overgeared web novel and manhwa",
@@ -31,7 +31,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3047,
       trust: "high",
       videoNum: 1030,
-      topCountries: ["VN", "US", "BR", "FR", "IT"],
+      topCountries: ["VN", "US", "BR", "FR", "GB"],
     },
     {
       topic: "comic book collection appraisals on Pawn Stars",
@@ -39,6 +39,13 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "IE", "NL", "MY"],
+    },
+    {
+      topic: "anime genres and personal preferences",
+      growthMultiplier: 914,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "AR", "ES", "CO"],
     },
     {
       topic: "Disney prince and princess personality matches",
@@ -52,7 +59,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 203,
       trust: "high",
       videoNum: 1034,
-      topCountries: ["VN", "US", "BR", "FR", "IT"],
+      topCountries: ["VN", "US", "BR", "FR", "GB"],
     },
     {
       topic: "Bendy Thanksgiving kid original clip",
@@ -65,7 +72,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topic: "Naruto live",
       growthMultiplier: 97,
       trust: "high",
-      videoNum: 894,
+      videoNum: 934,
       topCountries: ["US", "PH", "CA", "AU", "ID"],
     },
     {
@@ -76,17 +83,10 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "BR", "PH", "MX", "CA"],
     },
     {
-      topic: "classroom teacher video content",
-      growthMultiplier: 57,
-      trust: "high",
-      videoNum: 184,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
-    },
-    {
       topic: "movie recommendations and suggestions",
-      growthMultiplier: 56,
+      growthMultiplier: 62,
       trust: "high",
-      videoNum: 288,
+      videoNum: null,
       topCountries: ["GB", "ID", "US", "FR", "PH"],
     },
   ],

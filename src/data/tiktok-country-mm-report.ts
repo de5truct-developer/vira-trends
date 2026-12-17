@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mmCountryReport: TikTokCountryReport = {
   country: "Myanmar",
   countryCode: "MM",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Burmese language serialized movie recaps",
@@ -70,6 +70,15 @@ export const mmCountryReport: TikTokCountryReport = {
       topCountries: ["ID", "US", "MY", "BR"],
     },
     {
+      topic: "summer vacation ending",
+      category: "TikTok's Featured Content",
+      subcategory: "Life Snapshots",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 269,
+      topCountries: ["ID", "PH", "MY", "MM", "US"],
+    },
+    {
       topic: "receive cleaner sound",
       category: "Science and Technology",
       subcategory: "Web Recources Download",
@@ -84,7 +93,7 @@ export const mmCountryReport: TikTokCountryReport = {
       subcategory: "Performance",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 19033,
+      videoNum: 22098,
       topCountries: ["PK", "BD", "ID", "MM"],
     },
     {
@@ -95,15 +104,6 @@ export const mmCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "PH", "VN", "MM"],
-    },
-    {
-      topic: "a shop for kıllers",
-      category: "Local Life",
-      subcategory: "Shopping",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 814,
-      topCountries: ["ID", "PH", "MY", "TH", "MM"],
     },
   ],
   methodologyNote:

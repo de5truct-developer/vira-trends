@@ -14,10 +14,10 @@ export const hobbiesKidsInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-16T11:06:17Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "christmas games and gift ideas for kids",
@@ -74,6 +74,13 @@ export const hobbiesKidsInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 623,
       topCountries: ["PH", "US", "ID", "MY"],
+    },
+    {
+      topic: "spooky baskets for kids",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 410,
+      topCountries: ["US", "PH", "ZA", "CA", "AU"],
     },
     {
       topic: "kids educational toys 3 to 5",

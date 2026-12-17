@@ -14,10 +14,10 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "trombone plastic",
@@ -38,7 +38,7 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 2205,
-      topCountries: ["ID", "US", "VN", "PH", "TH"],
+      topCountries: ["ID", "VN", "PH", "TH", "GB"],
     },
     {
       topic: "love is in the air guitar tutorial",

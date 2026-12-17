@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "jet ski riding and watercraft types",
@@ -27,8 +27,15 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "NG", "PH", "KE"],
     },
     {
+      topic: "AI portrait generation in traditional clothing",
+      growthMultiplier: 168,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["TH", "KR", "LA", "MY"],
+    },
+    {
       topic: "consumer technology product recommendations",
-      growthMultiplier: 67,
+      growthMultiplier: 72,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MM", "PH", "ID", "BD"],
@@ -52,7 +59,7 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
-      topCountries: ["FR", "TR", "ID", "IT", "MY"],
+      topCountries: ["US", "DE", "ID", "FR", "MY"],
     },
     {
       topic: "real diamond light test",
@@ -81,13 +88,6 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 413,
       topCountries: ["US", "RO", "IT", "ES", "GB"],
-    },
-    {
-      topic: "robot nosey",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 610,
-      topCountries: ["ID", "MX", "AR", "CL"],
     },
   ],
   methodologyNote:

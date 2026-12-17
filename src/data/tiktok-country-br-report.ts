@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Outlaw rocker casual",
@@ -31,7 +31,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 377,
       trust: "high",
       videoNum: 1034,
-      topCountries: ["VN", "US", "BR", "FR", "IT"],
+      topCountries: ["VN", "US", "BR", "FR", "GB"],
     },
     {
       topic: "cute cartoon character calendars",
@@ -49,15 +49,6 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 333,
       trust: "high",
       videoNum: 112,
-      topCountries: ["US", "MX", "BR", "PH", "GB"],
-    },
-    {
-      topic: "pusheen calendar",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Other Hobbies",
-      growthMultiplier: 332,
-      trust: "high",
-      videoNum: 168,
       topCountries: ["US", "MX", "BR", "PH", "GB"],
     },
     {
@@ -97,10 +88,19 @@ export const brCountryReport: TikTokCountryReport = {
       topCountries: ["US", "MX", "BR", "GB", "DE"],
     },
     {
+      topic: "travis scott gta 6",
+      category: "ACGN",
+      subcategory: "Games",
+      growthMultiplier: 108,
+      trust: "high",
+      videoNum: 841,
+      topCountries: ["FR", "BR", "GB", "MX", "DE"],
+    },
+    {
       topic: "rook moves and castling in chess",
       category: "Personal Interests and Hobbies",
       subcategory: "Board and Chess/Card Games",
-      growthMultiplier: 111,
+      growthMultiplier: 96,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "BR", "MY"],

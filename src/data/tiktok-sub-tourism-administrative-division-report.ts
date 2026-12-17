@@ -14,10 +14,10 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Chicago parks and nearby attractions",
@@ -34,13 +34,6 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "DE", "PR", "GU", "MP"],
     },
     {
-      topic: "life in Brazilian informal settlements",
-      growthMultiplier: 801,
-      trust: "high",
-      videoNum: 3093,
-      topCountries: ["US", "GB", "SE", "DE", "PH"],
-    },
-    {
       topic: "Lapland travel and tourism",
       growthMultiplier: 447,
       trust: "high",
@@ -49,10 +42,17 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "real and fictional countries and regions",
-      growthMultiplier: 278,
+      growthMultiplier: 283,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
+      topic: "Sudanese identity and culture in Egypt",
+      growthMultiplier: 233,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "CA", "PH", "AU", "DE"],
     },
     {
       topic: "Bogor local food and snacks",
@@ -65,7 +65,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topic: "teen drama characters and relationships",
       growthMultiplier: 133,
       trust: "high",
-      videoNum: 120,
+      videoNum: null,
       topCountries: ["US", "GB", "CA", "BR", "DE"],
     },
     {
@@ -76,18 +76,18 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topCountries: ["FR", "US", "DE", "GB", "PL"],
     },
     {
+      topic: "French city travel and sightseeing guides",
+      growthMultiplier: 94,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["IT", "GB", "BR", "PT", "DZ"],
+    },
+    {
       topic: "millstone meaning and uses",
       growthMultiplier: 92,
       trust: "high",
-      videoNum: 878,
-      topCountries: ["US", "PH", "DE", "CA", "GB"],
-    },
-    {
-      topic: "lesser-known problems behind national reputations",
-      growthMultiplier: 88,
-      trust: "high",
       videoNum: null,
-      topCountries: ["MN", "PH", "ZA", "ID", "KE"],
+      topCountries: ["US", "PH", "DE", "CA", "GB"],
     },
   ],
   methodologyNote:

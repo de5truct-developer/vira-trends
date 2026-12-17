@@ -14,17 +14,17 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "cryptocurrency today",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 8010,
-      topCountries: ["NG", "PK", "ID", "BR", "RU"],
+      topCountries: ["US", "NG", "PR", "PK"],
     },
     {
       topic: "Automated financial trading software development",
@@ -32,6 +32,13 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 156,
       topCountries: ["ZA", "UG", "NG", "KE"],
+    },
+    {
+      topic: "PredictionMarket",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 592,
+      topCountries: ["BR", "US", "IT", "PH", "CA"],
     },
     {
       topic: "how much is 1 bitcoin",
@@ -53,13 +60,6 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 906,
       topCountries: ["US", "NG", "KE", "CA", "GH"],
-    },
-    {
-      topic: "PredictionMarket",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 592,
-      topCountries: ["BR", "US", "IT", "PH", "CA"],
     },
   ],
   methodologyNote:

@@ -14,17 +14,24 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "taylor swift vanity fair",
       growthMultiplier: 6456,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "BR", "CA", "MX"],
+      videoNum: 1179,
+      topCountries: ["US", "GB", "CA", "BR", "MX"],
+    },
+    {
+      topic: "kylie jenner's dad now",
+      growthMultiplier: 2445,
+      trust: "high",
+      videoNum: 1071,
+      topCountries: ["US", "CA", "PH", "MX", "ID"],
     },
     {
       topic: "megan and daniel radcliffe",
@@ -48,13 +55,6 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
-      topic: "kylie jenner's dad now",
-      growthMultiplier: 443,
-      trust: "high",
-      videoNum: 1071,
-      topCountries: ["US", "CA", "PH", "ID", "MX"],
-    },
-    {
       topic: "jensen huang and wife",
       growthMultiplier: 269,
       trust: "high",
@@ -70,7 +70,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
     },
     {
       topic: "actual footage of kelly ripa and meghan markle interview",
-      growthMultiplier: 26,
+      growthMultiplier: 22,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "ZA", "CA", "PH"],

@@ -14,10 +14,10 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "scary and horror content",
@@ -28,7 +28,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
     },
     {
       topic: "my creepypasta",
-      growthMultiplier: 11,
+      growthMultiplier: 13,
       trust: "high",
       videoNum: 942,
       topCountries: ["MX", "AR", "CL", "BR"],
@@ -48,13 +48,6 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       topCountries: ["GB", "BR", "PH", "ID", "MX"],
     },
     {
-      topic: "lucille and raoul",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 229,
-      topCountries: ["US", "PH", "MX", "CA", "AU"],
-    },
-    {
       topic: "aita reddit story",
       growthMultiplier: 1,
       trust: "high",
@@ -65,8 +58,15 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       topic: "born to be forced to be",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 672,
+      videoNum: 678,
       topCountries: ["ID", "PH", "MY", "US", "VN"],
+    },
+    {
+      topic: "lucille and raoul",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 229,
+      topCountries: ["US", "PH", "MX", "CA", "AU"],
     },
     {
       topic: "be careful of my heart",
@@ -79,7 +79,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       topic: "police officer video series episodes",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: 462,
+      videoNum: null,
       topCountries: ["IQ", "SA", "EG", "IL"],
     },
     {

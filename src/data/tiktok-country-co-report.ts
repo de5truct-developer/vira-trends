@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const coCountryReport: TikTokCountryReport = {
   country: "Colombia",
   countryCode: "CO",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -22,7 +22,7 @@ export const coCountryReport: TikTokCountryReport = {
       growthMultiplier: 211,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "GT", "US", "PE", "CO"],
+      topCountries: ["MX", "US", "GT", "PE", "CO"],
     },
     {
       topic: "pink toned hair color inspiration",
@@ -110,6 +110,6 @@ export const coCountryReport: TikTokCountryReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "La Llorona sightings and folklore",
-    audience: "male 18-24, Mexico (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "swimming pool attractions and viral clips",
@@ -65,7 +65,7 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topic: "celebrity candid video moments",
       growthMultiplier: 438,
       trust: "high",
-      videoNum: 490,
+      videoNum: null,
       topCountries: ["US", "NL", "GB", "RO", "SE"],
     },
     {
@@ -76,18 +76,18 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "CO", "AR", "PE", "VE"],
     },
     {
-      topic: "Metal tube door design inspiration",
-      growthMultiplier: 264,
+      topic: "summer lakeside living and getaways",
+      growthMultiplier: 271,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "US", "PL", "DE", "NL"],
+      topCountries: ["US", "GB", "ZA", "CA", "AU"],
     },
     {
-      topic: "houses built into hillsides",
-      growthMultiplier: 227,
+      topic: "lakeside vacation home inspiration",
+      growthMultiplier: 270,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "ID", "MY", "CA"],
+      topCountries: ["US", "ZA", "CA", "GB", "AU"],
     },
   ],
   methodologyNote:

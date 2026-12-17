@@ -14,11 +14,18 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
+    {
+      topic: "wedding vow inspiration and examples",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "CA", "PH", "VN"],
+    },
     {
       topic: "james new girlfriend",
       growthMultiplier: 14,
@@ -82,18 +89,11 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       videoNum: 269,
       topCountries: ["AU", "CA", "ZA", "PH"],
     },
-    {
-      topic: "Thank u baby",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 884,
-      topCountries: ["US", "ZA", "AU", "CA", "GB"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "james new girlfriend",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "wedding vow inspiration and examples",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

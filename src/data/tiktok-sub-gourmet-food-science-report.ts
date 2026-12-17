@@ -14,10 +14,10 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "eating eggs late at night",
@@ -59,7 +59,7 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 7,
       trust: "high",
       videoNum: 1015,
-      topCountries: ["ZA", "PH", "KE", "GB"],
+      topCountries: ["ZA", "US", "PH", "KE"],
     },
     {
       topic: "golden milk benefits",
@@ -69,11 +69,11 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ET", "ZA", "SO", "KE", "SE"],
     },
     {
-      topic: "egg dyeing symbolism",
+      topic: "dry ice and freeze drying",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "AU", "CA", "NZ", "TH"],
+      topCountries: ["US", "PH", "MY", "ID", "MM"],
     },
     {
       topic: "dry ices",
@@ -83,11 +83,11 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "ID", "MM"],
     },
     {
-      topic: "dry ice and freeze drying",
+      topic: "chicken vitamins and supplements",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "MM"],
+      videoNum: 648,
+      topCountries: ["PH", "KE", "UG", "NG"],
     },
   ],
   methodologyNote:

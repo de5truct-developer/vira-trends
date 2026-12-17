@@ -10,19 +10,19 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const usCountryReport: TikTokCountryReport = {
   country: "United States",
   countryCode: "US",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
-      topic: "cahills crossing australia",
+      topic: "bentley limousine",
       category: "Vehicles & Transportation",
-      subcategory: "Traffic Place Names",
-      growthMultiplier: 12537,
+      subcategory: "Transport Equipment",
+      growthMultiplier: 11301,
       trust: "high",
-      videoNum: 1012,
-      topCountries: ["US", "AU", "PR", "CA"],
+      videoNum: 682,
+      topCountries: ["US", "ID", "PH", "BR", "TH"],
     },
     {
       topic: "memes about waiting for fast food",
@@ -31,7 +31,7 @@ export const usCountryReport: TikTokCountryReport = {
       growthMultiplier: 8851,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "CA"],
+      topCountries: ["US", "GB", "PR", "GU"],
     },
     {
       topic: "satisfying clay cracking videos and tutorials",
@@ -43,15 +43,6 @@ export const usCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "ZA", "PK"],
     },
     {
-      topic: "TikTok Shop products, deals and creator tools",
-      category: "Science and Technology",
-      subcategory: "Software",
-      growthMultiplier: 8071,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "SG", "PK"],
-    },
-    {
       topic: "Cybertruck 2019 metal ball test",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
@@ -59,6 +50,15 @@ export const usCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US"],
+    },
+    {
+      topic: "TikTok Shop products, deals and creator tools",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 5229,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "SG", "PK"],
     },
     {
       topic: "Oreo cookie snack trends",
@@ -76,7 +76,7 @@ export const usCountryReport: TikTokCountryReport = {
       growthMultiplier: 4227,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "ID", "CA", "PH"],
+      topCountries: ["US", "PR", "ID", "PH", "CA"],
     },
     {
       topic: "birth month food trend content",
@@ -85,7 +85,7 @@ export const usCountryReport: TikTokCountryReport = {
       growthMultiplier: 4100,
       trust: "high",
       videoNum: 377,
-      topCountries: ["US", "PH", "ZA", "AU"],
+      topCountries: ["US", "PH", "ZA", "PR"],
     },
     {
       topic: "comedy film hotel settings and scenes",
@@ -93,7 +93,7 @@ export const usCountryReport: TikTokCountryReport = {
       subcategory: "Tourism Service",
       growthMultiplier: 3879,
       trust: "high",
-      videoNum: 156,
+      videoNum: null,
       topCountries: ["US", "PR", "GU", "AS"],
     },
     {
@@ -109,7 +109,7 @@ export const usCountryReport: TikTokCountryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "cahills crossing australia",
-    audience: "female 25-34, United States of America (dominant segment, snapshot at collection date)",
+    topic: "bentley limousine",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

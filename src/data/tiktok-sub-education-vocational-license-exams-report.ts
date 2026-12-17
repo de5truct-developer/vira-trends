@@ -14,18 +14,11 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
-    {
-      topic: "English test preparation and practice",
-      growthMultiplier: 550,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA"],
-    },
     {
       topic: "international relations degree information",
       growthMultiplier: 247,
@@ -58,21 +51,21 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topic: "language proficiency exam preparation and registration",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 467,
+      videoNum: null,
       topCountries: ["PH", "FR", "MX", "KH", "MM"],
-    },
-    {
-      topic: "best self-review tips for let 2026",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 273,
-      topCountries: ["US", "ID", "DE", "SE", "FR"],
     },
     {
       topic: "study drills that help in let 2026",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
+      topCountries: ["US", "ID", "DE", "SE", "FR"],
+    },
+    {
+      topic: "best self-review tips for let 2026",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 273,
       topCountries: ["US", "ID", "DE", "SE", "FR"],
     },
     {
@@ -89,11 +82,18 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       videoNum: null,
       topCountries: ["PH", "US", "AE", "SA"],
     },
+    {
+      topic: "anime character inspired ring merchandise",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["DE", "GB", "PH", "PE", "AT"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "English test preparation and practice",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "international relations degree information",
+    audience: "female 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

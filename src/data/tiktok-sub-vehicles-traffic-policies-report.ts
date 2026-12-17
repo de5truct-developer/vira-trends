@@ -14,10 +14,10 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "fl new license plate",
@@ -80,7 +80,7 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 583,
-      topCountries: ["GB", "ID", "PH", "SA", "CA"],
+      topCountries: ["GB", "US", "ID", "PH", "SA"],
     },
     {
       topic: "who pays the price of fuel hikes",

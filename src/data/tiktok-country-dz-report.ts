@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const dzCountryReport: TikTokCountryReport = {
   country: "Algeria",
   countryCode: "DZ",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "Quick core finisher for home workouts",
@@ -32,6 +32,15 @@ export const dzCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["DZ", "MA", "TN", "BR"],
+    },
+    {
+      topic: "dcc memories turned into decor",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Other Hobbies",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "ET", "DZ", "MA", "EG"],
     },
     {
       topic: "leg and knee drills for dancers",
@@ -95,15 +104,6 @@ export const dzCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ET", "EG", "NP", "ZA"],
-    },
-    {
-      topic: "Winter travel spots with snow",
-      category: "Tourism",
-      subcategory: "Tourist Guide",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 148,
-      topCountries: ["SA", "IQ", "US", "DZ", "BD"],
     },
   ],
   methodologyNote:

@@ -14,23 +14,23 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "flaming steak social media trend",
       growthMultiplier: 7792,
       trust: "high",
-      videoNum: 58751,
+      videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
       topic: "romantic steak text trend",
       growthMultiplier: 7785,
       trust: "high",
-      videoNum: null,
+      videoNum: 783,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -49,7 +49,7 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "viral fire steak social media trend",
-      growthMultiplier: 6045,
+      growthMultiplier: 5849,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW"],
@@ -58,7 +58,7 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
       topic: "brownie batter preparation videos",
       growthMultiplier: 5417,
       trust: "high",
-      videoNum: 1136,
+      videoNum: null,
       topCountries: ["US", "AU", "PR", "CA", "SA"],
     },
     {

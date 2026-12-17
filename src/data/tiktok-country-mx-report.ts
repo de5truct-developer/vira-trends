@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mxCountryReport: TikTokCountryReport = {
   country: "Mexico",
   countryCode: "MX",
-  computedAt: "2026-12-15T12:27:25Z",
+  computedAt: "2026-12-16T11:06:17Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -22,7 +22,7 @@ export const mxCountryReport: TikTokCountryReport = {
       growthMultiplier: 1424,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "GT", "US", "PE", "CO"],
+      topCountries: ["MX", "US", "GT", "PE", "CO"],
     },
     {
       topic: "Suzuki car and motorcycle model overviews",
@@ -79,15 +79,6 @@ export const mxCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
-      topic: "Burger King Snoopy promotion items",
-      category: "Gourmet",
-      subcategory: "Offline Catering",
-      growthMultiplier: 171,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "PE", "GT", "BO"],
-    },
-    {
       topic: "who's my type",
       category: "Relationship and Psychology",
       subcategory: "Relationship Knowledge",
@@ -97,19 +88,28 @@ export const mxCountryReport: TikTokCountryReport = {
       topCountries: ["US", "PH", "MX", "ID", "MY"],
     },
     {
-      topic: "Burger King advertising characters",
-      category: "Gourmet",
-      subcategory: "Offline Catering",
-      growthMultiplier: 152,
+      topic: "jeans styles and brand collections",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 148,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "PE", "GT", "BO"],
+      topCountries: ["US", "ID", "MX", "ES", "PH"],
+    },
+    {
+      topic: "Celebrity fashion brand campaign appearances",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 145,
+      trust: "high",
+      videoNum: 164,
+      topCountries: ["US", "MX", "TR", "ID", "BR"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "La Llorona sightings and folklore",
-    audience: "male 18-24, Mexico (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };
