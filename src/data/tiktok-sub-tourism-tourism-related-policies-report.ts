@@ -14,17 +14,17 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "travel safety and insurance guidance",
       growthMultiplier: 33,
       trust: "high",
       videoNum: 838,
-      topCountries: ["PH", "US", "MY", "AU", "ID"],
+      topCountries: ["PH", "MY", "US", "AU", "ID"],
     },
     {
       topic: "best passports by global ranking",
@@ -83,11 +83,11 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["NG", "KE", "US", "ZA", "PH"],
     },
     {
-      topic: "Caribbean citizenship by investment passports",
+      topic: "restrictions",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["NG", "PH", "AE", "KE", "EG"],
+      videoNum: 702,
+      topCountries: ["US", "PH", "BR", "ZA", "MX"],
     },
   ],
   methodologyNote:

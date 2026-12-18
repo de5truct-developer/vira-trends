@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const musicReport: TikTokReport = {
   category: "Music",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "trombone plastic",
@@ -36,7 +36,7 @@ export const musicReport: TikTokReport = {
       subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 981,
+      videoNum: 1003,
       topCountries: ["US", "ID", "PH", "ZA"],
     },
     {
@@ -46,6 +46,14 @@ export const musicReport: TikTokReport = {
       trust: "high",
       videoNum: 125526,
       topCountries: ["MM", "ID", "BR", "US"],
+    },
+    {
+      topic: "RussianSongs",
+      subcategory: "Music Recommendations",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1146,
+      topCountries: ["DE", "RU", "TR", "GB", "PH"],
     },
     {
       topic: "WindowsDown",
@@ -68,7 +76,7 @@ export const musicReport: TikTokReport = {
       subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 364,
+      videoNum: 410,
       topCountries: ["US", "BR", "MX", "CA", "AR"],
     },
     {
@@ -86,14 +94,6 @@ export const musicReport: TikTokReport = {
       trust: "high",
       videoNum: 100,
       topCountries: ["US", "AU", "CA", "ZA", "GB"],
-    },
-    {
-      topic: "ClassicRock",
-      subcategory: "Music Recommendations",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1095,
-      topCountries: ["BR", "ID", "MX", "PH"],
     },
   ],
   methodologyNote:

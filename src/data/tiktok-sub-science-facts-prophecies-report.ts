@@ -14,10 +14,10 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Predictions of when Earth will end",
@@ -52,7 +52,7 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: 2153,
-      topCountries: ["GB", "IE", "US", "MM", "DE"],
+      topCountries: ["GB", "US", "IE", "MM", "DE"],
     },
     {
       topic: "doomsday predictions and their explanations",
@@ -66,7 +66,7 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI"],
+      topCountries: ["US", "PR", "AS", "MP"],
     },
     {
       topic: "predictions and speculation for 2028",

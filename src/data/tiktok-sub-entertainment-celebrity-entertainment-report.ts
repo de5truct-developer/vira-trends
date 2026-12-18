@@ -14,18 +14,11 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
-    {
-      topic: "taylor swift vanity fair",
-      growthMultiplier: 6456,
-      trust: "high",
-      videoNum: 1179,
-      topCountries: ["US", "GB", "CA", "BR", "MX"],
-    },
     {
       topic: "kylie jenner's dad now",
       growthMultiplier: 2445,
@@ -38,7 +31,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       growthMultiplier: 842,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "FR", "BR", "ZA"],
+      topCountries: ["US", "GB", "FR", "ZA", "BR"],
     },
     {
       topic: "mckenna grace eenie meenie",
@@ -51,7 +44,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topic: "hailey bieber interview",
       growthMultiplier: 772,
       trust: "high",
-      videoNum: 17209,
+      videoNum: 16940,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -80,20 +73,27 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       growthMultiplier: 20,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "CA", "TH"],
+      topCountries: ["US", "PR", "GU", "AU"],
     },
     {
       topic: "olivia rodrigo stage incident",
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "SE"],
+      topCountries: ["US", "GB", "PH", "DE", "SE"],
+    },
+    {
+      topic: "mckenna grace parents",
+      growthMultiplier: 18,
+      trust: "high",
+      videoNum: 466,
+      topCountries: ["US", "PH", "CA", "ID", "GB"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "taylor swift vanity fair",
+    topic: "kylie jenner's dad now",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

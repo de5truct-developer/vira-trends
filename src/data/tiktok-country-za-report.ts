@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const zaCountryReport: TikTokCountryReport = {
   country: "South Africa",
   countryCode: "ZA",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Vegan food options in Turkey",
@@ -43,6 +43,15 @@ export const zaCountryReport: TikTokCountryReport = {
       topCountries: ["US", "ID", "GB", "PH", "ZA"],
     },
     {
+      topic: "TikTok profile and community customization",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 243,
+      trust: "high",
+      videoNum: 728,
+      topCountries: ["US", "PH", "GB", "PK", "ZA"],
+    },
+    {
       topic: "dingo animal definition and meaning",
       category: "Science Knowledge",
       subcategory: "Biology Knowledge",
@@ -58,7 +67,7 @@ export const zaCountryReport: TikTokCountryReport = {
       growthMultiplier: 155,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "ZA", "NG", "LK"],
+      topCountries: ["PH", "US", "ZA", "NG"],
     },
     {
       topic: "features fans want in football games",
@@ -88,22 +97,13 @@ export const zaCountryReport: TikTokCountryReport = {
       topCountries: ["ZA", "NG", "CA", "KE"],
     },
     {
-      topic: "Puma Speedcat styles prices reviews",
+      topic: "Puma Speedcat shoe models and prices",
       category: "Personal Interests and Hobbies",
       subcategory: "Gardening and Pet",
-      growthMultiplier: 111,
+      growthMultiplier: 112,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "ID", "PH"],
-    },
-    {
-      topic: "Puma Speedcat shoes and variants",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Gardening and Pet",
-      growthMultiplier: 111,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "ID", "PH"],
+      topCountries: ["ZA", "ID", "US", "PH"],
     },
   ],
   methodologyNote:

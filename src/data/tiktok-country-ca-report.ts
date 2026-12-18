@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const caCountryReport: TikTokCountryReport = {
   country: "Canada",
   countryCode: "CA",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -25,13 +25,13 @@ export const caCountryReport: TikTokCountryReport = {
       topCountries: ["US", "CA", "PH", "AU", "SA"],
     },
     {
-      topic: "ma drew hit me again no he didn't",
-      category: "TikTok's Featured Content",
-      subcategory: "Trends/Challenges",
-      growthMultiplier: 260,
+      topic: "Is an all-inclusive trip worth it",
+      category: "Tourism",
+      subcategory: "Tourism Service",
+      growthMultiplier: 131,
       trust: "high",
-      videoNum: 1750,
-      topCountries: ["US", "PH", "GB", "AU", "CA"],
+      videoNum: null,
+      topCountries: ["GB", "CA", "AU", "DE", "PH"],
     },
     {
       topic: "AI interview preparation and assistance",
@@ -41,6 +41,15 @@ export const caCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
+    },
+    {
+      topic: "painting the female experience",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Art related Interests",
+      growthMultiplier: 126,
+      trust: "high",
+      videoNum: 124,
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
       topic: "Christmas advent calendars and games",
@@ -66,17 +75,8 @@ export const caCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 85,
       trust: "high",
-      videoNum: null,
+      videoNum: 346,
       topCountries: ["US", "GB", "PL", "ZA", "IT"],
-    },
-    {
-      topic: "straight-leg denim styles and inspiration",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 80,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "IT", "GB", "CA", "RO"],
     },
     {
       topic: "elementary school classrooms and photos",
@@ -94,7 +94,7 @@ export const caCountryReport: TikTokCountryReport = {
       growthMultiplier: 75,
       trust: "high",
       videoNum: 241,
-      topCountries: ["US", "CA", "AU", "GB", "PH"],
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
       topic: "princess pose references and ideas",
@@ -103,7 +103,7 @@ export const caCountryReport: TikTokCountryReport = {
       growthMultiplier: 75,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "PH"],
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
   ],
   methodologyNote:

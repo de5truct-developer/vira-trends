@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "K-Pop Random Dance Challenge",
@@ -52,13 +52,22 @@ export const thCountryReport: TikTokCountryReport = {
       topCountries: ["ID", "PH", "MY", "ZA", "TH"],
     },
     {
+      topic: "how to join social media trends",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 42,
+      trust: "high",
+      videoNum: 2927,
+      topCountries: ["MM", "TH", "JP", "MY", "SG"],
+    },
+    {
       topic: "soda filled swimming pool experiments",
       category: "Household",
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 31,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ZA", "NG", "TH", "MY"],
+      topCountries: ["PH", "ZA", "NG", "TH", "GH"],
     },
     {
       topic: "Thai academic and traditional clothing",
@@ -76,7 +85,7 @@ export const thCountryReport: TikTokCountryReport = {
       growthMultiplier: 20,
       trust: "high",
       videoNum: 814,
-      topCountries: ["ID", "PH", "MY", "TH", "MM"],
+      topCountries: ["ID", "PH", "MY", "TH", "TR"],
     },
     {
       topic: "Disney sea",
@@ -86,15 +95,6 @@ export const thCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 971,
       topCountries: ["TH", "PH", "MX", "AU", "JP"],
-    },
-    {
-      topic: "celebrity schooling and educational background",
-      category: "Education",
-      subcategory: "Campus Life",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "VN", "TH", "ID", "BR"],
     },
     {
       topic: "Golden Mount temple fair information",

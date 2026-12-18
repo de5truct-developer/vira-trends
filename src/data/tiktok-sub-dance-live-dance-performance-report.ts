@@ -14,10 +14,10 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "pop-up live music performances",
@@ -38,14 +38,14 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 132,
-      topCountries: ["MY", "US", "ID", "BR", "PH"],
+      topCountries: ["US", "MY", "ID", "BR", "PH"],
     },
     {
       topic: "Snoop Dogg Super Bowl C-Walk performance",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "GB", "FR", "DE", "CA"],
+      topCountries: ["PH", "GB", "FR", "CA", "ZA"],
     },
     {
       topic: "kpop school performance",
@@ -76,18 +76,18 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "FR", "BR", "PH", "ES"],
     },
     {
-      topic: "Omarion dance performances",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "ZA", "NG", "AU"],
-    },
-    {
       topic: "majorette live",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 350,
       topCountries: ["PH", "TT", "JM", "CI", "CG"],
+    },
+    {
+      topic: "Gabriela dance performance",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 438,
+      topCountries: ["PH", "ZA", "US", "ID"],
     },
   ],
   methodologyNote:

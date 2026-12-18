@@ -14,10 +14,10 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "video game character jiggle physics",
@@ -37,7 +37,7 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topic: "wordlist",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 482,
+      videoNum: 503,
       topCountries: ["TR", "VN", "AZ", "PH", "US"],
     },
     {
@@ -62,13 +62,6 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "NG", "ET", "PH", "CA"],
     },
     {
-      topic: "online business follower growth tutorials",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 855,
-      topCountries: ["ZA", "ET", "NG", "PH", "KE"],
-    },
-    {
       topic: "Online tutoring services and enrollment",
       growthMultiplier: 1,
       trust: "high",
@@ -81,6 +74,13 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 409,
       topCountries: ["ZA", "NG", "ET", "PH", "CA"],
+    },
+    {
+      topic: "online business follower growth tutorials",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 855,
+      topCountries: ["ZA", "ET", "NG", "PH", "KE"],
     },
     {
       topic: "Thông tin mã mời trên Noti",

@@ -14,17 +14,17 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "cruise ship employment opportunities",
       growthMultiplier: 1837,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "NG", "GB", "ID", "CA"],
+      videoNum: 297,
+      topCountries: ["US", "NG", "GB", "PH", "ID"],
     },
     {
       topic: "creator career development programs",
@@ -41,11 +41,18 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "JM", "CA"],
     },
     {
+      topic: "ideal career aspirations and opportunities",
+      growthMultiplier: 1069,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "VN", "DE", "PH", "NL"],
+    },
+    {
       topic: "nursing home information",
       growthMultiplier: 558,
       trust: "high",
       videoNum: null,
-      topCountries: ["KE", "ZA", "PH", "US", "GB"],
+      topCountries: ["US", "KE", "ZA", "PH", "GB"],
     },
     {
       topic: "delivery driver criminal case coverage",
@@ -66,7 +73,7 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 438,
       trust: "high",
       videoNum: 4377,
-      topCountries: ["VN", "US", "PH", "ID", "MX"],
+      topCountries: ["VN", "US", "PH", "MX", "ID"],
     },
     {
       topic: "motivational quotes for manual workers",
@@ -77,13 +84,6 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "airline cabin crew careers and recruitment",
-      growthMultiplier: 228,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "ID"],
-    },
-    {
-      topic: "Emirates cabin crew careers",
       growthMultiplier: 228,
       trust: "high",
       videoNum: null,

@@ -14,17 +14,17 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "step by step DIY project tutorials",
       growthMultiplier: 1792,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PK", "ID", "BD"],
+      topCountries: ["US", "PK", "BD", "ID"],
     },
     {
       topic: "DIY project tutorial parts",
@@ -65,7 +65,7 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topic: "step-by-step DIY craft projects",
       growthMultiplier: 175,
       trust: "high",
-      videoNum: null,
+      videoNum: 334,
       topCountries: ["US", "PK", "BD", "ID"],
     },
     {

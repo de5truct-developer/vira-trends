@@ -14,24 +14,24 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "gym and recreation center locations",
-      growthMultiplier: 4544,
+      growthMultiplier: 4541,
       trust: "high",
       videoNum: 700,
       topCountries: ["FR", "GB", "DE", "IT", "PL"],
     },
     {
       topic: "HYROX training and competition preparation",
-      growthMultiplier: 2249,
+      growthMultiplier: 2250,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "DE", "PL", "GB", "AT"],
+      topCountries: ["US", "DE", "GB", "PL", "AT"],
     },
     {
       topic: "handgrip strength test result evaluation",
@@ -42,7 +42,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "back extension exercises and technique",
-      growthMultiplier: 1602,
+      growthMultiplier: 1539,
       trust: "high",
       videoNum: 537,
       topCountries: ["US", "PR", "SA", "PH", "GU"],
@@ -94,6 +94,6 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "gym and recreation center locations",
-    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    audience: "female 18-24, France (dominant segment, snapshot at collection date)",
   },
 };

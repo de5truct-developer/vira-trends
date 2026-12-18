@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "gta 6 night club",
@@ -22,7 +22,16 @@ export const egCountryReport: TikTokCountryReport = {
       growthMultiplier: 72,
       trust: "high",
       videoNum: 477,
-      topCountries: ["IT", "US", "FR", "IQ", "EG"],
+      topCountries: ["IT", "US", "FR", "ID", "EG"],
+    },
+    {
+      topic: "Useful english phrases at a coffee shop",
+      category: "Education",
+      subcategory: "Language Learning",
+      growthMultiplier: 56,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["EG", "LY", "SA", "YE"],
     },
     {
       topic: "Diamond ring cuts, settings and carat sizes",
@@ -95,15 +104,6 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 348,
       topCountries: ["EG", "SA", "AE", "ET"],
-    },
-    {
-      topic: "quran verses for me",
-      category: "Culture",
-      subcategory: "Religion",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 1171,
-      topCountries: ["PK", "MY", "ID", "EG"],
     },
   ],
   methodologyNote:

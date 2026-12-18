@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "social media streaks with romantic interests",
@@ -29,7 +29,7 @@ export const relationshipsReport: TikTokReport = {
       growthMultiplier: 65,
       trust: "high",
       videoNum: null,
-      topCountries: ["ES", "US", "CL", "MX", "CO"],
+      topCountries: ["ES", "CL", "MX", "CO", "VE"],
     },
     {
       topic: "gift exchange ideas for gatherings",
@@ -37,7 +37,15 @@ export const relationshipsReport: TikTokReport = {
       growthMultiplier: 60,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "MX", "MY"],
+      topCountries: ["PH", "US", "ID", "TH"],
+    },
+    {
+      topic: "confessing feelings to a crush",
+      subcategory: "Relationship Knowledge",
+      growthMultiplier: 54,
+      trust: "high",
+      videoNum: 1038,
+      topCountries: ["PH", "ZA", "MY", "CA"],
     },
     {
       topic: "holiday gift swapping ideas among friends",
@@ -64,6 +72,14 @@ export const relationshipsReport: TikTokReport = {
       topCountries: ["MX", "AR", "PE", "PH", "CO"],
     },
     {
+      topic: "happy sabbath quotes",
+      subcategory: "Emotional Phrase",
+      growthMultiplier: 27,
+      trust: "high",
+      videoNum: 538,
+      topCountries: ["JM", "KE", "ZA", "PH"],
+    },
+    {
       topic: "making new friends and social connections",
       subcategory: "Relationship Knowledge",
       growthMultiplier: 20,
@@ -77,23 +93,7 @@ export const relationshipsReport: TikTokReport = {
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
-      topCountries: ["PE", "MX", "EC", "VE", "JP"],
-    },
-    {
-      topic: "how 99 of my decisions are made",
-      subcategory: "Emotional Phrase",
-      growthMultiplier: 17,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "US", "KE", "NG"],
-    },
-    {
-      topic: "wedding vow inspiration and examples",
-      subcategory: "Other Relationship Contents",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "CA", "PH", "VN"],
+      topCountries: ["PE", "EC", "MX", "VE", "CL"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "online money making methods",
@@ -38,6 +38,14 @@ export const financeReport: TikTokReport = {
       trust: "high",
       videoNum: 680,
       topCountries: ["US", "CA", "AU", "ZA", "NZ"],
+    },
+    {
+      topic: "income generation and monetization",
+      subcategory: "Financial Pan Knowledge",
+      growthMultiplier: 67,
+      trust: "high",
+      videoNum: 764,
+      topCountries: ["MX", "PE", "CO", "CL", "AR"],
     },
     {
       topic: "trading account types and setup",
@@ -68,7 +76,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 22,
       trust: "high",
-      videoNum: null,
+      videoNum: 213,
       topCountries: ["US", "AU", "MY", "PH", "ZA"],
     },
     {
@@ -76,7 +84,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: null,
+      videoNum: 100,
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
     },
     {
@@ -84,16 +92,8 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 533,
+      videoNum: 582,
       topCountries: ["ET", "MX", "PE", "CO", "AR"],
-    },
-    {
-      topic: "in-game wealth accumulation strategies",
-      subcategory: "Games",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 128,
-      topCountries: ["US", "PH", "ID", "VN", "KH"],
     },
   ],
   methodologyNote:

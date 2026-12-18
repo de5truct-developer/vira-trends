@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mxCountryReport: TikTokCountryReport = {
   country: "Mexico",
   countryCode: "MX",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -31,7 +31,7 @@ export const mxCountryReport: TikTokCountryReport = {
       growthMultiplier: 728,
       trust: "high",
       videoNum: 361,
-      topCountries: ["US", "MX", "ES", "ID", "CL"],
+      topCountries: ["US", "MX", "ES", "CL", "ID"],
     },
     {
       topic: "Thanksgiving celebrations with friends",
@@ -82,10 +82,19 @@ export const mxCountryReport: TikTokCountryReport = {
       topic: "who's my type",
       category: "Relationship and Psychology",
       subcategory: "Relationship Knowledge",
-      growthMultiplier: 165,
+      growthMultiplier: 195,
       trust: "high",
       videoNum: 921,
-      topCountries: ["US", "PH", "MX", "ID", "MY"],
+      topCountries: ["US", "PH", "MX", "AR", "CA"],
+    },
+    {
+      topic: "Videos de creadoras de contenido bailando",
+      category: "Dance",
+      subcategory: "Other Dance Content",
+      growthMultiplier: 179,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "PE", "EC", "AR"],
     },
     {
       topic: "jeans styles and brand collections",
@@ -94,16 +103,7 @@ export const mxCountryReport: TikTokCountryReport = {
       growthMultiplier: 148,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "ES", "PH"],
-    },
-    {
-      topic: "Celebrity fashion brand campaign appearances",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 145,
-      trust: "high",
-      videoNum: 164,
-      topCountries: ["US", "MX", "TR", "ID", "BR"],
+      topCountries: ["US", "ID", "MX", "ZA", "PH"],
     },
   ],
   methodologyNote:

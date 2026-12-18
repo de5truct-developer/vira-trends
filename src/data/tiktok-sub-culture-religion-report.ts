@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "what we waited for has come to pass",
@@ -79,7 +79,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "daily prayers and devotions",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 658,
+      videoNum: 664,
       topCountries: ["ZA", "PH", "NG", "UG", "GH"],
     },
     {

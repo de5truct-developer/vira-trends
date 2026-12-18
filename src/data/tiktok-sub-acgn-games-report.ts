@@ -14,10 +14,10 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -28,21 +28,21 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "GTA 6 preorder and release updates",
-      growthMultiplier: 7439,
+      growthMultiplier: 7167,
       trust: "high",
-      videoNum: null,
+      videoNum: 390,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
       topic: "GTA 6 release and editions",
       growthMultiplier: 6930,
       trust: "high",
-      videoNum: null,
+      videoNum: 6627,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
       topic: "Franklin and Lamar scene clips",
-      growthMultiplier: 3242,
+      growthMultiplier: 3550,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "IT", "DE", "MX"],
@@ -59,7 +59,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2064,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PR", "PH", "CA"],
+      topCountries: ["US", "ID", "PR", "PH"],
     },
     {
       topic: "TikTok profile graphics and design inspiration",
@@ -72,7 +72,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topic: "GTA 6 comedy and humorous gameplay clips",
       growthMultiplier: 1398,
       trust: "high",
-      videoNum: null,
+      videoNum: 997,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
@@ -83,11 +83,11 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "BR", "GB", "DE"],
     },
     {
-      topic: "ball kicking simulator gameplay",
-      growthMultiplier: 323,
+      topic: "Grand Theft Auto character interaction scenes",
+      growthMultiplier: 285,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
+      topCountries: ["US", "GB", "IT", "DE", "MX"],
     },
   ],
   methodologyNote:

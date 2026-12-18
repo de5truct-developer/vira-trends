@@ -14,17 +14,17 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "gift exchange ideas for gatherings",
       growthMultiplier: 60,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "MX", "MY"],
+      topCountries: ["PH", "US", "ID", "TH"],
     },
     {
       topic: "holiday gift swapping ideas among friends",
@@ -45,7 +45,7 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
-      topCountries: ["PE", "MX", "EC", "VE", "JP"],
+      topCountries: ["PE", "EC", "MX", "VE", "CL"],
     },
     {
       topic: "gift ideas for boyfriend and husband",
@@ -59,7 +59,7 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 8,
       trust: "high",
       videoNum: 180,
-      topCountries: ["US", "CA", "AU", "PH", "NZ"],
+      topCountries: ["US", "CA", "AU", "NZ", "PH"],
     },
     {
       topic: "20 favorite things gift",
@@ -87,7 +87,7 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: 308,
-      topCountries: ["US", "AU", "CA", "PR"],
+      topCountries: ["US", "AU", "CA", "NZ", "PR"],
     },
   ],
   methodologyNote:

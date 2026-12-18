@@ -14,10 +14,10 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "funny viral meme clips",
@@ -37,7 +37,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "ComedyVideos",
       growthMultiplier: 7,
       trust: "high",
-      videoNum: 22098,
+      videoNum: 19757,
       topCountries: ["PK", "BD", "ID", "MM"],
     },
     {
@@ -59,7 +59,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 12454,
-      topCountries: ["PK", "KH", "ID", "SN"],
+      topCountries: ["PK", "KH", "SN", "ID"],
     },
     {
       topic: "funny video part and 2 and 3 and 4",
@@ -79,7 +79,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topic: "Lipsyncs",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 40886,
+      videoNum: 41049,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {

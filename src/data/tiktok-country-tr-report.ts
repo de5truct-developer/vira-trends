@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const trCountryReport: TikTokCountryReport = {
   country: "Turkey",
   countryCode: "TR",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Best coffee drinks to try at cafes",
@@ -25,21 +25,21 @@ export const trCountryReport: TikTokCountryReport = {
       topCountries: ["VN", "TR", "ID", "US"],
     },
     {
-      topic: "my favorite cafe drink this week",
-      category: "Gourmet",
-      subcategory: "Offline Catering",
-      growthMultiplier: 73,
-      trust: "high",
-      videoNum: 466,
-      topCountries: ["VN", "TR", "ID", "PH"],
-    },
-    {
       topic: "cozy morning routine with coffee",
       category: "Gourmet",
       subcategory: "Food Tutorials",
       growthMultiplier: 73,
       trust: "high",
       videoNum: 750,
+      topCountries: ["VN", "TR", "ID", "PH"],
+    },
+    {
+      topic: "my favorite cafe drink this week",
+      category: "Gourmet",
+      subcategory: "Offline Catering",
+      growthMultiplier: 73,
+      trust: "high",
+      videoNum: 466,
       topCountries: ["VN", "TR", "ID", "PH"],
     },
     {
@@ -97,13 +97,13 @@ export const trCountryReport: TikTokCountryReport = {
       topCountries: ["US", "TR", "MX", "PH", "CA"],
     },
     {
-      topic: "sydney sweeney workout",
+      topic: "TikTok For You discovery",
       category: "Sports",
-      subcategory: "Fitness",
-      growthMultiplier: 15,
+      subcategory: "Physical Sports",
+      growthMultiplier: 12,
       trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "VN", "ID", "TR", "PH"],
+      videoNum: 1166,
+      topCountries: ["TR", "MM", "ID", "BR", "TH"],
     },
   ],
   methodologyNote:

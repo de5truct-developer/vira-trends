@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const frCountryReport: TikTokCountryReport = {
   country: "France",
   countryCode: "FR",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "travis scott gta 6",
@@ -31,7 +31,16 @@ export const frCountryReport: TikTokCountryReport = {
       growthMultiplier: 32,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "FR", "IT"],
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
+    },
+    {
+      topic: "easy grammar that improves fluency fast",
+      category: "Education",
+      subcategory: "Language Learning",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: 381,
+      topCountries: ["PH", "ID", "MY", "US", "FR"],
     },
     {
       topic: "How to pick party audio gear",
@@ -52,15 +61,6 @@ export const frCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "ID", "MY", "US", "FR"],
     },
     {
-      topic: "easy grammar that improves fluency fast",
-      category: "Education",
-      subcategory: "Language Learning",
-      growthMultiplier: 24,
-      trust: "high",
-      videoNum: 381,
-      topCountries: ["PH", "ID", "MY", "US", "FR"],
-    },
-    {
       topic: "Car features that feel truly useful",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
@@ -76,7 +76,7 @@ export const frCountryReport: TikTokCountryReport = {
       growthMultiplier: 17,
       trust: "high",
       videoNum: null,
-      topCountries: ["DE", "US", "GB", "FR", "MY"],
+      topCountries: ["DE", "GB", "US", "FR", "MY"],
     },
     {
       topic: "gta 6 online",
@@ -88,15 +88,6 @@ export const frCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "FR", "DE", "IT"],
     },
     {
-      topic: "cinna hunger games",
-      category: "Entertainment",
-      subcategory: "Films and TVs",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 475,
-      topCountries: ["US", "GB", "PH", "FR", "MX"],
-    },
-    {
       topic: "Dyson hair styling and household devices",
       category: "Household",
       subcategory: "Home Life",
@@ -104,6 +95,15 @@ export const frCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["FR", "DE", "US", "IT", "TR"],
+    },
+    {
+      topic: "color combination and styling ideas",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Art related Interests",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
   ],
   methodologyNote:

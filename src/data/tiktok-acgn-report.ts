@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const acgnReport: TikTokReport = {
   category: "ACGN (Anime, Comics, Games & Novels)",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -26,9 +26,9 @@ export const acgnReport: TikTokReport = {
     {
       topic: "GTA 6 preorder and release updates",
       subcategory: "Games",
-      growthMultiplier: 7439,
+      growthMultiplier: 7167,
       trust: "high",
-      videoNum: null,
+      videoNum: 390,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
@@ -36,7 +36,7 @@ export const acgnReport: TikTokReport = {
       subcategory: "Games",
       growthMultiplier: 6930,
       trust: "high",
-      videoNum: null,
+      videoNum: 6627,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
@@ -50,7 +50,7 @@ export const acgnReport: TikTokReport = {
     {
       topic: "Franklin and Lamar scene clips",
       subcategory: "Games",
-      growthMultiplier: 3242,
+      growthMultiplier: 3550,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "IT", "DE", "MX"],
@@ -85,7 +85,7 @@ export const acgnReport: TikTokReport = {
       growthMultiplier: 2064,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PR", "PH", "CA"],
+      topCountries: ["US", "ID", "PR", "PH"],
     },
     {
       topic: "TikTok profile graphics and design inspiration",

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mmCountryReport: TikTokCountryReport = {
   country: "Myanmar",
   countryCode: "MM",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Burmese language serialized movie recaps",
@@ -41,6 +41,15 @@ export const mmCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 601,
       topCountries: ["US", "DE", "GB", "PH", "MM"],
+    },
+    {
+      topic: "how to join social media trends",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 77,
+      trust: "high",
+      videoNum: 2927,
+      topCountries: ["MM", "TH", "JP", "MY", "SG"],
     },
     {
       topic: "ford pinto car",
@@ -93,17 +102,8 @@ export const mmCountryReport: TikTokCountryReport = {
       subcategory: "Performance",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 22098,
+      videoNum: 19757,
       topCountries: ["PK", "BD", "ID", "MM"],
-    },
-    {
-      topic: "wwe grill sussex grill japan",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "MY", "PH", "VN", "MM"],
     },
   ],
   methodologyNote:

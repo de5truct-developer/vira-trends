@@ -14,14 +14,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
-      growthMultiplier: 2895,
+      growthMultiplier: 2894,
       trust: "high",
       videoNum: 792,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -37,14 +37,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topic: "motivation sounds",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 2440,
+      videoNum: 2405,
       topCountries: ["NG", "KE", "PK", "TZ", "ZA"],
     },
     {
       topic: "use this sound to go viral",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 195285,
+      videoNum: 195327,
       topCountries: ["US", "NG", "PH", "KE", "ZA"],
     },
     {
@@ -58,7 +58,7 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topic: "most viral sound on tiktok",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 41894,
+      videoNum: 41860,
       topCountries: ["PK", "NG", "ET", "ID", "NP"],
     },
     {

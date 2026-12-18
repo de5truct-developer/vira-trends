@@ -14,10 +14,10 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "World Cup stadium venues",
@@ -31,7 +31,7 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 146,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "ZA", "PR"],
+      topCountries: ["US", "ZA", "CA", "AU"],
     },
     {
       topic: "gym training and fitness motivation",
@@ -45,7 +45,7 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 140,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "PH", "MY"],
+      topCountries: ["US", "CA", "AU", "PH", "PR"],
     },
     {
       topic: "Seattle Seahawks stadium information",
@@ -66,7 +66,14 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 36,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "CA", "PH", "MY"],
+      topCountries: ["US", "AU", "GB", "CA", "PH"],
+    },
+    {
+      topic: "fitness gym profiles and facilities",
+      growthMultiplier: 35,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
       topic: "gym reviews and locations",
@@ -81,13 +88,6 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "ID", "PH", "ZA", "RU"],
-    },
-    {
-      topic: "leii diamond gym",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "BR"],
     },
   ],
   methodologyNote:

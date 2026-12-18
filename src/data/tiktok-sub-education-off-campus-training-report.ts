@@ -14,10 +14,10 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-17T12:57:52Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "school camp packing essentials",
@@ -74,6 +74,13 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CL", "CO", "AR", "PE"],
+    },
+    {
+      topic: "school themed anime train scenes",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "NG"],
     },
   ],
   methodologyNote:

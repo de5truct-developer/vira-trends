@@ -14,10 +14,10 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Hemi-Sync effects and benefits",
@@ -34,18 +34,18 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "PH", "CA", "MX", "NG"],
     },
     {
-      topic: "turning graphite into graphene",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 902,
-      topCountries: ["US", "PH", "CA", "AU", "MY"],
-    },
-    {
       topic: "atoms lining up perfectly",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 507,
       topCountries: ["US", "GB", "PH", "CA", "DE"],
+    },
+    {
+      topic: "turning graphite into graphene",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 902,
+      topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
     {
       topic: "MYCHEMICALROMANCE",

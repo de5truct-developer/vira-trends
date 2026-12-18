@@ -14,10 +14,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "data center and data entry careers",
@@ -31,7 +31,7 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       growthMultiplier: 366,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "NG", "KE", "PR", "ZA"],
+      topCountries: ["US", "NG", "PR", "KE"],
     },
     {
       topic: "industrial park company information",

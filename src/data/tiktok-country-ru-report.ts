@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ruCountryReport: TikTokCountryReport = {
   country: "Russia",
   countryCode: "RU",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "C://windows/system32",
@@ -57,7 +57,7 @@ export const ruCountryReport: TikTokCountryReport = {
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 28,
       trust: "high",
-      videoNum: null,
+      videoNum: 144,
       topCountries: ["MX", "BR", "AR", "RU"],
     },
     {
@@ -66,8 +66,17 @@ export const ruCountryReport: TikTokCountryReport = {
       subcategory: "Dance Trend",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: null,
+      videoNum: 277,
       topCountries: ["RU", "UA", "BY", "KZ", "US"],
+    },
+    {
+      topic: "Dodge Neon and Neon SRT models",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 18,
+      trust: "high",
+      videoNum: 789,
+      topCountries: ["US", "PL", "RU", "TR", "MX"],
     },
     {
       topic: "dodge neon",
@@ -93,17 +102,8 @@ export const ruCountryReport: TikTokCountryReport = {
       subcategory: "Workplace Skills",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: null,
+      videoNum: 352,
       topCountries: ["RU", "BY", "US", "KZ", "UA"],
-    },
-    {
-      topic: "literary analysis for school essay preparation",
-      category: "Education",
-      subcategory: "School Education",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["RU", "BY", "UA", "SA", "KZ"],
     },
   ],
   methodologyNote:

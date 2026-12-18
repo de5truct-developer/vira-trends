@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "cosplay characters",
@@ -69,6 +69,13 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PH", "TH", "VN", "MY"],
     },
     {
+      topic: "avery gundam",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "GB", "CA"],
+    },
+    {
       topic: "bella cosplay",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 757,
       topCountries: ["US", "ID", "PH", "BR", "MX"],
-    },
-    {
-      topic: "fushiguro costume",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "PH", "AS", "CA"],
     },
   ],
   methodologyNote:

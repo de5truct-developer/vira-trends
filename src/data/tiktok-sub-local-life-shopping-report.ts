@@ -14,10 +14,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "luxury convenience store concept and origins",
@@ -42,7 +42,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "packaged foods and snack packaging",
-      growthMultiplier: 218,
+      growthMultiplier: 224,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "GT", "HN", "SV"],
@@ -73,14 +73,14 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 116,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "CA", "PH", "ID"],
+      topCountries: ["US", "MX", "PH", "CA", "ID"],
     },
     {
       topic: "Walter White clothing style outfits",
       growthMultiplier: 101,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "AS"],
+      topCountries: ["US", "PK", "BD", "LK", "NZ"],
     },
     {
       topic: "apartments and residential development information",

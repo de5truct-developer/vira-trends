@@ -14,14 +14,14 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Oreo cookie snack trends",
-      growthMultiplier: 10310,
+      growthMultiplier: 6279,
       trust: "high",
       videoNum: 192,
       topCountries: ["US", "GB", "DE", "PL", "NL"],
@@ -56,7 +56,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Louis Vuitton chocolate themed products",
-      growthMultiplier: 71,
+      growthMultiplier: 66,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "EC", "GT", "CL"],
@@ -72,7 +72,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topic: "trippie redd prime",
       growthMultiplier: 55,
       trust: "high",
-      videoNum: 737,
+      videoNum: 716,
       topCountries: ["GB", "FR", "DE", "PL", "NL"],
     },
     {
@@ -87,7 +87,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 48,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "AU", "CA", "US", "ZA"],
+      topCountries: ["GB", "AU", "US", "CA", "ZA"],
     },
   ],
   methodologyNote:

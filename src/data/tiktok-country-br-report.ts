@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Outlaw rocker casual",
@@ -43,15 +43,6 @@ export const brCountryReport: TikTokCountryReport = {
       topCountries: ["US", "MX", "BR", "PH", "GB"],
     },
     {
-      topic: "Cute cat-themed stationery and accessories",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Other Hobbies",
-      growthMultiplier: 333,
-      trust: "high",
-      videoNum: 112,
-      topCountries: ["US", "MX", "BR", "PH", "GB"],
-    },
-    {
       topic: "year end social media dance trends",
       category: "Dance",
       subcategory: "Dance Trend",
@@ -67,7 +58,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 142,
       trust: "high",
       videoNum: 358,
-      topCountries: ["US", "BR", "DE", "FR", "PH"],
+      topCountries: ["US", "BR", "FR", "DE", "PH"],
     },
     {
       topic: "returning to school stories",
@@ -76,7 +67,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 142,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "DE", "PH", "FR"],
+      topCountries: ["US", "BR", "FR", "DE", "PH"],
     },
     {
       topic: "doki doki fortnite",
@@ -104,6 +95,15 @@ export const brCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "BR", "MY"],
+    },
+    {
+      topic: "Longhorn mango sound effect",
+      category: "Science Knowledge",
+      subcategory: "Biology Knowledge",
+      growthMultiplier: 88,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "MY", "BR"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "sports themed advertisement clips",
@@ -48,11 +48,18 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "CA", "PH", "AU"],
     },
     {
+      topic: "fitness influencer early workout footage",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BR", "AO", "MZ", "PY", "VE"],
+    },
+    {
       topic: "holiday gift ideas for running enthusiasts",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "PH", "CA", "AU"],
+      topCountries: ["US", "PR", "AU", "CA", "PH"],
     },
     {
       topic: "FunnySports",
@@ -67,13 +74,6 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "KR", "SG"],
-    },
-    {
-      topic: "fitness influencer early workout footage",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BR", "AO", "MZ", "PY", "VE"],
     },
     {
       topic: "What I pack for a long game day",

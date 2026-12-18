@@ -14,10 +14,10 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "giant ocean animals and creatures",
@@ -39,6 +39,13 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 1027,
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
+    },
+    {
+      topic: "serialized stories featuring sinister female characters",
+      growthMultiplier: 28,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "VE", "PE"],
     },
     {
       topic: "third eye spiritual practices",
@@ -69,25 +76,18 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["US"],
     },
     {
+      topic: "mythical sea creatures caught on camera",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 498,
+      topCountries: ["US", "PH", "MY", "ID"],
+    },
+    {
       topic: "horror movie titles and information",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 615,
       topCountries: ["MX", "US", "ID", "AR"],
-    },
-    {
-      topic: "ufo toronto",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "CA", "IT"],
-    },
-    {
-      topic: "leyendas misteriosas de thất sơn",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VN", "KH", "KR", "JP"],
     },
   ],
   methodologyNote:

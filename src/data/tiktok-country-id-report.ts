@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const idCountryReport: TikTokCountryReport = {
   country: "Indonesia",
   countryCode: "ID",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "flaming steak social media trend",
@@ -28,7 +28,7 @@ export const idCountryReport: TikTokCountryReport = {
       topic: "romantic steak text trend",
       category: "Gourmet",
       subcategory: "Food Tutorials",
-      growthMultiplier: 9772,
+      growthMultiplier: 9774,
       trust: "high",
       videoNum: 783,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
@@ -46,7 +46,7 @@ export const idCountryReport: TikTokCountryReport = {
       topic: "Honda scooter styling and customization",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
-      growthMultiplier: 6253,
+      growthMultiplier: 6252,
       trust: "high",
       videoNum: 124,
       topCountries: ["ID", "MY", "PH", "EG"],
@@ -84,7 +84,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Dance Trend",
       growthMultiplier: 671,
       trust: "high",
-      videoNum: 875,
+      videoNum: 940,
       topCountries: ["ID", "PH", "US", "BR"],
     },
     {
@@ -103,7 +103,7 @@ export const idCountryReport: TikTokCountryReport = {
       growthMultiplier: 382,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "ID", "PH"],
+      topCountries: ["ZA", "ID", "US", "PH"],
     },
   ],
   methodologyNote:

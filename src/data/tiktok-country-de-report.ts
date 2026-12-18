@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const deCountryReport: TikTokCountryReport = {
   country: "Germany",
   countryCode: "DE",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "shorts size options",
@@ -30,6 +30,15 @@ export const deCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 166,
       trust: "high",
+      videoNum: 6950,
+      topCountries: ["US", "GB", "DE", "PL", "PH"],
+    },
+    {
+      topic: "women's XXS athletic shorts",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 166,
+      trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
@@ -40,15 +49,6 @@ export const deCountryReport: TikTokCountryReport = {
       growthMultiplier: 166,
       trust: "high",
       videoNum: 1223,
-      topCountries: ["US", "GB", "DE", "PL", "PH"],
-    },
-    {
-      topic: "women's XXS athletic shorts",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 166,
-      trust: "high",
-      videoNum: null,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
@@ -67,7 +67,7 @@ export const deCountryReport: TikTokCountryReport = {
       growthMultiplier: 50,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "FR", "IT"],
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
       topic: "gta 6 online",
@@ -97,10 +97,10 @@ export const deCountryReport: TikTokCountryReport = {
       topCountries: ["US", "DE", "PH", "GB", "MM"],
     },
     {
-      topic: "viral celebrity car collection reactions",
+      topic: "NASCAR car number 21 updates",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
-      growthMultiplier: 15,
+      growthMultiplier: 14,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "SE", "NL"],

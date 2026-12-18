@@ -10,31 +10,23 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const healthcareReport: TikTokReport = {
   category: "Healthcare",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
-    {
-      topic: "common ADHD behavior patterns",
-      subcategory: "Modern Medicine",
-      growthMultiplier: 2013,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "SE", "NL"],
-    },
     {
       topic: "ADHD trap meme content",
       subcategory: "Modern Medicine",
       growthMultiplier: 1002,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "SE", "NL"],
+      topCountries: ["US", "GB", "CA", "PH", "SE"],
     },
     {
       topic: "what is a dry robe",
       subcategory: "Pan-health",
-      growthMultiplier: 736,
+      growthMultiplier: 790,
       trust: "high",
       videoNum: 401,
       topCountries: ["US", "CA", "AU", "GB"],
@@ -42,7 +34,7 @@ export const healthcareReport: TikTokReport = {
     {
       topic: "The Strongest Battlegrounds movement mechanics",
       subcategory: "Modern Medicine",
-      growthMultiplier: 624,
+      growthMultiplier: 621,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "SE", "NL"],
@@ -53,7 +45,7 @@ export const healthcareReport: TikTokReport = {
       growthMultiplier: 244,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "ZA"],
+      topCountries: ["US", "CA", "GB", "AU", "ZA"],
     },
     {
       topic: "limerence meaning and explanation",
@@ -82,7 +74,7 @@ export const healthcareReport: TikTokReport = {
     {
       topic: "POTS syndrome symptoms and signs",
       subcategory: "Modern Medicine",
-      growthMultiplier: 79,
+      growthMultiplier: 87,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
@@ -95,11 +87,19 @@ export const healthcareReport: TikTokReport = {
       videoNum: 856,
       topCountries: ["PH", "PK", "US", "NP", "MY"],
     },
+    {
+      topic: "mental health and emotional wellbeing",
+      subcategory: "Modern Medicine",
+      growthMultiplier: 60,
+      trust: "high",
+      videoNum: 1269,
+      topCountries: ["PH", "ZA", "AU", "CA", "MY"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "common ADHD behavior patterns",
+    topic: "ADHD trap meme content",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

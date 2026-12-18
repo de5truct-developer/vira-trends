@@ -14,10 +14,10 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "trading account types and setup",
@@ -30,7 +30,7 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topic: "how investing works",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1162,
+      videoNum: 1163,
       topCountries: ["ZA", "PH", "MY", "CA", "AU"],
     },
     {
@@ -58,7 +58,7 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topic: "reality of day trading",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1066,
+      videoNum: 1067,
       topCountries: ["US", "CA", "PH", "AU", "NG"],
     },
     {

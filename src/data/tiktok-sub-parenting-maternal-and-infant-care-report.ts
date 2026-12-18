@@ -14,17 +14,17 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "when i think about having babies",
       growthMultiplier: 263,
       trust: "high",
-      videoNum: 727,
-      topCountries: ["US", "GB", "AU", "BR", "CA"],
+      videoNum: 782,
+      topCountries: ["US", "GB", "AU", "CA", "BR"],
     },
     {
       topic: "where is dad peekaboo",
@@ -52,14 +52,14 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 24,
       trust: "high",
       videoNum: 322,
-      topCountries: ["PK", "US", "PH", "NP"],
+      topCountries: ["US", "PK", "PH", "ZA"],
     },
     {
       topic: "Toddler christmas gift ideas",
       growthMultiplier: 10,
       trust: "high",
       videoNum: 966,
-      topCountries: ["US", "CA", "AU", "PH"],
+      topCountries: ["CA", "AU", "ZA", "PH"],
     },
     {
       topic: "ms rachel issue",

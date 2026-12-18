@@ -14,10 +14,10 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "juicy roast turkey recipes",
@@ -31,7 +31,7 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       growthMultiplier: 716,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "PL", "NL"],
+      topCountries: ["US", "GB", "PH", "DE", "PL"],
     },
     {
       topic: "unpasteurized dairy sourcing and culinary uses",
@@ -73,7 +73,7 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       growthMultiplier: 20,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "MY", "DE"],
+      topCountries: ["US", "GB", "PH", "DE", "MY"],
     },
     {
       topic: "mushroom and fungus types",

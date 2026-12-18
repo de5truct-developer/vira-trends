@@ -14,10 +14,10 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "solo dance tutorials and choreography",
@@ -35,7 +35,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Videos de creadoras de contenido bailando",
-      growthMultiplier: 301,
+      growthMultiplier: 166,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "PE", "EC", "AR"],
@@ -44,7 +44,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topic: "videos of people dancing",
       growthMultiplier: 103,
       trust: "high",
-      videoNum: null,
+      videoNum: 1211,
       topCountries: ["MX", "CO", "AR", "GT", "PE"],
     },
     {
@@ -73,7 +73,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 34,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CO", "ES", "PE", "MX"],
+      topCountries: ["US", "CO", "PE", "MX", "VE"],
     },
     {
       topic: "Dancing Moto Now",

@@ -14,10 +14,10 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "camping chairs and folding seats",
@@ -48,13 +48,6 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "JP", "TH"],
     },
     {
-      topic: "portable power stations for camping",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MY", "ID", "PH", "TH"],
-    },
-    {
       topic: "camping gear and camper options",
       growthMultiplier: 3,
       trust: "high",
@@ -62,11 +55,18 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "VN", "TH", "PH"],
     },
     {
+      topic: "portable power stations for camping",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MY", "ID", "PH", "TH"],
+    },
+    {
       topic: "What to pack for boys on vacation",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "US", "CA", "MY", "NZ"],
+      topCountries: ["GB", "CA", "MY", "NZ", "PH"],
     },
     {
       topic: "best hiking gear",
@@ -87,7 +87,7 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "MX", "ID", "PH"],
+      topCountries: ["US", "MX", "BR", "ID", "PH"],
     },
   ],
   methodologyNote:

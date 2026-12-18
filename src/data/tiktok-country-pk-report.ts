@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const pkCountryReport: TikTokCountryReport = {
   country: "Pakistan",
   countryCode: "PK",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "gris xxl full bed",
@@ -25,12 +25,21 @@ export const pkCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "US", "ZA", "BD"],
     },
     {
+      topic: "step-by-step DIY craft projects",
+      category: "Personal Interests and Hobbies",
+      subcategory: "DIY",
+      growthMultiplier: 272,
+      trust: "high",
+      videoNum: 334,
+      topCountries: ["US", "PK", "BD", "ID"],
+    },
+    {
       topic: "chess insights content creation trends",
       category: "Personal Interests and Hobbies",
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 95,
       trust: "high",
-      videoNum: null,
+      videoNum: 346,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
@@ -66,7 +75,7 @@ export const pkCountryReport: TikTokCountryReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 64,
       trust: "high",
-      videoNum: 990,
+      videoNum: 997,
       topCountries: ["NP", "US", "PK", "GB", "BD"],
     },
     {
@@ -85,15 +94,6 @@ export const pkCountryReport: TikTokCountryReport = {
       growthMultiplier: 52,
       trust: "high",
       videoNum: 304,
-      topCountries: ["PK", "BD", "NP", "ET"],
-    },
-    {
-      topic: "practical shampoo tips for soft hair",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 48,
-      trust: "high",
-      videoNum: 422,
       topCountries: ["PK", "BD", "NP", "ET"],
     },
     {

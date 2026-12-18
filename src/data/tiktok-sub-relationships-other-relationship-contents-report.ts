@@ -14,10 +14,10 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "wedding vow inspiration and examples",
@@ -52,7 +52,7 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       growthMultiplier: 1,
       trust: "high",
       videoNum: 802,
-      topCountries: ["CA", "AU", "SA", "MX", "ZA"],
+      topCountries: ["CA", "US", "AU", "SA", "MX"],
     },
     {
       topic: "my life has been better since i met you",
@@ -69,13 +69,6 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["ZA", "PH", "CA", "AU"],
     },
     {
-      topic: "عيد ميلاد يارا",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["SA", "IQ", "AE", "EG"],
-    },
-    {
       topic: "mom...",
       growthMultiplier: 1,
       trust: "high",
@@ -88,6 +81,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 269,
       topCountries: ["AU", "CA", "ZA", "PH"],
+    },
+    {
+      topic: "Thank u baby",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 884,
+      topCountries: ["US", "ZA", "AU", "CA", "GB"],
     },
   ],
   methodologyNote:

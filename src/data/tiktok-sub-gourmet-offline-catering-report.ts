@@ -14,10 +14,10 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "pizza en Roma y reseñas de pizzerías",
@@ -31,7 +31,14 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 859,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "PL", "NL"],
+      topCountries: ["US", "GB", "PH", "DE", "PL"],
+    },
+    {
+      topic: "Dubai dining and restaurant recommendations",
+      growthMultiplier: 535,
+      trust: "high",
+      videoNum: 1030,
+      topCountries: ["PH", "AE", "CA", "SA", "JP"],
     },
     {
       topic: "restaurants and dining places",
@@ -80,14 +87,7 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 89,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "CA", "NG", "NZ"],
-    },
-    {
-      topic: "Burger King Snoopy toy promotion",
-      growthMultiplier: 81,
-      trust: "high",
-      videoNum: 272,
-      topCountries: ["US", "MX", "BR", "PE", "BO"],
+      topCountries: ["US", "AU", "CA", "NG", "MY"],
     },
   ],
   methodologyNote:

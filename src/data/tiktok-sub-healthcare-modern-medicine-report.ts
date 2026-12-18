@@ -14,28 +14,21 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-17T12:57:52Z",
+  windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
-    {
-      topic: "common ADHD behavior patterns",
-      growthMultiplier: 2013,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "SE", "NL"],
-    },
     {
       topic: "ADHD trap meme content",
       growthMultiplier: 1002,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "SE", "NL"],
+      topCountries: ["US", "GB", "CA", "PH", "SE"],
     },
     {
       topic: "The Strongest Battlegrounds movement mechanics",
-      growthMultiplier: 624,
+      growthMultiplier: 621,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "SE", "NL"],
@@ -45,7 +38,7 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 244,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "ZA"],
+      topCountries: ["US", "CA", "GB", "AU", "ZA"],
     },
     {
       topic: "limerence meaning and explanation",
@@ -63,7 +56,7 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "POTS syndrome symptoms and signs",
-      growthMultiplier: 79,
+      growthMultiplier: 87,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
@@ -89,11 +82,18 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       videoNum: 724,
       topCountries: ["DE"],
     },
+    {
+      topic: "modern and historical medical face coverings",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "SA", "CA", "AU"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "common ADHD behavior patterns",
+    topic: "ADHD trap meme content",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

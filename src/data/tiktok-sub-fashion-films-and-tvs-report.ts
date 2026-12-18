@@ -14,10 +14,10 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Certámenes de belleza y candidatas venezolanas",
@@ -44,7 +44,7 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "film and TV show reviews",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: null,
+      videoNum: 557,
       topCountries: ["US", "ZA", "FR", "GB"],
     },
     {
@@ -58,14 +58,14 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "crime drama character highlights",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
+      videoNum: 140,
       topCountries: ["US", "MX", "AR", "PE"],
     },
     {
       topic: "Mexican anthology drama episodes and characters",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 280,
       topCountries: ["US", "MX", "PE", "GT", "EC"],
     },
     {

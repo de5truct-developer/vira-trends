@@ -14,10 +14,10 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "physics tricks and demonstrations",
@@ -35,7 +35,7 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
     },
     {
       topic: "microscope views of glass materials",
-      growthMultiplier: 21,
+      growthMultiplier: 16,
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "PR", "GB", "NL"],
@@ -49,7 +49,7 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
     },
     {
       topic: "prehistoric themed paper folding crafts",
-      growthMultiplier: 2,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "VN", "PE", "ID", "BR"],

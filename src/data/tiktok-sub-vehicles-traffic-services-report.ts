@@ -14,10 +14,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "car driving license test preparation",
@@ -34,6 +34,13 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "AU", "CA", "NL"],
     },
     {
+      topic: "bus tiktok ideas",
+      growthMultiplier: 27,
+      trust: "high",
+      videoNum: 269,
+      topCountries: ["GB", "DE", "NL", "IE", "BE"],
+    },
+    {
       topic: "private jets and personal aircraft",
       growthMultiplier: 21,
       trust: "high",
@@ -41,18 +48,11 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "MY", "ID"],
     },
     {
-      topic: "bus tiktok ideas",
-      growthMultiplier: 20,
-      trust: "high",
-      videoNum: 269,
-      topCountries: ["GB", "DE", "NL", "IE", "BE"],
-    },
-    {
       topic: "Christmas tree train decorations and setup",
       growthMultiplier: 17,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
       topic: "fantasy depictions of cars in space",
@@ -80,7 +80,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 10,
       trust: "high",
       videoNum: 607,
-      topCountries: ["US", "CA", "BS", "AU", "PH"],
+      topCountries: ["US", "CA", "AU", "BS", "ID"],
     },
     {
       topic: "Christmas attractions and festive light displays",

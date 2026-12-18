@@ -14,23 +14,23 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "dream job discovery and ideas",
       growthMultiplier: 1742,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "VN"],
+      videoNum: 481,
+      topCountries: ["US", "VN", "PH", "CA", "AU"],
     },
     {
       topic: "career types and personal job fit",
       growthMultiplier: 1693,
       trust: "high",
-      videoNum: null,
+      videoNum: 409,
       topCountries: ["PK", "BD", "ZA", "LK"],
     },
     {
@@ -52,13 +52,13 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 165,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "ZA", "GB"],
+      topCountries: ["US", "PH", "CA", "ZA", "SG"],
     },
     {
       topic: "actuary career information",
       growthMultiplier: 143,
       trust: "high",
-      videoNum: null,
+      videoNum: 120,
       topCountries: ["US", "PH", "GB", "CA", "NL"],
     },
     {
@@ -73,7 +73,7 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 118,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PH", "CA", "MY"],
+      topCountries: ["US", "ID", "PH", "MY", "CA"],
     },
     {
       topic: "XTorch company valuation",

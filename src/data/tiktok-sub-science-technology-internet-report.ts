@@ -14,17 +14,17 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "digital marketing and banner tutorials",
       growthMultiplier: 441,
       trust: "high",
       videoNum: 469,
-      topCountries: ["US", "PH", "DE", "GB", "ID"],
+      topCountries: ["PH", "US", "DE", "GB", "PL"],
     },
     {
       topic: "understanding online activity traces",
@@ -63,7 +63,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Sweatmates meaning and explanation",
-      growthMultiplier: 151,
+      growthMultiplier: 150,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "IT", "NL"],
@@ -73,7 +73,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 148,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PK", "BD", "PH", "NP"],
+      topCountries: ["ID", "PK", "PH", "BD", "NP"],
     },
     {
       topic: "social media post ideas",

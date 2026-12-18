@@ -14,10 +14,10 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Christmas themed profile picture inspiration",
@@ -30,7 +30,7 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       topic: "banner background design inspiration",
       growthMultiplier: 564,
       trust: "high",
-      videoNum: null,
+      videoNum: 975,
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
@@ -44,7 +44,7 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       topic: "banner background images and designs",
       growthMultiplier: 95,
       trust: "high",
-      videoNum: null,
+      videoNum: 1206,
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
@@ -83,7 +83,7 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       topCountries: ["PH", "MM", "CA", "PK", "AU"],
     },
     {
-      topic: "250 by 250 banner size",
+      topic: "250 by 250 banner design",
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,

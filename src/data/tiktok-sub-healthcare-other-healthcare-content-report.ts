@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
-  windowStart: "2026-10-24",
+  computedAt: "2026-12-17T12:57:52Z",
+  windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Caregiving",
@@ -31,7 +31,7 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "AS"],
+      topCountries: ["US", "GB"],
     },
     {
       topic: "RN to MD",
@@ -55,13 +55,6 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["MM", "ID", "PK", "BR"],
     },
     {
-      topic: "how do they test for rabies vet",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1137,
-      topCountries: ["US", "CA", "PH", "AU", "CO"],
-    },
-    {
       topic: "donating",
       growthMultiplier: 1,
       trust: "high",
@@ -76,18 +69,25 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["PH", "MM", "BD", "ID", "TH"],
     },
     {
-      topic: "pretty privilege at healthcare",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK"],
-    },
-    {
       topic: "being high",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 755,
       topCountries: ["US", "ZA", "GB", "CA", "PH"],
+    },
+    {
+      topic: "removing bots flies",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB"],
+    },
+    {
+      topic: "stop vapinig",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 657,
+      topCountries: ["US", "GB", "PH", "ZA", "DE"],
     },
   ],
   methodologyNote:

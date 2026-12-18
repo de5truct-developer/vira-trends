@@ -14,10 +14,10 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "DarkComedy",
@@ -55,13 +55,6 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       topCountries: ["ID", "BD", "NG", "ZA"],
     },
     {
-      topic: "YG Entertainment salary and pay",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MY", "ID", "SG", "NP"],
-    },
-    {
       topic: "American pickpocket",
       growthMultiplier: 1,
       trust: "high",
@@ -81,6 +74,13 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "AR", "BR", "CL"],
+    },
+    {
+      topic: "YG Entertainment salary and pay",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "ID", "SG", "NP"],
     },
     {
       topic: "french show lighting",

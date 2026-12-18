@@ -10,26 +10,26 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const danceReport: TikTokReport = {
   category: "Dance",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Dance 2026 Trend",
       subcategory: "Dance Trend",
       growthMultiplier: 3343,
       trust: "high",
-      videoNum: 875,
+      videoNum: 940,
       topCountries: ["ID", "PH", "US", "BR"],
     },
     {
       topic: "viral hand gesture dance choreography",
       subcategory: "Dance Trend",
-      growthMultiplier: 2519,
+      growthMultiplier: 3044,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MM", "KR"],
+      videoNum: 421,
+      topCountries: ["US", "PH", "MM", "CA"],
     },
     {
       topic: "partner dance routines and choreography",
@@ -66,10 +66,18 @@ export const danceReport: TikTokReport = {
     {
       topic: "viral dance tutorial steps",
       subcategory: "Dance Tutorial",
-      growthMultiplier: 1125,
+      growthMultiplier: 1203,
       trust: "high",
       videoNum: 559,
       topCountries: ["ES", "IT", "AR", "CO", "BR"],
+    },
+    {
+      topic: "step by step pop choreography tutorials",
+      subcategory: "Dance Tutorial",
+      growthMultiplier: 901,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "TR", "BR", "US", "ID"],
     },
     {
       topic: "freestyle rap performance tutorials",
@@ -77,7 +85,7 @@ export const danceReport: TikTokReport = {
       growthMultiplier: 883,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "PE", "IT", "AR"],
+      topCountries: ["US", "MX", "PE", "AR", "IT"],
     },
     {
       topic: "Renegade 2020 film information",
@@ -86,14 +94,6 @@ export const danceReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "BR", "CA", "PH", "ZA"],
-    },
-    {
-      topic: "TikTok love trends and challenges",
-      subcategory: "Dance Trend",
-      growthMultiplier: 776,
-      trust: "high",
-      videoNum: 474,
-      topCountries: ["US", "ET", "EG", "PK"],
     },
   ],
   methodologyNote:

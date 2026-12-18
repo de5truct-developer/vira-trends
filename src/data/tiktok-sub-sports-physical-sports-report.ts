@@ -14,10 +14,10 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "PSG logo and mascot",
@@ -55,18 +55,11 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       topCountries: ["NL", "FR", "GB", "PL", "BE"],
     },
     {
-      topic: "Personal identification with Formula 1 drivers",
-      growthMultiplier: 1812,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "MY", "ID", "IT", "DE"],
-    },
-    {
       topic: "Celebrity fashion brand campaign appearances",
       growthMultiplier: 1578,
       trust: "high",
       videoNum: 164,
-      topCountries: ["US", "MX", "TR", "ID", "BR"],
+      topCountries: ["US", "MX", "TR", "BR", "ID"],
     },
     {
       topic: "inviting someone to a sports event",
@@ -88,6 +81,13 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "NL", "IE"],
+    },
+    {
+      topic: "musiala retired",
+      growthMultiplier: 1295,
+      trust: "high",
+      videoNum: 825,
+      topCountries: ["ZA", "GB", "MY", "NG", "DE"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "graduation video transition tutorials",
@@ -57,7 +57,7 @@ export const arCountryReport: TikTokCountryReport = {
       subcategory: "Home Life",
       growthMultiplier: 85,
       trust: "high",
-      videoNum: 651,
+      videoNum: 665,
       topCountries: ["PK", "ET", "US", "AR"],
     },
     {
@@ -75,7 +75,7 @@ export const arCountryReport: TikTokCountryReport = {
       subcategory: "Digital",
       growthMultiplier: 85,
       trust: "high",
-      videoNum: 469,
+      videoNum: 494,
       topCountries: ["PK", "ET", "AR", "US"],
     },
     {
@@ -97,13 +97,13 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "CO", "CL", "AR", "PE"],
     },
     {
-      topic: "river gorge bridge landmarks",
-      category: "Tourism",
-      subcategory: "Tourism Sites",
-      growthMultiplier: 51,
+      topic: "Contexto del baile viral del demonio africano",
+      category: "Dance",
+      subcategory: "Other Dance Style",
+      growthMultiplier: 31,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "PE", "CO", "AR", "GT"],
+      topCountries: ["MX", "PE", "CO", "AR", "VE"],
     },
   ],
   methodologyNote:

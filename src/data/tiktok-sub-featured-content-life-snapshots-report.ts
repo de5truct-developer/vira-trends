@@ -14,10 +14,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "nature video clip",
@@ -38,7 +38,7 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 34,
       trust: "high",
       videoNum: null,
-      topCountries: ["BD", "BR", "MX", "PH"],
+      topCountries: ["BR", "BD", "MX", "PH", "ID"],
     },
     {
       topic: "daily life vlogs and routines",
@@ -73,7 +73,7 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 15,
       trust: "high",
       videoNum: 3748,
-      topCountries: ["US", "GB", "ZA", "CA"],
+      topCountries: ["GB", "US", "ZA", "CA"],
     },
     {
       topic: "children's Christmas gift ideas",

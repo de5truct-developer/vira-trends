@@ -14,14 +14,14 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Japanese mythical creatures and folklore",
-      growthMultiplier: 2288,
+      growthMultiplier: 2286,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "PH", "MY", "ID"],
@@ -37,7 +37,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas shopping and gift ideas",
       growthMultiplier: 117,
       trust: "high",
-      videoNum: 841,
+      videoNum: 900,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
     {
@@ -65,7 +65,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas card and gift card ideas",
       growthMultiplier: 31,
       trust: "high",
-      videoNum: 722,
+      videoNum: 735,
       topCountries: ["US", "PH", "CA", "DE"],
     },
     {
@@ -79,7 +79,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "holiday present recommendations",
       growthMultiplier: 22,
       trust: "high",
-      videoNum: null,
+      videoNum: 305,
       topCountries: ["US", "CA", "AU", "PH", "NZ"],
     },
     {

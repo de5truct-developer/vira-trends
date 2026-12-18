@@ -14,23 +14,23 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "influencer swimming pool stunt videos",
       growthMultiplier: 1715,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "ZA", "NG", "LK"],
+      topCountries: ["PH", "US", "ZA", "NG"],
     },
     {
       topic: "business or place location details",
       growthMultiplier: 1083,
       trust: "high",
-      videoNum: null,
+      videoNum: 233,
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
@@ -45,7 +45,14 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       growthMultiplier: 991,
       trust: "high",
       videoNum: 691,
-      topCountries: ["US", "MX", "PR", "GT", "EC"],
+      topCountries: ["US", "MX", "PR", "GT"],
+    },
+    {
+      topic: "Italian caves and underground attractions",
+      growthMultiplier: 545,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
     },
     {
       topic: "erewhon thanksgiving",
@@ -60,13 +67,6 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: 378,
       topCountries: ["KH", "PH", "GB", "US", "MM"],
-    },
-    {
-      topic: "Italian caves and underground attractions",
-      growthMultiplier: 298,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
     },
     {
       topic: "lantern festival events and attractions",

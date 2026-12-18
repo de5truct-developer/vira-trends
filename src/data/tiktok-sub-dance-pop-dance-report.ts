@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -59,7 +59,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 62,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "MX", "CO", "AR"],
+      topCountries: ["US", "PH", "MX", "AR"],
     },
     {
       topic: "Christmas dance routines and music",
@@ -70,7 +70,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "group dance choreography ideas",
-      growthMultiplier: 43,
+      growthMultiplier: 46,
       trust: "high",
       videoNum: 711,
       topCountries: ["US", "MM", "PH", "MX", "ID"],

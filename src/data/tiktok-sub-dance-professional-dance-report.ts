@@ -14,10 +14,10 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "partner dance routines and choreography",
@@ -35,17 +35,10 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "dance routine tutorials and performances",
-      growthMultiplier: 214,
+      growthMultiplier: 193,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "FR", "DE", "PH", "CA"],
-    },
-    {
-      topic: "dew drop nutcracker",
-      growthMultiplier: 185,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "MX", "GB", "AU", "DE"],
     },
     {
       topic: "Nutcracker themed collectibles and costumes",
@@ -58,8 +51,8 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topic: "Christmas movies and holiday entertainment",
       growthMultiplier: 47,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "MX"],
+      videoNum: 437,
+      topCountries: ["US", "SN", "CA", "AU"],
     },
     {
       topic: "bachata dance learning and practice",
@@ -67,13 +60,6 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CO", "PE", "MX", "HN", "GT"],
-    },
-    {
-      topic: "samba roll pastry recipe",
-      growthMultiplier: 32,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "IE", "CA", "AU"],
     },
     {
       topic: "developpe ballet",
@@ -88,6 +74,20 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "PH", "MX", "ID"],
+    },
+    {
+      topic: "molly long choreo",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 629,
+      topCountries: ["GB", "CA", "AU", "BD", "PH"],
+    },
+    {
+      topic: "spin pole",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MX", "BR", "AU"],
     },
   ],
   methodologyNote:

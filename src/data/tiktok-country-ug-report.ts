@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ugCountryReport: TikTokCountryReport = {
   country: "Uganda",
   countryCode: "UG",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "creator analytics for viral growth",
@@ -30,8 +30,8 @@ export const ugCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "NP", "ET", "SA", "UG"],
+      videoNum: 348,
+      topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
       topic: "viral_video_foryou_foryourpage",
@@ -39,7 +39,7 @@ export const ugCountryReport: TikTokCountryReport = {
       subcategory: "Stories/Posting Captions",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 245741,
+      videoNum: 247418,
       topCountries: ["UG", "BD", "PK", "NP"],
     },
     {
@@ -102,7 +102,7 @@ export const ugCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 115423,
+      videoNum: 115245,
       topCountries: ["NG", "KE", "UG", "GH"],
     },
   ],
@@ -110,6 +110,6 @@ export const ugCountryReport: TikTokCountryReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "creator analytics for viral growth",
-    audience: "unknown 25-34, Uganda (dominant segment, snapshot at collection date)",
+    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,23 +14,23 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "results of behind the scenes video",
-      growthMultiplier: 751,
+      growthMultiplier: 714,
       trust: "high",
       videoNum: 728,
-      topCountries: ["US", "BE", "DE", "NL"],
+      topCountries: ["US", "BE", "DE", "NL", "UG"],
     },
     {
       topic: "behind-the-scenes video content",
       growthMultiplier: 312,
       trust: "high",
-      videoNum: null,
+      videoNum: 752,
       topCountries: ["US", "KE", "PR", "UG"],
     },
     {
@@ -65,7 +65,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topic: "creating TikTok videos with viral potential",
       growthMultiplier: 45,
       trust: "high",
-      videoNum: null,
+      videoNum: 722,
       topCountries: ["MX", "AR", "ID", "CO", "ES"],
     },
     {

@@ -14,10 +14,10 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "glass architecture and interior installations",
@@ -42,10 +42,10 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "themed museum exhibits and visitor experiences",
-      growthMultiplier: 146,
+      growthMultiplier: 126,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PH", "CA", "AU"],
+      topCountries: ["US", "ID", "PH", "SA", "CA"],
     },
     {
       topic: "phobia attractions and fear exhibits",
@@ -83,11 +83,11 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       topCountries: ["PH", "US", "MY", "GB", "DE"],
     },
     {
-      topic: "Creepy museums and horror exhibits",
-      growthMultiplier: 20,
+      topic: "Hunger Games street art in Edinburgh",
+      growthMultiplier: 23,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MY", "TH", "PH"],
+      topCountries: ["GB", "PL", "IE", "DE", "FR"],
     },
   ],
   methodologyNote:

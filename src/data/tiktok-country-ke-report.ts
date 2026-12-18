@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const keCountryReport: TikTokCountryReport = {
   country: "Kenya",
   countryCode: "KE",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "imara mall christmas decorations",
@@ -31,7 +31,7 @@ export const keCountryReport: TikTokCountryReport = {
       growthMultiplier: 58,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "NG", "ET", "ZA"],
+      topCountries: ["US", "PH", "NG", "ZA", "ET"],
     },
     {
       topic: "How to prep a steak like a pro",
@@ -73,10 +73,19 @@ export const keCountryReport: TikTokCountryReport = {
       topic: "Hidden green views for slow travel",
       category: "Tourism",
       subcategory: "Tourist Guide",
-      growthMultiplier: 22,
+      growthMultiplier: 34,
       trust: "high",
       videoNum: 470,
       topCountries: ["PK", "ZA", "KE", "NG", "PH"],
+    },
+    {
+      topic: "iphone 20 leak design",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 184,
+      topCountries: ["PK", "KE", "ZA", "PH", "MY"],
     },
     {
       topic: "powerful and useful website recommendations",
@@ -86,15 +95,6 @@ export const keCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 357,
       topCountries: ["PH", "ZA", "US", "KE"],
-    },
-    {
-      topic: "Easy flatbread with simple ingredients",
-      category: "Gourmet",
-      subcategory: "Food Tutorials",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "FR", "KE"],
     },
     {
       topic: "идеи монтажа под гимн copa 2026",

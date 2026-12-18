@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "traditional folklore stories and legends",
@@ -37,7 +37,7 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topic: "what is illuminati",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1152,
+      videoNum: 1153,
       topCountries: ["PH", "GB", "DE", "ZA"],
     },
     {
@@ -76,18 +76,18 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["SA", "IQ", "YE", "EG", "KW"],
     },
     {
+      topic: "poems without rhyme or dots",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 547,
+      topCountries: ["IQ", "SD", "SA", "YE"],
+    },
+    {
       topic: "sweet and romantic Arabic poetry",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1167,
       topCountries: ["IQ", "TR", "SA", "EG"],
-    },
-    {
-      topic: "ابيات شعر",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1488,
-      topCountries: ["SA", "IQ", "EG", "YE"],
     },
   ],
   methodologyNote:

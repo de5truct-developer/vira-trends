@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Regional Mexican music songs and performances",
@@ -29,14 +29,14 @@ export const localLifeReport: TikTokReport = {
       growthMultiplier: 1715,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "ZA", "NG", "LK"],
+      topCountries: ["PH", "US", "ZA", "NG"],
     },
     {
       topic: "business or place location details",
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 1083,
       trust: "high",
-      videoNum: null,
+      videoNum: 233,
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
@@ -53,7 +53,7 @@ export const localLifeReport: TikTokReport = {
       growthMultiplier: 991,
       trust: "high",
       videoNum: 691,
-      topCountries: ["US", "MX", "PR", "GT", "EC"],
+      topCountries: ["US", "MX", "PR", "GT"],
     },
     {
       topic: "luxury convenience store concept and origins",
@@ -62,6 +62,14 @@ export const localLifeReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
+    },
+    {
+      topic: "Italian caves and underground attractions",
+      subcategory: "Leisure and Entertainment",
+      growthMultiplier: 545,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
     },
     {
       topic: "glass architecture and interior installations",
@@ -86,14 +94,6 @@ export const localLifeReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "CA", "GU", "AS"],
-    },
-    {
-      topic: "erewhon thanksgiving",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 359,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "SA"],
     },
   ],
   methodologyNote:

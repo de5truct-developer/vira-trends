@@ -14,10 +14,10 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "haircuts suited to hair and face types",
@@ -69,6 +69,13 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
+      topic: "product promotion and advertising strategies",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 478,
+      topCountries: ["PH", "NG", "MY", "GH", "ZA"],
+    },
+    {
       topic: "boyfriend behavior and personality change",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 519,
       topCountries: ["US", "NG", "ZA", "MN", "PR"],
-    },
-    {
-      topic: "90s minimalism",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 749,
-      topCountries: ["BR", "MX", "ID", "PH", "CA"],
     },
   ],
   methodologyNote:

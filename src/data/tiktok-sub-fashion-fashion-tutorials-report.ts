@@ -14,10 +14,10 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "lotus themed nail designs",
@@ -45,13 +45,13 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1623,
       trust: "high",
       videoNum: 2394,
-      topCountries: ["US", "ZA", "CA", "GB"],
+      topCountries: ["US", "ZA", "GB", "CA"],
     },
     {
       topic: "lotus evora nails",
       growthMultiplier: 1549,
       trust: "high",
-      videoNum: 1177,
+      videoNum: 1179,
       topCountries: ["US", "PR", "GU", "AS"],
     },
     {

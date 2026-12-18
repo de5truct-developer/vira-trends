@@ -14,10 +14,10 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Feline vocalizations for drawing cats closer",
@@ -30,7 +30,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       topic: "JapaneseCat",
       growthMultiplier: 1411,
       trust: "high",
-      videoNum: 421,
+      videoNum: 312,
       topCountries: ["US", "KH", "PH", "ID", "DO"],
     },
     {
@@ -52,7 +52,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 745,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "ID", "PH"],
+      topCountries: ["ZA", "ID", "US", "PH"],
     },
     {
       topic: "Cookware types and kitchen organization",
@@ -73,21 +73,21 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 228,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "ID", "PH"],
+      topCountries: ["ZA", "ID", "US", "PH"],
     },
     {
       topic: "Puma Speedcat shoes styles and sizing",
       growthMultiplier: 227,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "ID", "PH", "KE"],
+      topCountries: ["ZA", "ID", "US", "PH", "KE"],
     },
     {
       topic: "Puma Speedcat shoe models and prices",
       growthMultiplier: 211,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "ID", "PH"],
+      topCountries: ["ZA", "ID", "US", "PH"],
     },
   ],
   methodologyNote:

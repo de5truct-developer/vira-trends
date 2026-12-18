@@ -14,10 +14,10 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "MusicSongs",
@@ -25,6 +25,13 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 125526,
       topCountries: ["MM", "ID", "BR", "US"],
+    },
+    {
+      topic: "RussianSongs",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1146,
+      topCountries: ["DE", "RU", "TR", "GB", "PH"],
     },
     {
       topic: "ClassicRock",
@@ -37,7 +44,7 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topic: "MusicProducers",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 9725,
+      videoNum: 9792,
       topCountries: ["NG", "US", "ZA", "GH"],
     },
     {
@@ -81,13 +88,6 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 4849,
       topCountries: ["US", "KR", "DE", "BR"],
-    },
-    {
-      topic: "MusicVibes",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 49935,
-      topCountries: ["ID", "BR", "PH", "US", "MY"],
     },
   ],
   methodologyNote:

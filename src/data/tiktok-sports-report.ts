@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const sportsReport: TikTokReport = {
   category: "Sports",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "PSG logo and mascot",
@@ -26,7 +26,7 @@ export const sportsReport: TikTokReport = {
     {
       topic: "gym and recreation center locations",
       subcategory: "Fitness",
-      growthMultiplier: 4544,
+      growthMultiplier: 4541,
       trust: "high",
       videoNum: 700,
       topCountries: ["FR", "GB", "DE", "IT", "PL"],
@@ -34,10 +34,10 @@ export const sportsReport: TikTokReport = {
     {
       topic: "gym locations and fitness training",
       subcategory: "Sports and Fitness",
-      growthMultiplier: 4410,
+      growthMultiplier: 4345,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "AS", "MX"],
+      videoNum: 983,
+      topCountries: ["US", "IL", "MX", "BR", "ZA"],
     },
     {
       topic: "jj gabriel back at united",
@@ -74,26 +74,26 @@ export const sportsReport: TikTokReport = {
     {
       topic: "HYROX training and competition preparation",
       subcategory: "Fitness",
-      growthMultiplier: 2249,
+      growthMultiplier: 2250,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "DE", "PL", "GB", "AT"],
+      topCountries: ["US", "DE", "GB", "PL", "AT"],
     },
     {
       topic: "goal based money saving challenges",
       subcategory: "Other Finance",
-      growthMultiplier: 2183,
+      growthMultiplier: 2182,
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "ET", "BD", "PH", "NG"],
     },
     {
-      topic: "Personal identification with Formula 1 drivers",
-      subcategory: "Physical Sports",
-      growthMultiplier: 1812,
+      topic: "handgrip strength test result evaluation",
+      subcategory: "Fitness",
+      growthMultiplier: 1766,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "MY", "ID", "IT", "DE"],
+      topCountries: ["US", "PH", "ZA", "TT", "PK"],
     },
   ],
   methodologyNote:

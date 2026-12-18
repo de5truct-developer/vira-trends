@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Thanksgiving celebrations with friends",
@@ -52,7 +52,7 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       growthMultiplier: 340,
       trust: "high",
       videoNum: 881,
-      topCountries: ["PK", "ID", "NP", "BD"],
+      topCountries: ["PK", "BD", "ID", "NP"],
     },
     {
       topic: "animal and internet meme content",
@@ -80,14 +80,14 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       growthMultiplier: 217,
       trust: "high",
       videoNum: null,
-      topCountries: ["VN", "MX", "US", "SO"],
+      topCountries: ["VN", "MX", "MM", "US"],
     },
     {
-      topic: "character screaming clips",
-      growthMultiplier: 153,
+      topic: "emotional serialized story recaps and continuations",
+      growthMultiplier: 158,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "DE", "RU", "UA"],
+      topCountries: ["US", "PK", "GB", "ZA"],
     },
   ],
   methodologyNote:

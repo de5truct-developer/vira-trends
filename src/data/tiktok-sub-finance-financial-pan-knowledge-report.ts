@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "home purchase and construction budgets",
@@ -34,6 +34,13 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "ZA", "NZ"],
     },
     {
+      topic: "income generation and monetization",
+      growthMultiplier: 67,
+      trust: "high",
+      videoNum: 764,
+      topCountries: ["MX", "PE", "CO", "CL", "AR"],
+    },
+    {
       topic: "beginner personal finance education",
       growthMultiplier: 25,
       trust: "high",
@@ -44,21 +51,21 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "property investment and housing insurance",
       growthMultiplier: 22,
       trust: "high",
-      videoNum: null,
+      videoNum: 213,
       topCountries: ["US", "AU", "MY", "PH", "ZA"],
     },
     {
       topic: "UAE residential properties and investment opportunities",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: null,
+      videoNum: 100,
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
     },
     {
       topic: "online income opportunities for beginners",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 533,
+      videoNum: 582,
       topCountries: ["ET", "MX", "PE", "CO", "AR"],
     },
     {
@@ -81,13 +88,6 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "NG", "ID", "RU"],
-    },
-    {
-      topic: "virtual home purchasing in simulation games",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NG", "GH", "GB", "US"],
     },
   ],
   methodologyNote:

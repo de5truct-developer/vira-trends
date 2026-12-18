@@ -14,10 +14,10 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Overgeared web novel and manhwa",
@@ -48,6 +48,13 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "PE", "AR", "ES", "CO"],
     },
     {
+      topic: "Disney baby character generator",
+      growthMultiplier: 778,
+      trust: "high",
+      videoNum: 792,
+      topCountries: ["ID", "PH", "US", "MX"],
+    },
+    {
       topic: "Disney prince and princess personality matches",
       growthMultiplier: 411,
       trust: "high",
@@ -66,7 +73,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 125,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "SE", "IE"],
+      topCountries: ["US", "GB", "CA", "SE", "NL"],
     },
     {
       topic: "Naruto live",
@@ -81,13 +88,6 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "BR", "PH", "MX", "CA"],
-    },
-    {
-      topic: "movie recommendations and suggestions",
-      growthMultiplier: 62,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "ID", "US", "FR", "PH"],
     },
   ],
   methodologyNote:

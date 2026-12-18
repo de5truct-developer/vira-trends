@@ -14,10 +14,10 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "NASA daily astronomy photo archive",
@@ -38,7 +38,7 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1074,
-      topCountries: ["US", "PH", "ID", "CA"],
+      topCountries: ["US", "PH", "ID", "ZA"],
     },
     {
       topic: "how spacex plans life on other planets",

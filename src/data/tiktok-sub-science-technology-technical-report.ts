@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "jet ski riding and watercraft types",
@@ -30,7 +30,7 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topic: "AI portrait generation in traditional clothing",
       growthMultiplier: 168,
       trust: "high",
-      videoNum: null,
+      videoNum: 756,
       topCountries: ["TH", "KR", "LA", "MY"],
     },
     {
@@ -42,7 +42,7 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "decorative crystal clocks and calendars",
-      growthMultiplier: 12,
+      growthMultiplier: 13,
       trust: "high",
       videoNum: 1013,
       topCountries: ["MX", "PH", "BR", "AR"],
@@ -55,18 +55,18 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BD", "PK", "PH"],
     },
     {
-      topic: "smart home technology and devices",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "DE", "ID", "FR", "MY"],
-    },
-    {
       topic: "real diamond light test",
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "PH", "CA", "NG"],
+    },
+    {
+      topic: "smart home technology and devices",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DE", "ID", "FR", "MY"],
     },
     {
       topic: "status queued di drillbit",

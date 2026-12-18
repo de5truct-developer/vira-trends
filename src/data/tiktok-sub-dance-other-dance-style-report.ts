@@ -14,10 +14,10 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "African masquerade dance meanings and traditions",
@@ -38,7 +38,7 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 117,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "AU", "NZ", "ZA"],
+      topCountries: ["US", "PH", "AU", "NZ", "ZA"],
     },
     {
       topic: "La Llorona sightings and folklore",
@@ -80,7 +80,7 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 37,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "AU", "ZA"],
+      topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
       topic: "cumbia dance steps and routines",

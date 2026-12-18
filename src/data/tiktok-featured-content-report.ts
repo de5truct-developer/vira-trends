@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Thanksgiving celebrations with friends",
@@ -26,7 +26,7 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "sir is this your car chinese man",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 9880,
+      growthMultiplier: 9496,
       trust: "high",
       videoNum: 1800,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
@@ -42,10 +42,18 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "memes about waiting for fast food",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 7094,
+      growthMultiplier: 7326,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PR", "GU"],
+    },
+    {
+      topic: "original song or audio source",
+      subcategory: "Trends/Challenges",
+      growthMultiplier: 6361,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
       topic: "original audio identification from quoted lyrics",
@@ -56,36 +64,28 @@ export const featuredContentReport: TikTokReport = {
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
-      topic: "original song or audio source",
-      subcategory: "Trends/Challenges",
-      growthMultiplier: 3321,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "DE", "AU"],
-    },
-    {
       topic: "sleep inducing ASMR sounds and tingles",
       subcategory: "Audio/BGM",
-      growthMultiplier: 2895,
+      growthMultiplier: 2894,
       trust: "high",
       videoNum: 792,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
     },
     {
-      topic: "American accent perception by foreigners",
-      subcategory: "Trends/Challenges",
-      growthMultiplier: 2039,
-      trust: "high",
-      videoNum: 441,
-      topCountries: ["US", "GB", "AU", "CA"],
-    },
-    {
       topic: "pretending to shower",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 1649,
+      growthMultiplier: 2044,
       trust: "high",
       videoNum: 3755,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
+      topic: "American accent perception by foreigners",
+      subcategory: "Trends/Challenges",
+      growthMultiplier: 2028,
+      trust: "high",
+      videoNum: 441,
+      topCountries: ["US", "GB", "AU", "CA"],
     },
     {
       topic: "relaxing ASMR sounds for deep sleep",

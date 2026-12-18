@@ -10,23 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
-    {
-      topic: "taylor swift vanity fair",
-      subcategory: "Celebrity Entertainment",
-      growthMultiplier: 6456,
-      trust: "high",
-      videoNum: 1179,
-      topCountries: ["US", "GB", "CA", "BR", "MX"],
-    },
     {
       topic: "Hunger Games character information",
       subcategory: "Films and TVs",
-      growthMultiplier: 4387,
+      growthMultiplier: 4327,
       trust: "high",
       videoNum: 148,
       topCountries: ["US", "GB", "PH", "MX", "FR"],
@@ -42,7 +34,7 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "jasons voice actor",
       subcategory: "Films and TVs",
-      growthMultiplier: 1635,
+      growthMultiplier: 1243,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
@@ -53,7 +45,7 @@ export const entertainmentReport: TikTokReport = {
       growthMultiplier: 842,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "FR", "BR", "ZA"],
+      topCountries: ["US", "GB", "FR", "ZA", "BR"],
     },
     {
       topic: "mckenna grace eenie meenie",
@@ -68,7 +60,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 772,
       trust: "high",
-      videoNum: 17209,
+      videoNum: 16940,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -95,11 +87,19 @@ export const entertainmentReport: TikTokReport = {
       videoNum: 952,
       topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
+    {
+      topic: "The body ",
+      subcategory: "Films and TVs",
+      growthMultiplier: 103,
+      trust: "high",
+      videoNum: 1182,
+      topCountries: ["US", "GB", "DE", "FR", "CA"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "taylor swift vanity fair",
+    topic: "Hunger Games character information",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

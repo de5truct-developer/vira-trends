@@ -14,17 +14,17 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "scary and horror content",
-      growthMultiplier: 52,
+      growthMultiplier: 61,
       trust: "high",
       videoNum: 911,
-      topCountries: ["MX", "PE", "AR", "EC"],
+      topCountries: ["MX", "PE", "AR", "CO"],
     },
     {
       topic: "my creepypasta",
@@ -80,7 +80,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       growthMultiplier: 0,
       trust: "high",
       videoNum: null,
-      topCountries: ["IQ", "SA", "EG", "IL"],
+      topCountries: ["US", "IQ", "SA", "EG"],
     },
     {
       topic: "my mafia don episode 36 review",

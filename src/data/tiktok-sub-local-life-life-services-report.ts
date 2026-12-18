@@ -14,10 +14,10 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "lip makeup inspiration and care",
@@ -30,7 +30,7 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topic: "self-service photo studio trends",
       growthMultiplier: 41,
       trust: "high",
-      videoNum: null,
+      videoNum: 152,
       topCountries: ["PH", "ID", "US", "MY", "VN"],
     },
     {
@@ -45,14 +45,14 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 36,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "US", "NL", "SE", "IE"],
+      topCountries: ["US", "GB", "NL", "SE", "DE"],
     },
     {
       topic: "Christmas decorations and advent calendar products",
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "VE", "PH"],
+      topCountries: ["US", "MX", "BR", "VE"],
     },
     {
       topic: "men get their head shaved in new york",

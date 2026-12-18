@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const saCountryReport: TikTokCountryReport = {
   country: "Saudi Arabia",
   countryCode: "SA",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -76,7 +76,7 @@ export const saCountryReport: TikTokCountryReport = {
       growthMultiplier: 11,
       trust: "high",
       videoNum: 477,
-      topCountries: ["IT", "US", "FR", "IQ", "EG"],
+      topCountries: ["IT", "US", "FR", "ID", "EG"],
     },
     {
       topic: "first day of work",

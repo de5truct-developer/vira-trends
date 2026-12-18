@@ -14,10 +14,10 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "pigeon nursery rhyme videos",
@@ -35,7 +35,7 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Snow and Tigris relationship and actions",
-      growthMultiplier: 1374,
+      growthMultiplier: 1373,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "CA", "NL"],

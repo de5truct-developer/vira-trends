@@ -14,11 +14,18 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-26",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
+    {
+      topic: "happy sabbath quotes",
+      growthMultiplier: 27,
+      trust: "high",
+      videoNum: 538,
+      topCountries: ["JM", "KE", "ZA", "PH"],
+    },
     {
       topic: "how 99 of my decisions are made",
       growthMultiplier: 17,
@@ -30,15 +37,8 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "Positive Thinking Motivation",
       growthMultiplier: 16,
       trust: "high",
-      videoNum: 7598,
+      videoNum: 7514,
       topCountries: ["US", "NP", "TR", "MX", "DE"],
-    },
-    {
-      topic: "decision making thought processes",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "KE", "NG", "BW"],
     },
     {
       topic: "self prioritization and personal growth",
@@ -51,7 +51,7 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "finding happiness and positive mindset",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: null,
+      videoNum: 1011,
       topCountries: ["MX", "ID", "PE", "PH", "GT"],
     },
     {
@@ -72,15 +72,8 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "self love and personal growth motivation",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: null,
+      videoNum: 1176,
       topCountries: ["MX", "US", "CO", "AR", "PE"],
-    },
-    {
-      topic: "happy sabbath quotes",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 538,
-      topCountries: ["JM", "KE", "ZA", "PH"],
     },
     {
       topic: "i will be a different person",
@@ -89,11 +82,18 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       videoNum: 728,
       topCountries: ["ID", "PH", "BR", "MY", "MM"],
     },
+    {
+      topic: "stay strong stay with me",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1258,
+      topCountries: ["SA", "BR", "US", "IQ", "TR"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "how 99 of my decisions are made",
-    audience: "unknown 18-24, South Africa (dominant segment, snapshot at collection date)",
+    topic: "happy sabbath quotes",
+    audience: "unknown 35+, Jamaica (dominant segment, snapshot at collection date)",
   },
 };

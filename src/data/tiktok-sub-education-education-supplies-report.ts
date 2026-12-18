@@ -14,18 +14,11 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
-    {
-      topic: "Free libraries and book borrowing services",
-      growthMultiplier: 551,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "CA", "AU"],
-    },
     {
       topic: "back to school routines and hauls",
       growthMultiplier: 533,
@@ -39,13 +32,6 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 983,
       topCountries: ["HU", "GB", "IE", "NG"],
-    },
-    {
-      topic: "haskell free library",
-      growthMultiplier: 278,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "MY", "CA", "AU"],
     },
     {
       topic: "binder notebooks and organizers",
@@ -89,11 +75,25 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       videoNum: 660,
       topCountries: ["JP", "MY", "ID", "PH"],
     },
+    {
+      topic: "biology and anatomy books",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: 694,
+      topCountries: ["US", "PH", "VN", "MY", "PK"],
+    },
+    {
+      topic: "school backpack essentials and packing",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "PH", "MX", "CA"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Free libraries and book borrowing services",
-    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "back to school routines and hauls",
+    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
   },
 };

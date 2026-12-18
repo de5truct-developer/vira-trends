@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fashionReport: TikTokReport = {
   category: "Fashion",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Honest body soap reviews and skincare results",
@@ -24,12 +24,12 @@ export const fashionReport: TikTokReport = {
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
-      topic: "jacket and outerwear brands",
+      topic: "fragrance incident",
       subcategory: "Fashion Products",
-      growthMultiplier: 8584,
+      growthMultiplier: 9297,
       trust: "high",
-      videoNum: 772,
-      topCountries: ["GB", "IT", "PL", "US", "NL"],
+      videoNum: 473,
+      topCountries: ["US", "DE", "PL", "PH", "FR"],
     },
     {
       topic: "lotus themed nail designs",
@@ -50,17 +50,17 @@ export const fashionReport: TikTokReport = {
     {
       topic: "branded pants and leggings style inspiration",
       subcategory: "Fashion Products",
-      growthMultiplier: 3119,
+      growthMultiplier: 3120,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "NZ"],
+      topCountries: ["US", "CA", "AU", "GB", "NL"],
     },
     {
       topic: "intimate body piercing information",
       subcategory: "Fashion Products",
-      growthMultiplier: 3052,
+      growthMultiplier: 3051,
       trust: "high",
-      videoNum: null,
+      videoNum: 673,
       topCountries: ["US", "GB", "CA", "FR", "AU"],
     },
     {
@@ -82,7 +82,7 @@ export const fashionReport: TikTokReport = {
     {
       topic: "JLo lip balm reviews and launches",
       subcategory: "Fashion Products",
-      growthMultiplier: 2812,
+      growthMultiplier: 2813,
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "MX", "PH", "US", "AU"],
@@ -90,7 +90,7 @@ export const fashionReport: TikTokReport = {
     {
       topic: "women\\'s hats and caps styles",
       subcategory: "Fashion Products",
-      growthMultiplier: 2672,
+      growthMultiplier: 2452,
       trust: "high",
       videoNum: 727,
       topCountries: ["US", "GB", "DE", "NL", "CA"],

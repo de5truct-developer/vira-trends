@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "potato and rubber band trick",
@@ -48,18 +48,18 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["ML", "CM", "CI", "SN"],
     },
     {
-      topic: "خدع سهلة لخلفيات مع صوت وحركة",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 845,
-      topCountries: ["ID", "MX", "PK", "BR"],
-    },
-    {
       topic: "hair trick and styling tutorials",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MX", "AU", "CA"],
+    },
+    {
+      topic: "خدع سهلة لخلفيات مع صوت وحركة",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 845,
+      topCountries: ["ID", "MX", "PK", "BR"],
     },
     {
       topic: "Best ways to use magnetic powers",
@@ -80,7 +80,7 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       growthMultiplier: 1,
       trust: "high",
       videoNum: 257,
-      topCountries: ["ID", "PH", "GB", "BR", "TR"],
+      topCountries: ["ID", "PH", "BR", "GB", "TR"],
     },
     {
       topic: "magictok",

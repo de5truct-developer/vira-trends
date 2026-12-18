@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "standout looks from paris fashion week",
@@ -58,7 +58,7 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topic: "FashionDesigners",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 22096,
+      videoNum: 22235,
       topCountries: ["NG", "MM", "GH", "US"],
     },
     {
@@ -72,7 +72,7 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topic: "Fashion Runway",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1190,
+      videoNum: 1191,
       topCountries: ["PH", "US", "JP", "NG", "BR"],
     },
     {

@@ -14,10 +14,10 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "overseas travel emotional videos",
@@ -31,7 +31,7 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 7853,
-      topCountries: ["ID", "US", "MY", "PH", "BR"],
+      topCountries: ["ID", "US", "MY", "PH", "AU"],
     },
     {
       topic: "يعد برج المملكه واحد من ابرز المعالم المعماريه كلام نسخ",
@@ -39,6 +39,13 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 630,
       topCountries: ["SA", "IQ", "EG", "LY"],
+    },
+    {
+      topic: "travel trend inspiration",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "EG", "IQ", "DZ"],
     },
     {
       topic: "travel invitation captions and quotes",

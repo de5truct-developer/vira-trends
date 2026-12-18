@@ -10,27 +10,11 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const gourmetReport: TikTokReport = {
   category: "Gourmet",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
-    {
-      topic: "Thanksgiving meal tasting and eating videos",
-      subcategory: "Food Festivals/Activities",
-      growthMultiplier: 16198,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "ID", "AU"],
-    },
-    {
-      topic: "Oreo cookie snack trends",
-      subcategory: "Food FMCG",
-      growthMultiplier: 10310,
-      trust: "high",
-      videoNum: 192,
-      topCountries: ["US", "GB", "DE", "PL", "NL"],
-    },
     {
       topic: "flaming steak social media trend",
       subcategory: "Food Tutorials",
@@ -46,6 +30,22 @@ export const gourmetReport: TikTokReport = {
       trust: "high",
       videoNum: 783,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
+    },
+    {
+      topic: "Thanksgiving meal tasting and eating videos",
+      subcategory: "Food Festivals/Activities",
+      growthMultiplier: 7731,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "ID", "AU"],
+    },
+    {
+      topic: "Oreo cookie snack trends",
+      subcategory: "Food FMCG",
+      growthMultiplier: 6279,
+      trust: "high",
+      videoNum: 192,
+      topCountries: ["US", "GB", "DE", "PL", "NL"],
     },
     {
       topic: "celebrity birthday cake designs and inspiration",
@@ -72,12 +72,12 @@ export const gourmetReport: TikTokReport = {
       topCountries: ["ID", "MY", "TL", "TW"],
     },
     {
-      topic: "brownie batter preparation videos",
+      topic: "chocolate drinks and dessert recipes",
       subcategory: "Food Tutorials",
-      growthMultiplier: 5417,
+      growthMultiplier: 5331,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "PR", "CA", "SA"],
+      topCountries: ["MX", "AR", "PE", "CL"],
     },
     {
       topic: "smoothie shop locations and signature drinks",
@@ -93,13 +93,13 @@ export const gourmetReport: TikTokReport = {
       growthMultiplier: 3098,
       trust: "high",
       videoNum: 631,
-      topCountries: ["US", "GB", "MX", "AU", "CA"],
+      topCountries: ["US", "GB", "AU", "MX", "CA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Thanksgiving meal tasting and eating videos",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "flaming steak social media trend",
+    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const esCountryReport: TikTokCountryReport = {
   country: "Spain",
   countryCode: "ES",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Oreo products and flavor variants",
@@ -30,8 +30,8 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Real Estate",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: null,
-      topCountries: ["ES", "MX", "PE", "VE", "US"],
+      videoNum: 229,
+      topCountries: ["ES", "MX", "PE", "VE", "CO"],
     },
     {
       topic: "tacon gt6",
@@ -48,7 +48,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: null,
+      videoNum: 473,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {
@@ -57,7 +57,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: null,
+      videoNum: 494,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {

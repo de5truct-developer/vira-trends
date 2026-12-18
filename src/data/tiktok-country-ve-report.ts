@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const veCountryReport: TikTokCountryReport = {
   country: "Venezuela",
   countryCode: "VE",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -70,6 +70,15 @@ export const veCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "CO", "VE", "PE", "AR"],
     },
     {
+      topic: "serialized stories featuring sinister female characters",
+      category: "Science Knowledge",
+      subcategory: "Unresolved Mysteries",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "VE", "PE"],
+    },
+    {
       topic: "continued cooking demonstrations and recipe instructions",
       category: "Household",
       subcategory: "Home Life",
@@ -93,23 +102,14 @@ export const veCountryReport: TikTokCountryReport = {
       subcategory: "Real Estate",
       growthMultiplier: 7,
       trust: "high",
-      videoNum: null,
-      topCountries: ["ES", "MX", "PE", "VE", "US"],
-    },
-    {
-      topic: "home renovation part two videos",
-      category: "Household",
-      subcategory: "House Decoration",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "VE", "PE"],
+      videoNum: 229,
+      topCountries: ["ES", "MX", "PE", "VE", "CO"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "easy audio care for your phone",
-    audience: "unknown 25-34, Argentina (dominant segment, snapshot at collection date)",
+    audience: "unknown 25-34, Mexico (dominant segment, snapshot at collection date)",
   },
 };

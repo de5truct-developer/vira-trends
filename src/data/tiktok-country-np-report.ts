@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const npCountryReport: TikTokCountryReport = {
   country: "Nepal",
   countryCode: "NP",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "chess insights content creation trends",
@@ -21,7 +21,7 @@ export const npCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 97,
       trust: "high",
-      videoNum: null,
+      videoNum: 346,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
@@ -31,7 +31,7 @@ export const npCountryReport: TikTokCountryReport = {
       growthMultiplier: 35,
       trust: "high",
       videoNum: 881,
-      topCountries: ["PK", "ID", "NP", "BD"],
+      topCountries: ["PK", "BD", "ID", "NP"],
     },
     {
       topic: "viral bridge videos and locations",
@@ -58,7 +58,7 @@ export const npCountryReport: TikTokCountryReport = {
       growthMultiplier: 16,
       trust: "high",
       videoNum: 812,
-      topCountries: ["PH", "BD", "PK", "NP"],
+      topCountries: ["PH", "BD", "NP", "PK"],
     },
     {
       topic: "Nighttime travel and stays in Nepal",

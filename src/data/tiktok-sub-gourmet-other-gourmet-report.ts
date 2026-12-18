@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "continuation episodes of serialized stories",
@@ -76,14 +76,14 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "ID", "BR"],
     },
     {
-      topic: "online personalities' real spouse identities",
-      growthMultiplier: 5,
+      topic: "james calling out food brand",
+      growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "MY", "AE", "SA"],
+      topCountries: ["NG", "ZA", "BO", "AE"],
     },
     {
-      topic: "identity of creator spouse",
+      topic: "online personalities' real spouse identities",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,

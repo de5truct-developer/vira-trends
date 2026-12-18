@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const bdCountryReport: TikTokCountryReport = {
   country: "Bangladesh",
   countryCode: "BD",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "capcut edits for viral filter looks",
@@ -25,6 +25,15 @@ export const bdCountryReport: TikTokCountryReport = {
       topCountries: ["ID", "PH", "BD", "PK", "MY"],
     },
     {
+      topic: "content creator growth and content ideas 2026",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 54,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PK", "PH", "BD", "NP"],
+    },
+    {
       topic: "xterm125r",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
@@ -32,6 +41,15 @@ export const bdCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["BD", "SA", "MY", "AE"],
+    },
+    {
+      topic: "hootie frooti dances tutorial",
+      category: "Dance",
+      subcategory: "Dance Tutorial",
+      growthMultiplier: 34,
+      trust: "high",
+      videoNum: 4751,
+      topCountries: ["BD", "PK", "ID", "IQ"],
     },
     {
       topic: "5KChallenge",
@@ -84,26 +102,8 @@ export const bdCountryReport: TikTokCountryReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: 990,
+      videoNum: 997,
       topCountries: ["NP", "US", "PK", "GB", "BD"],
-    },
-    {
-      topic: "sensi geral 198 red dot 200 2x 200 4x 198 2026 com dpi1vs4",
-      category: "ACGN",
-      subcategory: "Games",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BD", "NP", "PK", "BR"],
-    },
-    {
-      topic: "9x11",
-      category: "TikTok's Featured Content",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BD", "PK", "CI", "IQ", "SA"],
     },
   ],
   methodologyNote:

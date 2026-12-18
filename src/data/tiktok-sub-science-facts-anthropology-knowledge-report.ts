@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "alaska native",
@@ -27,6 +27,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["US", "CA", "AU", "BR", "ID"],
     },
     {
+      topic: "Caribbean people",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1155,
+      topCountries: ["US", "CA", "TT", "JM", "NG"],
+    },
+    {
       topic: "asian look younger than their age",
       growthMultiplier: 1,
       trust: "high",
@@ -34,11 +41,11 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["PH", "ID", "MY", "TH", "VN"],
     },
     {
-      topic: "Caribbean people",
+      topic: "the hierarchy",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1157,
-      topCountries: ["US", "CA", "TT", "JM", "NG"],
+      videoNum: 745,
+      topCountries: ["PH", "ID", "VN", "MY", "GB"],
     },
     {
       topic: "evolution of humans",
@@ -46,20 +53,6 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 811,
       topCountries: ["PH", "ID", "ZA", "CA"],
-    },
-    {
-      topic: "preserved and aged meat foods",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "ID", "TH", "BR", "MX"],
-    },
-    {
-      topic: "preserved and aged meat products",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "ID", "TH", "BR", "MX"],
     },
     {
       topic: "mexico dangeous",
@@ -88,6 +81,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 8397,
       topCountries: ["BD", "ZA", "CA", "SO", "AU"],
+    },
+    {
+      topic: "south Sudanese",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 85056,
+      topCountries: ["US", "AU", "CA", "KE", "NG"],
     },
   ],
   methodologyNote:

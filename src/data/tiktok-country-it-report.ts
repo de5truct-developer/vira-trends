@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const itCountryReport: TikTokCountryReport = {
   country: "Italy",
   countryCode: "IT",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-25",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "gta 6 online",
@@ -66,7 +66,7 @@ export const itCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: null,
+      videoNum: 245,
       topCountries: ["US", "PH", "KH", "IT"],
     },
     {
@@ -85,7 +85,7 @@ export const itCountryReport: TikTokCountryReport = {
       growthMultiplier: 7,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "IT", "FR"],
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
       topic: "footballers’ viral club-support moments",

@@ -14,24 +14,24 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
-    {
-      topic: "significado y concepto de verity",
-      growthMultiplier: 11275,
-      trust: "high",
-      videoNum: 405,
-      topCountries: ["US", "BR", "PH", "MX", "VN"],
-    },
     {
       topic: "sylvia plath oven explained",
       growthMultiplier: 58,
       trust: "high",
       videoNum: 2088,
       topCountries: ["US", "GB", "CA", "DE", "PH"],
+    },
+    {
+      topic: "euphoria novel",
+      growthMultiplier: 37,
+      trust: "high",
+      videoNum: 818,
+      topCountries: ["RU", "BR", "VN", "SA", "TH"],
     },
     {
       topic: "the wife he lost became his regret",
@@ -52,27 +52,27 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 22,
       trust: "high",
       videoNum: 1467,
-      topCountries: ["ET", "ID", "SA", "KE", "MY"],
+      topCountries: ["ET", "US", "SA", "ID", "MY"],
     },
     {
       topic: "odysseus strings the bow",
       growthMultiplier: 21,
       trust: "high",
       videoNum: 486,
-      topCountries: ["US", "GB", "DE", "NL", "FR"],
+      topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
     {
       topic: "Dostoevsky books and reading recommendations",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "CA", "ZA", "ET"],
+      videoNum: 439,
+      topCountries: ["US", "PH", "ID", "CA", "ZA"],
     },
     {
       topic: "book recommendations for engaging reading",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: null,
+      videoNum: 559,
       topCountries: ["BR", "PT", "AO", "MZ", "US"],
     },
     {
@@ -93,7 +93,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "significado y concepto de verity",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "sylvia plath oven explained",
+    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

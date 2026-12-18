@@ -14,10 +14,10 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
-  windowStart: "2026-10-26",
+  computedAt: "2026-12-17T12:57:52Z",
+  windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "My mentality",
@@ -30,7 +30,7 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topic: "motivational messages for building self-confidence",
       growthMultiplier: 11,
       trust: "high",
-      videoNum: null,
+      videoNum: 987,
       topCountries: ["PK", "NP", "ET", "ZA"],
     },
     {
@@ -51,14 +51,14 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topic: "positive mindset affirmations",
       growthMultiplier: 7,
       trust: "high",
-      videoNum: 9811,
+      videoNum: 9791,
       topCountries: ["PH", "US", "GB", "PL", "DE"],
     },
     {
       topic: "self-confidence and believing in yourself",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: null,
+      videoNum: 746,
       topCountries: ["PH", "US", "ZA", "MY"],
     },
     {
@@ -67,6 +67,13 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 457,
       topCountries: ["US", "PH", "AU", "CA", "ZA"],
+    },
+    {
+      topic: "self improvement after a breakup",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "MY", "ZA", "AU"],
     },
     {
       topic: "who is my alter ego",
@@ -81,13 +88,6 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 144,
       topCountries: ["PH", "VN", "ID", "MY", "MX"],
-    },
-    {
-      topic: "psychological tests and assessments",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 977,
-      topCountries: ["CA", "PH", "RS", "RU", "NZ"],
     },
   ],
   methodologyNote:

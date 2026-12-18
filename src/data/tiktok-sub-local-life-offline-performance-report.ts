@@ -14,10 +14,10 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "Regional Mexican music songs and performances",
@@ -76,18 +76,18 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "ID", "AR", "PH"],
     },
     {
-      topic: "Alpine winter folklore festivals",
-      growthMultiplier: 86,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "ID", "PH", "MY"],
-    },
-    {
       topic: "horror themed festivals and celebrations",
       growthMultiplier: 86,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "ID", "AR", "PH"],
+    },
+    {
+      topic: "Alpine winter folklore festivals",
+      growthMultiplier: 86,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "ID", "PH", "MY"],
     },
   ],
   methodologyNote:

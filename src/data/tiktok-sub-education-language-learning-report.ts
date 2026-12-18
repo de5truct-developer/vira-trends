@@ -14,10 +14,10 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "French conversation and speaking examples",
@@ -25,6 +25,13 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "SA"],
+    },
+    {
+      topic: "Spanish learning through songs",
+      growthMultiplier: 979,
+      trust: "high",
+      videoNum: 112,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
     },
     {
       topic: "speaking people's language",
@@ -81,13 +88,6 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 795,
       topCountries: ["MX", "CL", "CO", "GT", "EC"],
-    },
-    {
-      topic: "English military rank pronunciation guidance",
-      growthMultiplier: 100,
-      trust: "high",
-      videoNum: 574,
-      topCountries: ["US", "GH", "PH", "SA", "EG"],
     },
   ],
   methodologyNote:

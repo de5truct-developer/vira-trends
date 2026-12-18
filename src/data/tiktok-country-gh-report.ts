@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ghCountryReport: TikTokCountryReport = {
   country: "Ghana",
   countryCode: "GH",
-  computedAt: "2026-12-16T11:06:17Z",
-  windowStart: "2026-10-27",
+  computedAt: "2026-12-17T12:57:52Z",
+  windowStart: "2026-10-24",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
     {
       topic: "motorcycle content featuring online personalities",
@@ -41,15 +41,6 @@ export const ghCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "NG", "ZA", "GH", "KE"],
-    },
-    {
-      topic: "what happened to jamal musiala",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 29,
-      trust: "high",
-      videoNum: 1096,
-      topCountries: ["ZA", "NG", "GB", "GH", "US"],
     },
     {
       topic: "how bulk cargo gets loaded fast",
@@ -105,11 +96,20 @@ export const ghCountryReport: TikTokCountryReport = {
       videoNum: 558,
       topCountries: ["ZA", "NG", "PK", "BD", "GH"],
     },
+    {
+      topic: "islamic fishery",
+      category: "Gourmet",
+      subcategory: "Offline Catering",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 828,
+      topCountries: ["NG", "GH", "US", "GB"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "motorcycle content featuring online personalities",
-    audience: "male 25-34, Ghana (dominant segment, snapshot at collection date)",
+    audience: "not enough audience data for this topic",
   },
 };

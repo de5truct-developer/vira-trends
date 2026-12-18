@@ -14,30 +14,37 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
+  computedAt: "2026-12-17T12:57:52Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   topics: [
+    {
+      topic: "million-value homes and mansion inspiration",
+      growthMultiplier: 2032,
+      trust: "high",
+      videoNum: 1492,
+      topCountries: ["US", "DE", "ZA", "GB", "PH"],
+    },
     {
       topic: "john apartment",
       growthMultiplier: 1118,
       trust: "high",
       videoNum: 486,
-      topCountries: ["US", "PR", "PH", "CA", "NG"],
+      topCountries: ["US", "PR", "PH", "NG", "CA"],
     },
     {
       topic: "Residential property listings for homebuyers",
       growthMultiplier: 859,
       trust: "high",
-      videoNum: null,
+      videoNum: 265,
       topCountries: ["ES", "US", "VE", "MX"],
     },
     {
       topic: "public figures' current lives and whereabouts",
       growthMultiplier: 757,
       trust: "high",
-      videoNum: null,
+      videoNum: 445,
       topCountries: ["GB", "US", "DE", "CA", "PL"],
     },
     {
@@ -66,7 +73,7 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 185,
       trust: "high",
       videoNum: 525,
-      topCountries: ["US", "PR", "GU", "VN"],
+      topCountries: ["US", "PR", "VI", "VN"],
     },
     {
       topic: "luxury homes and their prices",
@@ -82,18 +89,11 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "ES", "PR", "VE"],
     },
-    {
-      topic: "homes across different price ranges",
-      growthMultiplier: 113,
-      trust: "high",
-      videoNum: 108,
-      topCountries: ["US", "DE", "ZA", "GB", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "john apartment",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "million-value homes and mansion inspiration",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };
