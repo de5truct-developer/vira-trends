@@ -14,10 +14,10 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-17T12:57:52Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-18",
+  computedAt: "2026-12-18T12:35:50Z",
+  windowStart: "2026-10-30",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-19",
   topics: [
     {
       topic: "nancy grace flipping opinion nolan wells",
@@ -28,17 +28,10 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "global personal wealth rankings",
-      growthMultiplier: 4,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 370,
       topCountries: ["US", "NG", "ZA", "MX"],
-    },
-    {
-      topic: "why spacex inspires future travel",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "MX", "BR"],
     },
     {
       topic: "rick ross money",
@@ -48,18 +41,25 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "FR", "SN", "ZA"],
     },
     {
-      topic: "networth",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 587,
-      topCountries: ["BR", "IT", "GH", "NG"],
-    },
-    {
       topic: "50 cent water company",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 426,
       topCountries: ["US", "CA", "AU", "ZA", "PH"],
+    },
+    {
+      topic: "why spacex inspires future travel",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MX", "BR"],
+    },
+    {
+      topic: "networth",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 587,
+      topCountries: ["BR", "IT", "GH", "NG"],
     },
   ],
   methodologyNote:

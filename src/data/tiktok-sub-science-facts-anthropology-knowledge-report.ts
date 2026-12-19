@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-17T12:57:52Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-18",
+  computedAt: "2026-12-18T12:35:50Z",
+  windowStart: "2026-10-30",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-19",
   topics: [
     {
       topic: "alaska native",
@@ -30,7 +30,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topic: "Caribbean people",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1155,
+      videoNum: 1156,
       topCountries: ["US", "CA", "TT", "JM", "NG"],
     },
     {
@@ -48,18 +48,18 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["PH", "ID", "VN", "MY", "GB"],
     },
     {
-      topic: "evolution of humans",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 811,
-      topCountries: ["PH", "ID", "ZA", "CA"],
-    },
-    {
       topic: "mexico dangeous",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "TH", "MY", "CA"],
+    },
+    {
+      topic: "evolution of humans",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 811,
+      topCountries: ["PH", "ID", "ZA", "CA"],
     },
     {
       topic: "southsudanese",
@@ -69,11 +69,18 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["SS", "US", "UG", "SD"],
     },
     {
-      topic: "northern mexican",
+      topic: "south Sudanese",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 249,
-      topCountries: ["MX", "GB", "CA", "NL", "DE"],
+      videoNum: 85056,
+      topCountries: ["US", "AU", "CA", "KE", "NG"],
+    },
+    {
+      topic: "traditional Honduran cuisine and food culture",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["JM", "TT", "ZA", "GY", "CA"],
     },
     {
       topic: "Somalians",
@@ -81,13 +88,6 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 8397,
       topCountries: ["BD", "ZA", "CA", "SO", "AU"],
-    },
-    {
-      topic: "south Sudanese",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 85056,
-      topCountries: ["US", "AU", "CA", "KE", "NG"],
     },
   ],
   methodologyNote:

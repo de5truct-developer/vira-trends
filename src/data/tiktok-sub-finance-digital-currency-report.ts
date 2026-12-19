@@ -14,10 +14,10 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-17T12:57:52Z",
-  windowStart: "2026-10-26",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-18",
+  computedAt: "2026-12-18T12:35:50Z",
+  windowStart: "2026-10-30",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-19",
   topics: [
     {
       topic: "cryptocurrency today",
@@ -25,6 +25,13 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 8010,
       topCountries: ["US", "NG", "PR", "PK"],
+    },
+    {
+      topic: "Crypto wallet",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 2190,
+      topCountries: ["PH", "CA", "AU", "NG", "ZA"],
     },
     {
       topic: "Automated financial trading software development",
@@ -48,18 +55,18 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "PH", "GH", "NG", "KE"],
     },
     {
-      topic: "crypto for beginners",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "NG", "AU", "CA"],
-    },
-    {
       topic: "trading strategies and methods",
       growthMultiplier: 0,
       trust: "high",
       videoNum: 906,
       topCountries: ["US", "NG", "KE", "CA", "GH"],
+    },
+    {
+      topic: "crypto for beginners",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "NG", "AU", "CA"],
     },
   ],
   methodologyNote:

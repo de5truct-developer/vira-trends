@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-17T12:57:52Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-18",
+  computedAt: "2026-12-18T12:35:50Z",
+  windowStart: "2026-10-28",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-19",
   topics: [
     {
       topic: "cosplay characters",
@@ -25,6 +25,13 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 13392,
       topCountries: ["ID", "PH", "BR", "BD"],
+    },
+    {
+      topic: "cosplay showcases and performances",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MX", "GB", "TH"],
     },
     {
       topic: "atlas gundam",
@@ -55,11 +62,11 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["RU", "UA", "KZ", "BY", "PH"],
     },
     {
-      topic: "Cosplay tiktok",
+      topic: "ladybug on shirt original",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 27806,
-      topCountries: ["PH", "ID", "CA", "AU", "VN"],
+      videoNum: 757,
+      topCountries: ["US", "ID", "PH", "BR", "MX"],
     },
     {
       topic: "cipher cosplay",
@@ -69,13 +76,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PH", "TH", "VN", "MY"],
     },
     {
-      topic: "avery gundam",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "GB", "CA"],
-    },
-    {
       topic: "bella cosplay",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +83,11 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "MX", "ID", "PH", "VN"],
     },
     {
-      topic: "ladybug on shirt original",
-      growthMultiplier: 0,
+      topic: "avery gundam",
+      growthMultiplier: 1,
       trust: "high",
-      videoNum: 757,
-      topCountries: ["US", "ID", "PH", "BR", "MX"],
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "GB", "CA"],
     },
   ],
   methodologyNote:

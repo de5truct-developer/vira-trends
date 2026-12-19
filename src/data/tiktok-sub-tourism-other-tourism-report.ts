@@ -14,18 +14,11 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-17T12:57:52Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-18",
+  computedAt: "2026-12-18T12:35:50Z",
+  windowStart: "2026-10-28",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-19",
   topics: [
-    {
-      topic: "overseas travel emotional videos",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BD", "SA", "MY", "AE"],
-    },
     {
       topic: "#camping",
       growthMultiplier: 1,
@@ -39,6 +32,13 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 630,
       topCountries: ["SA", "IQ", "EG", "LY"],
+    },
+    {
+      topic: "overseas travel emotional videos",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BD", "SA", "MY", "AE"],
     },
     {
       topic: "travel trend inspiration",
@@ -62,6 +62,13 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "SA", "AE", "MY"],
     },
     {
+      topic: "tracking international reach of uploaded videos",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BD", "SA", "MY", "AE"],
+    },
+    {
       topic: "landmark status and conditions in 2026",
       growthMultiplier: 0,
       trust: "high",
@@ -69,17 +76,17 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "RU", "KZ", "BY"],
     },
     {
-      topic: "tracking international reach of uploaded videos",
+      topic: "French event calendars and travel attractions",
       growthMultiplier: 0,
       trust: "high",
       videoNum: null,
-      topCountries: ["BD", "SA", "MY", "AE"],
+      topCountries: ["KZ", "RU", "BY", "UA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "overseas travel emotional videos",
-    audience: "unknown 18-24, Bangladesh (dominant segment, snapshot at collection date)",
+    topic: "#camping",
+    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,21 +14,35 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-17T12:57:52Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-18",
+  computedAt: "2026-12-18T12:35:50Z",
+  windowStart: "2026-10-30",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-19",
   topics: [
     {
+      topic: "husband and wife part 1 and 2",
+      growthMultiplier: 6579,
+      trust: "high",
+      videoNum: 716,
+      topCountries: ["US", "PK", "NG", "GH"],
+    },
+    {
       topic: "reality of marriage",
-      growthMultiplier: 3,
+      growthMultiplier: 4,
       trust: "high",
       videoNum: 1565,
       topCountries: ["ZA", "NG", "ZM", "PH", "KE"],
     },
     {
+      topic: "husband and wife sexualities",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 684,
+      topCountries: ["NG", "ZA", "PK", "KE"],
+    },
+    {
       topic: "dream wedding inspiration and moments",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 960,
       topCountries: ["NG", "US", "GH", "ID", "KE"],
@@ -44,7 +58,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       topic: "easy engagement tips that work",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1075,
+      videoNum: null,
       topCountries: ["PH", "BD", "US", "BR"],
     },
     {
@@ -52,7 +66,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 0,
       trust: "high",
       videoNum: 334,
-      topCountries: ["MX", "US", "CO", "PE"],
+      topCountries: ["MX", "US", "CO", "PK"],
     },
     {
       topic: "pastor with two wives",
@@ -65,7 +79,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "reality of marriage",
-    audience: "female 18-24, South Africa (dominant segment, snapshot at collection date)",
+    topic: "husband and wife part 1 and 2",
+    audience: "unknown 25-34, United States of America (dominant segment, snapshot at collection date)",
   },
 };

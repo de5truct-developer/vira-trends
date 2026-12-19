@@ -14,24 +14,31 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-17T12:57:52Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-18",
+  computedAt: "2026-12-18T12:35:50Z",
+  windowStart: "2026-10-30",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-19",
   topics: [
     {
+      topic: "dietary sources of fiber",
+      growthMultiplier: 90,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "NG", "ZA", "ET"],
+    },
+    {
       topic: "eating eggs late at night",
-      growthMultiplier: 98,
+      growthMultiplier: 62,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "NL", "AU", "SE"],
     },
     {
-      topic: "dietary sources of fiber",
-      growthMultiplier: 93,
+      topic: "apple cider vinegar uses",
+      growthMultiplier: 30,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "NG", "ZA", "ET"],
+      videoNum: 804,
+      topCountries: ["MX", "CO", "AR", "VE"],
     },
     {
       topic: "high fiber foods and examples",
@@ -42,17 +49,10 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Egg prep tools worth trying",
-      growthMultiplier: 14,
+      growthMultiplier: 17,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "CA", "ZA", "MM"],
-    },
-    {
-      topic: "apple cider vinegar uses",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: 804,
-      topCountries: ["MX", "CO", "AR", "VE"],
     },
     {
       topic: "health benefits of different tea varieties",
@@ -62,13 +62,6 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "US", "PH", "KE"],
     },
     {
-      topic: "dry ice and freeze drying",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "ZA"],
-    },
-    {
       topic: "dry ices",
       growthMultiplier: 3,
       trust: "high",
@@ -76,11 +69,11 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "ID", "ZA"],
     },
     {
-      topic: "egg dyeing symbolism",
+      topic: "dry ice and freeze drying",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "AU", "CA", "NZ", "TH"],
+      topCountries: ["US", "PH", "MY", "ID", "ZA"],
     },
     {
       topic: "golden milk benefits",
@@ -89,11 +82,18 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       videoNum: 543,
       topCountries: ["ET", "ZA", "SO", "KE", "SE"],
     },
+    {
+      topic: "nutrient-dense foods for healthy aging",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 522,
+      topCountries: ["US", "DE", "GB", "PH", "VN"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "eating eggs late at night",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "dietary sources of fiber",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

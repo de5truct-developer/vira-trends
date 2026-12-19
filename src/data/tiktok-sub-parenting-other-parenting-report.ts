@@ -14,17 +14,17 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-17T12:57:52Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-18",
+  computedAt: "2026-12-18T12:35:50Z",
+  windowStart: "2026-10-30",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-19",
   topics: [
     {
-      topic: "Number songs kids can sing along",
-      growthMultiplier: 1,
+      topic: "personal morning routine videos",
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PK", "VN", "PH"],
+      topCountries: ["US", "ZA", "PH", "AU", "CA"],
     },
     {
       topic: "cocomelon nursery rhymes song how to",
@@ -32,6 +32,13 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 318,
       topCountries: ["ZA", "PH", "KE", "UG", "PK"],
+    },
+    {
+      topic: "Number songs kids can sing along",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PK", "VN", "PH"],
     },
     {
       topic: "What is your name",
@@ -65,7 +72,7 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Number songs kids can sing along",
-    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "personal morning routine videos",
+    audience: "unknown 18-24, South Africa (dominant segment, snapshot at collection date)",
   },
 };
