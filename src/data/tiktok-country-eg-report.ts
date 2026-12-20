@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Useful english phrases at a coffee shop",
@@ -55,10 +55,19 @@ export const egCountryReport: TikTokCountryReport = {
       topic: "Confidence tips for bold summer style",
       category: "Fashion",
       subcategory: "Fashion Tutorials",
-      growthMultiplier: 13,
+      growthMultiplier: 15,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "EG", "VN", "SA", "IQ"],
+    },
+    {
+      topic: "six seas",
+      category: "Tourism",
+      subcategory: "Tourism Sites",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 807,
+      topCountries: ["ET", "EG", "PK", "SA", "IQ"],
     },
     {
       topic: "Diamond ring cuts, settings and carat sizes",
@@ -77,15 +86,6 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 324,
       topCountries: ["US", "EG", "BR", "MX"],
-    },
-    {
-      topic: "six seas",
-      category: "Tourism",
-      subcategory: "Tourism Sites",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: 807,
-      topCountries: ["ET", "EG", "PK", "SA", "IQ"],
     },
     {
       topic: "hornsby for women",

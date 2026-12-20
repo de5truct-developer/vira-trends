@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -22,6 +22,14 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 716,
       topCountries: ["US", "PK", "NG", "GH"],
+    },
+    {
+      topic: "brother identities and sibling relationships",
+      subcategory: "Other Relationship Contents",
+      growthMultiplier: 4298,
+      trust: "high",
+      videoNum: 924,
+      topCountries: ["US", "GB", "PH", "NP", "ID"],
     },
     {
       topic: "family conflicts during Thanksgiving gatherings",
@@ -52,7 +60,7 @@ export const relationshipsReport: TikTokReport = {
       subcategory: "Gifts/Presents",
       growthMultiplier: 53,
       trust: "high",
-      videoNum: null,
+      videoNum: 494,
       topCountries: ["PH", "US", "NG", "NP", "CA"],
     },
     {
@@ -86,14 +94,6 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "CA", "PH", "AU"],
-    },
-    {
-      topic: "having feelings for a friend",
-      subcategory: "Relationship Knowledge",
-      growthMultiplier: 35,
-      trust: "high",
-      videoNum: 442,
-      topCountries: ["MX", "AR", "PE", "PH", "CO"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Student life and imagery in France",
@@ -28,7 +28,7 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Images of student life in France",
-      growthMultiplier: 843,
+      growthMultiplier: 678,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "RS", "PH"],
@@ -77,17 +77,17 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Nursing career placement events",
-      growthMultiplier: 66,
+      growthMultiplier: 60,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
-      topic: "international student life and challenges",
-      growthMultiplier: 49,
+      topic: "college dorm rooms and tours",
+      growthMultiplier: 38,
       trust: "high",
-      videoNum: 587,
-      topCountries: ["US", "PH", "GB", "DE", "VN"],
+      videoNum: 497,
+      topCountries: ["PH", "ID", "GB", "MY", "ZA"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Chicago area parks and visitor attractions",
@@ -32,6 +32,13 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["RU", "KZ", "BY", "UA"],
+    },
+    {
+      topic: "China travel packages and itineraries",
+      growthMultiplier: 261,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "AE", "SA", "MY"],
     },
     {
       topic: "Michigan couples getaway ideas",
@@ -76,18 +83,11 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "PH", "NP", "CA"],
     },
     {
-      topic: "romantic destinations for couple outings",
-      growthMultiplier: 61,
+      topic: "Budapest travel in December",
+      growthMultiplier: 62,
       trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "PE", "EC", "BO"],
-    },
-    {
-      topic: "city center attractions and exploration",
-      growthMultiplier: 61,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "MX"],
+      videoNum: 184,
+      topCountries: ["FR", "GB", "HU", "IL", "AL"],
     },
   ],
   methodologyNote:

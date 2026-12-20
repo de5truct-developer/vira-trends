@@ -14,10 +14,10 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "influencer swimming pool stunt videos",
@@ -44,7 +44,7 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topic: "business or place location details",
       growthMultiplier: 720,
       trust: "high",
-      videoNum: null,
+      videoNum: 233,
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
@@ -72,8 +72,8 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topic: "tree teepee market value",
       growthMultiplier: 199,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "CA"],
+      videoNum: 712,
+      topCountries: ["PH", "US", "MY", "ID", "CA"],
     },
     {
       topic: "lantern festival events and attractions",

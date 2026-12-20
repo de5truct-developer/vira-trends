@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "me as a model",
@@ -45,7 +45,7 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       growthMultiplier: 2,
       trust: "high",
       videoNum: 591,
-      topCountries: ["PH", "ZA", "CA", "AE", "SA"],
+      topCountries: ["PH", "ZA", "CA", "AE", "MM"],
     },
     {
       topic: "keonho paris fashion week",
@@ -58,7 +58,7 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topic: "FashionDesigners",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 21927,
+      videoNum: 22555,
       topCountries: ["NG", "MM", "GH", "US"],
     },
     {

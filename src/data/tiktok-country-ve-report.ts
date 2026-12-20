@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const veCountryReport: TikTokCountryReport = {
   country: "Venezuela",
   countryCode: "VE",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "football players' family origins and heritage",
@@ -100,7 +100,7 @@ export const veCountryReport: TikTokCountryReport = {
       topic: "Miami area secondary school information",
       category: "Education",
       subcategory: "School Education",
-      growthMultiplier: 18,
+      growthMultiplier: 21,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VE", "CO", "IL", "ID"],

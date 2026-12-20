@@ -14,10 +14,10 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "K-pop group performances and member interactions",
@@ -37,7 +37,7 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       topic: "career types and personal job fit",
       growthMultiplier: 1638,
       trust: "high",
-      videoNum: null,
+      videoNum: 409,
       topCountries: ["PK", "BD", "ZA", "LK"],
     },
     {

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const esCountryReport: TikTokCountryReport = {
   country: "Spain",
   countryCode: "ES",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "tacon gt6",
@@ -39,17 +39,8 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Real Estate",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: null,
+      videoNum: 229,
       topCountries: ["ES", "MX", "PE", "VE", "CO"],
-    },
-    {
-      topic: "Suzuki sporty car models",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 494,
-      topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {
       topic: "Suzuki vehicle models and gaming appearances",
@@ -58,6 +49,15 @@ export const esCountryReport: TikTokCountryReport = {
       growthMultiplier: 11,
       trust: "high",
       videoNum: 473,
+      topCountries: ["US", "MX", "ES", "CL", "CO"],
+    },
+    {
+      topic: "Suzuki sporty car models",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: 494,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {

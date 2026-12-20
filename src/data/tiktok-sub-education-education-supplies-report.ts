@@ -14,10 +14,10 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "back to school routines and hauls",
@@ -30,7 +30,7 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topic: "clothing styles and textile differences",
       growthMultiplier: 231,
       trust: "high",
-      videoNum: null,
+      videoNum: 277,
       topCountries: ["MX", "US", "PE", "EC", "GT"],
     },
     {
@@ -41,6 +41,13 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["HU", "GB", "IE", "NG"],
     },
     {
+      topic: "multifunctional pencil cases",
+      growthMultiplier: 98,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MY", "PH", "ID", "GB", "TH"],
+    },
+    {
       topic: "pens ink and writing tools",
       growthMultiplier: 52,
       trust: "high",
@@ -49,17 +56,24 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "biology and anatomy books",
-      growthMultiplier: 37,
+      growthMultiplier: 36,
       trust: "high",
       videoNum: 694,
       topCountries: ["US", "PH", "VN", "MY", "PK"],
     },
     {
       topic: "Japanese classroom essentials and schoolbag inspiration",
-      growthMultiplier: 26,
+      growthMultiplier: 27,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "MY", "MX", "BR"],
+    },
+    {
+      topic: "college backpack essentials and contents",
+      growthMultiplier: 18,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MX", "PH", "CA", "MY"],
     },
     {
       topic: "Thai academic and traditional clothing",
@@ -69,25 +83,11 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["TH", "LA", "KR", "MY"],
     },
     {
-      topic: "college backpack essentials and contents",
-      growthMultiplier: 15,
+      topic: "dot-patterned pens and stationery",
+      growthMultiplier: 14,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "MX", "PH", "CA", "MY"],
-    },
-    {
-      topic: "construction paper packs",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "DE", "GB", "CA"],
-    },
-    {
-      topic: "spiral and sketch notebooks",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "PL", "NL", "DE"],
+      topCountries: ["US", "GB", "NL", "DE", "SE"],
     },
   ],
   methodologyNote:

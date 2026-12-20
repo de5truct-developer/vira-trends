@@ -14,16 +14,16 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "DIY project tutorial parts",
       growthMultiplier: 1121,
       trust: "high",
-      videoNum: null,
+      videoNum: 1130,
       topCountries: ["US", "PK", "BD", "ID"],
     },
     {
@@ -35,7 +35,7 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "DIY craft and handmade ideas",
-      growthMultiplier: 420,
+      growthMultiplier: 325,
       trust: "high",
       videoNum: 1048,
       topCountries: ["MX", "AR", "CL", "CO"],
@@ -62,6 +62,13 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "PR", "MX"],
     },
     {
+      topic: "decorative paper craft techniques",
+      growthMultiplier: 180,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "US", "CA", "GB"],
+    },
+    {
       topic: "step-by-step DIY craft projects",
       growthMultiplier: 168,
       trust: "high",
@@ -81,13 +88,6 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MX", "ID", "MY"],
-    },
-    {
-      topic: "decorating a Christmas tree step by step",
-      growthMultiplier: 117,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "PE", "CL", "EC"],
     },
   ],
   methodologyNote:

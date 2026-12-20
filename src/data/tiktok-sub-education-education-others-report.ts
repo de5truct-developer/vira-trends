@@ -14,10 +14,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "exam results reaction moments",
@@ -34,6 +34,13 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "RS", "KW", "EG"],
     },
     {
+      topic: "YouTube video discovery and viewing",
+      growthMultiplier: 164,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "GT", "VE", "US"],
+    },
+    {
       topic: "storytelling and aesthetic story videos",
       growthMultiplier: 98,
       trust: "high",
@@ -45,14 +52,14 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 53,
       trust: "high",
       videoNum: 915,
-      topCountries: ["MY", "ID", "PH", "ZA", "MM"],
+      topCountries: ["MY", "ID", "US", "PH", "ZA"],
     },
     {
-      topic: "YouTube video discovery and viewing",
-      growthMultiplier: 41,
+      topic: "homework motivation and encouragement",
+      growthMultiplier: 43,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "GT", "VE", "US"],
+      topCountries: ["GB", "CA", "MX", "MN", "IE"],
     },
     {
       topic: "strong study motivation content",
@@ -79,15 +86,8 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topic: "creative writing prompts and inspiration",
       growthMultiplier: 22,
       trust: "high",
-      videoNum: null,
+      videoNum: 140,
       topCountries: ["US", "AU", "CA", "BR", "PH"],
-    },
-    {
-      topic: "School emblem video trends and tutorials",
-      growthMultiplier: 17,
-      trust: "high",
-      videoNum: 1244,
-      topCountries: ["PH", "MY", "ID", "GB"],
     },
   ],
   methodologyNote:

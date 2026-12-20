@@ -14,14 +14,21 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
+      topic: "Scout activity and chant ideas",
+      growthMultiplier: 30,
+      trust: "high",
+      videoNum: 136,
+      topCountries: ["PH", "FR", "ID", "MY", "TR"],
+    },
+    {
       topic: "school camp packing essentials",
-      growthMultiplier: 7,
+      growthMultiplier: 8,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "AU", "ZA", "NL", "IE"],
@@ -72,7 +79,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "school camp packing essentials",
-    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "Scout activity and chant ideas",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

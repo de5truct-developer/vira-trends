@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -37,7 +37,7 @@ export const arCountryReport: TikTokCountryReport = {
       topic: "free preview",
       category: "Science and Technology",
       subcategory: "Internet",
-      growthMultiplier: 110,
+      growthMultiplier: 149,
       trust: "high",
       videoNum: 639,
       topCountries: ["BR", "MX", "AR", "CL", "PE"],
@@ -66,7 +66,7 @@ export const arCountryReport: TikTokCountryReport = {
       subcategory: "Home Life",
       growthMultiplier: 75,
       trust: "high",
-      videoNum: null,
+      videoNum: 678,
       topCountries: ["PK", "ET", "US", "AR"],
     },
     {

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const keCountryReport: TikTokCountryReport = {
   country: "Kenya",
   countryCode: "KE",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "imara mall christmas decorations",
@@ -34,21 +34,21 @@ export const keCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "NG", "ZA", "GH", "KE"],
     },
     {
+      topic: "french words for common home items",
+      category: "Education",
+      subcategory: "Language Learning",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: 312,
+      topCountries: ["PK", "ZA", "KE", "NG", "PH"],
+    },
+    {
       topic: "Study corner ideas for small spaces",
       category: "Household",
       subcategory: "House Decoration",
       growthMultiplier: 22,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "ZA", "KE", "NG", "PH"],
-    },
-    {
-      topic: "french words for common home items",
-      category: "Education",
-      subcategory: "Language Learning",
-      growthMultiplier: 20,
-      trust: "high",
-      videoNum: 312,
       topCountries: ["PK", "ZA", "KE", "NG", "PH"],
     },
     {

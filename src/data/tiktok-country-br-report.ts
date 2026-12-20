@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "katie and claire",
@@ -84,7 +84,7 @@ export const brCountryReport: TikTokCountryReport = {
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 131,
       trust: "high",
-      videoNum: null,
+      videoNum: 229,
       topCountries: ["US", "MX", "PH", "BR", "CA"],
     },
     {
@@ -93,17 +93,17 @@ export const brCountryReport: TikTokCountryReport = {
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 130,
       trust: "high",
-      videoNum: null,
+      videoNum: 451,
       topCountries: ["US", "MX", "PH", "BR", "CA"],
     },
     {
-      topic: "Nike shoes clothing and accessories",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 68,
+      topic: "travis scott gta 6",
+      category: "ACGN",
+      subcategory: "Games",
+      growthMultiplier: 79,
       trust: "high",
-      videoNum: 503,
-      topCountries: ["US", "ID", "BR", "TH", "PH"],
+      videoNum: 841,
+      topCountries: ["FR", "BR", "GB", "MX", "DE"],
     },
   ],
   methodologyNote:

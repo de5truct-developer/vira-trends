@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ruCountryReport: TikTokCountryReport = {
   country: "Russia",
   countryCode: "RU",
-  computedAt: "2026-12-18T12:35:50Z",
-  windowStart: "2026-10-28",
+  computedAt: "2026-12-19T12:28:49Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "C://windows/system32",
@@ -30,7 +30,7 @@ export const ruCountryReport: TikTokCountryReport = {
       subcategory: "Art related Interests",
       growthMultiplier: 86,
       trust: "high",
-      videoNum: 898,
+      videoNum: 910,
       topCountries: ["US", "PH", "MX", "CA", "RU"],
     },
     {
@@ -59,6 +59,15 @@ export const ruCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 914,
       topCountries: ["US", "RU", "BY", "UA", "DE"],
+    },
+    {
+      topic: "Windows system folders and file paths",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "PH", "RU", "VN"],
     },
     {
       topic: "travel guides for unconventional destinations",
@@ -95,15 +104,6 @@ export const ruCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["RU", "US", "KZ", "VN", "BY"],
-    },
-    {
-      topic: "life in America vlogs",
-      category: "Local Life",
-      subcategory: "Shopping",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["RU", "BY", "KZ", "UA", "KG"],
     },
   ],
   methodologyNote:

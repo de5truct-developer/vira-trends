@@ -14,10 +14,10 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -37,7 +37,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       topic: "husband and wife sexualities",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 684,
+      videoNum: 696,
       topCountries: ["NG", "ZA", "PK", "KE"],
     },
     {
@@ -58,7 +58,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       topic: "easy engagement tips that work",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 1084,
       topCountries: ["PH", "BD", "US", "BR"],
     },
     {

@@ -14,11 +14,18 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "visa approval status and signs",
+      growthMultiplier: 43,
+      trust: "high",
+      videoNum: 140,
+      topCountries: ["MX", "NG", "CO", "AR", "DO"],
+    },
     {
       topic: "travel safety and insurance guidance",
       growthMultiplier: 34,
@@ -30,7 +37,7 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topic: "Turkey travel planning and requirements",
       growthMultiplier: 28,
       trust: "high",
-      videoNum: null,
+      videoNum: 348,
       topCountries: ["ID", "MY", "TR", "PK", "EG"],
     },
     {
@@ -55,6 +62,13 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["NP", "IN", "JP", "AE"],
     },
     {
+      topic: "Tunisian passport",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 330,
+      topCountries: ["TN", "PL", "DZ", "DE", "AE"],
+    },
+    {
       topic: "student visa tips for beginners",
       growthMultiplier: 6,
       trust: "high",
@@ -75,25 +89,11 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["NP", "IN", "JP", "AE"],
     },
-    {
-      topic: "world's most powerful passports ranking",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "MY", "PH", "DE", "US"],
-    },
-    {
-      topic: "Saving up before relocating abroad",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "BR", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "travel safety and insurance guidance",
-    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "visa approval status and signs",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

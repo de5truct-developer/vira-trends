@@ -14,10 +14,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "luxury convenience store concept and origins",
@@ -58,7 +58,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       topic: "food market shopping and dining",
       growthMultiplier: 179,
       trust: "high",
-      videoNum: null,
+      videoNum: 356,
       topCountries: ["US", "MY", "PH", "AU", "CA"],
     },
     {
@@ -77,7 +77,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "online shopping expectations versus delivered products",
-      growthMultiplier: 149,
+      growthMultiplier: 143,
       trust: "high",
       videoNum: null,
       topCountries: ["CO", "MX", "PE", "AR", "GT"],

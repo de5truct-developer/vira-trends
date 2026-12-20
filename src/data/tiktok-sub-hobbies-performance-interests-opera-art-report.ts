@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Kawasaki Ninja motorcycle colors and parts",
@@ -76,18 +76,18 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["PH", "MX", "AU", "CA"],
     },
     {
-      topic: "magic is real",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 990,
-      topCountries: ["US", "PH", "CA", "ZA", "MX"],
-    },
-    {
       topic: "levitation flying tutorial",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 2234,
       topCountries: ["PH", "US", "MY", "ID"],
+    },
+    {
+      topic: "Best ways to use magnetic powers",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "BR", "VN", "MY"],
     },
   ],
   methodologyNote:

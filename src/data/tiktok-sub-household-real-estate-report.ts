@@ -14,10 +14,10 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "million-value homes and mansion inspiration",
@@ -42,10 +42,10 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Residential property listings for homebuyers",
-      growthMultiplier: 606,
+      growthMultiplier: 483,
       trust: "high",
-      videoNum: null,
-      topCountries: ["ES", "US", "VE", "MX"],
+      videoNum: 265,
+      topCountries: ["ES", "VE", "MX", "CO"],
     },
     {
       topic: "high end residential property listings",

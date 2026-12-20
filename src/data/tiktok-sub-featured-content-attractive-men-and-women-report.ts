@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Palestinian women and their lives",
@@ -45,7 +45,7 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1234,
-      topCountries: ["ET", "SA", "CA", "ZA"],
+      topCountries: ["ET", "SA", "CA", "AE"],
     },
     {
       topic: "portrayals of Mexican men",

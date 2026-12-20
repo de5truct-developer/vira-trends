@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ngCountryReport: TikTokCountryReport = {
   country: "Nigeria",
   countryCode: "NG",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "ronaldinho today match 2026",
@@ -23,15 +23,6 @@ export const ngCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 640,
       topCountries: ["NG", "ZA", "SO", "GH", "KE"],
-    },
-    {
-      topic: "features fans want in football games",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 181,
-      trust: "high",
-      videoNum: 453,
-      topCountries: ["NG", "GH", "ET", "ZA"],
     },
     {
       topic: "Later segments of multipart interviews",
@@ -79,15 +70,6 @@ export const ngCountryReport: TikTokCountryReport = {
       topCountries: ["UG", "PK", "NG", "NP", "ID"],
     },
     {
-      topic: "smart bm real account",
-      category: "Science and Technology",
-      subcategory: "Internet",
-      growthMultiplier: 72,
-      trust: "high",
-      videoNum: 885,
-      topCountries: ["NG", "GH", "US", "GB"],
-    },
-    {
       topic: "what i need right now",
       category: "Relationship and Psychology",
       subcategory: "Emotional Phrase",
@@ -104,6 +86,24 @@ export const ngCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 811,
       topCountries: ["ZA", "NG", "GH", "KE", "RO"],
+    },
+    {
+      topic: "AI-generated story videos and apps",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 57,
+      trust: "high",
+      videoNum: 1010,
+      topCountries: ["NG", "PK", "GH", "US"],
+    },
+    {
+      topic: "smart bm real account",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 54,
+      trust: "high",
+      videoNum: 885,
+      topCountries: ["NG", "GH", "US", "GB"],
     },
   ],
   methodologyNote:

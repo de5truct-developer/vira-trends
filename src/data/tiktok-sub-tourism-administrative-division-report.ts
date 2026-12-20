@@ -14,10 +14,10 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Whittier location and local places",
@@ -30,7 +30,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topic: "Mars missions and space exploration",
       growthMultiplier: 1319,
       trust: "high",
-      videoNum: null,
+      videoNum: 289,
       topCountries: ["US", "ID", "CR"],
     },
     {
@@ -42,6 +42,13 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Copenhagen attractions and visitor experiences",
+      growthMultiplier: 558,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "FR", "DE", "PH", "BE"],
+    },
+    {
+      topic: "Scenic viewpoints in Copenhagen",
       growthMultiplier: 558,
       trust: "high",
       videoNum: null,
@@ -65,7 +72,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topic: "world travel inspiration and planning",
       growthMultiplier: 516,
       trust: "high",
-      videoNum: null,
+      videoNum: 284,
       topCountries: ["ID", "PH", "GB", "DE", "NL"],
     },
     {
@@ -81,13 +88,6 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "GT", "CO"],
-    },
-    {
-      topic: "Bogor local food and snacks",
-      growthMultiplier: 305,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "BR", "JP", "KR"],
     },
   ],
   methodologyNote:

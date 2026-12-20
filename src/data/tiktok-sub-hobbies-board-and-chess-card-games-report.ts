@@ -14,10 +14,10 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "rook moves and castling in chess",
@@ -44,7 +44,7 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
       topic: "Russian chess style and commentary",
       growthMultiplier: 283,
       trust: "high",
-      videoNum: null,
+      videoNum: 316,
       topCountries: ["US", "RU", "DE", "KZ", "PL"],
     },
     {
@@ -63,7 +63,7 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "football player card reviews",
-      growthMultiplier: 118,
+      growthMultiplier: 127,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "MX", "VN", "MY"],

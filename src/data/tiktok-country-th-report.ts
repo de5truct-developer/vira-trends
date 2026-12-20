@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "travel packing and bag essentials",
+      category: "Tourism",
+      subcategory: "Tourist Guide",
+      growthMultiplier: 89,
+      trust: "high",
+      videoNum: 360,
+      topCountries: ["JP", "ID", "PH", "TH", "MY"],
+    },
     {
       topic: "animal and internet meme content",
       category: "TikTok's Featured Content",
@@ -28,7 +37,7 @@ export const thCountryReport: TikTokCountryReport = {
       topic: "toyotaprius",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
-      growthMultiplier: 29,
+      growthMultiplier: 39,
       trust: "high",
       videoNum: 620,
       topCountries: ["TH", "MX", "KH", "LK"],
@@ -52,15 +61,6 @@ export const thCountryReport: TikTokCountryReport = {
       topCountries: ["TH", "LA", "EG", "KR"],
     },
     {
-      topic: "Thai academic and traditional clothing",
-      category: "Education",
-      subcategory: "Education Supplies",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["TH", "LA", "KR", "MY"],
-    },
-    {
       topic: "K-Pop Random Dance Challenge",
       category: "Dance",
       subcategory: "Uncategorized",
@@ -68,6 +68,15 @@ export const thCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["TH", "ID", "PH", "BR"],
+    },
+    {
+      topic: "Thai academic and traditional clothing",
+      category: "Education",
+      subcategory: "Education Supplies",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["TH", "LA", "KR", "MY"],
     },
     {
       topic: "baby steak for baby-led weaning",
@@ -96,20 +105,11 @@ export const thCountryReport: TikTokCountryReport = {
       videoNum: 1063,
       topCountries: ["ID", "MY", "TH", "PH", "VN"],
     },
-    {
-      topic: "Disney sea",
-      category: "Tourism",
-      subcategory: "Tourism Sites",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 971,
-      topCountries: ["TH", "PH", "MX", "AU", "JP"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "animal and internet meme content",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "travel packing and bag essentials",
+    audience: "female 18-24, Japan (dominant segment, snapshot at collection date)",
   },
 };

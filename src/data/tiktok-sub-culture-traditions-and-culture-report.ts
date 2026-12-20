@@ -14,16 +14,16 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "holiday gift wishlist ideas and inspiration",
       growthMultiplier: 6563,
       trust: "high",
-      videoNum: null,
+      videoNum: 600,
       topCountries: ["US", "PR", "GB", "DE", "CA"],
     },
     {
@@ -51,14 +51,14 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas shopping and gift ideas",
       growthMultiplier: 98,
       trust: "high",
-      videoNum: null,
+      videoNum: 908,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
     {
       topic: "advent calendars 2026 shopping and releases",
       growthMultiplier: 54,
       trust: "high",
-      videoNum: null,
+      videoNum: 417,
       topCountries: ["US", "GB", "MX", "DE", "CA"],
     },
     {

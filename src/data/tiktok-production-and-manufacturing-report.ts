@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "worst termite inspection",
@@ -28,8 +28,8 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Livestock Husbandry",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1708,
-      topCountries: ["NG", "ZA", "JM", "PH", "GH"],
+      videoNum: 1746,
+      topCountries: ["NG", "ZA", "PH", "JM", "CA"],
     },
     {
       topic: "john cooper works",
@@ -52,15 +52,15 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Agriculture",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["FR", "GB", "ZA", "TH", "DE"],
+      videoNum: 160,
+      topCountries: ["FR", "ZA", "US", "GB", "VN"],
     },
     {
       topic: "agriculture business",
       subcategory: "Agriculture",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 7928,
+      videoNum: 7948,
       topCountries: ["PH", "ZA", "MY", "US", "NG"],
     },
     {
@@ -76,7 +76,7 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Livestock Husbandry",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1225,
+      videoNum: 1226,
       topCountries: ["US", "PH", "ZA", "ID", "MY"],
     },
     {
@@ -84,16 +84,16 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Manufacturing Industry",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1122,
+      videoNum: 1126,
       topCountries: ["PH", "US", "MM", "MY", "TH"],
     },
     {
-      topic: "demo ideas that make products sell",
-      subcategory: "Production and Manufacturing - Others",
+      topic: "vertical farming for small spaces",
+      subcategory: "Agriculture",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 213,
-      topCountries: ["MX", "AR", "PE", "CO", "US"],
+      videoNum: 112,
+      topCountries: ["ID", "PH", "MY", "MX"],
     },
   ],
   methodologyNote:

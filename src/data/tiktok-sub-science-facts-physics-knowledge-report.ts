@@ -14,10 +14,10 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Hemi-Sync audio and meditation",
@@ -80,14 +80,14 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 180,
-      topCountries: ["PK", "SA", "AE", "AF"],
+      topCountries: ["PK", "SA", "AE", "US"],
     },
     {
-      topic: "steganography clancy",
+      topic: "Kinetic energy",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 708,
-      topCountries: ["US", "PR", "GU", "AT"],
+      videoNum: 603,
+      topCountries: ["PH", "UA", "CA", "AU", "TH"],
     },
   ],
   methodologyNote:

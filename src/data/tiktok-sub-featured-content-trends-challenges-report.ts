@@ -14,10 +14,10 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "sir is this your car chinese man",
@@ -48,6 +48,13 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
+      topic: "TikTok trends and platform updates",
+      growthMultiplier: 2616,
+      trust: "high",
+      videoNum: 1852,
+      topCountries: ["ID", "MY", "TL", "PH"],
+    },
+    {
       topic: "American accent perception by foreigners",
       growthMultiplier: 2501,
       trust: "high",
@@ -72,19 +79,12 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topic: "viral TikTok trends and creators",
       growthMultiplier: 588,
       trust: "high",
-      videoNum: null,
+      videoNum: 3956,
       topCountries: ["MM", "TH", "US", "JP"],
     },
     {
       topic: "original pop song recordings",
       growthMultiplier: 424,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "AU"],
-    },
-    {
-      topic: "audio originali per meme e trend",
-      growthMultiplier: 103,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "AU"],

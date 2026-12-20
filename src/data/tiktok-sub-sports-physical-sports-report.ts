@@ -14,10 +14,10 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "PSG logo and mascot",
@@ -35,7 +35,7 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "athlete holiday food donation initiatives",
-      growthMultiplier: 1876,
+      growthMultiplier: 1879,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "NL", "IE"],
@@ -62,6 +62,13 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "CA", "AU"],
     },
     {
+      topic: "volleyball shorts sizing and fit",
+      growthMultiplier: 1082,
+      trust: "high",
+      videoNum: 829,
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
+    },
+    {
       topic: "Formula One driver fan preferences",
       growthMultiplier: 1040,
       trust: "high",
@@ -81,13 +88,6 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 5438,
       topCountries: ["US", "RU", "SA", "ID"],
-    },
-    {
-      topic: "celebrity concert appearance news",
-      growthMultiplier: 821,
-      trust: "high",
-      videoNum: 361,
-      topCountries: ["US", "GB", "FR", "DE", "AR"],
     },
   ],
   methodologyNote:

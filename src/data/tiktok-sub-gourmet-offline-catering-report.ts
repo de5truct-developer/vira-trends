@@ -14,10 +14,10 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "social media streak flame customization trends",
@@ -34,6 +34,13 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "DE", "PL"],
     },
     {
+      topic: "restaurants and dining places",
+      growthMultiplier: 636,
+      trust: "high",
+      videoNum: 707,
+      topCountries: ["SA", "TH", "EG", "MX"],
+    },
+    {
       topic: "Dubai dining and restaurant recommendations",
       growthMultiplier: 508,
       trust: "high",
@@ -41,18 +48,18 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "AE", "CA", "SA", "JP"],
     },
     {
-      topic: "restaurants and dining places",
-      growthMultiplier: 278,
-      trust: "high",
-      videoNum: 707,
-      topCountries: ["SA", "TH", "EG", "MX"],
-    },
-    {
       topic: "steak dishes and cooking styles",
-      growthMultiplier: 160,
+      growthMultiplier: 209,
       trust: "high",
       videoNum: null,
       topCountries: ["AU", "CA", "GB", "ZA", "PH"],
+    },
+    {
+      topic: "burger menu items and recipes",
+      growthMultiplier: 163,
+      trust: "high",
+      videoNum: 880,
+      topCountries: ["GB", "MX", "US", "DE", "NL"],
     },
     {
       topic: "local restaurant recommendations across Japan",
@@ -60,13 +67,6 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "JP", "DE", "AU"],
-    },
-    {
-      topic: "burger menu items and recipes",
-      growthMultiplier: 148,
-      trust: "high",
-      videoNum: 880,
-      topCountries: ["GB", "MX", "US", "DE", "NL"],
     },
     {
       topic: "Popeyes holiday turkey offerings",

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mmCountryReport: TikTokCountryReport = {
   country: "Myanmar",
   countryCode: "MM",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Burmese language serialized movie recaps",
@@ -102,7 +102,7 @@ export const mmCountryReport: TikTokCountryReport = {
       subcategory: "Food Ingredients/Fresh Food",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: 1200,
+      videoNum: 1213,
       topCountries: ["MM", "SO", "MX", "PE"],
     },
   ],

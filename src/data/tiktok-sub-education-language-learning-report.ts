@@ -14,10 +14,10 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "speaking people's language",
@@ -48,18 +48,18 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "MY", "SA"],
     },
     {
-      topic: "sign language alphabet hand signs",
-      growthMultiplier: 352,
-      trust: "high",
-      videoNum: 300,
-      topCountries: ["US", "PH", "CA", "ID", "MY"],
-    },
-    {
       topic: "Burmese language serialized movie recaps",
       growthMultiplier: 312,
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "TH", "JP", "MY"],
+    },
+    {
+      topic: "sign language alphabet hand signs",
+      growthMultiplier: 266,
+      trust: "high",
+      videoNum: 300,
+      topCountries: ["US", "PH", "CA", "ID", "MY"],
     },
     {
       topic: "Burmese language movie recap series",
@@ -83,11 +83,11 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "CO", "AR", "PE", "ES"],
     },
     {
-      topic: "Spanish language learning and pronunciation",
-      growthMultiplier: 63,
+      topic: "sign language moments",
+      growthMultiplier: 81,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "BR", "MX"],
+      videoNum: 124,
+      topCountries: ["ID", "MY", "PH", "TH", "VN"],
     },
   ],
   methodologyNote:

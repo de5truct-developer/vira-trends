@@ -14,10 +14,10 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "ATM internal structure and components",
@@ -32,6 +32,13 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 904,
       topCountries: ["US", "ZA", "PH", "CA", "ID"],
+    },
+    {
+      topic: "WhatABossWants",
+      growthMultiplier: 36,
+      trust: "high",
+      videoNum: 374,
+      topCountries: ["ID", "TH", "MY", "PH"],
     },
     {
       topic: "Closing",
@@ -62,15 +69,8 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "PH", "DE"],
     },
     {
-      topic: "WhatABossWants",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: 374,
-      topCountries: ["ID", "TH", "MY", "PH"],
-    },
-    {
       topic: "strategies for getting hired quickly",
-      growthMultiplier: 8,
+      growthMultiplier: 10,
       trust: "high",
       videoNum: null,
       topCountries: ["UG", "KE", "MM", "ZA"],

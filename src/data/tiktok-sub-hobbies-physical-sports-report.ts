@@ -14,10 +14,10 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Puma shoes and football boots",
@@ -44,7 +44,7 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
       topic: "horse riding gear and tack",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 829,
+      videoNum: 835,
       topCountries: ["US", "BR", "AU", "SA", "NG"],
     },
     {

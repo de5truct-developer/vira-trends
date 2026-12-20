@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const tourismReport: TikTokReport = {
   category: "Tourism",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Great Wolf Lodge room information",
@@ -92,7 +92,7 @@ export const tourismReport: TikTokReport = {
       subcategory: "Administrative Division",
       growthMultiplier: 1319,
       trust: "high",
-      videoNum: null,
+      videoNum: 289,
       topCountries: ["US", "ID", "CR"],
     },
   ],

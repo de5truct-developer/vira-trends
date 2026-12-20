@@ -14,16 +14,16 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "lucia in real life",
       growthMultiplier: 456,
       trust: "high",
-      videoNum: 647,
+      videoNum: 668,
       topCountries: ["US", "DE", "FR", "GB", "IT"],
     },
     {
@@ -48,13 +48,6 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
-      topic: "Greek epic hero dialogue and revelations",
-      growthMultiplier: 101,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
-    },
-    {
       topic: "Odysseus identity reveal scene",
       growthMultiplier: 101,
       trust: "high",
@@ -69,11 +62,18 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
+      topic: "Greek epic hero dialogue and revelations",
+      growthMultiplier: 101,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "AU"],
+    },
+    {
       topic: "1000 days until war",
       growthMultiplier: 56,
       trust: "high",
       videoNum: 140,
-      topCountries: ["US", "GB", "AU", "PH", "NA"],
+      topCountries: ["US", "GB", "AU", "PH", "MP"],
     },
     {
       topic: "Greek epic hero identity revelation scenes",

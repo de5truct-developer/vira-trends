@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "wilsons surgrey for kid grey anatomy",
@@ -31,7 +31,7 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "NG"],
+      topCountries: ["US", "CA", "PH", "AU", "NP"],
     },
     {
       topic: "tolerance break",
@@ -41,18 +41,18 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["GB", "CA", "PH", "ZA", "AU"],
     },
     {
+      topic: "Caregiving",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "CA", "MY"],
+    },
+    {
       topic: "what to know before trying pdrn",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "ID", "PK", "BR"],
-    },
-    {
-      topic: "Caregiving",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "CA"],
     },
     {
       topic: "donating",
@@ -66,7 +66,7 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1137,
-      topCountries: ["US", "CA", "PH", "AU", "CO"],
+      topCountries: ["US", "PR", "GU", "AS"],
     },
     {
       topic: "medical bills that spiral fast",

@@ -14,10 +14,10 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "early humans museum",
@@ -35,7 +35,7 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "British Museum visitor information",
-      growthMultiplier: 276,
+      growthMultiplier: 270,
       trust: "high",
       videoNum: null,
       topCountries: ["IT", "FR", "ES", "GB", "US"],
@@ -48,8 +48,15 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "ID", "PH", "SA", "CA"],
     },
     {
+      topic: "iceland dihmuseum",
+      growthMultiplier: 134,
+      trust: "high",
+      videoNum: 136,
+      topCountries: ["US", "PH", "ID", "MY", "AU"],
+    },
+    {
       topic: "Museums and cultural attractions to visit",
-      growthMultiplier: 60,
+      growthMultiplier: 99,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "FR", "GB", "PH", "ID"],
@@ -81,13 +88,6 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MY", "GB", "DE"],
-    },
-    {
-      topic: "Hunger Games street art in Edinburgh",
-      growthMultiplier: 17,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "PL", "IE", "DE", "FR"],
     },
   ],
   methodologyNote:

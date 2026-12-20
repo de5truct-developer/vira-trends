@@ -14,11 +14,18 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "mexico dangeous",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "VN", "TH", "MY", "CA"],
+    },
     {
       topic: "alaska native",
       growthMultiplier: 2,
@@ -48,13 +55,6 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["PH", "ID", "VN", "MY", "GB"],
     },
     {
-      topic: "mexico dangeous",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "VN", "TH", "MY", "CA"],
-    },
-    {
       topic: "evolution of humans",
       growthMultiplier: 1,
       trust: "high",
@@ -66,7 +66,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       growthMultiplier: 1,
       trust: "high",
       videoNum: 13627,
-      topCountries: ["SS", "US", "UG", "SD"],
+      topCountries: ["SS", "UG", "SD", "CA"],
     },
     {
       topic: "south Sudanese",
@@ -93,7 +93,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "alaska native",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "mexico dangeous",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

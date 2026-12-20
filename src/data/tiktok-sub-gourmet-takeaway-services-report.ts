@@ -14,24 +14,24 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-16T11:06:17Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-07",
-  updatedAt: "2026-12-17",
+  computedAt: "2026-12-19T12:28:49Z",
+  windowStart: "2026-10-30",
+  windowEnd: "2026-12-10",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "delivery services and merchant guidance",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 100,
+      topCountries: ["CA", "MX", "JM", "CO", "NG"],
+    },
     {
       topic: "What i’d order again on delivery",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "US", "GT", "PE", "EC"],
-    },
-    {
-      topic: "Food promotion",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 14623,
-      topCountries: ["KH", "PH", "ID", "US", "MY"],
+      topCountries: ["MX", "GT", "PE", "EC", "CO"],
     },
     {
       topic: "Food Delivery",
@@ -58,7 +58,7 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "What i’d order again on delivery",
-    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "delivery services and merchant guidance",
+    audience: "female 18-24, Canada (dominant segment, snapshot at collection date)",
   },
 };

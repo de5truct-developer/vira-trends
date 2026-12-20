@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceTechnologyReport: TikTokReport = {
   category: "Science and Technology",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "TikTok profile and video banner setup",
@@ -28,7 +28,7 @@ export const scienceTechnologyReport: TikTokReport = {
       subcategory: "Software",
       growthMultiplier: 12088,
       trust: "high",
-      videoNum: 679,
+      videoNum: 698,
       topCountries: ["US", "PH", "GB", "PK", "ZA"],
     },
     {
@@ -64,20 +64,20 @@ export const scienceTechnologyReport: TikTokReport = {
       topCountries: ["US", "VN", "PH", "ID", "BR"],
     },
     {
-      topic: "TikTok Shop products, deals and creator tools",
-      subcategory: "Software",
-      growthMultiplier: 5229,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "VN", "SG"],
-    },
-    {
       topic: "TikTok banner design and setup",
       subcategory: "Software",
       growthMultiplier: 5202,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "ES", "PL", "IT"],
+    },
+    {
+      topic: "TikTok Shop products, deals and creator tools",
+      subcategory: "Software",
+      growthMultiplier: 4908,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "VN", "SG"],
     },
     {
       topic: "banner background design inspiration",

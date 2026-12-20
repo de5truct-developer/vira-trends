@@ -14,14 +14,14 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "sports themed advertisement clips",
-      growthMultiplier: 106,
+      growthMultiplier: 117,
       trust: "high",
       videoNum: 553,
       topCountries: ["US", "CA", "AU", "NZ", "ZA"],
@@ -80,7 +80,7 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "IT", "GB", "FR"],
+      topCountries: ["US", "PH", "GB", "IT", "FR"],
     },
     {
       topic: "The Crew 2024 content",

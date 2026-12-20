@@ -14,11 +14,18 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "7 deadly sins test website",
+      growthMultiplier: 2836,
+      trust: "high",
+      videoNum: 354,
+      topCountries: ["US", "GB", "DE", "IT", "PL"],
+    },
     {
       topic: "digital marketing and banner tutorials",
       growthMultiplier: 600,
@@ -34,18 +41,18 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "VN", "ZA"],
     },
     {
+      topic: "YouTube channel and content recommendations",
+      growthMultiplier: 305,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "PE", "AR", "VE"],
+    },
+    {
       topic: "understanding online activity traces",
       growthMultiplier: 298,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "CA"],
-    },
-    {
-      topic: "YouTube channel and content recommendations",
-      growthMultiplier: 287,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "PE", "AR", "VE"],
     },
     {
       topic: "Chinese streamer chair reviews",
@@ -56,7 +63,7 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "creator analytics for viral growth",
-      growthMultiplier: 185,
+      growthMultiplier: 180,
       trust: "high",
       videoNum: 241,
       topCountries: ["UG", "PK", "NG", "NP", "ID"],
@@ -82,18 +89,11 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       videoNum: 3607,
       topCountries: ["GB", "AU", "CA", "ZA", "PH"],
     },
-    {
-      topic: "smart bm real account",
-      growthMultiplier: 81,
-      trust: "high",
-      videoNum: 885,
-      topCountries: ["NG", "GH", "US", "GB"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "digital marketing and banner tutorials",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "7 deadly sins test website",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

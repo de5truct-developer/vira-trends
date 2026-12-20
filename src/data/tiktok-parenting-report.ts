@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Christmas activities and advent for kids",
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 797,
       trust: "high",
-      videoNum: null,
+      videoNum: 451,
       topCountries: ["US", "MX", "PH", "BR", "CA"],
     },
     {
@@ -28,7 +28,7 @@ export const parentingReport: TikTokReport = {
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 179,
       trust: "high",
-      videoNum: null,
+      videoNum: 229,
       topCountries: ["US", "MX", "PH", "BR", "CA"],
     },
     {
@@ -42,7 +42,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "parent conflict stories and discussions",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 53,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PL", "IT", "DE"],
@@ -60,7 +60,7 @@ export const parentingReport: TikTokReport = {
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 16,
       trust: "high",
-      videoNum: 771,
+      videoNum: 787,
       topCountries: ["US", "GB", "AU", "CA", "BR"],
     },
     {

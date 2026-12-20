@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const etCountryReport: TikTokCountryReport = {
   country: "Ethiopia",
   countryCode: "ET",
-  computedAt: "2026-12-18T12:35:50Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-19T12:28:49Z",
+  windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
-    {
-      topic: "features fans want in football games",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 91,
-      trust: "high",
-      videoNum: 453,
-      topCountries: ["NG", "GH", "ET", "ZA"],
-    },
     {
       topic: "speaker cleaner sound'",
       category: "Science and Technology",
@@ -85,7 +76,7 @@ export const etCountryReport: TikTokCountryReport = {
       growthMultiplier: 11,
       trust: "high",
       videoNum: null,
-      topCountries: ["ET", "ID", "UG", "NG"],
+      topCountries: ["ET", "ID", "ZA", "UG"],
     },
     {
       topic: "ContentCreationTips",
@@ -97,19 +88,28 @@ export const etCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "ID", "NG", "ZA"],
     },
     {
+      topic: "30000 followers on tiktok",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 187859,
+      topCountries: ["ET", "NP", "CD", "CI", "PK"],
+    },
+    {
       topic: "content creator guidance and creator insights",
       category: "TikTok's Featured Content",
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 991,
+      videoNum: 1084,
       topCountries: ["PK", "ET", "NP", "NG"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "features fans want in football games",
-    audience: "unknown 18-24, Nigeria (dominant segment, snapshot at collection date)",
+    topic: "speaker cleaner sound'",
+    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
   },
 };

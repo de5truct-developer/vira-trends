@@ -14,11 +14,18 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "Dance 2026 Trend",
+      growthMultiplier: 2043,
+      trust: "high",
+      videoNum: 944,
+      topCountries: ["ID", "PH", "US", "BR"],
+    },
     {
       topic: "viral hand gesture dance choreography",
       growthMultiplier: 1879,
@@ -51,15 +58,8 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topic: "70s outfit style inspiration",
       growthMultiplier: 596,
       trust: "high",
-      videoNum: null,
+      videoNum: 120,
       topCountries: ["MX", "US", "ES", "GT", "CO"],
-    },
-    {
-      topic: "Dance 2026 Trend",
-      growthMultiplier: 465,
-      trust: "high",
-      videoNum: 924,
-      topCountries: ["ID", "PH", "US", "BR"],
     },
     {
       topic: "dance choreography routines and steps",
@@ -83,17 +83,17 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "PR", "MX"],
     },
     {
-      topic: "compact SUV information and recalls",
+      topic: "Jeep Renegade 2020 information",
       growthMultiplier: 431,
       trust: "high",
-      videoNum: null,
+      videoNum: 136,
       topCountries: ["US", "BR", "MX", "AU", "CA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "viral hand gesture dance choreography",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Dance 2026 Trend",
+    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

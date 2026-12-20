@@ -14,10 +14,10 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "trading account types and setup",
@@ -27,10 +27,24 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "KH", "ZA", "PH", "MM"],
     },
     {
+      topic: "beginner trading strategies and basics",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 354,
+      topCountries: ["US", "ZA", "KE", "NG", "MY"],
+    },
+    {
+      topic: "beginner trading guides and tutorials",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 658,
+      topCountries: ["US", "KE", "ZA", "UG"],
+    },
+    {
       topic: "how investing works",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1163,
+      videoNum: 1164,
       topCountries: ["ZA", "PH", "MY", "CA", "AU"],
     },
     {
@@ -55,6 +69,13 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "US", "PH", "ZA", "MY"],
     },
     {
+      topic: "TradingPsychology",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1520,
+      topCountries: ["US", "NG", "MM", "ZA", "ID"],
+    },
+    {
       topic: "stock and options trading strategies",
       growthMultiplier: 2,
       trust: "high",
@@ -67,27 +88,6 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "US", "ID", "ET", "PH"],
-    },
-    {
-      topic: "trading techniques, chart analysis and platform tutorials",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 7566,
-      topCountries: ["US", "PH", "AU", "CA", "PK"],
-    },
-    {
-      topic: "funded trading accounts and setup",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "PH", "NG", "ZA"],
-    },
-    {
-      topic: "financial trading and sales concepts",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "BR", "SG", "AU"],
     },
   ],
   methodologyNote:

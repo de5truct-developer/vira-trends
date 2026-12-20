@@ -14,10 +14,10 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-19T12:28:49Z",
+  windowStart: "2026-10-28",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "resignation after house arest",
@@ -34,14 +34,14 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "MX", "PH"],
     },
     {
-      topic: "client billing templates for gift cards",
+      topic: "client gift card billing formats",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "GB", "GH", "US"],
     },
     {
-      topic: "client gift card billing formats",
+      topic: "client billing templates for gift cards",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
@@ -59,7 +59,7 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: 31519,
-      topCountries: ["VN", "US", "PK", "MX", "VE"],
+      topCountries: ["US", "VN", "MX", "PK", "VE"],
     },
     {
       topic: "Monaco work visa application information",
@@ -79,15 +79,15 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topic: "copterbank interview",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
+      videoNum: 410,
       topCountries: ["ID", "PH", "US", "MM", "NG"],
     },
     {
-      topic: "Boston area home buying assistance",
+      topic: "week 8 waiver pickup 2026",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MM", "ID", "CA"],
+      topCountries: ["US"],
     },
   ],
   methodologyNote:

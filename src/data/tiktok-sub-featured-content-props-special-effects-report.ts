@@ -14,10 +14,10 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "finding celebrity and character lookalikes",
@@ -37,14 +37,14 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topic: "anime look-alike filters and comparisons",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: null,
+      videoNum: 515,
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
       topic: "finding anime characters matching personal traits",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: null,
+      videoNum: 3934,
       topCountries: ["US", "PH", "ID", "DE", "BR"],
     },
     {
@@ -80,7 +80,7 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1181,
-      topCountries: ["NG", "CD", "CI", "FR", "KE"],
+      topCountries: ["NG", "CD", "CI", "FR", "BF"],
     },
     {
       topic: "filter flado sigma",

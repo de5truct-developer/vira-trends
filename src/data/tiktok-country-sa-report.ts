@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const saCountryReport: TikTokCountryReport = {
   country: "Saudi Arabia",
   countryCode: "SA",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -34,10 +34,19 @@ export const saCountryReport: TikTokCountryReport = {
       topCountries: ["SA", "PK", "EG", "PH", "IQ"],
     },
     {
+      topic: "swords weapons and blade designs",
+      category: "Local Life",
+      subcategory: "Shopping",
+      growthMultiplier: 36,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "KW", "AE", "QA"],
+    },
+    {
       topic: "daquancequences",
       category: "Dance",
       subcategory: "Dance Trend",
-      growthMultiplier: 23,
+      growthMultiplier: 33,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "SA", "DE", "FR"],
@@ -50,15 +59,6 @@ export const saCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1381,
       topCountries: ["SA", "EG", "LY", "IQ"],
-    },
-    {
-      topic: "Confidence tips for bold summer style",
-      category: "Fashion",
-      subcategory: "Fashion Tutorials",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "EG", "VN", "SA", "IQ"],
     },
     {
       topic: "Lucia would never",

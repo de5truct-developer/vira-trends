@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const iqCountryReport: TikTokCountryReport = {
   country: "Iraq",
   countryCode: "IQ",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "2026 Nissan models and releases",
@@ -41,6 +41,15 @@ export const iqCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 807,
       topCountries: ["ET", "EG", "PK", "SA", "IQ"],
+    },
+    {
+      topic: "Confidence tips for bold summer style",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 18,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "EG", "VN", "SA", "IQ"],
     },
     {
       topic: "glowy face",
@@ -95,15 +104,6 @@ export const iqCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["IQ", "SA", "EG", "LY"],
-    },
-    {
-      topic: "fruit mysteries explained simply",
-      category: "Gourmet",
-      subcategory: "Food Ingredients/Fresh Food",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EG", "IQ", "SA", "DZ"],
     },
   ],
   methodologyNote:

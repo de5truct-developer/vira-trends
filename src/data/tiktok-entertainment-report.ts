@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -22,14 +22,6 @@ export const entertainmentReport: TikTokReport = {
       trust: "high",
       videoNum: 148,
       topCountries: ["US", "GB", "PH", "MX", "FR"],
-    },
-    {
-      topic: "kylie jenner\\'s dad now",
-      subcategory: "Celebrity Entertainment",
-      growthMultiplier: 1437,
-      trust: "high",
-      videoNum: 1071,
-      topCountries: ["US", "CA", "PH", "MX", "ID"],
     },
     {
       topic: "katie and claire",
@@ -44,7 +36,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 797,
       trust: "high",
-      videoNum: 17281,
+      videoNum: 17192,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -52,7 +44,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 669,
       trust: "high",
-      videoNum: 527,
+      videoNum: 539,
       topCountries: ["US", "CA", "AU", "ZA", "NZ"],
     },
     {
@@ -78,6 +70,14 @@ export const entertainmentReport: TikTokReport = {
       trust: "high",
       videoNum: 678,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
+    },
+    {
+      topic: "aaron taylor and his wife",
+      subcategory: "Celebrity Entertainment",
+      growthMultiplier: 481,
+      trust: "high",
+      videoNum: 507,
+      topCountries: ["US", "CA", "PH", "SA", "ID"],
     },
     {
       topic: "jasons voice actor",

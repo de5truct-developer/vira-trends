@@ -14,14 +14,14 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "pop-up live music performances",
-      growthMultiplier: 311,
+      growthMultiplier: 412,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "DE", "FR", "NL", "SE"],
@@ -58,7 +58,7 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "1MILLION dance performance videos",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 196,
       topCountries: ["US", "PH", "PR", "AS"],
     },
     {
@@ -79,7 +79,7 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "Chinese acting and performance guidance",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 579,
       topCountries: ["PH", "ID", "MY", "TH", "KH"],
     },
     {
@@ -94,6 +94,6 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "pop-up live music performances",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

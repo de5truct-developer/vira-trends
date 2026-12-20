@@ -14,10 +14,10 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "creator career development programs",
@@ -39,13 +39,6 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "VN", "DE", "PH", "NL"],
-    },
-    {
-      topic: "nursing home information",
-      growthMultiplier: 738,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "KE", "ZA", "PH", "GB"],
     },
     {
       topic: "discovering ideal careers and dream jobs",
@@ -84,6 +77,13 @@ export const workplaceSpecialWorkTypesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "data science and analytical computing fundamentals",
+      growthMultiplier: 119,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "BR", "MX", "CA"],
+    },
+    {
+      topic: "data science, analytics, and management",
       growthMultiplier: 119,
       trust: "high",
       videoNum: null,

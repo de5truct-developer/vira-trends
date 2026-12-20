@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const jpCountryReport: TikTokCountryReport = {
   country: "Japan",
   countryCode: "JP",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "FunnyMoment",
@@ -64,7 +64,7 @@ export const jpCountryReport: TikTokCountryReport = {
       topic: "living and working in Japan",
       category: "Workplace",
       subcategory: "Recruitment Information",
-      growthMultiplier: 11,
+      growthMultiplier: 12,
       trust: "high",
       videoNum: 116,
       topCountries: ["JP", "AU", "PH", "TH", "ID"],
@@ -84,7 +84,7 @@ export const jpCountryReport: TikTokCountryReport = {
       subcategory: "Offline Performance",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: null,
+      videoNum: 269,
       topCountries: ["MM", "TH", "JP", "ES"],
     },
     {

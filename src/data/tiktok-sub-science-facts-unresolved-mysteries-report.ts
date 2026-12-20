@@ -14,10 +14,10 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "giant ocean animals and creatures",
@@ -41,6 +41,13 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["GB", "PH", "CA", "PL", "AU"],
     },
     {
+      topic: "serialized online horror story continuations",
+      growthMultiplier: 25,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "CO", "PR"],
+    },
+    {
       topic: "serialized stories featuring sinister female characters",
       growthMultiplier: 21,
       trust: "high",
@@ -62,13 +69,6 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["PH", "CA", "MY", "AU"],
     },
     {
-      topic: "horror movie titles and information",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "US", "ID", "AR"],
-    },
-    {
       topic: "spiritual awakening and extrasensory perception techniques",
       growthMultiplier: 2,
       trust: "high",
@@ -76,18 +76,18 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["VN", "PH", "CA", "MY"],
     },
     {
+      topic: "horror movie titles and information",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 654,
+      topCountries: ["MX", "US", "ID", "AR"],
+    },
+    {
       topic: "gateway arch",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 393,
       topCountries: ["US", "PH", "ID", "CA", "GB"],
-    },
-    {
-      topic: "arch stairways and elevator access",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "ES", "FR", "PH"],
     },
   ],
   methodologyNote:

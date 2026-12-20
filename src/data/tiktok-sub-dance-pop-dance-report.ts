@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -41,11 +41,18 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "AU", "CA"],
     },
     {
+      topic: "viral food tutorial videos",
+      growthMultiplier: 50,
+      trust: "high",
+      videoNum: 526,
+      topCountries: ["BR", "MX", "AR", "CL", "PE"],
+    },
+    {
       topic: "santa tell me dance choreography",
       growthMultiplier: 48,
       trust: "high",
       videoNum: 429,
-      topCountries: ["PH", "ID", "CA", "TH"],
+      topCountries: ["PH", "US", "ID", "CA", "TH"],
     },
     {
       topic: "group dance choreography ideas",
@@ -74,13 +81,6 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MY", "ID", "BR", "CA"],
-    },
-    {
-      topic: "viral food tutorial videos",
-      growthMultiplier: 29,
-      trust: "high",
-      videoNum: 491,
-      topCountries: ["BR", "MX", "AR", "CL", "PE"],
     },
     {
       topic: "angel bang hairstyle tutorials",

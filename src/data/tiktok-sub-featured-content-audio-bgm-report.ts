@@ -14,10 +14,10 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-19T12:28:49Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
@@ -44,15 +44,8 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       topic: "use this sound to go viral",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 195235,
+      videoNum: 195430,
       topCountries: ["US", "NG", "PH", "KE", "ZA"],
-    },
-    {
-      topic: "sounds trending for content",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 36509,
-      topCountries: ["NG", "JP", "UG", "GH", "ZA"],
     },
     {
       topic: "mischievous sound",
@@ -73,14 +66,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 589,
-      topCountries: ["US", "PH", "AU", "CA", "GB"],
+      topCountries: ["AU", "PH", "CA", "GB", "MY"],
     },
     {
       topic: "Sound effects trend",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA", "ID"],
+      topCountries: ["PH", "ID", "CA", "BR", "AU"],
     },
     {
       topic: "viral tiktok sounds 2026",
@@ -88,6 +81,13 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 52711,
       topCountries: ["NG", "ID", "ET", "MY", "PK"],
+    },
+    {
+      topic: "Mexican-themed audio for vacation content",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CA", "JM", "MX", "TT", "CO"],
     },
   ],
   methodologyNote:

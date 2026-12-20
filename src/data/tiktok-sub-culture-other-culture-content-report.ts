@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "traditional folklore stories and legends",
@@ -31,7 +31,7 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 545,
-      topCountries: ["US", "ID", "PH", "BR", "CA"],
+      topCountries: ["US", "DE", "GB", "PH", "ID"],
     },
     {
       topic: "what is illuminati",
@@ -52,7 +52,7 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 503,
-      topCountries: ["PH", "MY", "ZA", "ID", "CA"],
+      topCountries: ["PH", "MY", "ID", "ZA", "CA"],
     },
     {
       topic: "can santa see in the dark",

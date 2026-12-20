@@ -14,10 +14,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "iPhone model features, reviews, and rumors",
@@ -66,7 +66,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 189,
       trust: "high",
       videoNum: 519,
-      topCountries: ["PH", "MM", "MY", "DE", "GB"],
+      topCountries: ["US", "PH", "MM", "MY", "DE"],
     },
     {
       topic: "MacBook Air models and specifications",

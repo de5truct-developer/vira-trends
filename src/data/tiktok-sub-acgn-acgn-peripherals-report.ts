@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
-  windowStart: "2026-10-28",
+  computedAt: "2026-12-19T12:28:49Z",
+  windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "cosplay characters",
@@ -34,11 +34,25 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "MX", "GB", "TH"],
     },
     {
+      topic: "Budget cosplay outfit breakdown",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "PH", "MX"],
+    },
+    {
       topic: "atlas gundam",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 357,
       topCountries: ["ID", "US", "PH", "VN", "MY"],
+    },
+    {
+      topic: "coplay",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1774,
+      topCountries: ["VN", "ID", "MX", "PE"],
     },
     {
       topic: "anime cosplay costume ideas",
@@ -74,20 +88,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 617,
       topCountries: ["ID", "PH", "TH", "VN", "MY"],
-    },
-    {
-      topic: "bella cosplay",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 481,
-      topCountries: ["BR", "MX", "ID", "PH", "VN"],
-    },
-    {
-      topic: "avery gundam",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "GB", "CA"],
     },
   ],
   methodologyNote:

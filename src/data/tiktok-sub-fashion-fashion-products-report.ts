@@ -14,10 +14,10 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "fragrance incident",
@@ -77,17 +77,17 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Essence makeup products and shades",
-      growthMultiplier: 1480,
+      growthMultiplier: 1481,
       trust: "high",
       videoNum: 767,
       topCountries: ["DE", "IT", "FR", "PL", "ES"],
     },
     {
-      topic: "Handbag and travel bag styles",
-      growthMultiplier: 1181,
+      topic: "Toasty makeup products and palette",
+      growthMultiplier: 1418,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MM", "PH", "TH"],
+      videoNum: 316,
+      topCountries: ["ID", "MY", "PH", "TR", "TH"],
     },
   ],
   methodologyNote:

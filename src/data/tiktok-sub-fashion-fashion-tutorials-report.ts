@@ -14,10 +14,10 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "lotus themed nail designs",
@@ -79,7 +79,7 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       topic: "everyday clothing combinations and styling inspiration",
       growthMultiplier: 821,
       trust: "high",
-      videoNum: null,
+      videoNum: 865,
       topCountries: ["US", "FR", "MX", "ES", "CO"],
     },
     {

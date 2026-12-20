@@ -14,18 +14,11 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
-    {
-      topic: "fish and aquatic species identification",
-      growthMultiplier: 1743,
-      trust: "high",
-      videoNum: 641,
-      topCountries: ["MX", "CO", "PE", "ES", "AR"],
-    },
     {
       topic: "cat sounds for attracting cats",
       growthMultiplier: 1556,
@@ -56,7 +49,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "singing chihuahua",
-      growthMultiplier: 697,
+      growthMultiplier: 763,
       trust: "high",
       videoNum: 548,
       topCountries: ["US", "GB", "ZA", "CA", "PH"],
@@ -89,11 +82,18 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["ZA", "ID", "US", "PH"],
     },
+    {
+      topic: "Puma Speedcat shoes styles and sizing",
+      growthMultiplier: 183,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "ID", "US", "PH", "KE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "fish and aquatic species identification",
-    audience: "male 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "cat sounds for attracting cats",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

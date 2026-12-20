@@ -14,10 +14,10 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "l'm home alone and i'm scared",
@@ -35,7 +35,7 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
     },
     {
       topic: "Black Girl Effect trend and self-confidence",
-      growthMultiplier: 225,
+      growthMultiplier: 236,
       trust: "high",
       videoNum: 903,
       topCountries: ["GB", "US", "IE", "AU"],
@@ -48,24 +48,17 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       topCountries: ["PH", "ID", "GB", "DE", "MY"],
     },
     {
-      topic: "boarding school departure and return moments",
-      growthMultiplier: 113,
-      trust: "high",
-      videoNum: 1189,
-      topCountries: ["ID", "MY", "SG", "BN", "TL"],
-    },
-    {
       topic: "relatablerepost",
       growthMultiplier: 41,
       trust: "high",
-      videoNum: 4386,
+      videoNum: 5025,
       topCountries: ["ID", "PH", "MY", "CA", "AU"],
     },
     {
       topic: "foryourpageシ゚viral",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 18146,
+      videoNum: 18630,
       topCountries: ["UG", "MM", "ID", "BR"],
     },
     {
@@ -79,7 +72,7 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       topic: "women's self-care and lifestyle tips",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: null,
+      videoNum: 441,
       topCountries: ["PH", "GB", "CA", "ZA", "AU"],
     },
     {
@@ -88,6 +81,13 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       trust: "high",
       videoNum: 4455,
       topCountries: ["PK", "MM", "BD", "ZA"],
+    },
+    {
+      topic: "stand ready for my arrival",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 1104,
+      topCountries: ["US", "PH", "BR", "MX", "ID"],
     },
   ],
   methodologyNote:

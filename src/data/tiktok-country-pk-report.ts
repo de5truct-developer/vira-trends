@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const pkCountryReport: TikTokCountryReport = {
   country: "Pakistan",
   countryCode: "PK",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "gris xxl full bed",
@@ -23,6 +23,15 @@ export const pkCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "US", "ZA", "BD"],
+    },
+    {
+      topic: "trending content creation templates",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 258,
+      trust: "high",
+      videoNum: 277,
+      topCountries: ["PK", "NP", "LK", "BD", "IN"],
     },
     {
       topic: "video funny video funny video funny video funny video funny video",
@@ -64,7 +73,7 @@ export const pkCountryReport: TikTokCountryReport = {
       topic: "creator analytics for viral growth",
       category: "Science and Technology",
       subcategory: "Internet",
-      growthMultiplier: 68,
+      growthMultiplier: 67,
       trust: "high",
       videoNum: 241,
       topCountries: ["UG", "PK", "NG", "NP", "ID"],
@@ -75,7 +84,7 @@ export const pkCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 64,
       trust: "high",
-      videoNum: null,
+      videoNum: 477,
       topCountries: ["ID", "PH", "BD", "PK", "MY"],
     },
     {
@@ -94,15 +103,6 @@ export const pkCountryReport: TikTokCountryReport = {
       growthMultiplier: 48,
       trust: "high",
       videoNum: 422,
-      topCountries: ["PK", "BD", "NP", "ET"],
-    },
-    {
-      topic: "texture paste techniques for murals",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Art related Interests",
-      growthMultiplier: 46,
-      trust: "high",
-      videoNum: 304,
       topCountries: ["PK", "BD", "NP", "ET"],
     },
   ],

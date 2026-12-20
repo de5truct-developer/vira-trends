@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "discovering symbolic soul colors by birth month",
@@ -48,18 +48,18 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       topCountries: ["US", "ID", "MY", "PH", "GB"],
     },
     {
+      topic: "we just felt the mog",
+      growthMultiplier: 355,
+      trust: "high",
+      videoNum: 707,
+      topCountries: ["US", "GB", "CA", "AU", "DE"],
+    },
+    {
       topic: "animal and internet meme content",
       growthMultiplier: 333,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TH", "MX", "BR", "ID"],
-    },
-    {
-      topic: "we just felt the mog",
-      growthMultiplier: 299,
-      trust: "high",
-      videoNum: 707,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
     },
     {
       topic: "ve dem re original",

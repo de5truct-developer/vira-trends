@@ -14,10 +14,10 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "children's entertainer videos and viral memes",
@@ -30,7 +30,7 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topic: "children's videos and educational content",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 503,
       topCountries: ["US", "MX", "CO", "GT", "CA"],
     },
     {

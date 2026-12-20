@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const npCountryReport: TikTokCountryReport = {
   country: "Nepal",
   countryCode: "NP",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "trending content creation templates",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 143,
+      trust: "high",
+      videoNum: 277,
+      topCountries: ["PK", "NP", "LK", "BD", "IN"],
+    },
     {
       topic: "chess insights content creation trends",
       category: "Personal Interests and Hobbies",
@@ -76,7 +85,7 @@ export const npCountryReport: TikTokCountryReport = {
       growthMultiplier: 14,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "BD", "PK", "NP"],
+      topCountries: ["PH", "BD", "NP", "PK"],
     },
     {
       topic: "ai tools for cute baby videos",
@@ -96,20 +105,11 @@ export const npCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["NP", "KZ", "LK", "TR"],
     },
-    {
-      topic: "international visa options from Nepal",
-      category: "Tourism",
-      subcategory: "Tourism Related Policies",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NP", "IN", "JP", "AE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "chess insights content creation trends",
+    topic: "trending content creation templates",
     audience: "male 25-34, Pakistan (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "relaxing ASMR sounds for deep sleep",
@@ -55,11 +55,18 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "PH", "AU", "ID"],
     },
     {
+      topic: "ASMR creator and character content",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "BR", "PH", "CA", "TR"],
+    },
+    {
       topic: "relaxing reiki for sleep",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "BR", "EG", "CA"],
+      topCountries: ["BR", "EG", "CA", "ID", "ZA"],
     },
     {
       topic: "pack with me asmr",
@@ -81,13 +88,6 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 128,
       topCountries: ["ID", "BR", "GB", "MX"],
-    },
-    {
-      topic: "ironing clothes asmr",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 699,
-      topCountries: ["US", "ID", "PH", "MY", "ZA"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "oversized steak meals and challenges",
@@ -39,13 +39,6 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "BR"],
-    },
-    {
-      topic: "bambara nuts",
-      growthMultiplier: 42,
-      trust: "high",
-      videoNum: 410,
-      topCountries: ["NG", "GB", "KE", "ZA", "GH"],
     },
     {
       topic: "egg cracking techniques and variations",
@@ -81,6 +74,13 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "AU", "NZ"],
+    },
+    {
+      topic: "Meat stock",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: 756,
+      topCountries: ["ID", "KW", "VN", "MY", "NG"],
     },
     {
       topic: "egg coloration and white substance identification",

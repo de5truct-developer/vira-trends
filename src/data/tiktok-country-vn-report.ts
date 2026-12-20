@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const vnCountryReport: TikTokCountryReport = {
   country: "Vietnam",
   countryCode: "VN",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "predictions for life in future decades",
@@ -52,15 +52,6 @@ export const vnCountryReport: TikTokCountryReport = {
       topCountries: ["US", "ID", "VN", "FR", "MX"],
     },
     {
-      topic: "North American cities and regions",
-      category: "Tourism",
-      subcategory: "Administrative Division",
-      growthMultiplier: 103,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "VN", "IT", "FR"],
-    },
-    {
       topic: "Whittier travel and local places",
       category: "Tourism",
       subcategory: "Administrative Division",
@@ -70,6 +61,15 @@ export const vnCountryReport: TikTokCountryReport = {
       topCountries: ["US", "ID", "VN", "FR", "MX"],
     },
     {
+      topic: "North American cities and regions",
+      category: "Tourism",
+      subcategory: "Administrative Division",
+      growthMultiplier: 103,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "VN", "IT", "FR"],
+    },
+    {
       topic: "Diamond Gym locations and facilities",
       category: "Local Life",
       subcategory: "Sports and Fitness",
@@ -77,6 +77,15 @@ export const vnCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "GB", "ID", "AU"],
+    },
+    {
+      topic: "new product launches and arrivals",
+      category: "Local Life",
+      subcategory: "Shopping",
+      growthMultiplier: 61,
+      trust: "high",
+      videoNum: 929,
+      topCountries: ["US", "CA", "AU", "VN", "PH"],
     },
     {
       topic: "VinFast Wild pickup specifications",
@@ -95,15 +104,6 @@ export const vnCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 551,
       topCountries: ["VN", "JP", "KH", "EG"],
-    },
-    {
-      topic: "jobs and dream career expressions",
-      category: "Workplace",
-      subcategory: "Other-Workplace",
-      growthMultiplier: 26,
-      trust: "high",
-      videoNum: 563,
-      topCountries: ["KH", "DE", "VN", "GB", "ID"],
     },
   ],
   methodologyNote:

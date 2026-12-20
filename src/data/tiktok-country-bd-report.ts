@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const bdCountryReport: TikTokCountryReport = {
   country: "Bangladesh",
   countryCode: "BD",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "capcut edits for viral filter looks",
@@ -21,7 +21,7 @@ export const bdCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 151,
       trust: "high",
-      videoNum: null,
+      videoNum: 477,
       topCountries: ["ID", "PH", "BD", "PK", "MY"],
     },
     {
@@ -61,6 +61,15 @@ export const bdCountryReport: TikTokCountryReport = {
       topCountries: ["BD", "PK", "ID", "IQ"],
     },
     {
+      topic: "trending content creation templates",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: 277,
+      topCountries: ["PK", "NP", "LK", "BD", "IN"],
+    },
+    {
       topic: "best tools for smooth wall finish",
       category: "Household",
       subcategory: "House Decoration",
@@ -76,13 +85,13 @@ export const bdCountryReport: TikTokCountryReport = {
       growthMultiplier: 11,
       trust: "high",
       videoNum: null,
-      topCountries: ["BD", "PK", "CI", "IQ", "SA"],
+      topCountries: ["BD", "PK", "IQ", "EG", "SA"],
     },
     {
       topic: "how apps turn content into sales",
       category: "Science and Technology",
       subcategory: "Software",
-      growthMultiplier: 10,
+      growthMultiplier: 9,
       trust: "high",
       videoNum: 606,
       topCountries: ["KR", "ZA", "PK", "DE", "BD"],
@@ -93,17 +102,8 @@ export const bdCountryReport: TikTokCountryReport = {
       subcategory: "Fitness",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: null,
+      videoNum: 578,
       topCountries: ["KR", "ZA", "PK", "DE", "BD"],
-    },
-    {
-      topic: "receive cleaner sound",
-      category: "Science and Technology",
-      subcategory: "Web Recources Download",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 582,
-      topCountries: ["ET", "PK", "BD", "MM"],
     },
   ],
   methodologyNote:

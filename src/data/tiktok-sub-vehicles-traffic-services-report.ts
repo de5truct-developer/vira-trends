@@ -14,11 +14,18 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "gaming streamer coverage of upcoming games",
+      growthMultiplier: 409,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "DE"],
+    },
     {
       topic: "driving without a license issues",
       growthMultiplier: 203,
@@ -34,6 +41,13 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "PH", "US", "DE", "MY"],
     },
     {
+      topic: "railway locomotive information and overviews",
+      growthMultiplier: 63,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "GB", "MY", "FR"],
+    },
+    {
       topic: "severe turbulence",
       growthMultiplier: 31,
       trust: "high",
@@ -45,7 +59,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 30,
       trust: "high",
       videoNum: 269,
-      topCountries: ["GB", "DE", "NL", "IE", "BE"],
+      topCountries: ["US", "GB", "DE", "NL", "IE"],
     },
     {
       topic: "private jets and personal aircraft",
@@ -75,25 +89,11 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
-    {
-      topic: "OUFLY and Delta comparison",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["SN", "FR", "GM", "ES"],
-    },
-    {
-      topic: "airline comparisons and travel experiences",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["SN", "FR", "GM", "ES"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "driving without a license issues",
-    audience: "male 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "gaming streamer coverage of upcoming games",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

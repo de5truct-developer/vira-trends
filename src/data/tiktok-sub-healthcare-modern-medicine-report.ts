@@ -14,10 +14,10 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "The Strongest Battlegrounds movement mechanics",
@@ -70,10 +70,17 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "mental health and emotional wellbeing",
-      growthMultiplier: 55,
+      growthMultiplier: 58,
       trust: "high",
       videoNum: 1269,
       topCountries: ["PH", "ZA", "AU", "CA", "MY"],
+    },
+    {
+      topic: "women’s reproductive health concerns",
+      growthMultiplier: 26,
+      trust: "high",
+      videoNum: 326,
+      topCountries: ["GB", "NG", "DE", "BG", "IT"],
     },
     {
       topic: "bacteria and bacteriophage biology",
@@ -81,13 +88,6 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "PE", "CA", "ID"],
-    },
-    {
-      topic: "acid reflux symptoms, treatments and dietary management",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "PL", "DE"],
     },
   ],
   methodologyNote:

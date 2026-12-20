@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const householdReport: TikTokReport = {
   category: "Household",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "television types and features",
       subcategory: "Home Life",
       growthMultiplier: 6059,
       trust: "high",
-      videoNum: null,
+      videoNum: 156,
       topCountries: ["US", "BR", "PH", "FR", "GB"],
     },
     {
@@ -36,7 +36,7 @@ export const householdReport: TikTokReport = {
       subcategory: "Home Life",
       growthMultiplier: 3361,
       trust: "high",
-      videoNum: null,
+      videoNum: 555,
       topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
     {

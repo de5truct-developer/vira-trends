@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const educationReport: TikTokReport = {
   category: "Education",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "elementary schools and classroom activities",
@@ -64,14 +64,6 @@ export const educationReport: TikTokReport = {
       topCountries: ["US", "CA", "AU", "RS", "SO"],
     },
     {
-      topic: "Images of student life in France",
-      subcategory: "Campus Life",
-      growthMultiplier: 843,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "RS", "PH"],
-    },
-    {
       topic: "educational institution information",
       subcategory: "School Education",
       growthMultiplier: 728,
@@ -86,6 +78,14 @@ export const educationReport: TikTokReport = {
       trust: "high",
       videoNum: 112,
       topCountries: ["MX", "AR", "CO", "PE", "CL"],
+    },
+    {
+      topic: "Images of student life in France",
+      subcategory: "Campus Life",
+      growthMultiplier: 678,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "RS", "PH"],
     },
     {
       topic: "Sign language video resources",

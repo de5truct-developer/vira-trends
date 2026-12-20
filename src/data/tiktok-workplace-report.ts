@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "K-pop group performances and member interactions",
@@ -36,7 +36,7 @@ export const workplaceReport: TikTokReport = {
       subcategory: "Working Industry Market",
       growthMultiplier: 1638,
       trust: "high",
-      videoNum: null,
+      videoNum: 409,
       topCountries: ["PK", "BD", "ZA", "LK"],
     },
     {
@@ -72,14 +72,6 @@ export const workplaceReport: TikTokReport = {
       topCountries: ["GB", "VN", "DE", "PH", "NL"],
     },
     {
-      topic: "nursing home information",
-      subcategory: "Special Work Types",
-      growthMultiplier: 738,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "KE", "ZA", "PH", "GB"],
-    },
-    {
       topic: "discovering ideal careers and dream jobs",
       subcategory: "Special Work Types",
       growthMultiplier: 464,
@@ -94,6 +86,14 @@ export const workplaceReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PR"],
+    },
+    {
+      topic: "ATM internal structure and components",
+      subcategory: "Other-Workplace",
+      growthMultiplier: 407,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "CL", "AR", "PE"],
     },
   ],
   methodologyNote:

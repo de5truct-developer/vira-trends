@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const danceReport: TikTokReport = {
   category: "Dance",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "partner dance routines and choreography",
@@ -22,6 +22,14 @@ export const danceReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ES", "MX", "AR", "CO", "CL"],
+    },
+    {
+      topic: "Dance 2026 Trend",
+      subcategory: "Dance Trend",
+      growthMultiplier: 2043,
+      trust: "high",
+      videoNum: 944,
+      topCountries: ["ID", "PH", "US", "BR"],
     },
     {
       topic: "viral hand gesture dance choreography",
@@ -80,17 +88,9 @@ export const danceReport: TikTokReport = {
       topCountries: ["CO", "PE", "MX", "EC", "VE"],
     },
     {
-      topic: "70s outfit style inspiration",
-      subcategory: "Dance Trend",
-      growthMultiplier: 596,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "US", "ES", "GT", "CO"],
-    },
-    {
       topic: "dancing with stars couples",
       subcategory: "Other Dance Content",
-      growthMultiplier: 577,
+      growthMultiplier: 627,
       trust: "high",
       videoNum: 1021,
       topCountries: ["US", "CA", "GU", "BR", "IL"],

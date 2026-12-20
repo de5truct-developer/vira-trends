@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "finding celebrity and character lookalikes",
@@ -80,20 +80,20 @@ export const featuredContentReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "PL", "IT"],
     },
     {
+      topic: "TikTok trends and platform updates",
+      subcategory: "Trends/Challenges",
+      growthMultiplier: 2616,
+      trust: "high",
+      videoNum: 1852,
+      topCountries: ["ID", "MY", "TL", "PH"],
+    },
+    {
       topic: "American accent perception by foreigners",
       subcategory: "Trends/Challenges",
       growthMultiplier: 2501,
       trust: "high",
       videoNum: 441,
       topCountries: ["US", "GB", "AU", "CA"],
-    },
-    {
-      topic: "pretending to shower",
-      subcategory: "Trends/Challenges",
-      growthMultiplier: 1993,
-      trust: "high",
-      videoNum: 3755,
-      topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
   ],
   methodologyNote:

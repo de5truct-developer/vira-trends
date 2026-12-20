@@ -14,10 +14,10 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "stand-up paddle board product information",
@@ -48,13 +48,6 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["AU", "ZA", "CA", "PH", "NZ"],
     },
     {
-      topic: "travel finds worth bringing home",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "CA", "UA", "KZ"],
-    },
-    {
       topic: "upuan for camping",
       growthMultiplier: 10,
       trust: "high",
@@ -69,8 +62,15 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
+      topic: "travel finds worth bringing home",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "CA", "UA", "GB"],
+    },
+    {
       topic: "camping gear and camper options",
-      growthMultiplier: 3,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "VN", "TH", "PH"],
@@ -79,15 +79,15 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topic: "portable power stations for camping",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 831,
       topCountries: ["US", "PH", "MY", "ID", "AU"],
     },
     {
-      topic: "campervan living and interior tours",
+      topic: "frog themed vehicles and buggies",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "MX", "AU"],
+      topCountries: ["US", "PH", "NG", "CA", "ID"],
     },
   ],
   methodologyNote:

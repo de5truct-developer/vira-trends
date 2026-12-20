@@ -14,10 +14,10 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "MoneyMoneyMoney",
@@ -55,6 +55,20 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "AU", "CA", "NG"],
     },
     {
+      topic: "betterinstereo",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 140,
+      topCountries: ["JP", "US", "BR", "ID", "PH"],
+    },
+    {
+      topic: "RockInRoll",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 781,
+      topCountries: ["BR", "PH", "ID", "TR", "TH"],
+    },
+    {
       topic: "WakeUpCall",
       growthMultiplier: 2,
       trust: "high",
@@ -74,20 +88,6 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 715,
       topCountries: ["AU", "CA", "NZ", "ID", "ZA"],
-    },
-    {
-      topic: "Troublemaker",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 584,
-      topCountries: ["JP", "ID", "GB", "VN", "PH"],
-    },
-    {
-      topic: "FaceToFace",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 406,
-      topCountries: ["SN", "ID", "TR", "PH"],
     },
   ],
   methodologyNote:

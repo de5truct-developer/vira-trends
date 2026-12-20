@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const usCountryReport: TikTokCountryReport = {
   country: "United States",
   countryCode: "US",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "bentley limousine",
@@ -46,7 +46,7 @@ export const usCountryReport: TikTokCountryReport = {
       topic: "TikTok Shop products, deals and creator tools",
       category: "Science and Technology",
       subcategory: "Software",
-      growthMultiplier: 5229,
+      growthMultiplier: 4905,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "VN", "SG"],
@@ -84,7 +84,7 @@ export const usCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 3330,
       trust: "high",
-      videoNum: null,
+      videoNum: 320,
       topCountries: ["US", "PR", "PE", "MX"],
     },
     {

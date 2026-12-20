@@ -14,10 +14,10 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "starting and running hair businesses",
@@ -37,21 +37,21 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "support my small business",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 155107,
+      videoNum: 155131,
       topCountries: ["ZA", "JM", "US", "NG", "KE"],
     },
     {
       topic: "Small business owner",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 51075,
+      videoNum: 51183,
       topCountries: ["US", "NG", "PH", "CA", "ZA"],
     },
     {
       topic: "small business ownership coaching",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 188,
       topCountries: ["US", "NG", "PH", "CA", "ZA"],
     },
     {
@@ -76,18 +76,18 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "NG", "LK", "ZA"],
     },
     {
-      topic: "young business owner",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 988,
-      topCountries: ["PH", "ZA", "MY", "NG"],
-    },
-    {
       topic: "Printers and ideas for printing businesses",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ZA", "MY", "PK"],
+    },
+    {
+      topic: "supporting small business",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 8559,
+      topCountries: ["US", "PH", "MY", "ID", "ZA"],
     },
   ],
   methodologyNote:

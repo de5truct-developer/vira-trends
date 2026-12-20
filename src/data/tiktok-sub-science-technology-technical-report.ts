@@ -14,14 +14,14 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "AI portrait generation in traditional clothing",
-      growthMultiplier: 239,
+      growthMultiplier: 232,
       trust: "high",
       videoNum: 756,
       topCountries: ["TH", "KR", "LA", "MY"],
@@ -32,13 +32,6 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "NG", "PH", "KE"],
-    },
-    {
-      topic: "consumer technology product recommendations",
-      growthMultiplier: 79,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MM", "PH", "ID", "BD"],
     },
     {
       topic: "python coding flower tutorial",
@@ -53,6 +46,13 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1013,
       topCountries: ["MX", "PH", "BR", "AR"],
+    },
+    {
+      topic: "consumer technology product recommendations",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MM", "PH", "ID", "BD"],
     },
     {
       topic: "the understudy emei",
@@ -76,18 +76,18 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "PH", "CA", "NG"],
     },
     {
+      topic: "simple solar panel maintenance tips",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 209,
+      topCountries: ["PH", "PK", "MY", "CA"],
+    },
+    {
       topic: "atlas robot",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 377,
       topCountries: ["PE", "MX", "BR", "MY", "ID"],
-    },
-    {
-      topic: "smart home technology and devices",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "DE", "ID", "FR", "MY"],
     },
   ],
   methodologyNote:

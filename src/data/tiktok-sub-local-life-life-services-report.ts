@@ -14,14 +14,14 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "lip makeup inspiration and care",
-      growthMultiplier: 201,
+      growthMultiplier: 182,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "CL", "CO", "PE"],
@@ -55,6 +55,13 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "US", "MY", "VN"],
     },
     {
+      topic: "Residential property listings and home designs",
+      growthMultiplier: 26,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "TL", "TW"],
+    },
+    {
       topic: "Christmas decorations and advent calendar products",
       growthMultiplier: 12,
       trust: "high",
@@ -81,13 +88,6 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PL", "GB", "DE", "ZA"],
-    },
-    {
-      topic: "Hot Star Hair",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "JM", "AU", "ZA", "BR"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Oreo cookie snack trends",
@@ -27,8 +27,15 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "PL", "NL"],
     },
     {
+      topic: "Candy themed viral meme origins",
+      growthMultiplier: 177,
+      trust: "high",
+      videoNum: 783,
+      topCountries: ["GB", "PL", "DE", "MX"],
+    },
+    {
       topic: "dried and freeze dried fruits",
-      growthMultiplier: 223,
+      growthMultiplier: 166,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "DE", "CA"],
@@ -46,13 +53,6 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 413,
       topCountries: ["US", "GB", "DE", "PH", "ID"],
-    },
-    {
-      topic: "Candy themed viral meme origins",
-      growthMultiplier: 148,
-      trust: "high",
-      videoNum: 783,
-      topCountries: ["GB", "PL", "DE", "MX"],
     },
     {
       topic: "Haymitch marshmallow scene",
@@ -79,7 +79,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topic: "Christmas candy gift bag ideas",
       growthMultiplier: 55,
       trust: "high",
-      videoNum: null,
+      videoNum: 474,
       topCountries: ["US", "PH", "TT", "CA"],
     },
     {

@@ -14,10 +14,10 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "scary and horror content",
@@ -28,7 +28,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
     },
     {
       topic: "my creepypasta",
-      growthMultiplier: 14,
+      growthMultiplier: 15,
       trust: "high",
       videoNum: 942,
       topCountries: ["MX", "AR", "CL", "BR"],

@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "what we waited for has come to pass",
@@ -28,7 +28,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Islamic devotional videos for social sharing",
-      growthMultiplier: 9,
+      growthMultiplier: 10,
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "NG", "BD", "AE"],
@@ -65,7 +65,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "daily prayers and devotions",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 680,
       topCountries: ["ZA", "PH", "NG", "UG", "GH"],
     },
     {

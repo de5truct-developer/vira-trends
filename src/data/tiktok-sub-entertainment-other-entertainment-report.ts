@@ -14,10 +14,10 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "nfr2026",
@@ -62,6 +62,13 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       topCountries: ["ID", "BD", "NG", "ZA"],
     },
     {
+      topic: "rescene funny moments",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "VN", "PH", "KH"],
+    },
+    {
       topic: "actions and stuff etiquetas",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MY", "ID", "SG", "NP"],
-    },
-    {
-      topic: "American pickpocket",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "IT", "GB", "DE", "PH"],
     },
   ],
   methodologyNote:

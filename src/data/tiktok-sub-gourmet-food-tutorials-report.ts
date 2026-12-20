@@ -14,16 +14,16 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "flaming steak social media trend",
       growthMultiplier: 7310,
       trust: "high",
-      videoNum: null,
+      videoNum: 583,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -37,7 +37,7 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
       topic: "viral fire steak social media trend",
       growthMultiplier: 4527,
       trust: "high",
-      videoNum: null,
+      videoNum: 797,
       topCountries: ["ID", "MY", "TL", "TW"],
     },
     {

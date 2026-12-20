@@ -14,10 +14,10 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "dietary sources of fiber",
@@ -62,13 +62,6 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "US", "PH", "KE"],
     },
     {
-      topic: "dry ices",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 564,
-      topCountries: ["US", "PH", "MY", "ID", "ZA"],
-    },
-    {
       topic: "dry ice and freeze drying",
       growthMultiplier: 3,
       trust: "high",
@@ -76,18 +69,25 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "ID", "ZA"],
     },
     {
+      topic: "dry ices",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 564,
+      topCountries: ["US", "PH", "MY", "ID", "ZA"],
+    },
+    {
+      topic: "pineapple benefits and uses",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 237,
+      topCountries: ["PH", "SA", "ZA", "GB"],
+    },
+    {
       topic: "golden milk benefits",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 543,
       topCountries: ["ET", "ZA", "SO", "KE", "SE"],
-    },
-    {
-      topic: "nutrient-dense foods for healthy aging",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 522,
-      topCountries: ["US", "DE", "GB", "PH", "VN"],
     },
   ],
   methodologyNote:

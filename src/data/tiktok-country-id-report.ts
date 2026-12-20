@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const idCountryReport: TikTokCountryReport = {
   country: "Indonesia",
   countryCode: "ID",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "social media streak flame customization trends",
@@ -30,7 +30,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 8681,
       trust: "high",
-      videoNum: null,
+      videoNum: 583,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -48,7 +48,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 5525,
       trust: "high",
-      videoNum: null,
+      videoNum: 797,
       topCountries: ["ID", "MY", "TL", "TW"],
     },
     {
@@ -100,7 +100,7 @@ export const idCountryReport: TikTokCountryReport = {
       topic: "Samsung foldable smartphone models and features",
       category: "Household",
       subcategory: "House Decoration",
-      growthMultiplier: 336,
+      growthMultiplier: 350,
       trust: "high",
       videoNum: 356,
       topCountries: ["ID", "VN", "TH", "MY", "PH"],

@@ -14,10 +14,10 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Latest male celebrity hairstyles",
@@ -52,7 +52,7 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 199,
       trust: "high",
       videoNum: null,
-      topCountries: ["CA", "GB", "PH", "PL", "AU"],
+      topCountries: ["US", "GB", "CA", "PH", "PL"],
     },
     {
       topic: "Celebrity and personal style outfit inspiration",
@@ -73,18 +73,18 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 83,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "DE", "FR", "IT", "SE"],
+      topCountries: ["GB", "DE", "SE", "NL", "FR"],
     },
     {
       topic: "women's fashion trends and clothing styles",
       growthMultiplier: 41,
       trust: "high",
-      videoNum: null,
+      videoNum: 462,
       topCountries: ["US", "GB", "CA", "PH", "PL"],
     },
     {
       topic: "2020 jamie grey jumpsuit",
-      growthMultiplier: 30,
+      growthMultiplier: 32,
       trust: "high",
       videoNum: 1012,
       topCountries: ["US", "GB", "CA", "AU", "NZ"],

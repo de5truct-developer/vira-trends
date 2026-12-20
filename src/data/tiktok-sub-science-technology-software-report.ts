@@ -14,10 +14,10 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "TikTok profile and video banner setup",
@@ -30,7 +30,7 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topic: "TikTok profile banner customization tutorials",
       growthMultiplier: 12088,
       trust: "high",
-      videoNum: 679,
+      videoNum: 698,
       topCountries: ["US", "PH", "GB", "PK", "ZA"],
     },
     {
@@ -62,18 +62,18 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "VN", "PH", "ID", "BR"],
     },
     {
-      topic: "TikTok Shop products, deals and creator tools",
-      growthMultiplier: 5229,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "VN", "SG"],
-    },
-    {
       topic: "TikTok banner design and setup",
       growthMultiplier: 5202,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "ES", "PL", "IT"],
+    },
+    {
+      topic: "TikTok Shop products, deals and creator tools",
+      growthMultiplier: 4908,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "VN", "SG"],
     },
     {
       topic: "hair color try-on filters",

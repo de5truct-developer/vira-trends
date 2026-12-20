@@ -14,10 +14,10 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "what is a dry robe",
@@ -44,7 +44,7 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topic: "gut health improvement and nutritional support",
       growthMultiplier: 20,
       trust: "high",
-      videoNum: null,
+      videoNum: 188,
       topCountries: ["PH", "ID", "NG", "KE", "MY"],
     },
     {
@@ -69,25 +69,25 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "PK", "US", "NP", "MY"],
     },
     {
+      topic: "massage techniques for wellness and pain relief",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
+    },
+    {
+      topic: "closecomedo",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "KH", "TL"],
+    },
+    {
       topic: "wellness influencer",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 3915,
+      videoNum: 3921,
       topCountries: ["DO", "CA", "PH", "ID", "AU"],
-    },
-    {
-      topic: "facial pigmentation concerns and skincare treatments",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "AU", "ZA", "NP", "CA"],
-    },
-    {
-      topic: "ways to improve metabolic health",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "GB", "ZA"],
     },
   ],
   methodologyNote:

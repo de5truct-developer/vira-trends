@@ -14,16 +14,16 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "Positive Thinking Motivation",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 7579,
+      videoNum: 7587,
       topCountries: ["US", "NP", "TR", "MX", "DE"],
     },
     {
@@ -76,18 +76,18 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "BR", "ID", "PH", "PE"],
     },
     {
+      topic: "monthsary message for gf",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 382,
+      topCountries: ["PH", "BT", "SA", "JP"],
+    },
+    {
       topic: "sad and romantic Christmas themes",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "US", "GT", "PE"],
-    },
-    {
-      topic: "PastIsPast",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 288,
-      topCountries: ["PH", "VN", "ET", "BR", "ID"],
     },
   ],
   methodologyNote:

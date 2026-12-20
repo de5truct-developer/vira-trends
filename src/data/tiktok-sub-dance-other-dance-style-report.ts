@@ -14,10 +14,10 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "French rap culture and community",
@@ -30,7 +30,7 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topic: "folk dance performances and traditions",
       growthMultiplier: 134,
       trust: "high",
-      videoNum: null,
+      videoNum: 360,
       topCountries: ["MX", "EC", "CL", "BO", "GT"],
     },
     {

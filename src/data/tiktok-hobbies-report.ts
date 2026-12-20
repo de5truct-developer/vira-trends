@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const hobbiesReport: TikTokReport = {
   category: "Personal Interests and Hobbies",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "cartoon drawing and illustration tutorials",
@@ -28,7 +28,7 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Other Hobbies",
       growthMultiplier: 3654,
       trust: "high",
-      videoNum: null,
+      videoNum: 368,
       topCountries: ["US", "PH", "CA", "AU", "MY"],
     },
     {
@@ -76,16 +76,8 @@ export const hobbiesReport: TikTokReport = {
       subcategory: "Other Hobbies",
       growthMultiplier: 1911,
       trust: "high",
-      videoNum: null,
+      videoNum: 354,
       topCountries: ["US", "MX", "FR", "GB", "CO"],
-    },
-    {
-      topic: "fish and aquatic species identification",
-      subcategory: "Gardening and Pet",
-      growthMultiplier: 1743,
-      trust: "high",
-      videoNum: 641,
-      topCountries: ["MX", "CO", "PE", "ES", "AR"],
     },
     {
       topic: "cat sounds for attracting cats",
@@ -94,6 +86,14 @@ export const hobbiesReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "VI"],
+    },
+    {
+      topic: "rook moves and castling in chess",
+      subcategory: "Board and Chess/Card Games",
+      growthMultiplier: 1543,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "BR", "MY"],
     },
   ],
   methodologyNote:

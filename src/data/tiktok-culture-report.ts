@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const cultureReport: TikTokReport = {
   category: "Culture",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "holiday gift wishlist ideas and inspiration",
       subcategory: "Traditions and Culture",
       growthMultiplier: 6563,
       trust: "high",
-      videoNum: null,
+      videoNum: 600,
       topCountries: ["US", "PR", "GB", "DE", "CA"],
     },
     {
@@ -44,7 +44,7 @@ export const cultureReport: TikTokReport = {
       subcategory: "History",
       growthMultiplier: 456,
       trust: "high",
-      videoNum: 647,
+      videoNum: 668,
       topCountries: ["US", "DE", "FR", "GB", "IT"],
     },
     {

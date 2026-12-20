@@ -14,10 +14,10 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "the jupiter incident",
@@ -30,7 +30,7 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topic: "Jupiter incident",
       growthMultiplier: 744,
       trust: "high",
-      videoNum: 759,
+      videoNum: 967,
       topCountries: ["US", "PH", "GB", "ID", "MY"],
     },
     {
@@ -46,6 +46,13 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 373,
       topCountries: ["PH", "CA", "ID", "MY", "AU"],
+    },
+    {
+      topic: "Frightening facts and phenomena in space",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "DE", "US", "PH", "RO"],
     },
     {
       topic: "future vision and trend forecasting",
@@ -66,7 +73,7 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 2,
       trust: "high",
       videoNum: 389,
-      topCountries: ["PH", "US", "ID", "MY"],
+      topCountries: ["PH", "ID", "MY", "CA"],
     },
     {
       topic: "Terraforming Mars",
@@ -81,13 +88,6 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 108,
       topCountries: ["ID", "MY", "MM", "PH"],
-    },
-    {
-      topic: "meteor and meteorite impact content",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 192,
-      topCountries: ["PH", "ID", "PK", "NG", "AU"],
     },
   ],
   methodologyNote:

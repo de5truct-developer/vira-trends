@@ -14,10 +14,10 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "significado y concepto de verity",
@@ -25,13 +25,6 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 405,
       topCountries: ["US", "PH", "BR", "MX", "VN"],
-    },
-    {
-      topic: "sylvia plath oven explained",
-      growthMultiplier: 51,
-      trust: "high",
-      videoNum: 2088,
-      topCountries: ["US", "GB", "CA", "DE", "PH"],
     },
     {
       topic: "Christmas books and advent calendars",
@@ -51,7 +44,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas elf traditions and advent activities",
       growthMultiplier: 35,
       trust: "high",
-      videoNum: null,
+      videoNum: 481,
       topCountries: ["US", "MX", "PR", "AU", "CA"],
     },
     {
@@ -72,7 +65,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topic: "Dostoevsky books and reading recommendations",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: null,
+      videoNum: 439,
       topCountries: ["US", "PH", "ID", "CA", "ZA"],
     },
     {
@@ -86,8 +79,15 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topic: "book recommendations for engaging reading",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: null,
+      videoNum: 559,
       topCountries: ["BR", "PT", "AO", "MZ", "US"],
+    },
+    {
+      topic: "Arabic poetry books and poems",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ET", "US", "SA", "ID", "MY"],
     },
   ],
   methodologyNote:

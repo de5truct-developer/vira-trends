@@ -14,10 +14,10 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "trombone plastic",
@@ -30,7 +30,7 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
       topic: "piano keys",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1066,
+      videoNum: 1069,
       topCountries: ["US", "PH", "ZA", "KE"],
     },
     {

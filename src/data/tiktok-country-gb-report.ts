@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gbCountryReport: TikTokCountryReport = {
   country: "United Kingdom",
   countryCode: "GB",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "organizing saved favorites and files",
@@ -57,11 +57,11 @@ export const gbCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 82,
       trust: "high",
-      videoNum: null,
+      videoNum: 6977,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
-      topic: "women's XXS athletic shorts",
+      topic: "XXS shorts sizing and styles",
       category: "Fashion",
       subcategory: "Fashion Products",
       growthMultiplier: 82,
@@ -70,7 +70,7 @@ export const gbCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
-      topic: "XXS shorts sizing and styles",
+      topic: "women's XXS athletic shorts",
       category: "Fashion",
       subcategory: "Fashion Products",
       growthMultiplier: 82,

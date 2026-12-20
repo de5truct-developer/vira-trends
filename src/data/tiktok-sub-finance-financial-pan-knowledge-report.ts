@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "home purchase and construction budgets",
@@ -37,7 +37,7 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "property investment and housing insurance",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: null,
+      videoNum: 213,
       topCountries: ["US", "AU", "MY", "ZA", "PH"],
     },
     {
@@ -55,6 +55,13 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["NG", "GB", "GH", "US"],
     },
     {
+      topic: "personal budgeting and financial wellbeing",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "MY", "MX", "BR"],
+    },
+    {
       topic: "sales and trading finance careers",
       growthMultiplier: 10,
       trust: "high",
@@ -69,17 +76,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "CA", "ID", "AE", "ZA"],
     },
     {
-      topic: "personal budgeting and financial wellbeing",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "MY", "MX", "BR"],
-    },
-    {
       topic: "online income opportunities for beginners",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: null,
+      videoNum: 610,
       topCountries: ["ET", "MX", "PE", "CO", "AR"],
     },
     {

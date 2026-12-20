@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const trCountryReport: TikTokCountryReport = {
   country: "Turkey",
   countryCode: "TR",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "beauty retailer advent calendars",
@@ -23,6 +23,15 @@ export const trCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TR", "CA", "GB", "MX"],
+    },
+    {
+      topic: "Adventure park activities to try",
+      category: "Tourism",
+      subcategory: "Tourism Sites",
+      growthMultiplier: 78,
+      trust: "high",
+      videoNum: 477,
+      topCountries: ["TR", "PH", "AZ", "MX", "ID"],
     },
     {
       topic: "Simple iced latte for busy mornings",
@@ -57,7 +66,7 @@ export const trCountryReport: TikTokCountryReport = {
       subcategory: "Offline Catering",
       growthMultiplier: 61,
       trust: "high",
-      videoNum: 441,
+      videoNum: 466,
       topCountries: ["VN", "TR", "ID", "US"],
     },
     {
@@ -95,15 +104,6 @@ export const trCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1166,
       topCountries: ["TR", "MM", "ID", "BR", "TH"],
-    },
-    {
-      topic: "quidditch in real life",
-      category: "Tourism",
-      subcategory: "Tourism Sites",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 381,
-      topCountries: ["US", "TR", "MX", "PH", "CA"],
     },
   ],
   methodologyNote:

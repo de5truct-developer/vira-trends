@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ghCountryReport: TikTokCountryReport = {
   country: "Ghana",
   countryCode: "GH",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "features fans want in football games",
@@ -48,7 +48,7 @@ export const ghCountryReport: TikTokCountryReport = {
       subcategory: "Stories/Posting Captions",
       growthMultiplier: 21,
       trust: "high",
-      videoNum: 1753,
+      videoNum: 1594,
       topCountries: ["US", "ZA", "NG", "GH"],
     },
     {
@@ -73,7 +73,7 @@ export const ghCountryReport: TikTokCountryReport = {
       topic: "phototech installment continuation",
       category: "Science and Technology",
       subcategory: "Digital",
-      growthMultiplier: 14,
+      growthMultiplier: 10,
       trust: "high",
       videoNum: 249,
       topCountries: ["ZA", "JM", "UG", "GH"],

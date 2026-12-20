@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const itCountryReport: TikTokCountryReport = {
   country: "Italy",
   countryCode: "IT",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "my futrure job",
@@ -34,15 +34,6 @@ export const itCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "FR", "DE", "IT"],
     },
     {
-      topic: "ride hailing service options",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: 1963,
-      topCountries: ["RO", "US", "DE", "IT", "MD"],
-    },
-    {
       topic: "Dyson hair styling and household devices",
       category: "Household",
       subcategory: "Home Life",
@@ -59,6 +50,15 @@ export const itCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "IT", "FR"],
+    },
+    {
+      topic: "ride hailing service options",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: 1963,
+      topCountries: ["RO", "US", "DE", "IT", "MD"],
     },
     {
       topic: "color combination and styling ideas",

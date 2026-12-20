@@ -14,10 +14,10 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "international relations degree information",
@@ -58,7 +58,7 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topic: "language proficiency exam preparation and registration",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 467,
       topCountries: ["PH", "FR", "MX", "KH", "MM"],
     },
     {
@@ -80,7 +80,7 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       growthMultiplier: 2,
       trust: "high",
       videoNum: 637,
-      topCountries: ["US", "ID", "KZ", "VN", "AE"],
+      topCountries: ["US", "KZ", "ID", "TH", "AE"],
     },
     {
       topic: "test part 3 result isaac",

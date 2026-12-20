@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const coCountryReport: TikTokCountryReport = {
   country: "Colombia",
   countryCode: "CO",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
+    {
+      topic: "viewing TikTok likes and liked video history",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 298,
+      trust: "high",
+      videoNum: 1004,
+      topCountries: ["CO", "MX", "VE", "PE", "EC"],
+    },
     {
       topic: "La Llorona sightings and folklore",
       category: "Dance",
@@ -39,7 +48,7 @@ export const coCountryReport: TikTokCountryReport = {
       subcategory: "Digital",
       growthMultiplier: 52,
       trust: "high",
-      videoNum: 249,
+      videoNum: 312,
       topCountries: ["MX", "AR", "PE", "PH", "CO"],
     },
     {
@@ -96,20 +105,11 @@ export const coCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["CO", "VE", "US", "EC", "ES"],
     },
-    {
-      topic: "Contexto del baile viral del demonio africano",
-      category: "Dance",
-      subcategory: "Other Dance Style",
-      growthMultiplier: 32,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "AR", "VE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "La Llorona sightings and folklore",
-    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "viewing TikTok likes and liked video history",
+    audience: "female 18-24, Colombia (dominant segment, snapshot at collection date)",
   },
 };

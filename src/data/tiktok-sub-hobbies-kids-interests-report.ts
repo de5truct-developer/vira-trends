@@ -14,17 +14,17 @@ export const hobbiesKidsInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "kids Christmas songs and advent calendars",
       growthMultiplier: 877,
       trust: "high",
       videoNum: null,
-      topCountries: [],
+      topCountries: ["US", "MX", "PH", "BR", "CA"],
     },
     {
       topic: "balloon party games for kids",

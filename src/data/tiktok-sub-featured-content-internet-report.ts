@@ -14,10 +14,10 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-27",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "train the algorithm with tako",
@@ -25,13 +25,6 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1506,
       topCountries: ["ET", "AE", "CA", "IQ", "SA"],
-    },
-    {
-      topic: "Ben A Critic hotel review in Lumberton",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1032,
-      topCountries: ["PK", "MM"],
     },
     {
       topic: "brainstorm with tako",
@@ -55,11 +48,25 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: [],
     },
     {
+      topic: "Ben A Critic hotel review in Lumberton",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1032,
+      topCountries: ["PK", "MM"],
+    },
+    {
       topic: "Translate with Tako",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 19134,
       topCountries: ["PK", "ET", "QA", "JP", "SA"],
+    },
+    {
+      topic: "stay relevant with tako",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 3651,
+      topCountries: ["PK", "MM", "ID", "NP"],
     },
     {
       topic: "understand trends with tako",
@@ -81,13 +88,6 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 945,
       topCountries: ["US", "PK"],
-    },
-    {
-      topic: "amelie desai peptide review",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 10845,
-      topCountries: ["CA", "AU", "SO", "NZ", "MX"],
     },
   ],
   methodologyNote:

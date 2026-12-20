@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "family conflicts during Thanksgiving gatherings",
@@ -59,13 +59,13 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       growthMultiplier: 22,
       trust: "high",
       videoNum: 680,
-      topCountries: ["US", "CA", "AU", "ZA", "PH"],
+      topCountries: ["US", "CA", "PH", "AU", "SA"],
     },
     {
       topic: "self-love and romantic relationships",
       growthMultiplier: 20,
       trust: "high",
-      videoNum: null,
+      videoNum: 196,
       topCountries: ["MX", "AR", "CO", "VE"],
     },
     {

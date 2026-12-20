@@ -14,10 +14,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-18T12:35:50Z",
+  computedAt: "2026-12-19T12:28:49Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-10",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   topics: [
     {
       topic: "urban exploration of deserted locations",
@@ -48,13 +48,6 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "PK", "ID", "BD"],
     },
     {
-      topic: "creator lifestyle vlog videos",
-      growthMultiplier: 39,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "GB"],
-    },
-    {
       topic: "silent lifestyle vlog content ideas",
       growthMultiplier: 32,
       trust: "high",
@@ -67,6 +60,13 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1128,
       topCountries: ["GB", "US", "PL", "RO", "DE"],
+    },
+    {
+      topic: "creator lifestyle vlog videos",
+      growthMultiplier: 26,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "AU", "GB"],
     },
     {
       topic: "Day In My Life Vlogs",
