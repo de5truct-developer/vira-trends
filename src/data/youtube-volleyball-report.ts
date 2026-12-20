@@ -14,7 +14,7 @@ export const youtubeVolleyballReport: YoutubeNicheReport = {
   niche: "Volleyball",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Prime Volleyball League",

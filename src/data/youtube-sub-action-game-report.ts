@@ -17,8 +17,8 @@ export const youtubeActionGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Resy",
@@ -29,6 +29,16 @@ export const youtubeActionGameSubReport: YoutubeSubgenreReport = {
       growthPct: 426.9,
       viewsGained30d: 9217549,
       channelCreatedAt: "2025-07-30",
+    },
+    {
+      channelName: "Shadeyz",
+      channelUrl: "https://www.youtube.com/channel/UC-bICmmBP4gR-tRwysBX7lg",
+      topic: "Action game, Video game culture",
+      subscribers: 243000,
+      subsGained30d: 155700,
+      growthPct: 178.4,
+      viewsGained30d: 131391631,
+      channelCreatedAt: "2026-01-17",
     },
     {
       channelName: "MARK BER JONE",
@@ -71,6 +81,16 @@ export const youtubeActionGameSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2018-07-29",
     },
     {
+      channelName: "Dino Rants",
+      channelUrl: "https://www.youtube.com/channel/UCzBQUsW7N9ktSk-NKGZtGVA",
+      topic: "Video game culture, Action game",
+      subscribers: 239000,
+      subsGained30d: 128000,
+      growthPct: 115.3,
+      viewsGained30d: 77771210,
+      channelCreatedAt: "2025-08-07",
+    },
+    {
       channelName: "SM Skits",
       channelUrl: "https://www.youtube.com/channel/UCcFCCSP4yBOxHY9dY7FIQVQ",
       topic: "Video game culture, Action game",
@@ -79,16 +99,6 @@ export const youtubeActionGameSubReport: YoutubeSubgenreReport = {
       growthPct: 113.4,
       viewsGained30d: 30255748,
       channelCreatedAt: "2025-08-02",
-    },
-    {
-      channelName: "Dino Rants",
-      channelUrl: "https://www.youtube.com/channel/UCzBQUsW7N9ktSk-NKGZtGVA",
-      topic: "Action game, Video game culture",
-      subscribers: 234000,
-      subsGained30d: 124000,
-      growthPct: 112.7,
-      viewsGained30d: 72059109,
-      channelCreatedAt: "2025-08-07",
     },
     {
       channelName: "HD😎KING🔥",
@@ -109,16 +119,6 @@ export const youtubeActionGameSubReport: YoutubeSubgenreReport = {
       growthPct: 100.0,
       viewsGained30d: 23020378,
       channelCreatedAt: "2023-01-01",
-    },
-    {
-      channelName: "Averroes",
-      channelUrl: "https://www.youtube.com/channel/UCxyhGJEtIhRKHOW1eMXiTXg",
-      topic: "Action game, Video game culture",
-      subscribers: 167000,
-      subsGained30d: 81800,
-      growthPct: 96.0,
-      viewsGained30d: 6547242,
-      channelCreatedAt: "2025-09-16",
     },
   ],
   methodologyNote:

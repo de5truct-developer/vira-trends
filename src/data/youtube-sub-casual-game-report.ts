@@ -17,8 +17,8 @@ export const youtubeCasualGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Mini Lion CUTE",
@@ -33,11 +33,11 @@ export const youtubeCasualGameSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Scruffy Juega",
       channelUrl: "https://www.youtube.com/channel/UCo67y42847CEn4qmvApwUmA",
-      topic: "Video game culture, Casual game",
+      topic: "Casual game, Video game culture",
       subscribers: 181000,
-      subsGained30d: 20000,
-      growthPct: 12.4,
-      viewsGained30d: 16664456,
+      subsGained30d: 19000,
+      growthPct: 11.7,
+      viewsGained30d: 16507027,
       channelCreatedAt: "2026-06-14",
     },
     {
@@ -101,6 +101,16 @@ export const youtubeCasualGameSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2019-10-08",
     },
     {
+      channelName: "NeesterHere",
+      channelUrl: "https://www.youtube.com/channel/UCXJWCFlqdYHJxg57Dwj6BiQ",
+      topic: "Video game culture, Casual game",
+      subscribers: 129000,
+      subsGained30d: 6000,
+      growthPct: 4.9,
+      viewsGained30d: 1217870,
+      channelCreatedAt: "2022-04-25",
+    },
+    {
       channelName: "Swayle The Cat",
       channelUrl: "https://www.youtube.com/channel/UCgVnN4FHMJkgeDPIFKh3jVw",
       topic: "Casual game, Video game culture",
@@ -109,16 +119,6 @@ export const youtubeCasualGameSubReport: YoutubeSubgenreReport = {
       growthPct: 4.9,
       viewsGained30d: 10000933,
       channelCreatedAt: "2026-03-20",
-    },
-    {
-      channelName: "NeesterHere",
-      channelUrl: "https://www.youtube.com/channel/UCXJWCFlqdYHJxg57Dwj6BiQ",
-      topic: "Casual game, Video game culture",
-      subscribers: 129000,
-      subsGained30d: 6000,
-      growthPct: 4.9,
-      viewsGained30d: 1202752,
-      channelCreatedAt: "2022-04-25",
     },
   ],
   methodologyNote:

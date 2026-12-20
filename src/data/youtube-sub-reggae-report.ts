@@ -18,7 +18,7 @@ export const youtubeReggaeSubReport: YoutubeSubgenreReport = {
   parentSlug: "music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Jeffstar Chizi",
@@ -31,16 +31,6 @@ export const youtubeReggaeSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2022-02-25",
     },
     {
-      channelName: "SAMA KW\\'O - KILOLE",
-      channelUrl: "https://www.youtube.com/channel/UCot6NUS_RB2mKxQ1lFzhqVA",
-      topic: "Reggae, Music",
-      subscribers: 54500,
-      subsGained30d: 4400,
-      growthPct: 8.8,
-      viewsGained30d: 639314,
-      channelCreatedAt: "2020-01-15",
-    },
-    {
       channelName: "Natty Bix Reggae Channel",
       channelUrl: "https://www.youtube.com/channel/UCPfXf-m6JYy5ciDb8dhqsBQ",
       topic: "Reggae, Music",
@@ -49,6 +39,16 @@ export const youtubeReggaeSubReport: YoutubeSubgenreReport = {
       growthPct: 8.8,
       viewsGained30d: 30142,
       channelCreatedAt: "2021-10-04",
+    },
+    {
+      channelName: "SAMA KW\\'O - KILOLE",
+      channelUrl: "https://www.youtube.com/channel/UCot6NUS_RB2mKxQ1lFzhqVA",
+      topic: "Reggae, Music",
+      subscribers: 54500,
+      subsGained30d: 4400,
+      growthPct: 8.8,
+      viewsGained30d: 639314,
+      channelCreatedAt: "2020-01-15",
     },
     {
       channelName: "elbarouke",
@@ -91,16 +91,6 @@ export const youtubeReggaeSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2011-12-02",
     },
     {
-      channelName: "3jes Music",
-      channelUrl: "https://www.youtube.com/channel/UCuy4W_fSeRDNoj0w-c9L_Jw",
-      topic: "Reggae, Music",
-      subscribers: 55800,
-      subsGained30d: 700,
-      growthPct: 1.3,
-      viewsGained30d: 212698,
-      channelCreatedAt: "2014-04-22",
-    },
-    {
       channelName: "Jonny Ragga",
       channelUrl: "https://www.youtube.com/channel/UC7dY371wDMEe9FwlNjdvDnw",
       topic: "Reggae, Music",
@@ -119,6 +109,16 @@ export const youtubeReggaeSubReport: YoutubeSubgenreReport = {
       growthPct: 1.3,
       viewsGained30d: 591422,
       channelCreatedAt: "2012-09-19",
+    },
+    {
+      channelName: "efoyta tekia",
+      channelUrl: "https://www.youtube.com/channel/UCsqM1r1GDbjHuxUI_qB3acg",
+      topic: "Reggae, Music",
+      subscribers: 62000,
+      subsGained30d: 800,
+      growthPct: 1.3,
+      viewsGained30d: 217165,
+      channelCreatedAt: "2020-01-02",
     },
   ],
   methodologyNote:

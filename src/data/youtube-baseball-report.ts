@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBaseballReport: YoutubeNicheReport = {
   niche: "Baseball",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Adam Ottavino",
@@ -69,11 +69,11 @@ export const youtubeBaseballReport: YoutubeNicheReport = {
     {
       channelName: "60eraguy",
       channelUrl: "https://www.youtube.com/channel/UCulRLUXEhx_Qhnc7DyV4g3Q",
-      topic: "Baseball, Sport",
-      subscribers: 81500,
-      subsGained30d: 5200,
-      growthPct: 6.8,
-      viewsGained30d: 2942886,
+      topic: "Sport, Baseball",
+      subscribers: 81600,
+      subsGained30d: 5000,
+      growthPct: 6.5,
+      viewsGained30d: 2808900,
       channelCreatedAt: "2016-04-25",
     },
     {

@@ -14,7 +14,7 @@ export const youtubeAmericanFootballReport: YoutubeNicheReport = {
   niche: "American football",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "OFFTHEGLASSTV",

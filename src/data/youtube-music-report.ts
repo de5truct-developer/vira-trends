@@ -14,7 +14,7 @@ export const youtubeMusicReport: YoutubeNicheReport = {
   niche: "Music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Roots Music",
@@ -107,14 +107,14 @@ export const youtubeMusicReport: YoutubeNicheReport = {
       channelCreatedAt: "2011-07-04",
     },
     {
-      channelName: "Kids Fun Galaxy",
-      channelUrl: "https://www.youtube.com/channel/UCjnjBNwTt-J9EvLHz1BLoYw",
-      topic: "Music, Lifestyle (sociology)",
-      subscribers: 75600,
-      subsGained30d: 28000,
+      channelName: "VelvetVoices StudioPro",
+      channelUrl: "https://www.youtube.com/channel/UC-OHBW8SINN36apAUVUh-vw",
+      topic: "Music, Pop music",
+      subscribers: 71300,
+      subsGained30d: 26400,
       growthPct: 58.8,
-      viewsGained30d: 17981900,
-      channelCreatedAt: "2023-08-07",
+      viewsGained30d: 7036487,
+      channelCreatedAt: "2026-07-04",
     },
   ],
   methodologyNote:

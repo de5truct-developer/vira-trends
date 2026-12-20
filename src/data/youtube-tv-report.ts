@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeTvReport: YoutubeNicheReport = {
   niche: "Television program",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "CRATE MAKER",
@@ -31,9 +31,9 @@ export const youtubeTvReport: YoutubeNicheReport = {
       channelUrl: "https://www.youtube.com/channel/UC1QOBWG-X63hFb9_bXTN2PA",
       topic: "Entertainment, Television program",
       subscribers: 191000,
-      subsGained30d: 61000,
-      growthPct: 46.9,
-      viewsGained30d: 519611,
+      subsGained30d: 58000,
+      growthPct: 43.6,
+      viewsGained30d: 538915,
       channelCreatedAt: "2022-04-19",
     },
     {

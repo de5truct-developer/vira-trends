@@ -18,7 +18,7 @@ export const youtubeJazzSubReport: YoutubeSubgenreReport = {
   parentSlug: "music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Jazziz",
@@ -91,16 +91,6 @@ export const youtubeJazzSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2011-12-19",
     },
     {
-      channelName: "Ran Levi - Bass Pro",
-      channelUrl: "https://www.youtube.com/channel/UCcZWFTNo1_LQSaKhqUcDuBA",
-      topic: "Jazz, Music",
-      subscribers: 57600,
-      subsGained30d: 2900,
-      growthPct: 5.3,
-      viewsGained30d: 684945,
-      channelCreatedAt: "2007-05-04",
-    },
-    {
       channelName: "天才ピアニストゆうこりん【公式チャンネル】",
       channelUrl: "https://www.youtube.com/channel/UCHtIPPczIPeXnuaY4w46kLg",
       topic: "Jazz, Music",
@@ -119,6 +109,16 @@ export const youtubeJazzSubReport: YoutubeSubgenreReport = {
       growthPct: 5.3,
       viewsGained30d: 1248372,
       channelCreatedAt: "2021-07-20",
+    },
+    {
+      channelName: "Ran Levi - Bass Pro",
+      channelUrl: "https://www.youtube.com/channel/UCcZWFTNo1_LQSaKhqUcDuBA",
+      topic: "Jazz, Music",
+      subscribers: 57600,
+      subsGained30d: 2900,
+      growthPct: 5.3,
+      viewsGained30d: 684945,
+      channelCreatedAt: "2007-05-04",
     },
   ],
   methodologyNote:

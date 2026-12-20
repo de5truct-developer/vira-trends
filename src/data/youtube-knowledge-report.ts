@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeKnowledgeReport: YoutubeNicheReport = {
   niche: "Knowledge",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "EARTH 2050",
@@ -57,6 +57,16 @@ export const youtubeKnowledgeReport: YoutubeNicheReport = {
       channelCreatedAt: "2023-10-06",
     },
     {
+      channelName: "Futurology",
+      channelUrl: "https://www.youtube.com/channel/UCBbIv9P9XEmwBAiQ4SZ12Jw",
+      topic: "Knowledge, Society",
+      subscribers: 191000,
+      subsGained30d: 109900,
+      growthPct: 135.5,
+      viewsGained30d: 902946,
+      channelCreatedAt: "2026-03-20",
+    },
+    {
       channelName: "Aayat Aayra Ki Pathshala",
       channelUrl: "https://www.youtube.com/channel/UCR3Ufob1VOmb91AimTEO2hg",
       topic: "Lifestyle (sociology), Knowledge",
@@ -65,16 +75,6 @@ export const youtubeKnowledgeReport: YoutubeNicheReport = {
       growthPct: 131.6,
       viewsGained30d: 65207132,
       channelCreatedAt: "2023-10-31",
-    },
-    {
-      channelName: "Futurology",
-      channelUrl: "https://www.youtube.com/channel/UCBbIv9P9XEmwBAiQ4SZ12Jw",
-      topic: "Society, Knowledge",
-      subscribers: 180000,
-      subsGained30d: 100200,
-      growthPct: 125.6,
-      viewsGained30d: 892874,
-      channelCreatedAt: "2026-03-20",
     },
     {
       channelName: "El Arte de Pensar",
@@ -87,16 +87,6 @@ export const youtubeKnowledgeReport: YoutubeNicheReport = {
       channelCreatedAt: "2025-04-17",
     },
     {
-      channelName: "Dragos",
-      channelUrl: "https://www.youtube.com/channel/UCAEIgGfPbizjZ0lIJ7BISCA",
-      topic: "Entertainment, Knowledge",
-      subscribers: 61400,
-      subsGained30d: 31900,
-      growthPct: 108.1,
-      viewsGained30d: 24462008,
-      channelCreatedAt: "2023-05-24",
-    },
-    {
       channelName: "Legal Shark Law Firm Pakistan",
       channelUrl: "https://www.youtube.com/channel/UCsheVEdtvMGrUj_NAIc3i9w",
       topic: "Knowledge, Society",
@@ -105,6 +95,16 @@ export const youtubeKnowledgeReport: YoutubeNicheReport = {
       growthPct: 107.8,
       viewsGained30d: 272052,
       channelCreatedAt: "2024-08-25",
+    },
+    {
+      channelName: "Dragos",
+      channelUrl: "https://www.youtube.com/channel/UCAEIgGfPbizjZ0lIJ7BISCA",
+      topic: "Entertainment, Knowledge",
+      subscribers: 62300,
+      subsGained30d: 32100,
+      growthPct: 106.3,
+      viewsGained30d: 24398892,
+      channelCreatedAt: "2023-05-24",
     },
     {
       channelName: "𝐀𝐭𝐭𝐚𝐜𝐤 𝐂𝐨𝐚𝐜𝐡𝐢𝐧𝐠 – 𝐌𝐚𝐦 𝐅𝐚𝐤𝐡𝐫𝐢𝐲𝐚",

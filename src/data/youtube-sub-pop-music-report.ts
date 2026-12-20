@@ -17,8 +17,8 @@ export const youtubePopMusicSubReport: YoutubeSubgenreReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "VelvetVoices StudioPro",
@@ -59,6 +59,16 @@ export const youtubePopMusicSubReport: YoutubeSubgenreReport = {
       growthPct: 24.2,
       viewsGained30d: 115389,
       channelCreatedAt: "2010-10-16",
+    },
+    {
+      channelName: "Patrick J. Abdo",
+      channelUrl: "https://www.youtube.com/channel/UCXP8St9aEyd5fkgSdLc2BuA",
+      topic: "Music, Pop music",
+      subscribers: 1250000,
+      subsGained30d: 230000,
+      growthPct: 22.5,
+      viewsGained30d: 187050915,
+      channelCreatedAt: "2021-11-06",
     },
     {
       channelName: "Ceren Sagu",
@@ -109,16 +119,6 @@ export const youtubePopMusicSubReport: YoutubeSubgenreReport = {
       growthPct: 9.7,
       viewsGained30d: 15424261,
       channelCreatedAt: "2020-08-01",
-    },
-    {
-      channelName: "who is whulo?",
-      channelUrl: "https://www.youtube.com/channel/UCijzfX6f_L2iXEjgTG01iNg",
-      topic: "Music, Pop music",
-      subscribers: 74700,
-      subsGained30d: 6400,
-      growthPct: 9.4,
-      viewsGained30d: 1781472,
-      channelCreatedAt: "2016-05-02",
     },
   ],
   methodologyNote:

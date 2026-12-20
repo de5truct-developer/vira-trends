@@ -17,8 +17,8 @@ export const youtubeRolePlayingVideoGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "ROXY BLOX",
@@ -64,10 +64,10 @@ export const youtubeRolePlayingVideoGameSubReport: YoutubeSubgenreReport = {
       channelName: "butter blox",
       channelUrl: "https://www.youtube.com/channel/UC4S92k4CuQkFvblKjdKxP2g",
       topic: "Video game culture, Role-playing video game",
-      subscribers: 990000,
-      subsGained30d: 370000,
-      growthPct: 59.7,
-      viewsGained30d: 403503989,
+      subscribers: 994000,
+      subsGained30d: 366000,
+      growthPct: 58.3,
+      viewsGained30d: 404236568,
       channelCreatedAt: "2021-01-06",
     },
     {

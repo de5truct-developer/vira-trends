@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeSocietyReport: YoutubeNicheReport = {
   niche: "Society",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "The Virtual Lawyer",
@@ -79,11 +79,11 @@ export const youtubeSocietyReport: YoutubeNicheReport = {
     {
       channelName: "Futurology",
       channelUrl: "https://www.youtube.com/channel/UCBbIv9P9XEmwBAiQ4SZ12Jw",
-      topic: "Society, Knowledge",
-      subscribers: 180000,
-      subsGained30d: 100200,
-      growthPct: 125.6,
-      viewsGained30d: 892874,
+      topic: "Knowledge, Society",
+      subscribers: 191000,
+      subsGained30d: 109900,
+      growthPct: 135.5,
+      viewsGained30d: 902946,
       channelCreatedAt: "2026-03-20",
     },
     {

@@ -14,7 +14,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
   niche: "Boxing",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Toxic Media",
@@ -47,16 +47,6 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       channelCreatedAt: "2025-11-15",
     },
     {
-      channelName: "Asif_editzs",
-      channelUrl: "https://www.youtube.com/channel/UC7RB6lx8gUr-iwKgO9CU0YA",
-      topic: "Entertainment, Boxing",
-      subscribers: 94600,
-      subsGained30d: 0,
-      growthPct: 0.0,
-      viewsGained30d: 81807,
-      channelCreatedAt: "2022-06-22",
-    },
-    {
       channelName: "ТИЛЭКС",
       channelUrl: "https://www.youtube.com/channel/UC5nx4a3ZRjl0qXDMhMdKq6g",
       topic: "Entertainment, Boxing",
@@ -65,6 +55,16 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
       growthPct: 0.0,
       viewsGained30d: 68688,
       channelCreatedAt: "2016-01-26",
+    },
+    {
+      channelName: "Asif_editzs",
+      channelUrl: "https://www.youtube.com/channel/UC7RB6lx8gUr-iwKgO9CU0YA",
+      topic: "Entertainment, Boxing",
+      subscribers: 94600,
+      subsGained30d: 0,
+      growthPct: 0.0,
+      viewsGained30d: 81807,
+      channelCreatedAt: "2022-06-22",
     },
   ],
   methodologyNote:

@@ -14,7 +14,7 @@ export const youtubeMmaReport: YoutubeNicheReport = {
   niche: "Mixed martial arts",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "PRATAPGARH SELF-DEFENSE",

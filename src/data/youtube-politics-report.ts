@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubePoliticsReport: YoutubeNicheReport = {
   niche: "Politics",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "MindShare GTV",
@@ -97,16 +97,6 @@ export const youtubePoliticsReport: YoutubeNicheReport = {
       channelCreatedAt: "2011-10-21",
     },
     {
-      channelName: "Umesh Dhande",
-      channelUrl: "https://www.youtube.com/channel/UCGwGZJbs7cHqdig-UxgYopQ",
-      topic: "Politics, Society",
-      subscribers: 659000,
-      subsGained30d: 247000,
-      growthPct: 60.0,
-      viewsGained30d: 421829873,
-      channelCreatedAt: "2019-05-26",
-    },
-    {
       channelName: "FAHMISLOWMEN",
       channelUrl: "https://www.youtube.com/channel/UC9WXp0TUWY1KUpxki76ebEQ",
       topic: "Society, Politics",
@@ -115,6 +105,16 @@ export const youtubePoliticsReport: YoutubeNicheReport = {
       growthPct: 58.9,
       viewsGained30d: 11895358,
       channelCreatedAt: "2025-12-17",
+    },
+    {
+      channelName: "Umesh Dhande",
+      channelUrl: "https://www.youtube.com/channel/UCGwGZJbs7cHqdig-UxgYopQ",
+      topic: "Society, Politics",
+      subscribers: 664000,
+      subsGained30d: 244000,
+      growthPct: 58.1,
+      viewsGained30d: 415432070,
+      channelCreatedAt: "2019-05-26",
     },
   ],
   methodologyNote:

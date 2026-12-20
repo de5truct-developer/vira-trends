@@ -13,17 +13,17 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeTennisReport: YoutubeNicheReport = {
   niche: "Tennis",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "World Tennis",
       channelUrl: "https://www.youtube.com/channel/UCsyvlpbK0BTEc3jec6nhPyQ",
-      topic: "Sport, Tennis",
+      topic: "Tennis, Sport",
       subscribers: 188000,
       subsGained30d: 29000,
       growthPct: 18.2,
-      viewsGained30d: 9279506,
+      viewsGained30d: 9326597,
       channelCreatedAt: "2010-03-23",
     },
     {
@@ -69,11 +69,11 @@ export const youtubeTennisReport: YoutubeNicheReport = {
     {
       channelName: "The Set | Andy and Jamie Murray",
       channelUrl: "https://www.youtube.com/channel/UCXpx8BQe7rk4Juu40P55tqA",
-      topic: "Sport, Tennis",
+      topic: "Tennis, Sport",
       subscribers: 71900,
-      subsGained30d: 3900,
-      growthPct: 5.7,
-      viewsGained30d: 2581610,
+      subsGained30d: 3800,
+      growthPct: 5.6,
+      viewsGained30d: 2580864,
       channelCreatedAt: "2026-05-08",
     },
     {

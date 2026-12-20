@@ -18,7 +18,7 @@ export const youtubeCountryMusicSubReport: YoutubeSubgenreReport = {
   parentSlug: "music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "J-Countryai",
@@ -41,16 +41,6 @@ export const youtubeCountryMusicSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2015-09-19",
     },
     {
-      channelName: "1950s Dream Time",
-      channelUrl: "https://www.youtube.com/channel/UCnRZgX7Pl3-Z2hFU7EKOQpg",
-      topic: "Music, Country music",
-      subscribers: 55600,
-      subsGained30d: 2500,
-      growthPct: 4.7,
-      viewsGained30d: 5580572,
-      channelCreatedAt: "2025-02-19",
-    },
-    {
       channelName: "Golden Country Memories",
       channelUrl: "https://www.youtube.com/channel/UCK4kG8EUiwUWNU3VnkFxVyw",
       topic: "Country music, Music",
@@ -59,6 +49,16 @@ export const youtubeCountryMusicSubReport: YoutubeSubgenreReport = {
       growthPct: 4.7,
       viewsGained30d: 6354030,
       channelCreatedAt: "2025-12-01",
+    },
+    {
+      channelName: "1950s Dream Time",
+      channelUrl: "https://www.youtube.com/channel/UCnRZgX7Pl3-Z2hFU7EKOQpg",
+      topic: "Music, Country music",
+      subscribers: 55600,
+      subsGained30d: 2500,
+      growthPct: 4.7,
+      viewsGained30d: 5580572,
+      channelCreatedAt: "2025-02-19",
     },
     {
       channelName: "Dusty Country",

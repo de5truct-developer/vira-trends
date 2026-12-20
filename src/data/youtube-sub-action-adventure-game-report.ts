@@ -17,8 +17,8 @@ export const youtubeActionAdventureGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Tillu ke Videos",
@@ -33,11 +33,11 @@ export const youtubeActionAdventureGameSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Asa_Taza",
       channelUrl: "https://www.youtube.com/channel/UCJiuG-FU5fh8sMVjY5daC7A",
-      topic: "Video game culture, Action-adventure game",
-      subscribers: 214000,
-      subsGained30d: 50000,
-      growthPct: 30.5,
-      viewsGained30d: 16556706,
+      topic: "Action-adventure game, Video game culture",
+      subscribers: 216000,
+      subsGained30d: 51000,
+      growthPct: 30.9,
+      viewsGained30d: 17044082,
       channelCreatedAt: "2019-05-30",
     },
     {
@@ -71,16 +71,6 @@ export const youtubeActionAdventureGameSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2022-01-01",
     },
     {
-      channelName: "HinaJOGO",
-      channelUrl: "https://www.youtube.com/channel/UCvQxeSfP8FxxLqzpJQdQ0xA",
-      topic: "Video game culture, Action-adventure game",
-      subscribers: 194000,
-      subsGained30d: 21000,
-      growthPct: 12.1,
-      viewsGained30d: 21442145,
-      channelCreatedAt: "2024-03-31",
-    },
-    {
       channelName: "MamiJOY",
       channelUrl: "https://www.youtube.com/channel/UCAKeP96XeqsUZPgE3Z12HIw",
       topic: "Action-adventure game, Video game culture",
@@ -89,6 +79,16 @@ export const youtubeActionAdventureGameSubReport: YoutubeSubgenreReport = {
       growthPct: 12.1,
       viewsGained30d: 7995906,
       channelCreatedAt: "2021-10-08",
+    },
+    {
+      channelName: "HinaJOGO",
+      channelUrl: "https://www.youtube.com/channel/UCvQxeSfP8FxxLqzpJQdQ0xA",
+      topic: "Video game culture, Action-adventure game",
+      subscribers: 194000,
+      subsGained30d: 21000,
+      growthPct: 12.1,
+      viewsGained30d: 21442145,
+      channelCreatedAt: "2024-03-31",
     },
     {
       channelName: "Coachlim",

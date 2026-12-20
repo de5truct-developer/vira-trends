@@ -17,17 +17,17 @@ export const youtubeSportsGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "KING PLAYER",
       channelUrl: "https://www.youtube.com/channel/UCrhzIFmFwvb9Xegt_q561aw",
-      topic: "Sports game, Video game culture",
-      subscribers: 315000,
-      subsGained30d: 90000,
-      growthPct: 40.0,
-      viewsGained30d: 196927869,
+      topic: "Video game culture, Sports game",
+      subscribers: 317000,
+      subsGained30d: 89000,
+      growthPct: 39.0,
+      viewsGained30d: 195688777,
       channelCreatedAt: "2020-02-01",
     },
     {
@@ -125,6 +125,6 @@ export const youtubeSportsGameSubReport: YoutubeSubgenreReport = {
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline, filtered to this one subgenre tag nested inside the broader Video game culture niche. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the match tight.",
   highlightChannel: {
     channelName: "KING PLAYER",
-    note: "an established channel (created 2020) that gained 90,000 subscribers in 30 days, a 40.0% increase over its subscriber base a month earlier",
+    note: "an established channel (created 2020) that gained 89,000 subscribers in 30 days, a 39.0% increase over its subscriber base a month earlier",
   },
 };

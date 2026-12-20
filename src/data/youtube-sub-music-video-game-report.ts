@@ -18,7 +18,7 @@ export const youtubeMusicVideoGameSubReport: YoutubeSubgenreReport = {
   parentSlug: "gaming",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "wakeupvoid",
@@ -31,16 +31,6 @@ export const youtubeMusicVideoGameSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2020-11-17",
     },
     {
-      channelName: "BigBLore",
-      channelUrl: "https://www.youtube.com/channel/UCjzojfURUYZ0MIzwszshHaQ",
-      topic: "Video game culture, Music video game",
-      subscribers: 53700,
-      subsGained30d: 3000,
-      growthPct: 5.9,
-      viewsGained30d: 1569931,
-      channelCreatedAt: "2022-12-30",
-    },
-    {
       channelName: "Soulegal",
       channelUrl: "https://www.youtube.com/channel/UC7VSf4ITAMN83hL3zQbqt3w",
       topic: "Music video game, Video game culture",
@@ -49,6 +39,16 @@ export const youtubeMusicVideoGameSubReport: YoutubeSubgenreReport = {
       growthPct: 5.9,
       viewsGained30d: 4817005,
       channelCreatedAt: "2021-09-28",
+    },
+    {
+      channelName: "BigBLore",
+      channelUrl: "https://www.youtube.com/channel/UCjzojfURUYZ0MIzwszshHaQ",
+      topic: "Video game culture, Music video game",
+      subscribers: 53700,
+      subsGained30d: 3000,
+      growthPct: 5.9,
+      viewsGained30d: 1569931,
+      channelCreatedAt: "2022-12-30",
     },
     {
       channelName: "TOKOYAMi",

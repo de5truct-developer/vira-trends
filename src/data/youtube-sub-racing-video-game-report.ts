@@ -18,7 +18,7 @@ export const youtubeRacingVideoGameSubReport: YoutubeSubgenreReport = {
   parentSlug: "gaming",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "HV Presents",
@@ -101,16 +101,6 @@ export const youtubeRacingVideoGameSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2019-04-01",
     },
     {
-      channelName: "ARULL",
-      channelUrl: "https://www.youtube.com/channel/UCtVeu-AJgMeTFt3kPXiQ9NA",
-      topic: "Video game culture, Racing video game",
-      subscribers: 120000,
-      subsGained30d: 6000,
-      growthPct: 5.3,
-      viewsGained30d: 2672378,
-      channelCreatedAt: "2017-06-22",
-    },
-    {
       channelName: "Gerardo R9",
       channelUrl: "https://www.youtube.com/channel/UCDQ9oZcxY5Pq644rs6UQfDw",
       topic: "Video game culture, Racing video game",
@@ -119,6 +109,16 @@ export const youtubeRacingVideoGameSubReport: YoutubeSubgenreReport = {
       growthPct: 5.3,
       viewsGained30d: 6642474,
       channelCreatedAt: "2023-12-28",
+    },
+    {
+      channelName: "ARULL",
+      channelUrl: "https://www.youtube.com/channel/UCtVeu-AJgMeTFt3kPXiQ9NA",
+      topic: "Video game culture, Racing video game",
+      subscribers: 120000,
+      subsGained30d: 6000,
+      growthPct: 5.3,
+      viewsGained30d: 2672378,
+      channelCreatedAt: "2017-06-22",
     },
   ],
   methodologyNote:

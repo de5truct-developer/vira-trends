@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeHealthReport: YoutubeNicheReport = {
   niche: "Health",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Geraldo Scarcelli – Diferenser",
@@ -109,11 +109,11 @@ export const youtubeHealthReport: YoutubeNicheReport = {
     {
       channelName: "Seen TV",
       channelUrl: "https://www.youtube.com/channel/UCMjyb54Gk-sG3B6zhLr_AUg",
-      topic: "Lifestyle (sociology), Health",
-      subscribers: 88900,
-      subsGained30d: 23600,
+      topic: "Health, Lifestyle (sociology)",
+      subscribers: 89400,
+      subsGained30d: 23700,
       growthPct: 36.1,
-      viewsGained30d: 23416349,
+      viewsGained30d: 23467696,
       channelCreatedAt: "2017-08-23",
     },
   ],

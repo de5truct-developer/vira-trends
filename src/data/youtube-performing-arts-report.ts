@@ -14,7 +14,7 @@ export const youtubePerformingArtsReport: YoutubeNicheReport = {
   niche: "Performing arts",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "PESTRiCA",

@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubePetsReport: YoutubeNicheReport = {
   niche: "Pet",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "애니멀로그",
@@ -50,10 +50,10 @@ export const youtubePetsReport: YoutubeNicheReport = {
       channelName: "The Calm Cat Whisperer",
       channelUrl: "https://www.youtube.com/channel/UCyIZZURd9b5FdT7spvRCnkw",
       topic: "Lifestyle (sociology), Pet",
-      subscribers: 424000,
-      subsGained30d: 164000,
-      growthPct: 63.1,
-      viewsGained30d: 24828917,
+      subscribers: 428000,
+      subsGained30d: 166000,
+      growthPct: 63.4,
+      viewsGained30d: 25279268,
       channelCreatedAt: "2010-03-31",
     },
     {
@@ -107,14 +107,14 @@ export const youtubePetsReport: YoutubeNicheReport = {
       channelCreatedAt: "2022-09-05",
     },
     {
-      channelName: "Animals Shelter",
-      channelUrl: "https://www.youtube.com/channel/UCi5jJEeTLrrsTQJGMeDmUGw",
+      channelName: "Moisés Silva",
+      channelUrl: "https://www.youtube.com/channel/UCHg1ux6dQb1dTRxm-1dx_Ag",
       topic: "Lifestyle (sociology), Pet",
-      subscribers: 63600,
-      subsGained30d: 15800,
+      subscribers: 63100,
+      subsGained30d: 15700,
       growthPct: 33.1,
-      viewsGained30d: 15583772,
-      channelCreatedAt: "2023-02-07",
+      viewsGained30d: 12222559,
+      channelCreatedAt: "2011-10-02",
     },
   ],
   methodologyNote:

@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeHobbyReport: YoutubeNicheReport = {
   niche: "Hobby",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Amir Azani",
@@ -29,21 +29,21 @@ export const youtubeHobbyReport: YoutubeNicheReport = {
     {
       channelName: "Artify Moments",
       channelUrl: "https://www.youtube.com/channel/UClX6K0jIPhgEDAobUAiITYQ",
-      topic: "Hobby, Lifestyle (sociology)",
-      subscribers: 310000,
-      subsGained30d: 230500,
-      growthPct: 289.9,
-      viewsGained30d: 410602810,
+      topic: "Lifestyle (sociology), Hobby",
+      subscribers: 314000,
+      subsGained30d: 229500,
+      growthPct: 271.6,
+      viewsGained30d: 412656318,
       channelCreatedAt: "2025-09-24",
     },
     {
       channelName: "WQ Crafts",
       channelUrl: "https://www.youtube.com/channel/UCkfYCwEyIeEDiAN-Y1Xc8Pg",
       topic: "Lifestyle (sociology), Hobby",
-      subscribers: 95700,
-      subsGained30d: 68700,
-      growthPct: 254.4,
-      viewsGained30d: 104165536,
+      subscribers: 99900,
+      subsGained30d: 72100,
+      growthPct: 259.4,
+      viewsGained30d: 110378592,
       channelCreatedAt: "2022-12-16",
     },
     {
@@ -99,11 +99,11 @@ export const youtubeHobbyReport: YoutubeNicheReport = {
     {
       channelName: "UzChess",
       channelUrl: "https://www.youtube.com/channel/UCWiaRs8tsqOVVBodNyynQMQ",
-      topic: "Lifestyle (sociology), Hobby",
+      topic: "Hobby, Lifestyle (sociology)",
       subscribers: 435000,
       subsGained30d: 235000,
       growthPct: 117.5,
-      viewsGained30d: 80891104,
+      viewsGained30d: 81605870,
       channelCreatedAt: "2022-10-31",
     },
     {

@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeFitnessReport: YoutubeNicheReport = {
   niche: "Physical fitness",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "TOGIEXTRAS",
@@ -45,16 +45,6 @@ export const youtubeFitnessReport: YoutubeNicheReport = {
       growthPct: 24.7,
       viewsGained30d: 19997903,
       channelCreatedAt: "2016-02-23",
-    },
-    {
-      channelName: "Bert Wang",
-      channelUrl: "https://www.youtube.com/channel/UCYi4CKDlS-U1dENoAzEqqmw",
-      topic: "Physical fitness, Lifestyle (sociology)",
-      subscribers: 197000,
-      subsGained30d: 37000,
-      growthPct: 23.1,
-      viewsGained30d: 114479673,
-      channelCreatedAt: "2006-05-29",
     },
     {
       channelName: "Jeffrey Peterson",
@@ -105,6 +95,16 @@ export const youtubeFitnessReport: YoutubeNicheReport = {
       growthPct: 16.3,
       viewsGained30d: 7659659,
       channelCreatedAt: "2020-09-30",
+    },
+    {
+      channelName: "The Slavic Iceman",
+      channelUrl: "https://www.youtube.com/channel/UCziidv92hXLIu9NJcF17sjA",
+      topic: "Physical fitness, Lifestyle (sociology)",
+      subscribers: 79500,
+      subsGained30d: 10700,
+      growthPct: 15.6,
+      viewsGained30d: 8164920,
+      channelCreatedAt: "2009-03-22",
     },
     {
       channelName: "DutchBrahs",

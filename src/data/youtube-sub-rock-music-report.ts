@@ -17,8 +17,8 @@ export const youtubeRockMusicSubReport: YoutubeSubgenreReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-19",
+  dataAsOf: "2026-12-20",
+  updatedAt: "2026-12-20",
   channels: [
     {
       channelName: "Rob Halford",
@@ -41,16 +41,6 @@ export const youtubeRockMusicSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2026-05-07",
     },
     {
-      channelName: "Overgrown",
-      channelUrl: "https://www.youtube.com/channel/UCyAU0f2Zh2DbPSbdYKbgwqQ",
-      topic: "Music, Rock music",
-      subscribers: 97400,
-      subsGained30d: 9000,
-      growthPct: 10.2,
-      viewsGained30d: 9134801,
-      channelCreatedAt: "2025-11-17",
-    },
-    {
       channelName: "Thomas Toledo",
       channelUrl: "https://www.youtube.com/channel/UCoVX_ElnSSTkLFrdb4GvORA",
       topic: "Music, Rock music",
@@ -59,6 +49,16 @@ export const youtubeRockMusicSubReport: YoutubeSubgenreReport = {
       growthPct: 10.2,
       viewsGained30d: 1631607,
       channelCreatedAt: "2015-08-16",
+    },
+    {
+      channelName: "Overgrown",
+      channelUrl: "https://www.youtube.com/channel/UCyAU0f2Zh2DbPSbdYKbgwqQ",
+      topic: "Music, Rock music",
+      subscribers: 97400,
+      subsGained30d: 9000,
+      growthPct: 10.2,
+      viewsGained30d: 9134801,
+      channelCreatedAt: "2025-11-17",
     },
     {
       channelName: "Disco45 Hard Rock & Heavy Metal",
@@ -74,10 +74,10 @@ export const youtubeRockMusicSubReport: YoutubeSubgenreReport = {
       channelName: "ROCK LORE",
       channelUrl: "https://www.youtube.com/channel/UCFoueOTZu-YlwnqenwIDUSQ",
       topic: "Music, Rock music",
-      subscribers: 59900,
+      subscribers: 60000,
       subsGained30d: 4600,
       growthPct: 8.3,
-      viewsGained30d: 717317,
+      viewsGained30d: 716128,
       channelCreatedAt: "2025-07-06",
     },
     {
