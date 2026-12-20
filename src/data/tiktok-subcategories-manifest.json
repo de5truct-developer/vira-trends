@@ -430,6 +430,16 @@
     "dataFile": "tiktok-sub-featured-content-trends-challenges-report.ts"
   },
   {
+    "slug": "finance-bank",
+    "subcategory": "Bank",
+    "parentSlug": "finance",
+    "parentCategory": "Finance and Economics",
+    "catL1": "Finance and Economics",
+    "catL2": "Bank",
+    "exportName": "financeBankSubReport",
+    "dataFile": "tiktok-sub-finance-bank-report.ts"
+  },
+  {
     "slug": "finance-digital-currency",
     "subcategory": "Digital Currency",
     "parentSlug": "finance",
@@ -468,6 +478,16 @@
     "catL2": "Other Finance",
     "exportName": "financeOtherFinanceSubReport",
     "dataFile": "tiktok-sub-finance-other-finance-report.ts"
+  },
+  {
+    "slug": "finance-precious-metal",
+    "subcategory": "Precious Metal",
+    "parentSlug": "finance",
+    "parentCategory": "Finance and Economics",
+    "catL1": "Finance and Economics",
+    "catL2": "Precious Metal",
+    "exportName": "financePreciousMetalSubReport",
+    "dataFile": "tiktok-sub-finance-precious-metal-report.ts"
   },
   {
     "slug": "finance-stock",
@@ -530,6 +550,16 @@
     "dataFile": "tiktok-sub-gourmet-food-tutorials-report.ts"
   },
   {
+    "slug": "gourmet-games",
+    "subcategory": "Games",
+    "parentSlug": "gourmet",
+    "parentCategory": "Gourmet",
+    "catL1": "Gourmet",
+    "catL2": "Games",
+    "exportName": "gourmetGamesSubReport",
+    "dataFile": "tiktok-sub-gourmet-games-report.ts"
+  },
+  {
     "slug": "gourmet-offline-catering",
     "subcategory": "Offline Catering",
     "parentSlug": "gourmet",
@@ -558,6 +588,16 @@
     "catL2": "Takeaway Services",
     "exportName": "gourmetTakeawayServicesSubReport",
     "dataFile": "tiktok-sub-gourmet-takeaway-services-report.ts"
+  },
+  {
+    "slug": "healthcare-cosmetic-medicine",
+    "subcategory": "Cosmetic Medicine",
+    "parentSlug": "healthcare",
+    "parentCategory": "Healthcare",
+    "catL1": "Healthcare",
+    "catL2": "Cosmetic Medicine",
+    "exportName": "healthcareCosmeticMedicineSubReport",
+    "dataFile": "tiktok-sub-healthcare-cosmetic-medicine-report.ts"
   },
   {
     "slug": "healthcare-modern-medicine",
@@ -620,6 +660,16 @@
     "dataFile": "tiktok-sub-hobbies-diy-report.ts"
   },
   {
+    "slug": "hobbies-fashion-tutorials",
+    "subcategory": "Fashion Tutorials",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Fashion Tutorials",
+    "exportName": "hobbiesFashionTutorialsSubReport",
+    "dataFile": "tiktok-sub-hobbies-fashion-tutorials-report.ts"
+  },
+  {
     "slug": "hobbies-gardening-and-pet",
     "subcategory": "Gardening and Pet",
     "parentSlug": "hobbies",
@@ -628,6 +678,16 @@
     "catL2": "Gardening and Pet",
     "exportName": "hobbiesGardeningAndPetSubReport",
     "dataFile": "tiktok-sub-hobbies-gardening-and-pet-report.ts"
+  },
+  {
+    "slug": "hobbies-house-decoration",
+    "subcategory": "House Decoration",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "House Decoration",
+    "exportName": "hobbiesHouseDecorationSubReport",
+    "dataFile": "tiktok-sub-hobbies-house-decoration-report.ts"
   },
   {
     "slug": "hobbies-kids-interests",
@@ -670,6 +730,16 @@
     "dataFile": "tiktok-sub-hobbies-physical-sports-report.ts"
   },
   {
+    "slug": "hobbies-software",
+    "subcategory": "Software",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Software",
+    "exportName": "hobbiesSoftwareSubReport",
+    "dataFile": "tiktok-sub-hobbies-software-report.ts"
+  },
+  {
     "slug": "hobbies-toys",
     "subcategory": "Toys",
     "parentSlug": "hobbies",
@@ -678,6 +748,36 @@
     "catL2": "Toys",
     "exportName": "hobbiesToysSubReport",
     "dataFile": "tiktok-sub-hobbies-toys-report.ts"
+  },
+  {
+    "slug": "hobbies-traditions-and-culture",
+    "subcategory": "Traditions and Culture",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Traditions and Culture",
+    "exportName": "hobbiesTraditionsAndCultureSubReport",
+    "dataFile": "tiktok-sub-hobbies-traditions-and-culture-report.ts"
+  },
+  {
+    "slug": "hobbies-transport-equipment",
+    "subcategory": "Transport Equipment",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Transport Equipment",
+    "exportName": "hobbiesTransportEquipmentSubReport",
+    "dataFile": "tiktok-sub-hobbies-transport-equipment-report.ts"
+  },
+  {
+    "slug": "hobbies-trends-challenges",
+    "subcategory": "Trends/Challenges",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Trends/Challenges",
+    "exportName": "hobbiesTrendsChallengesSubReport",
+    "dataFile": "tiktok-sub-hobbies-trends-challenges-report.ts"
   },
   {
     "slug": "hobbies-visual-related-interests",
@@ -710,6 +810,16 @@
     "dataFile": "tiktok-sub-household-house-decoration-report.ts"
   },
   {
+    "slug": "household-internet",
+    "subcategory": "Internet",
+    "parentSlug": "household",
+    "parentCategory": "Household",
+    "catL1": "Household",
+    "catL2": "Internet",
+    "exportName": "householdInternetSubReport",
+    "dataFile": "tiktok-sub-household-internet-report.ts"
+  },
+  {
     "slug": "household-real-estate",
     "subcategory": "Real Estate",
     "parentSlug": "household",
@@ -718,6 +828,16 @@
     "catL2": "Real Estate",
     "exportName": "householdRealEstateSubReport",
     "dataFile": "tiktok-sub-household-real-estate-report.ts"
+  },
+  {
+    "slug": "household-shopping",
+    "subcategory": "Shopping",
+    "parentSlug": "household",
+    "parentCategory": "Household",
+    "catL1": "Household",
+    "catL2": "Shopping",
+    "exportName": "householdShoppingSubReport",
+    "dataFile": "tiktok-sub-household-shopping-report.ts"
   },
   {
     "slug": "household-traditions-and-culture",
@@ -1088,6 +1208,16 @@
     "catL2": "Sports - Others",
     "exportName": "sportsSportsOthersSubReport",
     "dataFile": "tiktok-sub-sports-sports-others-report.ts"
+  },
+  {
+    "slug": "sports-transport-equipment",
+    "subcategory": "Transport Equipment",
+    "parentSlug": "sports",
+    "parentCategory": "Sports",
+    "catL1": "Sports",
+    "catL2": "Transport Equipment",
+    "exportName": "sportsTransportEquipmentSubReport",
+    "dataFile": "tiktok-sub-sports-transport-equipment-report.ts"
   },
   {
     "slug": "tourism-administrative-division",

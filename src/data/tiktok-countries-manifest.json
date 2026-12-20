@@ -35,6 +35,13 @@
     "dataFile": "tiktok-country-ca-report.ts"
   },
   {
+    "slug": "cl",
+    "name": "Chile",
+    "code": "CL",
+    "exportName": "clCountryReport",
+    "dataFile": "tiktok-country-cl-report.ts"
+  },
+  {
     "slug": "co",
     "name": "Colombia",
     "code": "CO",
@@ -54,6 +61,13 @@
     "code": "DZ",
     "exportName": "dzCountryReport",
     "dataFile": "tiktok-country-dz-report.ts"
+  },
+  {
+    "slug": "ec",
+    "name": "Ecuador",
+    "code": "EC",
+    "exportName": "ecCountryReport",
+    "dataFile": "tiktok-country-ec-report.ts"
   },
   {
     "slug": "eg",
@@ -98,6 +112,13 @@
     "dataFile": "tiktok-country-gh-report.ts"
   },
   {
+    "slug": "gt",
+    "name": "Guatemala",
+    "code": "GT",
+    "exportName": "gtCountryReport",
+    "dataFile": "tiktok-country-gt-report.ts"
+  },
+  {
     "slug": "id",
     "name": "Indonesia",
     "code": "ID",
@@ -131,6 +152,13 @@
     "code": "KE",
     "exportName": "keCountryReport",
     "dataFile": "tiktok-country-ke-report.ts"
+  },
+  {
+    "slug": "kh",
+    "name": "Cambodia",
+    "code": "KH",
+    "exportName": "khCountryReport",
+    "dataFile": "tiktok-country-kh-report.ts"
   },
   {
     "slug": "mm",

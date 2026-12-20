@@ -7,6 +7,13 @@
     "dataFile": "tiktok-acgn-report.ts"
   },
   {
+    "slug": "arts",
+    "category": "Arts",
+    "catL1": "Arts",
+    "exportName": "artsReport",
+    "dataFile": "tiktok-arts-report.ts"
+  },
+  {
     "slug": "culture",
     "category": "Culture",
     "catL1": "Culture",
@@ -105,6 +112,13 @@
     "dataFile": "tiktok-media-accounts-report.ts"
   },
   {
+    "slug": "military",
+    "category": "Military",
+    "catL1": "Military",
+    "exportName": "militaryReport",
+    "dataFile": "tiktok-military-report.ts"
+  },
+  {
     "slug": "music",
     "category": "Music",
     "catL1": "Music",
@@ -117,6 +131,13 @@
     "catL1": "Nursing and Parenting",
     "exportName": "parentingReport",
     "dataFile": "tiktok-parenting-report.ts"
+  },
+  {
+    "slug": "politics",
+    "category": "Politics",
+    "catL1": "Politics",
+    "exportName": "politicsReport",
+    "dataFile": "tiktok-politics-report.ts"
   },
   {
     "slug": "production-and-manufacturing",
