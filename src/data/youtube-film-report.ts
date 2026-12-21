@@ -13,19 +13,9 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeFilmReport: YoutubeNicheReport = {
   niche: "Film",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
-    {
-      channelName: "limovie",
-      channelUrl: "https://www.youtube.com/channel/UCIS23Ueq2tNkmyd2DVP3z8g",
-      topic: "Entertainment, Film",
-      subscribers: 159000,
-      subsGained30d: 134900,
-      growthPct: 559.8,
-      viewsGained30d: 157391809,
-      channelCreatedAt: "2025-06-29",
-    },
     {
       channelName: "Nikkoo",
       channelUrl: "https://www.youtube.com/channel/UCEQnBWomWq3YXeEVf03OcOA",
@@ -35,6 +25,16 @@ export const youtubeFilmReport: YoutubeNicheReport = {
       growthPct: 249.4,
       viewsGained30d: 190849084,
       channelCreatedAt: "2022-09-19",
+    },
+    {
+      channelName: "北极熊剧场",
+      channelUrl: "https://www.youtube.com/channel/UCW0OT2BfTAqYKQAH0OLuQXg",
+      topic: "Entertainment, Film",
+      subscribers: 65700,
+      subsGained30d: 45700,
+      growthPct: 228.5,
+      viewsGained30d: 11238327,
+      channelCreatedAt: "2026-02-26",
     },
     {
       channelName: "TOGI FanPage",
@@ -55,16 +55,6 @@ export const youtubeFilmReport: YoutubeNicheReport = {
       growthPct: 174.2,
       viewsGained30d: 39357781,
       channelCreatedAt: "2026-07-14",
-    },
-    {
-      channelName: "SERGEANT",
-      channelUrl: "https://www.youtube.com/channel/UCy9341GWXKoydkJQW4Y19xw",
-      topic: "Film, Entertainment",
-      subscribers: 111000,
-      subsGained30d: 67300,
-      growthPct: 154.0,
-      viewsGained30d: 425204321,
-      channelCreatedAt: "2023-05-26",
     },
     {
       channelName: "Naman kapoor",
@@ -116,11 +106,21 @@ export const youtubeFilmReport: YoutubeNicheReport = {
       viewsGained30d: 13814812,
       channelCreatedAt: "2023-03-08",
     },
+    {
+      channelName: "Manhwa Recap Tamil",
+      channelUrl: "https://www.youtube.com/channel/UCM3islvvkoGgD5VN-_xoZAA",
+      topic: "Entertainment, Film",
+      subscribers: 77300,
+      subsGained30d: 43000,
+      growthPct: 125.4,
+      viewsGained30d: 53840705,
+      channelCreatedAt: "2024-03-11",
+    },
   ],
   methodologyNote:
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
-    channelName: "limovie",
-    note: "a newer channel (created 2025) that gained 134,900 subscribers in 30 days, more than its entire subscriber base a month earlier",
+    channelName: "Nikkoo",
+    note: "an established channel (created 2022) that gained 87,800 subscribers in 30 days, more than its entire subscriber base a month earlier",
   },
 };

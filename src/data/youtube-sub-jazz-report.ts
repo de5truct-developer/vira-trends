@@ -18,7 +18,7 @@ export const youtubeJazzSubReport: YoutubeSubgenreReport = {
   parentSlug: "music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Jazziz",

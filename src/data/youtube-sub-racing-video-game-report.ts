@@ -18,7 +18,7 @@ export const youtubeRacingVideoGameSubReport: YoutubeSubgenreReport = {
   parentSlug: "gaming",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "HV Presents",

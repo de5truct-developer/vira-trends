@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBaseballReport: YoutubeNicheReport = {
   niche: "Baseball",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Adam Ottavino",
@@ -29,11 +29,11 @@ export const youtubeBaseballReport: YoutubeNicheReport = {
     {
       channelName: "Abriendo Sports",
       channelUrl: "https://www.youtube.com/channel/UCF8EeDFLnGcD5-SRFS4Eyiw",
-      topic: "Baseball, Sport",
-      subscribers: 107000,
-      subsGained30d: 13400,
-      growthPct: 14.3,
-      viewsGained30d: 4433875,
+      topic: "Sport, Baseball",
+      subscribers: 111000,
+      subsGained30d: 16700,
+      growthPct: 17.7,
+      viewsGained30d: 6275368,
       channelCreatedAt: "2025-03-29",
     },
     {
@@ -69,22 +69,12 @@ export const youtubeBaseballReport: YoutubeNicheReport = {
     {
       channelName: "60eraguy",
       channelUrl: "https://www.youtube.com/channel/UCulRLUXEhx_Qhnc7DyV4g3Q",
-      topic: "Sport, Baseball",
-      subscribers: 81600,
-      subsGained30d: 5000,
-      growthPct: 6.5,
-      viewsGained30d: 2808900,
-      channelCreatedAt: "2016-04-25",
-    },
-    {
-      channelName: "Magallanes TV",
-      channelUrl: "https://www.youtube.com/channel/UCPpINT0Io9X0XfEWmACSZ6Q",
       topic: "Baseball, Sport",
-      subscribers: 84300,
-      subsGained30d: 5000,
-      growthPct: 6.3,
-      viewsGained30d: 3083030,
-      channelCreatedAt: "2013-01-24",
+      subscribers: 81700,
+      subsGained30d: 4900,
+      growthPct: 6.4,
+      viewsGained30d: 2688430,
+      channelCreatedAt: "2016-04-25",
     },
     {
       channelName: "ゆうさくスポーツ",
@@ -115,6 +105,16 @@ export const youtubeBaseballReport: YoutubeNicheReport = {
       growthPct: 4.3,
       viewsGained30d: 1612210,
       channelCreatedAt: "2025-11-28",
+    },
+    {
+      channelName: "Llistening News Club",
+      channelUrl: "https://www.youtube.com/channel/UCgNpQnkDuCSdb9mcW1Q7dgw",
+      topic: "Baseball, Sport",
+      subscribers: 51400,
+      subsGained30d: 1900,
+      growthPct: 3.8,
+      viewsGained30d: 6616985,
+      channelCreatedAt: "2021-12-26",
     },
   ],
   methodologyNote:

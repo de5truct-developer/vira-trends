@@ -13,9 +13,19 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeReligionReport: YoutubeNicheReport = {
   niche: "Religion",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
+    {
+      channelName: "Pankaj GMR",
+      channelUrl: "https://www.youtube.com/channel/UCIgffyuQyKCOLvCpyGTuq5A",
+      topic: "Video game culture, Religion",
+      subscribers: 164000,
+      subsGained30d: 134400,
+      growthPct: 454.1,
+      viewsGained30d: 104548851,
+      channelCreatedAt: "2026-02-19",
+    },
     {
       channelName: "Jeremiah J. Johnston, PhD",
       channelUrl: "https://www.youtube.com/channel/UCuaxOgxebJsqKko5pZn7Xow",
@@ -106,21 +116,11 @@ export const youtubeReligionReport: YoutubeNicheReport = {
       viewsGained30d: 16028463,
       channelCreatedAt: "2019-11-25",
     },
-    {
-      channelName: "Yonggi Cho Sermons",
-      channelUrl: "https://www.youtube.com/channel/UCDuVvrGnVT-r3s4nddkJJng",
-      topic: "Society, Religion",
-      subscribers: 61100,
-      subsGained30d: 18900,
-      growthPct: 44.8,
-      viewsGained30d: 2075211,
-      channelCreatedAt: "2026-08-08",
-    },
   ],
   methodologyNote:
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
-    channelName: "Jeremiah J. Johnston, PhD",
-    note: "an established channel (created 2014) that gained 57,500 subscribers in 30 days, more than its entire subscriber base a month earlier",
+    channelName: "Pankaj GMR",
+    note: "a newer channel (created 2026) that gained 134,400 subscribers in 30 days, more than its entire subscriber base a month earlier",
   },
 };

@@ -17,17 +17,17 @@ export const youtubeStrategyVideoGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Witty_Alien",
       channelUrl: "https://www.youtube.com/channel/UCElODaE7uQUgt4pAnkTAD9Q",
       topic: "Strategy video game, Video game culture",
-      subscribers: 599000,
-      subsGained30d: 252000,
-      growthPct: 72.6,
-      viewsGained30d: 75666799,
+      subscribers: 608000,
+      subsGained30d: 256000,
+      growthPct: 72.7,
+      viewsGained30d: 77501105,
       channelCreatedAt: "2022-09-13",
     },
     {
@@ -43,11 +43,11 @@ export const youtubeStrategyVideoGameSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Pietro Checkmate",
       channelUrl: "https://www.youtube.com/channel/UCvSG2NMhUxPAx0KEUf4l7TA",
-      topic: "Strategy video game, Video game culture",
-      subscribers: 296000,
+      topic: "Video game culture, Strategy video game",
+      subscribers: 297000,
       subsGained30d: 47000,
-      growthPct: 18.9,
-      viewsGained30d: 53076527,
+      growthPct: 18.8,
+      viewsGained30d: 53851808,
       channelCreatedAt: "2012-05-08",
     },
     {
@@ -83,11 +83,11 @@ export const youtubeStrategyVideoGameSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Антон Василёнок | Шахматы",
       channelUrl: "https://www.youtube.com/channel/UC1r9xwtcNAOpW7kVKUVfaWQ",
-      topic: "Video game culture, Strategy video game",
-      subscribers: 78300,
-      subsGained30d: 7200,
-      growthPct: 10.1,
-      viewsGained30d: 3434755,
+      topic: "Strategy video game, Video game culture",
+      subscribers: 78500,
+      subsGained30d: 7100,
+      growthPct: 9.9,
+      viewsGained30d: 3440003,
       channelCreatedAt: "2025-02-01",
     },
     {
@@ -113,11 +113,11 @@ export const youtubeStrategyVideoGameSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Croissant",
       channelUrl: "https://www.youtube.com/channel/UCGYzFZHKFrMUYS9I1HQWN5Q",
-      topic: "Strategy video game, Video game culture",
+      topic: "Video game culture, Strategy video game",
       subscribers: 211000,
       subsGained30d: 14000,
       growthPct: 7.1,
-      viewsGained30d: 5138886,
+      viewsGained30d: 5163811,
       channelCreatedAt: "2020-09-02",
     },
   ],
@@ -125,6 +125,6 @@ export const youtubeStrategyVideoGameSubReport: YoutubeSubgenreReport = {
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline, filtered to this one subgenre tag nested inside the broader Video game culture niche. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the match tight.",
   highlightChannel: {
     channelName: "Witty_Alien",
-    note: "an established channel (created 2022) that gained 252,000 subscribers in 30 days, a 72.6% increase over its subscriber base a month earlier",
+    note: "an established channel (created 2022) that gained 256,000 subscribers in 30 days, a 72.7% increase over its subscriber base a month earlier",
   },
 };

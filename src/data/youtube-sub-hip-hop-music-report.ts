@@ -17,8 +17,8 @@ export const youtubeHipHopMusicSubReport: YoutubeSubgenreReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "DELIVERY BOYS",
@@ -53,11 +53,11 @@ export const youtubeHipHopMusicSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Millennial History",
       channelUrl: "https://www.youtube.com/channel/UCR1pXMNgsU7_xEAO2I0m3kg",
-      topic: "Hip hop music, Music",
-      subscribers: 64000,
-      subsGained30d: 12200,
-      growthPct: 23.6,
-      viewsGained30d: 3459168,
+      topic: "Music, Hip hop music",
+      subscribers: 64200,
+      subsGained30d: 12400,
+      growthPct: 23.9,
+      viewsGained30d: 3549380,
       channelCreatedAt: "2017-12-07",
     },
     {

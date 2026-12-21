@@ -13,17 +13,17 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeSoccerReport: YoutubeNicheReport = {
   niche: "Association football",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "DN Sports",
       channelUrl: "https://www.youtube.com/channel/UCfHSo2aFJlqEufPW_jC7Pwg",
       topic: "Sport, Association football",
-      subscribers: 75200,
-      subsGained30d: 48700,
-      growthPct: 183.8,
-      viewsGained30d: 83963722,
+      subscribers: 77000,
+      subsGained30d: 49600,
+      growthPct: 181.0,
+      viewsGained30d: 85633626,
       channelCreatedAt: "2024-09-03",
     },
     {
@@ -50,10 +50,10 @@ export const youtubeSoccerReport: YoutubeNicheReport = {
       channelName: "Iman Alam",
       channelUrl: "https://www.youtube.com/channel/UCjxS5zPUiSvmu2FKSzhn76Q",
       topic: "Sport, Association football",
-      subscribers: 93100,
-      subsGained30d: 42300,
-      growthPct: 83.3,
-      viewsGained30d: 61859354,
+      subscribers: 95900,
+      subsGained30d: 44400,
+      growthPct: 86.2,
+      viewsGained30d: 65420887,
       channelCreatedAt: "2017-12-02",
     },
     {
@@ -79,11 +79,11 @@ export const youtubeSoccerReport: YoutubeNicheReport = {
     {
       channelName: "Pach",
       channelUrl: "https://www.youtube.com/channel/UCMScwM2VLV-5RjyflM1jlWA",
-      topic: "Sport, Association football",
-      subscribers: 58700,
-      subsGained30d: 21900,
-      growthPct: 59.5,
-      viewsGained30d: 11647190,
+      topic: "Association football, Sport",
+      subscribers: 59900,
+      subsGained30d: 22600,
+      growthPct: 60.6,
+      viewsGained30d: 12115928,
       channelCreatedAt: "2021-08-30",
     },
     {
@@ -121,6 +121,6 @@ export const youtubeSoccerReport: YoutubeNicheReport = {
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
     channelName: "DN Sports",
-    note: "an established channel (created 2024) that gained 48,700 subscribers in 30 days, more than its entire subscriber base a month earlier",
+    note: "an established channel (created 2024) that gained 49,600 subscribers in 30 days, more than its entire subscriber base a month earlier",
   },
 };

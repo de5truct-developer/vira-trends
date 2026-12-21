@@ -14,7 +14,7 @@ export const youtubeGolfReport: YoutubeNicheReport = {
   niche: "Golf",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Colin Ross Vlogs",

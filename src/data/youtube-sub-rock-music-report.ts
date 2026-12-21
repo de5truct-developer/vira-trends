@@ -17,8 +17,8 @@ export const youtubeRockMusicSubReport: YoutubeSubgenreReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Rob Halford",
@@ -74,10 +74,10 @@ export const youtubeRockMusicSubReport: YoutubeSubgenreReport = {
       channelName: "ROCK LORE",
       channelUrl: "https://www.youtube.com/channel/UCFoueOTZu-YlwnqenwIDUSQ",
       topic: "Music, Rock music",
-      subscribers: 60000,
+      subscribers: 60100,
       subsGained30d: 4600,
       growthPct: 8.3,
-      viewsGained30d: 716128,
+      viewsGained30d: 716945,
       channelCreatedAt: "2025-07-06",
     },
     {

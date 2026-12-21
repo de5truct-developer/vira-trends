@@ -13,19 +13,9 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeEntertainmentReport: YoutubeNicheReport = {
   niche: "Entertainment",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
-    {
-      channelName: "limovie",
-      channelUrl: "https://www.youtube.com/channel/UCIS23Ueq2tNkmyd2DVP3z8g",
-      topic: "Entertainment, Film",
-      subscribers: 159000,
-      subsGained30d: 134900,
-      growthPct: 559.8,
-      viewsGained30d: 157391809,
-      channelCreatedAt: "2025-06-29",
-    },
     {
       channelName: "Casino Plus",
       channelUrl: "https://www.youtube.com/channel/UCRYkMMM_bG3Md0gZrizb3TA",
@@ -67,13 +57,23 @@ export const youtubeEntertainmentReport: YoutubeNicheReport = {
       channelCreatedAt: "2026-03-10",
     },
     {
+      channelName: "北极熊剧场",
+      channelUrl: "https://www.youtube.com/channel/UCW0OT2BfTAqYKQAH0OLuQXg",
+      topic: "Entertainment, Film",
+      subscribers: 65700,
+      subsGained30d: 45700,
+      growthPct: 228.5,
+      viewsGained30d: 11238327,
+      channelCreatedAt: "2026-02-26",
+    },
+    {
       channelName: "Sensei Ranks",
       channelUrl: "https://www.youtube.com/channel/UCQoP4i8IubpnZk0VszDHZtw",
-      topic: "Entertainment, Lifestyle (sociology)",
-      subscribers: 189000,
-      subsGained30d: 127800,
-      growthPct: 208.8,
-      viewsGained30d: 99278544,
+      topic: "Lifestyle (sociology), Entertainment",
+      subscribers: 200000,
+      subsGained30d: 138500,
+      growthPct: 225.2,
+      viewsGained30d: 113224300,
       channelCreatedAt: "2026-03-20",
     },
     {
@@ -120,7 +120,7 @@ export const youtubeEntertainmentReport: YoutubeNicheReport = {
   methodologyNote:
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
-    channelName: "limovie",
-    note: "a newer channel (created 2025) that gained 134,900 subscribers in 30 days, more than its entire subscriber base a month earlier",
+    channelName: "Casino Plus",
+    note: "an established channel (created 2022) that gained 381,000 subscribers in 30 days, more than its entire subscriber base a month earlier",
   },
 };

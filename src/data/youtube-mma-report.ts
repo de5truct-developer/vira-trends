@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeMmaReport: YoutubeNicheReport = {
   niche: "Mixed martial arts",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "PRATAPGARH SELF-DEFENSE",
@@ -25,6 +25,16 @@ export const youtubeMmaReport: YoutubeNicheReport = {
       growthPct: 5.0,
       viewsGained30d: 16254125,
       channelCreatedAt: "2020-01-25",
+    },
+    {
+      channelName: "Магомед Исмаилов",
+      channelUrl: "https://www.youtube.com/channel/UC0nLPszORl2flVcrwdgIqnQ",
+      topic: "Entertainment, Mixed martial arts",
+      subscribers: 324000,
+      subsGained30d: 7000,
+      growthPct: 2.2,
+      viewsGained30d: 6971247,
+      channelCreatedAt: "2019-10-29",
     },
     {
       channelName: "Master Gu - Tai Chi",

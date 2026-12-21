@@ -18,7 +18,7 @@ export const youtubeMusicOfAsiaSubReport: YoutubeSubgenreReport = {
   parentSlug: "music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Roots Music",
@@ -71,16 +71,6 @@ export const youtubeMusicOfAsiaSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2024-04-29",
     },
     {
-      channelName: "ZIZI999",
-      channelUrl: "https://www.youtube.com/channel/UC88j-DP9bl6McLUVvuuKUZQ",
-      topic: "Music of Asia, Music",
-      subscribers: 108000,
-      subsGained30d: 27100,
-      growthPct: 33.5,
-      viewsGained30d: 35141555,
-      channelCreatedAt: "2021-05-12",
-    },
-    {
       channelName: "faran.9191",
       channelUrl: "https://www.youtube.com/channel/UCexVQhjCfVQjpJlsf30rdHA",
       topic: "Music of Asia, Music",
@@ -119,6 +109,16 @@ export const youtubeMusicOfAsiaSubReport: YoutubeSubgenreReport = {
       growthPct: 28.2,
       viewsGained30d: 774281,
       channelCreatedAt: "2025-05-07",
+    },
+    {
+      channelName: "ครูฟ้าน่ารัก",
+      channelUrl: "https://www.youtube.com/channel/UCrKP3IPMD-MLrjCU35-Qubg",
+      topic: "Music, Music of Asia",
+      subscribers: 87500,
+      subsGained30d: 18700,
+      growthPct: 27.2,
+      viewsGained30d: 9700803,
+      channelCreatedAt: "2012-10-14",
     },
   ],
   methodologyNote:

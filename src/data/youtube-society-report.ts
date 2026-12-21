@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeSocietyReport: YoutubeNicheReport = {
   niche: "Society",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "The Virtual Lawyer",
@@ -69,21 +69,21 @@ export const youtubeSocietyReport: YoutubeNicheReport = {
     {
       channelName: "J.R. Majewski",
       channelUrl: "https://www.youtube.com/channel/UCLiHlJKCevSODpJbzuPY16w",
-      topic: "Politics, Society",
-      subscribers: 53900,
-      subsGained30d: 32300,
-      growthPct: 149.5,
-      viewsGained30d: 2918367,
+      topic: "Society, Politics",
+      subscribers: 57200,
+      subsGained30d: 35500,
+      growthPct: 163.6,
+      viewsGained30d: 3451909,
       channelCreatedAt: "2014-02-12",
     },
     {
       channelName: "Futurology",
       channelUrl: "https://www.youtube.com/channel/UCBbIv9P9XEmwBAiQ4SZ12Jw",
       topic: "Knowledge, Society",
-      subscribers: 191000,
-      subsGained30d: 109900,
-      growthPct: 135.5,
-      viewsGained30d: 902946,
+      subscribers: 202000,
+      subsGained30d: 119700,
+      growthPct: 145.4,
+      viewsGained30d: 949876,
       channelCreatedAt: "2026-03-20",
     },
     {

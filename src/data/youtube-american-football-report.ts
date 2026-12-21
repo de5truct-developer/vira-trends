@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeAmericanFootballReport: YoutubeNicheReport = {
   niche: "American football",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "OFFTHEGLASSTV",
@@ -107,14 +107,14 @@ export const youtubeAmericanFootballReport: YoutubeNicheReport = {
       channelCreatedAt: "2024-02-13",
     },
     {
-      channelName: "The Triple Option",
-      channelUrl: "https://www.youtube.com/channel/UCJEhxloTGnocFJzbHlNURqw",
-      topic: "American football, Sport",
-      subscribers: 63900,
-      subsGained30d: 2800,
-      growthPct: 4.6,
-      viewsGained30d: 9111118,
-      channelCreatedAt: "2024-08-13",
+      channelName: "Locked On Big 12",
+      channelUrl: "https://www.youtube.com/channel/UCIaiqufEekxiTnnLc129t2g",
+      topic: "Sport, American football",
+      subscribers: 59200,
+      subsGained30d: 2900,
+      growthPct: 5.2,
+      viewsGained30d: 4305452,
+      channelCreatedAt: "2021-08-03",
     },
   ],
   methodologyNote:

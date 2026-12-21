@@ -17,8 +17,8 @@ export const youtubeRolePlayingVideoGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-19",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "ROXY BLOX",
@@ -59,16 +59,6 @@ export const youtubeRolePlayingVideoGameSubReport: YoutubeSubgenreReport = {
       growthPct: 71.2,
       viewsGained30d: 15226292,
       channelCreatedAt: "2025-01-01",
-    },
-    {
-      channelName: "butter blox",
-      channelUrl: "https://www.youtube.com/channel/UC4S92k4CuQkFvblKjdKxP2g",
-      topic: "Video game culture, Role-playing video game",
-      subscribers: 994000,
-      subsGained30d: 366000,
-      growthPct: 58.3,
-      viewsGained30d: 404236568,
-      channelCreatedAt: "2021-01-06",
     },
     {
       channelName: "Mudd Paddle",
@@ -119,6 +109,16 @@ export const youtubeRolePlayingVideoGameSubReport: YoutubeSubgenreReport = {
       growthPct: 35.7,
       viewsGained30d: 56275887,
       channelCreatedAt: "2022-06-19",
+    },
+    {
+      channelName: "Dec 14",
+      channelUrl: "https://www.youtube.com/channel/UCCBaVpgH2OF0oZyKtAhS94A",
+      topic: "Role-playing video game, Video game culture",
+      subscribers: 339000,
+      subsGained30d: 81000,
+      growthPct: 31.4,
+      viewsGained30d: 9039503,
+      channelCreatedAt: "2025-12-17",
     },
   ],
   methodologyNote:

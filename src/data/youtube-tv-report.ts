@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeTvReport: YoutubeNicheReport = {
   niche: "Television program",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-19",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "CRATE MAKER",
@@ -25,16 +25,6 @@ export const youtubeTvReport: YoutubeNicheReport = {
       growthPct: 52.8,
       viewsGained30d: 130952427,
       channelCreatedAt: "2020-12-15",
-    },
-    {
-      channelName: "CARINAR - ヤマトヒューマンキャピタル",
-      channelUrl: "https://www.youtube.com/channel/UC1QOBWG-X63hFb9_bXTN2PA",
-      topic: "Entertainment, Television program",
-      subscribers: 191000,
-      subsGained30d: 58000,
-      growthPct: 43.6,
-      viewsGained30d: 538915,
-      channelCreatedAt: "2022-04-19",
     },
     {
       channelName: "MuFiJuL GaminG",
@@ -115,6 +105,16 @@ export const youtubeTvReport: YoutubeNicheReport = {
       growthPct: 17.5,
       viewsGained30d: 10364635,
       channelCreatedAt: "2021-06-26",
+    },
+    {
+      channelName: "Cover Podcast | Océane",
+      channelUrl: "https://www.youtube.com/channel/UC-UCvpb02MCRfGVP0fyFmJQ",
+      topic: "Television program, Entertainment",
+      subscribers: 65400,
+      subsGained30d: 8700,
+      growthPct: 15.3,
+      viewsGained30d: 2803858,
+      channelCreatedAt: "2026-04-26",
     },
   ],
   methodologyNote:

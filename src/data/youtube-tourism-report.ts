@@ -14,7 +14,7 @@ export const youtubeTourismReport: YoutubeNicheReport = {
   niche: "Tourism",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Korea Tourism Organization Manila Office",

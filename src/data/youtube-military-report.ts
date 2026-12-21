@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeMilitaryReport: YoutubeNicheReport = {
   niche: "Military",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Commando Prince Jamwall",
@@ -60,10 +60,10 @@ export const youtubeMilitaryReport: YoutubeNicheReport = {
       channelName: "The Marauder Network",
       channelUrl: "https://www.youtube.com/channel/UCCb4rxWpvy9o-9CrX6egO7g",
       topic: "Lifestyle (sociology), Military",
-      subscribers: 58800,
-      subsGained30d: 8200,
-      growthPct: 16.2,
-      viewsGained30d: 6369363,
+      subscribers: 59100,
+      subsGained30d: 8400,
+      growthPct: 16.6,
+      viewsGained30d: 6591951,
       channelCreatedAt: "2025-12-26",
     },
     {
@@ -73,7 +73,7 @@ export const youtubeMilitaryReport: YoutubeNicheReport = {
       subscribers: 151000,
       subsGained30d: 17000,
       growthPct: 12.7,
-      viewsGained30d: 41035641,
+      viewsGained30d: 41803621,
       channelCreatedAt: "2024-12-06",
     },
     {
@@ -103,7 +103,7 @@ export const youtubeMilitaryReport: YoutubeNicheReport = {
       subscribers: 204000,
       subsGained30d: 18000,
       growthPct: 9.7,
-      viewsGained30d: 4129562,
+      viewsGained30d: 4163976,
       channelCreatedAt: "2016-05-11",
     },
     {

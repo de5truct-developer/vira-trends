@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBasketballReport: YoutubeNicheReport = {
   niche: "Basketball",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Undrafted League.",
@@ -107,14 +107,14 @@ export const youtubeBasketballReport: YoutubeNicheReport = {
       channelCreatedAt: "2011-10-11",
     },
     {
-      channelName: "HoopsFlow",
-      channelUrl: "https://www.youtube.com/channel/UCQl8rtLXDspSorMnX689qzw",
+      channelName: "Everything Sports",
+      channelUrl: "https://www.youtube.com/channel/UCMQshslWyrw7jzhAbwD2b6Q",
       topic: "Basketball, Sport",
-      subscribers: 98100,
-      subsGained30d: 7300,
-      growthPct: 8.0,
-      viewsGained30d: 59614086,
-      channelCreatedAt: "2025-06-03",
+      subscribers: 126000,
+      subsGained30d: 10000,
+      growthPct: 8.6,
+      viewsGained30d: 30830123,
+      channelCreatedAt: "2023-04-01",
     },
   ],
   methodologyNote:

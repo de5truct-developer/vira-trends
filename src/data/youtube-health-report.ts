@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeHealthReport: YoutubeNicheReport = {
   niche: "Health",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-19",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Geraldo Scarcelli – Diferenser",
@@ -107,14 +107,14 @@ export const youtubeHealthReport: YoutubeNicheReport = {
       channelCreatedAt: "2025-01-17",
     },
     {
-      channelName: "Seen TV",
-      channelUrl: "https://www.youtube.com/channel/UCMjyb54Gk-sG3B6zhLr_AUg",
-      topic: "Health, Lifestyle (sociology)",
-      subscribers: 89400,
-      subsGained30d: 23700,
-      growthPct: 36.1,
-      viewsGained30d: 23467696,
-      channelCreatedAt: "2017-08-23",
+      channelName: "Jada Wellness",
+      channelUrl: "https://www.youtube.com/channel/UCJZQ-gsW60kFJZP0VndFd1Q",
+      topic: "Lifestyle (sociology), Health",
+      subscribers: 66500,
+      subsGained30d: 17400,
+      growthPct: 35.4,
+      viewsGained30d: 1376922,
+      channelCreatedAt: "2025-05-03",
     },
   ],
   methodologyNote:

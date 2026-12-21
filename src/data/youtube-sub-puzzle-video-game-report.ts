@@ -17,8 +17,8 @@ export const youtubePuzzleVideoGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "SEEDPIT Official",
@@ -53,11 +53,11 @@ export const youtubePuzzleVideoGameSubReport: YoutubeSubgenreReport = {
     {
       channelName: "WAR RAJ",
       channelUrl: "https://www.youtube.com/channel/UCMFVi9YUKma4-M6LkvVP6ww",
-      topic: "Video game culture, Puzzle video game",
+      topic: "Puzzle video game, Video game culture",
       subscribers: 152000,
-      subsGained30d: 28000,
-      growthPct: 22.6,
-      viewsGained30d: 58841973,
+      subsGained30d: 26000,
+      growthPct: 20.6,
+      viewsGained30d: 59905732,
       channelCreatedAt: "2021-10-10",
     },
     {

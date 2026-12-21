@@ -17,8 +17,8 @@ export const youtubeClassicalMusicSubReport: YoutubeSubgenreReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  dataAsOf: "2026-12-20",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
     {
       channelName: "Farro Deep",
@@ -63,11 +63,11 @@ export const youtubeClassicalMusicSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Hochrhein Musikfestival Productions",
       channelUrl: "https://www.youtube.com/channel/UCJ2afR207TLtowqYIuLUGmw",
-      topic: "Music, Classical music",
+      topic: "Classical music, Music",
       subscribers: 103000,
-      subsGained30d: 14500,
-      growthPct: 16.4,
-      viewsGained30d: 7430898,
+      subsGained30d: 14400,
+      growthPct: 16.3,
+      viewsGained30d: 7573901,
       channelCreatedAt: "2015-08-13",
     },
     {
@@ -93,11 +93,11 @@ export const youtubeClassicalMusicSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Poviolinist",
       channelUrl: "https://www.youtube.com/channel/UCMXg1cFPK2VkGfomkWdqBOA",
-      topic: "Music, Classical music",
-      subscribers: 859000,
-      subsGained30d: 84000,
-      growthPct: 10.8,
-      viewsGained30d: 42771157,
+      topic: "Classical music, Music",
+      subscribers: 861000,
+      subsGained30d: 83000,
+      growthPct: 10.7,
+      viewsGained30d: 39101377,
       channelCreatedAt: "2022-02-23",
     },
     {

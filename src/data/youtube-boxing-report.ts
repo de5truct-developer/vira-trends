@@ -13,9 +13,19 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBoxingReport: YoutubeNicheReport = {
   niche: "Boxing",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-20",
+  dataAsOf: "2026-12-21",
+  updatedAt: "2026-12-21",
   channels: [
+    {
+      channelName: "DailyMotivationDosis",
+      channelUrl: "https://www.youtube.com/channel/UC5OVttCuY0z5oUXbleFfQqQ",
+      topic: "Boxing, Entertainment",
+      subscribers: 421000,
+      subsGained30d: 122000,
+      growthPct: 40.8,
+      viewsGained30d: 355472311,
+      channelCreatedAt: "2024-07-22",
+    },
     {
       channelName: "Toxic Media",
       channelUrl: "https://www.youtube.com/channel/UCpkJNz0pd8lClTY7-ad9koQ",
@@ -70,7 +80,7 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
   methodologyNote:
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
-    channelName: "Toxic Media",
-    note: "an established channel (created 2022) that gained 1,700 subscribers in 30 days, a 2.2% increase over its subscriber base a month earlier",
+    channelName: "DailyMotivationDosis",
+    note: "an established channel (created 2024) that gained 122,000 subscribers in 30 days, a 40.8% increase over its subscriber base a month earlier",
   },
 };
