@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "mexico dangeous",
@@ -37,15 +37,8 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topic: "Caribbean people",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1156,
+      videoNum: 1157,
       topCountries: ["US", "CA", "TT", "JM", "NG"],
-    },
-    {
-      topic: "asian look younger than their age",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "MY", "TH", "VN"],
     },
     {
       topic: "the hierarchy",
@@ -53,6 +46,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 745,
       topCountries: ["PH", "ID", "VN", "MY", "GB"],
+    },
+    {
+      topic: "asian look younger than their age",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MY", "TH", "VN"],
     },
     {
       topic: "evolution of humans",
@@ -69,6 +69,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["SS", "UG", "SD", "CA"],
     },
     {
+      topic: "Mexican coastal regions and local culture",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "NL", "ES"],
+    },
+    {
       topic: "south Sudanese",
       growthMultiplier: 1,
       trust: "high",
@@ -76,18 +83,11 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["US", "AU", "CA", "KE", "NG"],
     },
     {
-      topic: "traditional Honduran cuisine and food culture",
+      topic: "South Sudanese people and culture",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["JM", "TT", "ZA", "GY", "CA"],
-    },
-    {
-      topic: "Somalians",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 8397,
-      topCountries: ["BD", "ZA", "CA", "SO", "AU"],
+      videoNum: 751,
+      topCountries: ["AU", "KE", "CA", "NG", "ZA"],
     },
   ],
   methodologyNote:

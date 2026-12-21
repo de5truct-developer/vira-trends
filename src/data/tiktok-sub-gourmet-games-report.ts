@@ -14,14 +14,14 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "AI-generated fruit character story episodes",
-      growthMultiplier: 21,
+      growthMultiplier: 18,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MY", "ID"],
@@ -44,7 +44,7 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
       topic: "Mobile Legends streamer gameplay highlights",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 519,
+      videoNum: 300,
       topCountries: ["ID", "BR", "MY", "PH"],
     },
     {

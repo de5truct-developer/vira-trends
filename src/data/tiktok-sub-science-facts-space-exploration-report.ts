@@ -14,10 +14,10 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-29",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-30",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "NASA daily astronomy photo archive",
@@ -28,16 +28,16 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "nibiru real footage",
-      growthMultiplier: 4,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: 495,
-      topCountries: ["PH", "MY", "CA", "ZA"],
+      topCountries: ["PH", "ZA", "CA", "MY", "KE"],
     },
     {
       topic: "nasa found hell in space",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
-      videoNum: 1076,
+      videoNum: 1075,
       topCountries: ["US", "PH", "ID", "ZA"],
     },
     {
@@ -69,11 +69,11 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "MX", "VN"],
     },
     {
-      topic: "how spacex plans life on other planets",
+      topic: "Sx9",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "MX", "BR"],
+      videoNum: 373,
+      topCountries: ["PH", "CA", "RU", "TH", "SA"],
     },
     {
       topic: "moonrockhard",
@@ -83,11 +83,11 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "BR", "MX"],
     },
     {
-      topic: "Sx9",
+      topic: "how spacex plans life on other planets",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 373,
-      topCountries: ["PH", "CA", "RU", "TH", "SA"],
+      videoNum: null,
+      topCountries: ["PH", "ID", "US", "MX"],
     },
   ],
   methodologyNote:

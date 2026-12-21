@@ -14,10 +14,10 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-29",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "train the algorithm with tako",
@@ -34,18 +34,18 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "ID", "LA", "LB", "IL"],
     },
     {
-      topic: "sports illustrated swimsuit 2026 review",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 137966,
-      topCountries: ["PK", "BD", "MM", "SO", "LA"],
-    },
-    {
       topic: "Stream with Tako",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: [],
+    },
+    {
+      topic: "sports illustrated swimsuit 2026 review",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 137966,
+      topCountries: ["PK", "BD", "MM", "SO", "LA"],
     },
     {
       topic: "Ben A Critic hotel review in Lumberton",
@@ -55,18 +55,18 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "MM"],
     },
     {
-      topic: "Translate with Tako",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 19134,
-      topCountries: ["PK", "ET", "QA", "JP", "SA"],
-    },
-    {
       topic: "stay relevant with tako",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 3651,
       topCountries: ["PK", "MM", "ID", "NP"],
+    },
+    {
+      topic: "Translate with Tako",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 19134,
+      topCountries: ["PK", "ET", "QA", "JP", "SA"],
     },
     {
       topic: "understand trends with tako",

@@ -14,11 +14,18 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-27",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-28",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
+    {
+      topic: "Christian sermon ideas and evangelism",
+      growthMultiplier: 21,
+      trust: "high",
+      videoNum: 1160,
+      topCountries: ["GT", "VE", "CO", "PE"],
+    },
     {
       topic: "what we waited for has come to pass",
       growthMultiplier: 10,
@@ -28,7 +35,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Islamic devotional videos for social sharing",
-      growthMultiplier: 10,
+      growthMultiplier: 9,
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "NG", "BD", "AE"],
@@ -65,15 +72,15 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "daily prayers and devotions",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 680,
+      videoNum: 658,
       topCountries: ["ZA", "PH", "NG", "UG", "GH"],
     },
     {
-      topic: "luke 6 27 to 28 verse",
+      topic: "luke 16 verse 10",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 661,
-      topCountries: ["PH", "ZA", "NG", "KE"],
+      videoNum: 557,
+      topCountries: ["ZA", "US", "KE", "CA"],
     },
     {
       topic: "quran verses for me",
@@ -82,18 +89,11 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       videoNum: 1171,
       topCountries: ["PK", "MY", "EG", "ID"],
     },
-    {
-      topic: "god's motivation",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 35562,
-      topCountries: ["PH", "ZA", "ID", "NG"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "what we waited for has come to pass",
-    audience: "unknown 25-34, Kenya (dominant segment, snapshot at collection date)",
+    topic: "Christian sermon ideas and evangelism",
+    audience: "unknown 25-34, Venezuela (dominant segment, snapshot at collection date)",
   },
 };

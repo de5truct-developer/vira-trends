@@ -14,18 +14,11 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
-    {
-      topic: "diamond auction",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 553,
-      topCountries: ["US", "GB", "CA", "AU", "MX"],
-    },
     {
       topic: "gold prices and investment funds",
       growthMultiplier: 1,
@@ -34,11 +27,11 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "ET", "MM", "GH", "PK"],
     },
     {
-      topic: "what is a carnelian",
+      topic: "diamond auction",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1096,
-      topCountries: ["GB", "DE", "PH", "AU", "CA"],
+      videoNum: 553,
+      topCountries: ["US", "GB", "CA", "AU", "MX"],
     },
     {
       topic: "gold bullion production and authenticity",
@@ -48,10 +41,17 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "PH", "GB", "CA"],
     },
     {
-      topic: "Investing in gold and gold jewelry",
+      topic: "what is a carnelian",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 7485,
+      videoNum: 1096,
+      topCountries: ["GB", "DE", "PH", "AU", "CA"],
+    },
+    {
+      topic: "gold investment strategies and basics",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 486,
       topCountries: ["PH", "MY", "NG", "LK", "PK"],
     },
     {
@@ -62,10 +62,10 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "NG", "TW", "LK"],
     },
     {
-      topic: "gold investment strategies and basics",
+      topic: "Investing in gold and gold jewelry",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 486,
+      videoNum: 7485,
       topCountries: ["PH", "MY", "NG", "LK", "PK"],
     },
     {
@@ -79,7 +79,7 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "diamond auction",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "gold prices and investment funds",
+    audience: "male 25-34, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

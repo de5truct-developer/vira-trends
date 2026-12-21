@@ -14,10 +14,10 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "funny viral meme clips",
@@ -34,25 +34,18 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "TH", "ES", "US", "PE"],
     },
     {
-      topic: "Humorous and awkward musical performance clips",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TH", "SA"],
-    },
-    {
-      topic: "ComedyVideos",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 21262,
-      topCountries: ["PK", "BD", "ID", "MM"],
-    },
-    {
       topic: "shock humor",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 868,
       topCountries: ["US", "PH", "CA", "AU", "ID"],
+    },
+    {
+      topic: "ComedyVideos",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 22098,
+      topCountries: ["PK", "BD", "ID", "MM"],
     },
     {
       topic: "most funny pranks of all time",
@@ -69,6 +62,13 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "NG", "ID", "NP"],
     },
     {
+      topic: "punjabi lip sync",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 888,
+      topCountries: ["CA", "AU", "PK", "AE", "IN"],
+    },
+    {
       topic: "funny viral video ideas",
       growthMultiplier: 1,
       trust: "high",
@@ -76,18 +76,18 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "KH", "SN", "ID"],
     },
     {
+      topic: "Humorous and awkward musical performance clips",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "SA", "TH"],
+    },
+    {
       topic: "FunnyClips",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1219,
       topCountries: ["PK", "ID", "BD", "MM"],
-    },
-    {
-      topic: "Lipsyncs",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 40738,
-      topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
   ],
   methodologyNote:

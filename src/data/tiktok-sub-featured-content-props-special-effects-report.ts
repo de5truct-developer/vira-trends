@@ -14,10 +14,10 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-29",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "finding celebrity and character lookalikes",
@@ -27,6 +27,20 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ZA", "NG", "KE"],
     },
     {
+      topic: "finding anime characters matching personal traits",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 2627,
+      topCountries: ["US", "PH", "ID", "DE", "BR"],
+    },
+    {
+      topic: "anime look-alike filters and comparisons",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 515,
+      topCountries: ["US", "PH", "ID", "DE", "BR"],
+    },
+    {
       topic: "8K Effect TikTok Trend",
       growthMultiplier: 7,
       trust: "high",
@@ -34,32 +48,11 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["PK", "ET", "BD", "NG"],
     },
     {
-      topic: "anime look-alike filters and comparisons",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 515,
-      topCountries: ["US", "PH", "ID", "DE", "GB"],
-    },
-    {
-      topic: "finding anime characters matching personal traits",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 3934,
-      topCountries: ["US", "PH", "ID", "DE", "BR"],
-    },
-    {
       topic: "anime character look-alike finders",
-      growthMultiplier: 6,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "DE", "BR"],
-    },
-    {
-      topic: "try pomni filter",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "GB"],
     },
     {
       topic: "my anime character look alike",
@@ -69,6 +62,13 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
+      topic: "try pomni filter",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "MY", "GB"],
+    },
+    {
       topic: "perfect lip sync",
       growthMultiplier: 2,
       trust: "high",
@@ -76,18 +76,18 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["GB", "DE", "PH", "US", "PL"],
     },
     {
+      topic: "your voice to type filtro",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 172,
+      topCountries: ["US", "MX", "AR", "BR", "PE"],
+    },
+    {
       topic: "8k effect on tiktok viral 2026",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1181,
       topCountries: ["NG", "CD", "CI", "FR", "BF"],
-    },
-    {
-      topic: "filter flado sigma",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 616,
-      topCountries: ["ID", "MY", "EG", "PH"],
     },
   ],
   methodologyNote:

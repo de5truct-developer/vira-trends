@@ -14,14 +14,14 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "nfr2026",
-      growthMultiplier: 4,
+      growthMultiplier: 8,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "ZA", "MX"],
@@ -31,14 +31,7 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "SA", "ID", "MX", "BR"],
-    },
-    {
-      topic: "DarkComedy",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 660,
-      topCountries: ["ZA", "MM", "NG", "PH"],
+      topCountries: ["US", "PH", "SA", "ID", "MX"],
     },
     {
       topic: "StageBehind",
@@ -46,6 +39,13 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 753,
       topCountries: ["VN", "TH", "ID", "PH", "MY"],
+    },
+    {
+      topic: "DarkComedy",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 660,
+      topCountries: ["ZA", "MM", "NG", "PH"],
     },
     {
       topic: "cappy audition",
@@ -69,13 +69,6 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       topCountries: ["ID", "MY", "VN", "PH", "KH"],
     },
     {
-      topic: "actions and stuff etiquetas",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "AR", "BR", "CL"],
-    },
-    {
       topic: "magic repo man revenge",
       growthMultiplier: 0,
       trust: "high",
@@ -88,6 +81,13 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MY", "ID", "SG", "NP"],
+    },
+    {
+      topic: "actions and stuff etiquetas",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "AR", "BR", "GT"],
     },
   ],
   methodologyNote:

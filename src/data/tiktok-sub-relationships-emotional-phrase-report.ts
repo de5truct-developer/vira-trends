@@ -14,14 +14,21 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
+      topic: "i am not nice",
+      growthMultiplier: 434,
+      trust: "high",
+      videoNum: 662,
+      topCountries: ["ID", "GB", "MY", "SA", "NL"],
+    },
+    {
       topic: "Positive Thinking Motivation",
-      growthMultiplier: 13,
+      growthMultiplier: 14,
       trust: "high",
       videoNum: 7587,
       topCountries: ["US", "NP", "TR", "MX", "DE"],
@@ -56,10 +63,17 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "self love and personal growth motivation",
-      growthMultiplier: 4,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: 1176,
       topCountries: ["MX", "US", "CO", "AR", "PE"],
+    },
+    {
+      topic: "it's like i'm not even here",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 642,
+      topCountries: ["MX", "BR", "ID", "PH", "PE"],
     },
     {
       topic: "daily motivation and inspiration",
@@ -69,31 +83,17 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
     },
     {
-      topic: "it's like i'm not even here",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 642,
-      topCountries: ["MX", "BR", "ID", "PH", "PE"],
-    },
-    {
       topic: "monthsary message for gf",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 382,
       topCountries: ["PH", "BT", "SA", "JP"],
     },
-    {
-      topic: "sad and romantic Christmas themes",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "US", "GT", "PE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Positive Thinking Motivation",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "i am not nice",
+    audience: "male 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

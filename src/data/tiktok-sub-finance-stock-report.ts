@@ -14,10 +14,10 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "trading account types and setup",
@@ -27,18 +27,18 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "KH", "ZA", "PH", "MM"],
     },
     {
+      topic: "beginner trading guides, strategies and platforms",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: 609,
+      topCountries: ["US", "PH", "ZA", "KE", "MY"],
+    },
+    {
       topic: "beginner trading strategies and basics",
       growthMultiplier: 4,
       trust: "high",
       videoNum: 354,
       topCountries: ["US", "ZA", "KE", "NG", "MY"],
-    },
-    {
-      topic: "beginner trading guides and tutorials",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 658,
-      topCountries: ["US", "KE", "ZA", "UG"],
     },
     {
       topic: "how investing works",
@@ -48,11 +48,11 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "PH", "MY", "CA", "AU"],
     },
     {
-      topic: "beginner trading guides, strategies and platforms",
+      topic: "beginner trading guides and tutorials",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 609,
-      topCountries: ["US", "PH", "ZA", "KE", "MY"],
+      videoNum: 640,
+      topCountries: ["US", "KE", "ZA", "UG"],
     },
     {
       topic: "reality of day trading",
@@ -72,15 +72,8 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topic: "TradingPsychology",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1520,
+      videoNum: 1529,
       topCountries: ["US", "NG", "MM", "ZA", "ID"],
-    },
-    {
-      topic: "stock and options trading strategies",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "ZA", "ID", "KE"],
     },
     {
       topic: "trading courses and beginner mentorship",
@@ -88,6 +81,13 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "US", "ID", "ET", "PH"],
+    },
+    {
+      topic: "stock and options trading strategies",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "ZA", "ID", "KE"],
     },
   ],
   methodologyNote:

@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const householdReport: TikTokReport = {
   category: "Household",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "television types and features",
       subcategory: "Home Life",
-      growthMultiplier: 6059,
+      growthMultiplier: 6203,
       trust: "high",
       videoNum: 156,
       topCountries: ["US", "BR", "PH", "FR", "GB"],
@@ -26,7 +26,7 @@ export const householdReport: TikTokReport = {
     {
       topic: "television brands and products",
       subcategory: "Home Life",
-      growthMultiplier: 4672,
+      growthMultiplier: 4711,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "FR", "GB"],
@@ -34,7 +34,7 @@ export const householdReport: TikTokReport = {
     {
       topic: "gaming chairs used by Chinese streamers",
       subcategory: "Home Life",
-      growthMultiplier: 3361,
+      growthMultiplier: 3321,
       trust: "high",
       videoNum: 555,
       topCountries: ["US", "GB", "DE", "NL", "PL"],
@@ -42,7 +42,7 @@ export const householdReport: TikTokReport = {
     {
       topic: "swimming pool attractions and viral clips",
       subcategory: "House Decoration",
-      growthMultiplier: 2856,
+      growthMultiplier: 2808,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ZA", "NG"],
@@ -72,14 +72,6 @@ export const householdReport: TikTokReport = {
       topCountries: ["US", "CA", "GB", "DE", "AU"],
     },
     {
-      topic: "cleaning and polishing copper surfaces",
-      subcategory: "Home Life",
-      growthMultiplier: 1702,
-      trust: "high",
-      videoNum: 160,
-      topCountries: ["US", "PH", "CA", "AU", "MY"],
-    },
-    {
       topic: "streaming and gaming chair styles",
       subcategory: "Home Life",
       growthMultiplier: 1689,
@@ -88,9 +80,17 @@ export const householdReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "NL", "PL"],
     },
     {
+      topic: "cleansing and skin brightening soap reviews",
+      subcategory: "Home Life",
+      growthMultiplier: 1589,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "ID", "CA"],
+    },
+    {
       topic: "window curtain product options",
       subcategory: "House Decoration",
-      growthMultiplier: 1623,
+      growthMultiplier: 1413,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "MX", "PH", "MY"],

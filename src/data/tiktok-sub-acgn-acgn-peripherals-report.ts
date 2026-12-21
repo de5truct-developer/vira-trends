@@ -14,14 +14,14 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-29",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "cosplay characters",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 13392,
       topCountries: ["ID", "PH", "BR", "BD"],
@@ -34,13 +34,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "MX", "GB", "TH"],
     },
     {
-      topic: "Budget cosplay outfit breakdown",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "MY", "PH", "MX"],
-    },
-    {
       topic: "atlas gundam",
       growthMultiplier: 1,
       trust: "high",
@@ -48,10 +41,17 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "US", "PH", "VN", "MY"],
     },
     {
+      topic: "Budget cosplay outfit breakdown",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "PH", "MX"],
+    },
+    {
       topic: "coplay",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1774,
+      videoNum: 1783,
       topCountries: ["VN", "ID", "MX", "PE"],
     },
     {

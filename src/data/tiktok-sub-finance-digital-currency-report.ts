@@ -14,10 +14,10 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "cryptocurrency today",
@@ -34,6 +34,13 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "CA", "AU", "NG", "ZA"],
     },
     {
+      topic: "bitcoin price and value",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 678,
+      topCountries: ["US", "PH", "GH", "ZA", "NG"],
+    },
+    {
       topic: "xrp coin",
       growthMultiplier: 1,
       trust: "high",
@@ -41,18 +48,18 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       topCountries: ["TR", "NG", "US", "PK", "BD"],
     },
     {
+      topic: "PredictionMarket",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 592,
+      topCountries: ["BR", "US", "IT", "PH", "CA"],
+    },
+    {
       topic: "Automated financial trading software development",
       growthMultiplier: 0,
       trust: "high",
       videoNum: 156,
-      topCountries: ["ZA", "UG", "NG", "KE"],
-    },
-    {
-      topic: "PredictionMarket",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 592,
-      topCountries: ["BR", "US", "IT", "PH", "CA"],
+      topCountries: ["ZA", "UG", "KE", "NG", "US"],
     },
     {
       topic: "how much is 1 bitcoin",

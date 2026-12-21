@@ -14,10 +14,10 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "million-value homes and mansion inspiration",
@@ -28,7 +28,7 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "public figures' current lives and whereabouts",
-      growthMultiplier: 780,
+      growthMultiplier: 755,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "US", "DE", "CA", "PL"],
@@ -49,14 +49,14 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "high end residential property listings",
-      growthMultiplier: 346,
+      growthMultiplier: 350,
       trust: "high",
       videoNum: 100,
       topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
     {
       topic: "three bedroom rental homes and apartments",
-      growthMultiplier: 315,
+      growthMultiplier: 314,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KE", "GM", "NG", "GH"],
@@ -65,7 +65,7 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       topic: "luxury homes and their prices",
       growthMultiplier: 243,
       trust: "high",
-      videoNum: null,
+      videoNum: 534,
       topCountries: ["PH", "US", "GB", "DE", "MY"],
     },
     {
@@ -77,17 +77,17 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "luxury homes across purchase budgets",
-      growthMultiplier: 171,
+      growthMultiplier: 130,
       trust: "high",
       videoNum: 104,
       topCountries: ["US", "PH", "GB", "DE", "MY"],
     },
     {
-      topic: "real estate video series episodes",
-      growthMultiplier: 138,
+      topic: "homes across different price ranges",
+      growthMultiplier: 118,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ES", "PR", "VE"],
+      videoNum: 108,
+      topCountries: ["US", "DE", "ZA", "GB", "PH"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "me as a model",
@@ -34,20 +34,6 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["ID", "VN", "PH", "TH", "US"],
     },
     {
-      topic: "behind the scenes of a dress launch",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["SA", "AE", "KW", "BH", "IQ"],
-    },
-    {
-      topic: "pageant headshots",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 591,
-      topCountries: ["PH", "ZA", "CA", "AE", "MM"],
-    },
-    {
       topic: "keonho paris fashion week",
       growthMultiplier: 2,
       trust: "high",
@@ -55,10 +41,17 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["ID", "VN", "PH", "TH", "MY"],
     },
     {
+      topic: "pageant headshots",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 591,
+      topCountries: ["PH", "ZA", "CA", "AE", "MM"],
+    },
+    {
       topic: "FashionDesigners",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 22555,
+      videoNum: 22096,
       topCountries: ["NG", "MM", "GH", "US"],
     },
     {
@@ -69,10 +62,17 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["US", "VN", "JP", "SA", "PH"],
     },
     {
+      topic: "behind the scenes of a dress launch",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "AE", "KW", "BH", "IQ"],
+    },
+    {
       topic: "Fashion Runway",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1192,
+      videoNum: 1190,
       topCountries: ["PH", "US", "JP", "NG", "BR"],
     },
     {

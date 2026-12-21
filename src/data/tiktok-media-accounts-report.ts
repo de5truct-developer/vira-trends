@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const mediaAccountsReport: TikTokReport = {
   category: "Media Accounts",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-28",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
+    {
+      topic: "thegrimlover",
+      subcategory: "Personal Media Accounts",
+      growthMultiplier: 9,
+      trust: "high",
+      videoNum: 827,
+      topCountries: ["ID", "TH", "VN", "BR", "PH"],
+    },
     {
       topic: "TipsNTricks",
       subcategory: "Personal Media Accounts",
@@ -22,14 +30,6 @@ export const mediaAccountsReport: TikTokReport = {
       trust: "high",
       videoNum: 1075,
       topCountries: ["PK", "ID", "SA", "MY"],
-    },
-    {
-      topic: "chicagobean",
-      subcategory: "Personal Media Accounts",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["US", "GB", "CA", "PR", "AU"],
     },
     {
       topic: "EverydayMoments",
@@ -64,6 +64,14 @@ export const mediaAccountsReport: TikTokReport = {
       topCountries: ["DZ", "ZA", "ZW", "EG"],
     },
     {
+      topic: "flamepoint",
+      subcategory: "Personal Media Accounts",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 273,
+      topCountries: ["PH", "BR", "CA", "TH", "MY"],
+    },
+    {
       topic: "DrillSpanish",
       subcategory: "Personal Media Accounts",
       growthMultiplier: 2,
@@ -80,26 +88,18 @@ export const mediaAccountsReport: TikTokReport = {
       topCountries: ["ID", "VN", "JP", "MY"],
     },
     {
-      topic: "flamepoint",
-      subcategory: "Personal Media Accounts",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 273,
-      topCountries: ["PH", "BR", "CA", "TH", "MY"],
-    },
-    {
-      topic: "luberto canon",
+      topic: "GoodMotivation",
       subcategory: "Personal Media Accounts",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 245,
-      topCountries: ["PH", "MX", "BR", "ID", "CA"],
+      videoNum: 9090,
+      topCountries: ["MX", "PE", "CO", "VE"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "TipsNTricks",
-    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
+    topic: "thegrimlover",
+    audience: "female 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

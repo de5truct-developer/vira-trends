@@ -14,18 +14,11 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-29",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
-    {
-      topic: "continuation episodes of serialized stories",
-      growthMultiplier: 115,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "NG", "BD", "ZA"],
-    },
     {
       topic: "reaction videos to popular songs",
       growthMultiplier: 88,
@@ -34,8 +27,15 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "CA", "AU", "ID"],
     },
     {
+      topic: "continuation episodes of serialized stories",
+      growthMultiplier: 85,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "NG", "BD", "ZA"],
+    },
+    {
       topic: "im so hungry i could eat",
-      growthMultiplier: 44,
+      growthMultiplier: 45,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
@@ -49,7 +49,7 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "wealth and class themed social media trends",
-      growthMultiplier: 11,
+      growthMultiplier: 9,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SA", "PH", "CA", "AE"],
@@ -62,28 +62,28 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "ID", "BR"],
     },
     {
-      topic: "world's worst and stinkiest foods",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "AR", "PE", "CO"],
-    },
-    {
       topic: "funa a nestle",
-      growthMultiplier: 6,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CL", "PE", "CO", "EC"],
     },
     {
-      topic: "identity of creator spouse",
+      topic: "world's worst and stinkiest foods",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "MY", "AE", "SA"],
+      topCountries: ["MX", "AR", "PE", "CO"],
     },
     {
-      topic: "online personalities' real spouse identities",
+      topic: "Rock Paper Food challenge mishaps",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "NG", "NP", "CA", "TR"],
+    },
+    {
+      topic: "identity of creator spouse",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
@@ -93,7 +93,7 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "continuation episodes of serialized stories",
-    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
+    topic: "reaction videos to popular songs",
+    audience: "male 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

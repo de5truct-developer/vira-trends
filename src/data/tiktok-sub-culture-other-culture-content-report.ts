@@ -14,11 +14,18 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
+    {
+      topic: "home and personal fragrance application methods",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 1041,
+      topCountries: ["GB", "CA", "AU", "PH", "ZA"],
+    },
     {
       topic: "traditional folklore stories and legends",
       growthMultiplier: 3,
@@ -27,17 +34,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "NG"],
     },
     {
-      topic: "Fae Farm",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 545,
-      topCountries: ["US", "DE", "GB", "PH", "ID"],
-    },
-    {
       topic: "what is illuminati",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1151,
+      videoNum: 1152,
       topCountries: ["PH", "GB", "DE", "ZA"],
     },
     {
@@ -45,7 +45,7 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 100,
-      topCountries: ["IQ", "SA", "KW", "JO", "AE"],
+      topCountries: ["IQ", "SA", "KW", "AE", "JO"],
     },
     {
       topic: "karma for bad people",
@@ -69,13 +69,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["SA", "IQ", "YE", "EG", "KW"],
     },
     {
-      topic: "witchtips",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 845,
-      topCountries: ["US", "MX", "CO", "PE"],
-    },
-    {
       topic: "poetry about loyalty and faithfulness",
       growthMultiplier: 1,
       trust: "high",
@@ -89,11 +82,18 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       videoNum: 1167,
       topCountries: ["IQ", "TR", "SA", "EG"],
     },
+    {
+      topic: "ابيات شعر",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1488,
+      topCountries: ["SA", "IQ", "EG", "YE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "traditional folklore stories and legends",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "home and personal fragrance application methods",
+    audience: "unknown 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

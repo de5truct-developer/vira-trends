@@ -14,14 +14,21 @@ export const healthcareCosmeticMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
+      topic: "chess streamer laser eyes reaction memes",
+      growthMultiplier: 125,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "BR", "MY"],
+    },
+    {
       topic: "sculptra before after",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 632,
       topCountries: ["US", "GB", "CA", "AU", "AE"],
@@ -45,7 +52,7 @@ export const healthcareCosmeticMedicineSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 0,
       trust: "high",
       videoNum: 221,
-      topCountries: ["SO", "KE", "ET", "DE"],
+      topCountries: ["SO", "KE", "ET", "DE", "US"],
     },
     {
       topic: "julie chrisley facelift",
@@ -58,7 +65,7 @@ export const healthcareCosmeticMedicineSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "sculptra before after",
-    audience: "female 25-34, United States of America (dominant segment, snapshot at collection date)",
+    topic: "chess streamer laser eyes reaction memes",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

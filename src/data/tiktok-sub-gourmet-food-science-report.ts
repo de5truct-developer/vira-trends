@@ -14,24 +14,24 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "dietary sources of fiber",
-      growthMultiplier: 90,
+      growthMultiplier: 95,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "NG", "ZA", "ET"],
     },
     {
       topic: "eating eggs late at night",
-      growthMultiplier: 62,
+      growthMultiplier: 54,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "NL", "AU", "SE"],
+      topCountries: ["US", "GB", "AU", "NL", "CA"],
     },
     {
       topic: "apple cider vinegar uses",
@@ -42,7 +42,7 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "high fiber foods and examples",
-      growthMultiplier: 21,
+      growthMultiplier: 23,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "NG", "KE", "ZA"],
@@ -52,7 +52,7 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 17,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "CA", "ZA", "MM"],
+      topCountries: ["PH", "US", "CA", "ZA"],
     },
     {
       topic: "health benefits of different tea varieties",
@@ -60,6 +60,13 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1015,
       topCountries: ["ZA", "US", "PH", "KE"],
+    },
+    {
+      topic: "pineapple benefits and uses",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 237,
+      topCountries: ["PH", "SA", "ZA", "GB"],
     },
     {
       topic: "dry ice and freeze drying",
@@ -74,13 +81,6 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 564,
       topCountries: ["US", "PH", "MY", "ID", "ZA"],
-    },
-    {
-      topic: "pineapple benefits and uses",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 237,
-      topCountries: ["PH", "SA", "ZA", "GB"],
     },
     {
       topic: "golden milk benefits",

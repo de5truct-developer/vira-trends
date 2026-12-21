@@ -14,24 +14,17 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "visa approval status and signs",
-      growthMultiplier: 43,
+      growthMultiplier: 42,
       trust: "high",
       videoNum: 140,
       topCountries: ["MX", "NG", "CO", "AR", "DO"],
-    },
-    {
-      topic: "travel safety and insurance guidance",
-      growthMultiplier: 34,
-      trust: "high",
-      videoNum: 838,
-      topCountries: ["PH", "MY", "US", "AU", "ID"],
     },
     {
       topic: "Turkey travel planning and requirements",
@@ -41,18 +34,18 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MY", "TR", "PK", "EG"],
     },
     {
-      topic: "best passports by global ranking",
-      growthMultiplier: 28,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "CA", "AU", "AE", "MM"],
-    },
-    {
       topic: "passport eligibility and application requirements",
       growthMultiplier: 19,
       trust: "high",
       videoNum: 671,
       topCountries: ["BR", "AE", "GE", "PH", "TH"],
+    },
+    {
+      topic: "best passports by global ranking",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "CA", "AU", "AE", "MM"],
     },
     {
       topic: "international visa options from Nepal",
@@ -70,10 +63,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "student visa tips for beginners",
-      growthMultiplier: 6,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: 358,
-      topCountries: ["AU", "CA", "ZA", "GB", "MX"],
+      topCountries: ["US", "AU", "CA", "ZA", "GB"],
     },
     {
       topic: "international dating trend explanations",
@@ -88,6 +81,13 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["NP", "IN", "JP", "AE"],
+    },
+    {
+      topic: "world's most powerful passports ranking",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "MY", "PH", "DE", "US"],
     },
   ],
   methodologyNote:

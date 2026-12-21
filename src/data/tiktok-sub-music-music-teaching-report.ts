@@ -14,23 +14,16 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
-    {
-      topic: "trombone plastic",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 374,
-      topCountries: ["US", "PH", "MY", "ID", "MX"],
-    },
     {
       topic: "piano keys",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1069,
+      videoNum: 1074,
       topCountries: ["US", "PH", "ZA", "KE"],
     },
     {
@@ -39,6 +32,13 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 2382,
       topCountries: ["ID", "VN", "PH", "TH", "GB"],
+    },
+    {
+      topic: "trombone plastic",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 374,
+      topCountries: ["US", "PH", "MY", "ID", "MX"],
     },
     {
       topic: "love is in the air guitar tutorial",
@@ -58,7 +58,7 @@ export const musicMusicTeachingSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "trombone plastic",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "piano keys",
+    audience: "unknown 25-34, Philippines (dominant segment, snapshot at collection date)",
   },
 };

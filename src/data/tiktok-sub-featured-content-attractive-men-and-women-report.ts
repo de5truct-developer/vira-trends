@@ -14,18 +14,11 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-28",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
-    {
-      topic: "Palestinian women and their lives",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
-    },
     {
       topic: "the most handsome man according to science",
       growthMultiplier: 2,
@@ -38,14 +31,7 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       growthMultiplier: 1,
       trust: "high",
       videoNum: 903,
-      topCountries: ["SO", "KE", "ZA", "ET", "CA"],
-    },
-    {
-      topic: "ethiopianwomen",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1234,
-      topCountries: ["ET", "SA", "CA", "AE"],
+      topCountries: ["US", "SO", "KE", "ZA", "ET"],
     },
     {
       topic: "portrayals of Mexican men",
@@ -69,17 +55,17 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["PH", "MX", "ZA", "ID", "CA"],
     },
     {
-      topic: "mexican men",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 871,
-      topCountries: ["PH", "MX", "ZA", "ID", "CA"],
-    },
-    {
       topic: "Mexican men and masculine beauty",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
+      topCountries: ["PH", "MX", "ZA", "ID", "CA"],
+    },
+    {
+      topic: "mexican men",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 871,
       topCountries: ["PH", "MX", "ZA", "ID", "CA"],
     },
     {
@@ -89,11 +75,25 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       videoNum: null,
       topCountries: ["US", "ZA", "CA", "AU", "PH"],
     },
+    {
+      topic: "female beauty and style showcases",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 519,
+      topCountries: ["US", "ZA", "NG", "GB", "ID"],
+    },
+    {
+      topic: "ethiopianwomen",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1234,
+      topCountries: ["ET", "SA", "CA", "AE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Palestinian women and their lives",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "the most handsome man according to science",
+    audience: "unknown 25-34, Philippines (dominant segment, snapshot at collection date)",
   },
 };

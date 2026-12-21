@@ -14,21 +14,28 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
+    {
+      topic: "school excursion packing checklists",
+      growthMultiplier: 43,
+      trust: "high",
+      videoNum: 328,
+      topCountries: ["PH", "ID", "US", "AE"],
+    },
     {
       topic: "Scout activity and chant ideas",
       growthMultiplier: 30,
       trust: "high",
-      videoNum: 136,
+      videoNum: 463,
       topCountries: ["PH", "FR", "ID", "MY", "TR"],
     },
     {
       topic: "school camp packing essentials",
-      growthMultiplier: 8,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "AU", "ZA", "NL", "IE"],
@@ -38,7 +45,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 292,
-      topCountries: ["PH", "ID", "CA", "AE"],
+      topCountries: ["PH", "ID", "US", "AE"],
     },
     {
       topic: "Winter camp",
@@ -55,6 +62,13 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "MX", "BR"],
     },
     {
+      topic: "Step-by-step camp setup ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BD", "MM", "IQ", "ID"],
+    },
+    {
       topic: "pack for school camp",
       growthMultiplier: 1,
       trust: "high",
@@ -65,7 +79,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topic: "summer camp programs and events",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 1123,
       topCountries: ["MX", "CA", "AU", "AR", "PE"],
     },
     {
@@ -79,7 +93,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Scout activity and chant ideas",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "school excursion packing checklists",
+    audience: "unknown 4-15, Philippines (dominant segment, snapshot at collection date)",
   },
 };

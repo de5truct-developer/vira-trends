@@ -14,31 +14,17 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-29",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
-    {
-      topic: "Great Wolf Lodge room information",
-      growthMultiplier: 3108,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MY", "BD", "PH"],
-    },
     {
       topic: "family-friendly beach resort accommodations",
       growthMultiplier: 2123,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TH", "PR", "AU", "GU"],
-    },
-    {
-      topic: "240 room hotel",
-      growthMultiplier: 1935,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "CA", "AU"],
     },
     {
       topic: "hotel and villa accommodation",
@@ -56,17 +42,24 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "comedy film hotel settings and scenes",
-      growthMultiplier: 1606,
+      growthMultiplier: 1500,
       trust: "high",
       videoNum: 156,
       topCountries: ["US"],
     },
     {
       topic: "family-friendly beach resort stays",
-      growthMultiplier: 1327,
+      growthMultiplier: 1308,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MY", "SA"],
+    },
+    {
+      topic: "hotel listings and accommodation reviews",
+      growthMultiplier: 1203,
+      trust: "high",
+      videoNum: 518,
+      topCountries: ["US", "ID", "MY", "VN"],
     },
     {
       topic: "Hotel recommendations and distinctive accommodation",
@@ -76,11 +69,11 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "PH"],
     },
     {
-      topic: "Caribe and Caravelle beach resorts",
-      growthMultiplier: 760,
+      topic: "240 room hotel",
+      growthMultiplier: 778,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MM", "KH", "SA", "PK"],
+      topCountries: ["US", "PH", "MY", "CA", "AU"],
     },
     {
       topic: "South Korea hotel listings",
@@ -89,11 +82,18 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "MY", "ID", "TH"],
     },
+    {
+      topic: "island villa accommodations",
+      growthMultiplier: 650,
+      trust: "high",
+      videoNum: 445,
+      topCountries: ["US", "ID", "TW", "KH"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Great Wolf Lodge room information",
+    topic: "family-friendly beach resort accommodations",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

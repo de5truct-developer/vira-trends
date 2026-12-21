@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "K-pop group performances and member interactions",
       subcategory: "Working Industry Market",
-      growthMultiplier: 3888,
+      growthMultiplier: 3869,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "US", "VN", "TH", "JP"],
@@ -26,9 +26,9 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "dream job discovery and ideas",
       subcategory: "Working Industry Market",
-      growthMultiplier: 1886,
+      growthMultiplier: 1926,
       trust: "high",
-      videoNum: 495,
+      videoNum: 466,
       topCountries: ["US", "VN", "PH", "CA", "AU"],
     },
     {
@@ -42,7 +42,7 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "creator career development programs",
       subcategory: "Special Work Types",
-      growthMultiplier: 1329,
+      growthMultiplier: 1080,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "JM", "CA"],
@@ -50,7 +50,7 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "content creator career development programs",
       subcategory: "Special Work Types",
-      growthMultiplier: 1328,
+      growthMultiplier: 1037,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "JM", "CA"],
@@ -58,7 +58,7 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "career aspirations and ideal occupations",
       subcategory: "Working Industry Market",
-      growthMultiplier: 831,
+      growthMultiplier: 626,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "VN", "DE", "PH"],
@@ -66,7 +66,7 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "ideal career aspirations and opportunities",
       subcategory: "Special Work Types",
-      growthMultiplier: 751,
+      growthMultiplier: 563,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "VN", "DE", "PH", "NL"],
@@ -80,20 +80,20 @@ export const workplaceReport: TikTokReport = {
       topCountries: ["VN", "US", "PH", "MX", "ID"],
     },
     {
-      topic: "fast food executive interview insights",
-      subcategory: "Special Work Types",
-      growthMultiplier: 441,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "PR"],
-    },
-    {
       topic: "ATM internal structure and components",
       subcategory: "Other-Workplace",
-      growthMultiplier: 407,
+      growthMultiplier: 440,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "CL", "AR", "PE"],
+    },
+    {
+      topic: "data industry job opportunities",
+      subcategory: "Recruitment Information",
+      growthMultiplier: 338,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "NG", "PR", "KE"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-28",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "online money making methods",
@@ -26,7 +26,7 @@ export const financeReport: TikTokReport = {
     {
       topic: "home purchase and construction budgets",
       subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 174,
+      growthMultiplier: 196,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ZA", "US", "GB", "CA"],
@@ -56,6 +56,14 @@ export const financeReport: TikTokReport = {
       topCountries: ["US", "ZA", "KE", "PH", "GH"],
     },
     {
+      topic: "beginner trading guides, strategies and platforms",
+      subcategory: "Stock",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: 609,
+      topCountries: ["US", "PH", "ZA", "KE", "MY"],
+    },
+    {
       topic: "beginner personal finance education",
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 24,
@@ -68,7 +76,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 213,
+      videoNum: 5175,
       topCountries: ["US", "AU", "MY", "ZA", "PH"],
     },
     {
@@ -86,14 +94,6 @@ export const financeReport: TikTokReport = {
       trust: "high",
       videoNum: 381,
       topCountries: ["NG", "GB", "GH", "US"],
-    },
-    {
-      topic: "personal budgeting and financial wellbeing",
-      subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "MY", "MX", "BR"],
     },
   ],
   methodologyNote:

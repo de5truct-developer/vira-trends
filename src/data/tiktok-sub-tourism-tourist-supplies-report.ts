@@ -14,18 +14,11 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
-    {
-      topic: "stand-up paddle board product information",
-      growthMultiplier: 55,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "ES", "IT"],
-    },
     {
       topic: "camping chairs and folding seats",
       growthMultiplier: 40,
@@ -34,11 +27,25 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "MM", "SG", "AE"],
     },
     {
+      topic: "stand-up paddle board product information",
+      growthMultiplier: 31,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "ES", "IT"],
+    },
+    {
       topic: "Practical camping tips and equipment hacks",
-      growthMultiplier: 24,
+      growthMultiplier: 25,
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "US", "ZA", "AU"],
+    },
+    {
+      topic: "travel finds worth bringing home",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "CA", "UA", "GB"],
     },
     {
       topic: "trip packing and travel preparation",
@@ -49,7 +56,7 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "upuan for camping",
-      growthMultiplier: 10,
+      growthMultiplier: 11,
       trust: "high",
       videoNum: 297,
       topCountries: ["PH", "ID", "JP", "TH"],
@@ -62,11 +69,11 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
-      topic: "travel finds worth bringing home",
+      topic: "campervan living and interior tours",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "CA", "UA", "GB"],
+      topCountries: ["US", "CA", "PH", "MX", "AU"],
     },
     {
       topic: "camping gear and camper options",
@@ -76,24 +83,17 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "VN", "TH", "PH"],
     },
     {
-      topic: "portable power stations for camping",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 831,
-      topCountries: ["US", "PH", "MY", "ID", "AU"],
-    },
-    {
-      topic: "frog themed vehicles and buggies",
+      topic: "premium travel experiences and packing essentials",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "NG", "CA", "ID"],
+      topCountries: ["MY", "ID", "PH", "SA", "VN"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "stand-up paddle board product information",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "camping chairs and folding seats",
+    audience: "female 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

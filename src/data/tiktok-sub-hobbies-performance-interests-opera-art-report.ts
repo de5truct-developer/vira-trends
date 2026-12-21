@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-29",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "Kawasaki Ninja motorcycle colors and parts",
@@ -28,7 +28,7 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
     },
     {
       topic: "potato and rubber band trick",
-      growthMultiplier: 9,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "ES", "AR", "PE"],
@@ -42,10 +42,17 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
     },
     {
       topic: "magician girl",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 481,
       topCountries: ["ZA", "US", "ID", "PH", "TH"],
+    },
+    {
+      topic: "levitation flying tutorial",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 2234,
+      topCountries: ["PH", "US", "MY", "ID"],
     },
     {
       topic: "aiとマジック発想の掛け合わせ",
@@ -62,13 +69,6 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["ID", "MX", "PK", "BR"],
     },
     {
-      topic: "kid magic trick scene",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
-    },
-    {
       topic: "hair trick and styling tutorials",
       growthMultiplier: 1,
       trust: "high",
@@ -76,18 +76,18 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["PH", "MX", "AU", "CA"],
     },
     {
-      topic: "levitation flying tutorial",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 2234,
-      topCountries: ["PH", "US", "MY", "ID"],
-    },
-    {
-      topic: "Best ways to use magnetic powers",
+      topic: "kid magic trick scene",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ID", "BR", "VN", "MY"],
+      topCountries: ["US"],
+    },
+    {
+      topic: "magic is real",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 990,
+      topCountries: ["US", "PH", "CA", "ZA", "MX"],
     },
   ],
   methodologyNote:

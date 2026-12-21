@@ -14,24 +14,17 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "exam results reaction moments",
-      growthMultiplier: 904,
+      growthMultiplier: 895,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "NG", "PK"],
-    },
-    {
-      topic: "study motiviation",
-      growthMultiplier: 634,
-      trust: "high",
-      videoNum: 1005,
-      topCountries: ["US", "AU", "RS", "KW", "EG"],
     },
     {
       topic: "YouTube video discovery and viewing",
@@ -49,7 +42,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "women's education and etiquette",
-      growthMultiplier: 53,
+      growthMultiplier: 48,
       trust: "high",
       videoNum: 915,
       topCountries: ["MY", "ID", "US", "PH", "ZA"],
@@ -77,7 +70,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "At-home abdominal training routines",
-      growthMultiplier: 22,
+      growthMultiplier: 25,
       trust: "high",
       videoNum: null,
       topCountries: ["EG", "SA", "LY", "AE"],
@@ -88,6 +81,13 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 140,
       topCountries: ["US", "AU", "CA", "BR", "PH"],
+    },
+    {
+      topic: "School emblem video trends and tutorials",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 1244,
+      topCountries: ["PH", "MY", "ID", "GB"],
     },
   ],
   methodologyNote:

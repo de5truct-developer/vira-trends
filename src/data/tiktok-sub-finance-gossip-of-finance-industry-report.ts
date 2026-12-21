@@ -14,10 +14,10 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "nancy grace flipping opinion nolan wells",
@@ -52,7 +52,7 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ID", "MX", "BR"],
+      topCountries: ["PH", "ID", "US", "MX"],
     },
     {
       topic: "networth",
@@ -60,6 +60,13 @@ export const financeGossipOfFinanceIndustrySubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 587,
       topCountries: ["BR", "IT", "GH", "NG"],
+    },
+    {
+      topic: "billionaire net worth and lifestyle",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 401,
+      topCountries: ["PH", "AU", "CA", "ZA", "ID"],
     },
   ],
   methodologyNote:

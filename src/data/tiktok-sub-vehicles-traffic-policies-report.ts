@@ -14,10 +14,10 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "fl new license plate",
@@ -52,21 +52,7 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "CA", "AU", "PH", "ZA"],
-    },
-    {
-      topic: "what to show in a car inspection video",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "MY", "IT", "MX", "TH"],
-    },
-    {
-      topic: "ways to avoid car fraud",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "PH", "US", "ID"],
+      topCountries: ["GB", "US", "CA", "AU", "PH"],
     },
     {
       topic: "fuel economy in everyday driving",
@@ -76,6 +62,13 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "ZW", "KE", "ZM", "JP"],
     },
     {
+      topic: "what to show in a car inspection video",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "MY", "IT", "MX", "TH"],
+    },
+    {
       topic: "best insurance timing after buying a car",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +76,18 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["SA", "SD", "KW", "EG"],
     },
     {
-      topic: "vehicle license plate lettering meanings",
+      topic: "ways to avoid car fraud",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MM", "TH", "ID"],
+      topCountries: ["PK", "PH", "US", "ID"],
+    },
+    {
+      topic: "driver adjustments for more forgiveness",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "BR", "MX", "CA"],
     },
   ],
   methodologyNote:

@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-29",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "HurricaneSeason",
       subcategory: "Society News",
-      growthMultiplier: 5,
+      growthMultiplier: 158,
       trust: "high",
-      videoNum: 1014,
+      videoNum: 1015,
       topCountries: ["US", "PH", "GB", "MX"],
     },
     {
@@ -45,15 +45,7 @@ export const societyReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1165,
-      topCountries: ["US", "PK", "ZA", "NG"],
-    },
-    {
-      topic: "femmelesbian",
-      subcategory: "Social Events/Movement",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 825,
-      topCountries: ["BR", "ID", "RU", "ZA", "MY"],
+      topCountries: ["PK", "ZA", "NG", "CA"],
     },
     {
       topic: "BullyingAwareness",
@@ -64,11 +56,19 @@ export const societyReport: TikTokReport = {
       topCountries: ["GB", "ID", "PH", "CA", "ZA"],
     },
     {
+      topic: "femmelesbian",
+      subcategory: "Social Events/Movement",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 825,
+      topCountries: ["BR", "ID", "RU", "ZA", "MY"],
+    },
+    {
       topic: "SocialExperiment",
       subcategory: "Society News",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1367,
+      videoNum: 1373,
       topCountries: ["ID", "US", "NG", "PH"],
     },
     {
@@ -84,7 +84,7 @@ export const societyReport: TikTokReport = {
       subcategory: "Society News",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 591,
+      videoNum: 599,
       topCountries: ["ID", "NP", "MY", "KZ", "BY"],
     },
     {

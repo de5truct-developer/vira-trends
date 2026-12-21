@@ -10,15 +10,23 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
+    {
+      topic: "personal gym and physique branding",
+      subcategory: "Sports and Fitness",
+      growthMultiplier: 2069,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "AR", "CO", "CL"],
+    },
     {
       topic: "influencer swimming pool stunt videos",
       subcategory: "Leisure and Entertainment",
-      growthMultiplier: 1431,
+      growthMultiplier: 1249,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ZA", "NG"],
@@ -26,7 +34,7 @@ export const localLifeReport: TikTokReport = {
     {
       topic: "imara mall christmas decorations",
       subcategory: "Leisure and Entertainment",
-      growthMultiplier: 1229,
+      growthMultiplier: 995,
       trust: "high",
       videoNum: 497,
       topCountries: ["KE", "SA", "QA", "AE"],
@@ -34,7 +42,7 @@ export const localLifeReport: TikTokReport = {
     {
       topic: "cybertruck mansion vip",
       subcategory: "Leisure and Entertainment",
-      growthMultiplier: 832,
+      growthMultiplier: 788,
       trust: "high",
       videoNum: 691,
       topCountries: ["US", "MX", "PR", "GT"],
@@ -42,7 +50,7 @@ export const localLifeReport: TikTokReport = {
     {
       topic: "business or place location details",
       subcategory: "Leisure and Entertainment",
-      growthMultiplier: 720,
+      growthMultiplier: 681,
       trust: "high",
       videoNum: 233,
       topCountries: ["VE", "CO", "MX", "EC"],
@@ -52,7 +60,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Shopping",
       growthMultiplier: 595,
       trust: "high",
-      videoNum: null,
+      videoNum: 265,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
@@ -60,7 +68,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Shopping",
       growthMultiplier: 595,
       trust: "high",
-      videoNum: null,
+      videoNum: 1190,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
@@ -82,24 +90,16 @@ export const localLifeReport: TikTokReport = {
     {
       topic: "glass architecture and interior installations",
       subcategory: "Galleries and Exhibitions",
-      growthMultiplier: 486,
+      growthMultiplier: 472,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
-    },
-    {
-      topic: "Italian caves and underground attractions",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 366,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "influencer swimming pool stunt videos",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "personal gym and physique branding",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

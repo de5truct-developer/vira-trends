@@ -14,16 +14,16 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-29",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "Carlos Prates fight match coverage",
       growthMultiplier: 1384,
       trust: "high",
-      videoNum: null,
+      videoNum: 756,
       topCountries: ["US", "BR", "ID", "GB", "FR"],
     },
     {
@@ -35,17 +35,17 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "carbon fiber billiard cue sticks",
-      growthMultiplier: 10,
+      growthMultiplier: 9,
       trust: "high",
       videoNum: 393,
       topCountries: ["PH", "ID", "VN", "MY"],
     },
     {
-      topic: "motorcycle performance comparison matchups",
+      topic: "portable Bluetooth speaker model comparisons",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "TL", "MY", "KR"],
+      videoNum: 819,
+      topCountries: ["US", "MX", "TH", "ID", "PH"],
     },
     {
       topic: "skyscraper tuned mass damper engineering",
@@ -62,11 +62,11 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "DE", "FR", "ID"],
     },
     {
-      topic: "reactions to competitive gaming highlights",
+      topic: "motorcycle performance comparison matchups",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 100,
-      topCountries: ["ID", "GB", "ZA", "AU", "MY"],
+      videoNum: null,
+      topCountries: ["ID", "TL", "MY", "KR"],
     },
     {
       topic: "Motorcycle and ATV model lineups",
@@ -74,6 +74,13 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["AR", "MX", "CA", "AE", "SA"],
+    },
+    {
+      topic: "reactions to competitive gaming highlights",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 100,
+      topCountries: ["US", "ID", "GB", "ZA", "AU"],
     },
     {
       topic: "motorcycle models, comparisons, and modifications",

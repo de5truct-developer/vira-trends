@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const auCountryReport: TikTokCountryReport = {
   country: "Australia",
   countryCode: "AU",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -23,15 +23,6 @@ export const auCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PH", "AU", "SA"],
-    },
-    {
-      topic: "hero identity revelations in epic literature",
-      category: "Culture",
-      subcategory: "History",
-      growthMultiplier: 89,
-      trust: "high",
-      videoNum: 778,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
     {
       topic: "princess pose references and ideas",
@@ -52,15 +43,6 @@ export const auCountryReport: TikTokCountryReport = {
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
-      topic: "GAP handbags and bag styles",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 69,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "DE"],
-    },
-    {
       topic: "Christmas advent calendars and games",
       category: "Personal Interests and Hobbies",
       subcategory: "Other Hobbies",
@@ -70,6 +52,24 @@ export const auCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
+      topic: "fashion brand bag styles and sizes",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 65,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
+    },
+    {
+      topic: "GAP handbags and bag styles",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 64,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "AU", "DE"],
+    },
+    {
       topic: "Is an all-inclusive trip worth it",
       category: "Tourism",
       subcategory: "Tourism Service",
@@ -77,15 +77,6 @@ export const auCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "US", "CA", "AU", "DE"],
-    },
-    {
-      topic: "fashion brand bag styles and sizes",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 62,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
       topic: "liquid measuring cups",
@@ -104,6 +95,15 @@ export const auCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PH", "NZ"],
+    },
+    {
+      topic: "Peyton now",
+      category: "Entertainment",
+      subcategory: "Celebrity Entertainment",
+      growthMultiplier: 51,
+      trust: "high",
+      videoNum: 918,
+      topCountries: ["US", "AU", "GB", "CA", "PH"],
     },
   ],
   methodologyNote:

@@ -14,24 +14,17 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "Christmas advent calendars and holiday inspiration",
-      growthMultiplier: 75,
+      growthMultiplier: 70,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "GB", "PH", "ZA"],
-    },
-    {
-      topic: "Christmas decoration stores and shopping",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "NG", "GB", "PH", "ID"],
     },
     {
       topic: "Christmas markets and holiday travel",
@@ -39,6 +32,13 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "US", "CA", "AU", "IL"],
+    },
+    {
+      topic: "Christmas decoration stores and shopping",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "NG", "GB", "PH", "ID"],
     },
     {
       topic: "Christmas attractions and activities in New York",

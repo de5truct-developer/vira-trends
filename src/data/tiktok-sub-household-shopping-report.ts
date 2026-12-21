@@ -14,24 +14,24 @@ export const householdShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
-      topic: "Furniture and home improvement store shopping",
-      growthMultiplier: 130,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "PH", "BR"],
-    },
-    {
       topic: "original viral supermarket video clips",
-      growthMultiplier: 34,
+      growthMultiplier: 35,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "MY", "MX", "PH"],
+    },
+    {
+      topic: "Furniture and home improvement store shopping",
+      growthMultiplier: 33,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH", "MX"],
     },
     {
       topic: "Christmas tree shopping and decoration ideas",
@@ -39,6 +39,20 @@ export const householdShoppingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "GB", "CA", "ID"],
+    },
+    {
+      topic: "Money-saving tips for buying groceries",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 156,
+      topCountries: ["US", "CA", "AU", "PH", "ZA"],
+    },
+    {
+      topic: "wardrobe storage styles and options",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MY", "PH", "ID", "KE", "NP"],
     },
     {
       topic: "furniture design trends and catalogues 2026",
@@ -58,7 +72,7 @@ export const householdShoppingSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Furniture and home improvement store shopping",
+    topic: "original viral supermarket video clips",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

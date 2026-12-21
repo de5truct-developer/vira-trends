@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fortuneTellingReport: TikTokReport = {
   category: "Fortune telling",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-29",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "ColorOfTheYear2027",
@@ -52,16 +52,8 @@ export const fortuneTellingReport: TikTokReport = {
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 25600,
+      videoNum: 25719,
       topCountries: ["US", "TZ", "ID", "MX"],
-    },
-    {
-      topic: "TarotReading",
-      subcategory: "Uncategorized",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 29668,
-      topCountries: ["ID", "MX", "CO", "BR"],
     },
     {
       topic: "VirgoZodiac",
@@ -72,12 +64,20 @@ export const fortuneTellingReport: TikTokReport = {
       topCountries: ["PH", "ID", "MX", "ZA"],
     },
     {
-      topic: "UniverseMessage",
+      topic: "TarotReading",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 928,
-      topCountries: ["MM", "PK", "US", "FR"],
+      videoNum: 29409,
+      topCountries: ["ID", "MX", "CO", "BR"],
+    },
+    {
+      topic: "ZodiacFacts",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1139,
+      topCountries: ["PH", "US", "ID", "ZA"],
     },
     {
       topic: "SagittariusZodiac",
@@ -88,12 +88,12 @@ export const fortuneTellingReport: TikTokReport = {
       topCountries: ["PH", "ID", "ZA", "CA", "AU"],
     },
     {
-      topic: "ZodiacFacts",
+      topic: "UniverseMessage",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1139,
-      topCountries: ["PH", "US", "ID", "ZA"],
+      videoNum: 928,
+      topCountries: ["MM", "PK", "US", "FR"],
     },
   ],
   methodologyNote:

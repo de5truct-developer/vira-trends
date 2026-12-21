@@ -14,10 +14,10 @@ export const householdInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
+  computedAt: "2026-12-20T15:50:26Z",
   windowStart: "2026-10-28",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
     {
       topic: "cute illustrated profile picture ideas",
@@ -28,17 +28,10 @@ export const householdInternetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Streamer bedroom transformation videos",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MY", "ZA", "AU"],
-    },
-    {
-      topic: "TikTok home screen interface",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "GB", "BD", "MM"],
     },
     {
       topic: "Tendências de produtos no TikTok Shop",
@@ -46,6 +39,13 @@ export const householdInternetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 709,
       topCountries: ["PH", "ID", "PK", "MY", "ZA"],
+    },
+    {
+      topic: "TikTok home screen interface",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "GB", "BD", "MM"],
     },
     {
       topic: "creator home tour videos",

@@ -14,11 +14,18 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-19T12:28:49Z",
-  windowStart: "2026-10-30",
-  windowEnd: "2026-12-10",
-  updatedAt: "2026-12-20",
+  computedAt: "2026-12-20T15:50:26Z",
+  windowStart: "2026-10-31",
+  windowEnd: "2026-12-11",
+  updatedAt: "2026-12-21",
   topics: [
+    {
+      topic: "RN to MD",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "AU", "NP"],
+    },
     {
       topic: "wilsons surgrey for kid grey anatomy",
       growthMultiplier: 3,
@@ -27,32 +34,25 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "GB"],
     },
     {
-      topic: "RN to MD",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "NP"],
-    },
-    {
-      topic: "tolerance break",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 350,
-      topCountries: ["GB", "CA", "PH", "ZA", "AU"],
-    },
-    {
-      topic: "Caregiving",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "CA", "MY"],
-    },
-    {
       topic: "what to know before trying pdrn",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "ID", "PK", "BR"],
+    },
+    {
+      topic: "Caregiving",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "CA", "MY"],
+    },
+    {
+      topic: "tolerance break",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 350,
+      topCountries: ["GB", "CA", "PH", "ZA", "KE"],
     },
     {
       topic: "donating",
@@ -93,7 +93,7 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "wilsons surgrey for kid grey anatomy",
-    audience: "not enough audience data for this topic",
+    topic: "RN to MD",
+    audience: "female 18-24, Canada (dominant segment, snapshot at collection date)",
   },
 };
