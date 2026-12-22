@@ -14,14 +14,14 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "luxury convenience store concept and origins",
-      growthMultiplier: 595,
+      growthMultiplier: 975,
       trust: "high",
       videoNum: 265,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
@@ -56,17 +56,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Ralph Lauren fashion and shopping",
-      growthMultiplier: 165,
+      growthMultiplier: 158,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "PH", "BR", "MX"],
-    },
-    {
-      topic: "Miami shopping malls and outlets",
-      growthMultiplier: 159,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "BR", "ZA"],
     },
     {
       topic: "shopping wishlists and product picks",
@@ -88,6 +81,13 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MY", "SG", "ID"],
+    },
+    {
+      topic: "Walter White clothing style outfits",
+      growthMultiplier: 98,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PK", "BD", "LK", "NZ"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "worst termite inspection",
@@ -48,6 +48,14 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["US", "PH", "ZA", "ID", "MY"],
     },
     {
+      topic: "metal welding",
+      subcategory: "Manufacturing Industry",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1126,
+      topCountries: ["PH", "US", "MM", "MY", "TH"],
+    },
+    {
       topic: "agriculture business",
       subcategory: "Agriculture",
       growthMultiplier: 1,
@@ -78,14 +86,6 @@ export const productionAndManufacturingReport: TikTokReport = {
       trust: "high",
       videoNum: 8408,
       topCountries: ["VN", "PH", "ID", "BR", "GB"],
-    },
-    {
-      topic: "metal welding",
-      subcategory: "Manufacturing Industry",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1126,
-      topCountries: ["PH", "US", "MM", "MY", "TH"],
     },
     {
       topic: "vertical farming for small spaces",

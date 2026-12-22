@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fashionReport: TikTokReport = {
   category: "Fashion",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "jacket and outerwear brands",
@@ -30,14 +30,6 @@ export const fashionReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MY", "ID", "CA"],
-    },
-    {
-      topic: "modest campus outfit ideas",
-      subcategory: "Fashion Tutorials",
-      growthMultiplier: 3160,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["ID", "MY", "EG", "JP"],
     },
     {
       topic: "Vaseline skin whitening body lotion",
@@ -58,7 +50,7 @@ export const fashionReport: TikTokReport = {
     {
       topic: "flared jeans styles and outfit ideas",
       subcategory: "Fashion Tutorials",
-      growthMultiplier: 2728,
+      growthMultiplier: 2727,
       trust: "high",
       videoNum: 100,
       topCountries: ["DE", "PH", "US", "IT", "ES"],
@@ -70,6 +62,14 @@ export const fashionReport: TikTokReport = {
       trust: "high",
       videoNum: 673,
       topCountries: ["US", "GB", "CA", "FR", "AU"],
+    },
+    {
+      topic: "modest campus outfit ideas",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 2641,
+      trust: "high",
+      videoNum: 152,
+      topCountries: ["ID", "MY", "EG", "JP"],
     },
     {
       topic: "lotus themed nail designs",
@@ -90,7 +90,7 @@ export const fashionReport: TikTokReport = {
     {
       topic: "the north face ad tent",
       subcategory: "Fashion Products",
-      growthMultiplier: 2309,
+      growthMultiplier: 2117,
       trust: "high",
       videoNum: 413,
       topCountries: ["US", "CA", "PH", "AU", "GB"],

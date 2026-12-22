@@ -14,10 +14,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "data industry job opportunities",
@@ -73,11 +73,11 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       growthMultiplier: 15,
       trust: "high",
       videoNum: 889,
-      topCountries: ["IT", "DE", "GB", "PL", "RO"],
+      topCountries: ["DE", "IT", "GB", "PL", "RO"],
     },
     {
       topic: "law enforcement salaries across specialties",
-      growthMultiplier: 13,
+      growthMultiplier: 14,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "JP", "EG"],

@@ -14,10 +14,10 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "relaxing ASMR sounds for deep sleep",
@@ -41,13 +41,6 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "JP", "MX", "BR"],
     },
     {
-      topic: "fast aggressive ASMR sounds",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 237,
-      topCountries: ["US", "CA", "IR", "ZA", "PH"],
-    },
-    {
       topic: "cork asmr",
       growthMultiplier: 1,
       trust: "high",
@@ -55,11 +48,11 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "PH", "AU", "ID"],
     },
     {
-      topic: "ironing clothes asmr",
+      topic: "fast aggressive ASMR sounds",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 699,
-      topCountries: ["PH", "ID", "MY", "ZA", "TH"],
+      videoNum: 237,
+      topCountries: ["US", "CA", "IR", "ZA", "PH"],
     },
     {
       topic: "ASMR waxing",
@@ -67,6 +60,13 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 978,
       topCountries: ["US", "ID", "ZA", "PK"],
+    },
+    {
+      topic: "Asmr bubble",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1011,
+      topCountries: ["US", "ID", "CA", "MY", "AU"],
     },
     {
       topic: "ASMR creator and character content",
@@ -83,11 +83,11 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "ZA", "MY"],
     },
     {
-      topic: "ASMR storytime content",
+      topic: "ironing clothes asmr",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "MX", "AR", "CO", "PE"],
+      videoNum: 699,
+      topCountries: ["PH", "ID", "MY", "ZA", "TH"],
     },
   ],
   methodologyNote:

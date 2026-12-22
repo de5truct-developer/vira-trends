@@ -14,10 +14,10 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
@@ -80,14 +80,14 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 954,
-      topCountries: ["MX", "AR", "PE", "CO", "BR"],
+      topCountries: ["US", "MX", "AR", "CO", "PE"],
     },
     {
-      topic: "viral tiktok sounds 2026",
+      topic: "streak sounds",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 52711,
-      topCountries: ["NG", "ID", "ET", "MY", "PK"],
+      videoNum: 1119,
+      topCountries: ["US", "PH", "EG", "ZA", "GE"],
     },
   ],
   methodologyNote:

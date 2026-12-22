@@ -14,10 +14,10 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "dancing with stars couples",
@@ -48,18 +48,18 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "MX", "CA", "ZA"],
     },
     {
-      topic: "funny dance performances and clips",
-      growthMultiplier: 87,
-      trust: "high",
-      videoNum: 253,
-      topCountries: ["ES", "MX", "AR", "PE", "CO"],
-    },
-    {
       topic: "Videos de creadoras de contenido bailando",
       growthMultiplier: 81,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "PE", "EC", "AR"],
+    },
+    {
+      topic: "funny dance performances and clips",
+      growthMultiplier: 79,
+      trust: "high",
+      videoNum: 253,
+      topCountries: ["ES", "MX", "AR", "PE", "CO"],
     },
     {
       topic: "Christmas dance routines and performance choreography",

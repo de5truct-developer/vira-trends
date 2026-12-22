@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const sportsReport: TikTokReport = {
   category: "Sports",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "gym and recreation center locations",
@@ -22,14 +22,6 @@ export const sportsReport: TikTokReport = {
       trust: "high",
       videoNum: 700,
       topCountries: ["FR", "GB", "DE", "IT", "PL"],
-    },
-    {
-      topic: "PSG logo and mascot",
-      subcategory: "Physical Sports",
-      growthMultiplier: 4851,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NL", "FR", "GB", "BE", "PL"],
     },
     {
       topic: "football club logo updates",
@@ -64,20 +56,20 @@ export const sportsReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "NL", "IE"],
     },
     {
-      topic: "Carlos Prates fight match coverage",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 1384,
-      trust: "high",
-      videoNum: 756,
-      topCountries: ["US", "BR", "ID", "GB", "FR"],
-    },
-    {
       topic: "advanced core strength exercise techniques",
       subcategory: "Fitness",
       growthMultiplier: 1357,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "FR", "ES", "GB", "DE"],
+    },
+    {
+      topic: "Carlos Prates fight match coverage",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 1321,
+      trust: "high",
+      videoNum: 756,
+      topCountries: ["US", "BR", "ID", "GB", "FR"],
     },
     {
       topic: "back extension exercises and technique",
@@ -94,6 +86,14 @@ export const sportsReport: TikTokReport = {
       trust: "high",
       videoNum: 269,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
+    },
+    {
+      topic: "Celebrity fashion brand campaign appearances",
+      subcategory: "Physical Sports",
+      growthMultiplier: 1082,
+      trust: "high",
+      videoNum: 164,
+      topCountries: ["US", "MX", "TR", "BR", "ID"],
     },
   ],
   methodologyNote:

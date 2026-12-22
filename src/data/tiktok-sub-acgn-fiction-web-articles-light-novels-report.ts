@@ -14,10 +14,10 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "my creepypasta",
@@ -77,7 +77,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
     },
     {
       topic: "be careful of my heart",
-      growthMultiplier: 0,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: 587,
       topCountries: ["PH", "US", "TR", "MX"],
@@ -86,7 +86,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       topic: "police officer video series episodes",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: null,
+      videoNum: 462,
       topCountries: ["US", "IQ", "SA", "EG"],
     },
   ],

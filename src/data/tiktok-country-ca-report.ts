@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const caCountryReport: TikTokCountryReport = {
   country: "Canada",
   countryCode: "CA",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "i never ran from the din",
+      category: "TikTok's Featured Content",
+      subcategory: "Stories/Posting Captions",
+      growthMultiplier: 227,
+      trust: "high",
+      videoNum: 285,
+      topCountries: ["US", "CA", "AU", "GB", "ZA"],
+    },
     {
       topic: "ashley roth lamborghini",
       category: "Vehicles & Transportation",
@@ -39,17 +48,8 @@ export const caCountryReport: TikTokCountryReport = {
       subcategory: "Games",
       growthMultiplier: 178,
       trust: "high",
-      videoNum: 1022,
+      videoNum: 1027,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
-    },
-    {
-      topic: "Christmas advent calendars and games",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Other Hobbies",
-      growthMultiplier: 104,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "luxury homes across purchase budgets",
@@ -88,15 +88,6 @@ export const caCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "PH", "CA", "DE"],
     },
     {
-      topic: "kitchen chopping and slicing appliance reviews",
-      category: "Gourmet",
-      subcategory: "Food FMCG",
-      growthMultiplier: 60,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "CA", "MY", "AU", "ID"],
-    },
-    {
       topic: "Is an all-inclusive trip worth it",
       category: "Tourism",
       subcategory: "Tourism Service",
@@ -105,11 +96,20 @@ export const caCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["GB", "US", "CA", "AU", "DE"],
     },
+    {
+      topic: "Cornell university",
+      category: "Education",
+      subcategory: "School Education",
+      growthMultiplier: 55,
+      trust: "high",
+      videoNum: 3833,
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "ashley roth lamborghini",
+    topic: "i never ran from the din",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

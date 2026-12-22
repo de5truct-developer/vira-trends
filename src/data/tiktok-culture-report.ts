@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const cultureReport: TikTokReport = {
   category: "Culture",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "significado y concepto de verity",
@@ -50,7 +50,7 @@ export const cultureReport: TikTokReport = {
     {
       topic: "lucia in real life",
       subcategory: "History",
-      growthMultiplier: 456,
+      growthMultiplier: 426,
       trust: "high",
       videoNum: 668,
       topCountries: ["US", "DE", "FR", "GB", "IT"],
@@ -66,7 +66,7 @@ export const cultureReport: TikTokReport = {
     {
       topic: "Christmas gift and shopping ideas",
       subcategory: "Traditions and Culture",
-      growthMultiplier: 123,
+      growthMultiplier: 127,
       trust: "high",
       videoNum: 718,
       topCountries: ["US", "GB", "AU", "CA", "PH"],

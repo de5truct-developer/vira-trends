@@ -14,10 +14,10 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "personal gym and physique branding",
@@ -48,18 +48,18 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "PK", "IQ", "EG"],
     },
     {
+      topic: "gym training and fitness motivation",
+      growthMultiplier: 216,
+      trust: "high",
+      videoNum: 796,
+      topCountries: ["US", "PH", "CA", "GB", "AU"],
+    },
+    {
       topic: "sofi stadium now",
       growthMultiplier: 206,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ZA", "MY", "CA"],
-    },
-    {
-      topic: "gym training and fitness motivation",
-      growthMultiplier: 184,
-      trust: "high",
-      videoNum: 743,
-      topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
       topic: "stadium locations and venues",

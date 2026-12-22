@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "RN to MD",
@@ -83,11 +83,11 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["PH", "MM", "BD", "TH", "ID"],
     },
     {
-      topic: "mobile habits with spiritual care",
+      topic: "being high",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "DE", "US", "CO"],
+      videoNum: 755,
+      topCountries: ["US", "ZA", "GB", "CA", "PH"],
     },
   ],
   methodologyNote:

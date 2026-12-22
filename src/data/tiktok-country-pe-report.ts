@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const peCountryReport: TikTokCountryReport = {
   country: "Peru",
   countryCode: "PE",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "monogram wallet and handbag styles",
@@ -52,6 +52,15 @@ export const peCountryReport: TikTokCountryReport = {
       topCountries: ["CO", "PE", "MX", "HN", "GT"],
     },
     {
+      topic: "football star highlights and personality moments",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 34,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "AR", "PE"],
+    },
+    {
       topic: "hair styling with clips and scrunchies",
       category: "Fashion",
       subcategory: "Fashion Products",
@@ -61,15 +70,6 @@ export const peCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "ES", "CO", "PE", "VE"],
     },
     {
-      topic: "Contexto del baile viral del demonio africano",
-      category: "Dance",
-      subcategory: "Other Dance Style",
-      growthMultiplier: 25,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "AR", "VE"],
-    },
-    {
       topic: "nacho hat food presentation",
       category: "Fashion",
       subcategory: "Fashion Products",
@@ -77,6 +77,15 @@ export const peCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 144,
       topCountries: ["MX", "PE", "BR", "AR", "CO"],
+    },
+    {
+      topic: "Contexto del baile viral del demonio africano",
+      category: "Dance",
+      subcategory: "Other Dance Style",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "CO", "AR", "VE"],
     },
     {
       topic: "flared jeans styles and outfits",
@@ -95,15 +104,6 @@ export const peCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "PE", "CO", "CL"],
-    },
-    {
-      topic: "quick disney food review ideas",
-      category: "Gourmet",
-      subcategory: "Food Tutorials",
-      growthMultiplier: 18,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BR", "MY", "MX", "ID", "PE"],
     },
   ],
   methodologyNote:

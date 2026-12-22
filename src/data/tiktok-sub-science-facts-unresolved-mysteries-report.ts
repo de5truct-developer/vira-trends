@@ -14,14 +14,14 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "giant ocean animals and creatures",
-      growthMultiplier: 425,
+      growthMultiplier: 197,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "ID", "DE"],
@@ -83,11 +83,11 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "CO", "PE", "MX", "VE"],
     },
     {
-      topic: "mythical sea creatures caught on camera",
+      topic: "spiritual awakening and extrasensory perception techniques",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 498,
-      topCountries: ["US", "GB", "PH", "ZA"],
+      videoNum: null,
+      topCountries: ["US", "PH", "VN", "CA"],
     },
   ],
   methodologyNote:

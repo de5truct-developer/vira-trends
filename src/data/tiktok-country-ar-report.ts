@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -34,15 +34,6 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "CO", "PE", "US"],
     },
     {
-      topic: "graduation video transition tutorials",
-      category: "Education",
-      subcategory: "Campus Life",
-      growthMultiplier: 80,
-      trust: "high",
-      videoNum: 261,
-      topCountries: ["AR", "CO", "PE", "CL", "NI"],
-    },
-    {
       topic: "Testing viral sound cleaning hacks",
       category: "Household",
       subcategory: "Home Life",
@@ -58,7 +49,7 @@ export const arCountryReport: TikTokCountryReport = {
       growthMultiplier: 75,
       trust: "high",
       videoNum: 494,
-      topCountries: ["PK", "ET", "AR", "US"],
+      topCountries: ["PK", "ET", "US", "AR"],
     },
     {
       topic: "before and after speaker sound test",
@@ -79,6 +70,15 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["BR", "MX", "AR", "CL", "PE"],
     },
     {
+      topic: "graduation video transition tutorials",
+      category: "Education",
+      subcategory: "Campus Life",
+      growthMultiplier: 73,
+      trust: "high",
+      videoNum: 261,
+      topCountries: ["AR", "CO", "PE", "CL", "PY"],
+    },
+    {
       topic: "ATM internal structure and components",
       category: "Workplace",
       subcategory: "Other-Workplace",
@@ -97,13 +97,13 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "PE", "CO", "AR", "VE"],
     },
     {
-      topic: "elixir fragrance reviews and recommendations",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 33,
+      topic: "solo dance routines and moves",
+      category: "Dance",
+      subcategory: "Dance Trend",
+      growthMultiplier: 30,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CL", "GB", "AR", "PH"],
+      topCountries: ["ES", "VN", "MX", "AR", "CL"],
     },
   ],
   methodologyNote:

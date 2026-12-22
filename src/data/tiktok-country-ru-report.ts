@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ruCountryReport: TikTokCountryReport = {
   country: "Russia",
   countryCode: "RU",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "explaining diamond dresser use",
@@ -37,7 +37,7 @@ export const ruCountryReport: TikTokCountryReport = {
       topic: "My color combo",
       category: "Personal Interests and Hobbies",
       subcategory: "Art related Interests",
-      growthMultiplier: 86,
+      growthMultiplier: 94,
       trust: "high",
       videoNum: 910,
       topCountries: ["US", "PH", "MX", "CA", "RU"],
@@ -59,6 +59,15 @@ export const ruCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 144,
       topCountries: ["US", "MX", "BR", "AR"],
+    },
+    {
+      topic: "euphoria novel",
+      category: "Culture",
+      subcategory: "Serious Literature",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 818,
+      topCountries: ["RU", "BR", "VN", "SA", "TH"],
     },
     {
       topic: "valley view mall",
@@ -86,15 +95,6 @@ export const ruCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["RU", "UA", "BY", "KZ", "KG"],
-    },
-    {
-      topic: "euphoria novel",
-      category: "Culture",
-      subcategory: "Serious Literature",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 818,
-      topCountries: ["RU", "BR", "VN", "SA", "TH"],
     },
     {
       topic: "theknocker",

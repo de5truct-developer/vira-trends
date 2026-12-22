@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const idCountryReport: TikTokCountryReport = {
   country: "Indonesia",
   countryCode: "ID",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "social media streak flame customization trends",
@@ -21,7 +21,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Offline Catering",
       growthMultiplier: 20860,
       trust: "high",
-      videoNum: 913,
+      videoNum: 918,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -64,7 +64,7 @@ export const idCountryReport: TikTokCountryReport = {
       topic: "Inspirasi gaun dan outfit wanita",
       category: "Fashion",
       subcategory: "Fashion Products",
-      growthMultiplier: 1869,
+      growthMultiplier: 1625,
       trust: "high",
       videoNum: 280,
       topCountries: ["ID", "MY", "EG", "JP"],
@@ -75,7 +75,7 @@ export const idCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Tutorials",
       growthMultiplier: 846,
       trust: "high",
-      videoNum: 839,
+      videoNum: 844,
       topCountries: ["ID", "MY", "PH", "GB", "PL"],
     },
     {

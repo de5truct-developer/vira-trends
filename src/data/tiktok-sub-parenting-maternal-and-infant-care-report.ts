@@ -14,11 +14,18 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "understanding infant communication and language development",
+      growthMultiplier: 1445,
+      trust: "high",
+      videoNum: 378,
+      topCountries: ["PK", "BD", "PH", "NP", "ET"],
+    },
     {
       topic: "Christmas activities and advent for kids",
       growthMultiplier: 516,
@@ -35,7 +42,7 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "baby term meanings and definitions",
-      growthMultiplier: 63,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "ZA", "PH", "CA"],
@@ -82,18 +89,11 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       videoNum: 27301,
       topCountries: ["US", "SA", "ID", "MY"],
     },
-    {
-      topic: "children's videos for kids",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 611,
-      topCountries: ["US", "PK", "ZA", "UG"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Christmas activities and advent for kids",
-    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "understanding infant communication and language development",
+    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
   },
 };

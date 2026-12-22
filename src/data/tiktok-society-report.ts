@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "HurricaneSeason",
@@ -22,6 +22,14 @@ export const societyReport: TikTokReport = {
       trust: "high",
       videoNum: 1015,
       topCountries: ["US", "PH", "GB", "MX"],
+    },
+    {
+      topic: "StopBullying",
+      subcategory: "Society News",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 1114,
+      topCountries: ["ID", "MY", "GB", "PH"],
     },
     {
       topic: "deconstruction",
@@ -68,7 +76,7 @@ export const societyReport: TikTokReport = {
       subcategory: "Society News",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1373,
+      videoNum: 1381,
       topCountries: ["ID", "US", "NG", "PH"],
     },
     {
@@ -86,14 +94,6 @@ export const societyReport: TikTokReport = {
       trust: "high",
       videoNum: 599,
       topCountries: ["ID", "NP", "MY", "KZ", "BY"],
-    },
-    {
-      topic: "LightningStrike",
-      subcategory: "Society News",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 668,
-      topCountries: ["US", "ID", "AU", "ZA"],
     },
   ],
   methodologyNote:

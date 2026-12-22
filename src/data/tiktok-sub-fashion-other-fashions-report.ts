@@ -14,17 +14,17 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "haircuts suited to hair and face types",
       growthMultiplier: 14,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "US", "ID", "AR", "GT"],
+      topCountries: ["MX", "AR", "ID", "EC", "GT"],
     },
     {
       topic: "imagining oneself as a fashion model",

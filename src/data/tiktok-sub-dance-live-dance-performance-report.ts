@@ -14,10 +14,10 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "pop-up live music performances",
@@ -48,6 +48,13 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "GB", "FR", "CA", "ZA"],
     },
     {
+      topic: "teamwork and team performance concepts",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 487,
+      topCountries: ["ID", "PH", "ZA", "TW"],
+    },
+    {
       topic: "kpop school performance",
       growthMultiplier: 2,
       trust: "high",
@@ -55,10 +62,17 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "US", "MY", "MX"],
     },
     {
+      topic: "majorette live",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 350,
+      topCountries: ["PH", "TT", "JM", "CI", "CG"],
+    },
+    {
       topic: "1MILLION dance performance videos",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 196,
+      videoNum: null,
       topCountries: ["US", "PH", "PR", "AS"],
     },
     {
@@ -74,20 +88,6 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 802,
       topCountries: ["ID", "TH", "VN", "MY"],
-    },
-    {
-      topic: "Gabriela dance performance",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 438,
-      topCountries: ["PH", "ZA", "US", "ID"],
-    },
-    {
-      topic: "Omarion dance performances",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "ZA", "NG", "AU"],
     },
   ],
   methodologyNote:

@@ -14,17 +14,24 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "international relations degree information",
-      growthMultiplier: 231,
+      growthMultiplier: 229,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "GB", "KH", "MM", "MY"],
+    },
+    {
+      topic: "ilt 2026 schedule",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "AE", "SA", "GB"],
     },
     {
       topic: "clavicular SAT score meaning",
@@ -32,13 +39,6 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "ID", "AU", "AE"],
-    },
-    {
-      topic: "ilt 2026 schedule",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "AE", "SA", "GB"],
     },
     {
       topic: "exam prediction questions for 2026",
@@ -59,7 +59,7 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       growthMultiplier: 2,
       trust: "high",
       videoNum: 467,
-      topCountries: ["PH", "FR", "MX", "KH", "MM"],
+      topCountries: ["PH", "FR", "KH", "MX", "GE"],
     },
     {
       topic: "accounting exam",
@@ -76,18 +76,18 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["DE", "GB", "PH", "PE", "AT"],
     },
     {
-      topic: "Act test",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 637,
-      topCountries: ["US", "KZ", "ID", "TH", "AE"],
-    },
-    {
       topic: "SAT scores and test preparation",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TH", "AE", "EG", "SA"],
+    },
+    {
+      topic: "Act test",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 637,
+      topCountries: ["US", "KZ", "ID", "TH", "AE"],
     },
   ],
   methodologyNote:

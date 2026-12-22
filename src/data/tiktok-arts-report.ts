@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const artsReport: TikTokReport = {
   category: "Arts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "fictional character archetypes and personalities",
@@ -22,6 +22,14 @@ export const artsReport: TikTokReport = {
       trust: "high",
       videoNum: 803,
       topCountries: ["GB", "DE", "BR", "PH", "CA"],
+    },
+    {
+      topic: "Graphic Designing",
+      subcategory: "Design",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 21151,
+      topCountries: ["US", "PK", "NG", "EG", "ID"],
     },
     {
       topic: "trans art core",

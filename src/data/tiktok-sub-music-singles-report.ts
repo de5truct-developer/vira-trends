@@ -14,10 +14,10 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "MoneyMoneyMoney",
@@ -27,13 +27,6 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "VN", "PH", "TH", "MY"],
     },
     {
-      topic: "ItsJustBusiness",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 160,
-      topCountries: ["ID", "JP", "BR", "PH", "MY"],
-    },
-    {
       topic: "LifeIsGreat",
       growthMultiplier: 3,
       trust: "high",
@@ -41,11 +34,18 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "PH", "ZA"],
     },
     {
+      topic: "ItsJustBusiness",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 160,
+      topCountries: ["ID", "JP", "BR", "PH", "MY"],
+    },
+    {
       topic: "hereforyou",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1809,
-      topCountries: ["ID", "NL", "JP", "MY"],
+      topCountries: ["ID", "US", "NL", "JP"],
     },
     {
       topic: "betterinstereo",
@@ -69,6 +69,13 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "BR", "ID", "MX"],
     },
     {
+      topic: "LoveInTheFastLane",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 529,
+      topCountries: ["ID", "TH", "MY", "PH", "VN"],
+    },
+    {
       topic: "StressedOut",
       growthMultiplier: 2,
       trust: "high",
@@ -81,13 +88,6 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 781,
       topCountries: ["BR", "PH", "ID", "TR", "TH"],
-    },
-    {
-      topic: "WakeUpCall",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 537,
-      topCountries: ["US", "PH", "NG", "CA"],
     },
   ],
   methodologyNote:

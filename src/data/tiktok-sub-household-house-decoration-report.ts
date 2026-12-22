@@ -14,10 +14,10 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "swimming pool attractions and viral clips",
@@ -27,18 +27,18 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "ZA", "NG"],
     },
     {
-      topic: "window curtain product options",
-      growthMultiplier: 1413,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "PH", "MY"],
-    },
-    {
       topic: "faux plant decor",
       growthMultiplier: 897,
       trust: "high",
       videoNum: 902,
       topCountries: ["US", "PH", "MY", "NG", "SG"],
+    },
+    {
+      topic: "window curtain product options",
+      growthMultiplier: 703,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "MX", "PH", "MY"],
     },
     {
       topic: "romantic bedroom styling for couples",
@@ -69,13 +69,6 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "MX", "PR"],
     },
     {
-      topic: "living room carpets and rugs",
-      growthMultiplier: 318,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MY", "GB", "DE", "SG"],
-    },
-    {
       topic: "IKEA kitchen design and accessories",
       growthMultiplier: 309,
       trust: "high",
@@ -84,10 +77,17 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "chandelier christmas tree",
-      growthMultiplier: 308,
+      growthMultiplier: 303,
       trust: "high",
       videoNum: 788,
       topCountries: ["GB", "PH", "DE", "SE", "NL"],
+    },
+    {
+      topic: "living room carpets and rugs",
+      growthMultiplier: 280,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "GB", "DE", "SG"],
     },
   ],
   methodologyNote:

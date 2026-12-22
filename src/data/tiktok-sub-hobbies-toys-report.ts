@@ -14,10 +14,10 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "soap squishy videos and products",
@@ -30,22 +30,15 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       topic: "soaked soap squishy",
       growthMultiplier: 3058,
       trust: "high",
-      videoNum: 1129,
+      videoNum: 1130,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
       topic: "crunchy soap squishies and squeezing videos",
-      growthMultiplier: 3058,
+      growthMultiplier: 3057,
       trust: "high",
       videoNum: 449,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
-    },
-    {
-      topic: "pink lamborghini toy car",
-      growthMultiplier: 1200,
-      trust: "high",
-      videoNum: 873,
-      topCountries: ["US", "ID", "PH", "MY"],
     },
     {
       topic: "Christmas gifts and advent calendar unboxings",
@@ -88,6 +81,13 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "GB", "PH", "MX"],
+    },
+    {
+      topic: "character dolls and doll collections",
+      growthMultiplier: 338,
+      trust: "high",
+      videoNum: 449,
+      topCountries: ["US", "ID", "PH", "GB", "MY"],
     },
   ],
   methodologyNote:

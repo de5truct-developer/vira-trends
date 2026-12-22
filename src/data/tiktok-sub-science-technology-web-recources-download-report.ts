@@ -14,16 +14,16 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "banner background design inspiration",
       growthMultiplier: 3810,
       trust: "high",
-      videoNum: null,
+      videoNum: 1070,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {
@@ -51,7 +51,7 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       topic: "live photo images and wallpapers",
       growthMultiplier: 357,
       trust: "high",
-      videoNum: 643,
+      videoNum: 650,
       topCountries: ["PH", "MM", "KH", "DE", "BR"],
     },
     {

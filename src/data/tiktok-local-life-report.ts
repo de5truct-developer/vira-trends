@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "personal gym and physique branding",
@@ -34,15 +34,23 @@ export const localLifeReport: TikTokReport = {
     {
       topic: "imara mall christmas decorations",
       subcategory: "Leisure and Entertainment",
-      growthMultiplier: 995,
+      growthMultiplier: 1017,
       trust: "high",
       videoNum: 497,
       topCountries: ["KE", "SA", "QA", "AE"],
     },
     {
+      topic: "luxury convenience store concept and origins",
+      subcategory: "Shopping",
+      growthMultiplier: 975,
+      trust: "high",
+      videoNum: 265,
+      topCountries: ["US", "GB", "DE", "NL", "SE"],
+    },
+    {
       topic: "cybertruck mansion vip",
       subcategory: "Leisure and Entertainment",
-      growthMultiplier: 788,
+      growthMultiplier: 955,
       trust: "high",
       videoNum: 691,
       topCountries: ["US", "MX", "PR", "GT"],
@@ -54,14 +62,6 @@ export const localLifeReport: TikTokReport = {
       trust: "high",
       videoNum: 233,
       topCountries: ["VE", "CO", "MX", "EC"],
-    },
-    {
-      topic: "luxury convenience store concept and origins",
-      subcategory: "Shopping",
-      growthMultiplier: 595,
-      trust: "high",
-      videoNum: 265,
-      topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
       topic: "luxury bodegas and upscale convenience stores",

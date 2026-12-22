@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "cosplay characters",
@@ -46,6 +46,13 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "PH", "MX"],
+    },
+    {
+      topic: "Cosplay tiktok",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 27806,
+      topCountries: ["PH", "ID", "MX", "CA", "AU"],
     },
     {
       topic: "coplay",
@@ -81,13 +88,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 757,
       topCountries: ["US", "ID", "PH", "BR", "MX"],
-    },
-    {
-      topic: "cipher cosplay",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 617,
-      topCountries: ["ID", "PH", "TH", "VN", "MY"],
     },
   ],
   methodologyNote:

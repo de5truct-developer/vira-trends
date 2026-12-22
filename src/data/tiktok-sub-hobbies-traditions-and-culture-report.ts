@@ -14,14 +14,14 @@ export const hobbiesTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Advent calendar shopping and unboxing inspiration",
-      growthMultiplier: 284,
+      growthMultiplier: 267,
       trust: "high",
       videoNum: 249,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
@@ -46,6 +46,13 @@ export const hobbiesTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "AU", "CA", "PH"],
+    },
+    {
+      topic: "Christmas gifts and festive treats",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "AU", "CA", "GB"],
     },
     {
       topic: "homemade Christmas treats and decorations",

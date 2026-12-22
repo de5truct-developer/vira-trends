@@ -14,14 +14,14 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "school excursion packing checklists",
-      growthMultiplier: 43,
+      growthMultiplier: 48,
       trust: "high",
       videoNum: 328,
       topCountries: ["PH", "ID", "US", "AE"],
@@ -30,7 +30,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topic: "Scout activity and chant ideas",
       growthMultiplier: 30,
       trust: "high",
-      videoNum: 463,
+      videoNum: 136,
       topCountries: ["PH", "FR", "ID", "MY", "TR"],
     },
     {
@@ -69,18 +69,18 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "MM", "IQ", "ID"],
     },
     {
-      topic: "pack for school camp",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["AU", "NZ", "ZA", "ID"],
-    },
-    {
       topic: "summer camp programs and events",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1123,
       topCountries: ["MX", "CA", "AU", "AR", "PE"],
+    },
+    {
+      topic: "pack for school camp",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["AU", "NZ", "ZA", "ID"],
     },
     {
       topic: "nysc camp essentials i wish i packed",

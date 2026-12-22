@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const dzCountryReport: TikTokCountryReport = {
   country: "Algeria",
   countryCode: "DZ",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Saudi football stadium information",
@@ -31,16 +31,7 @@ export const dzCountryReport: TikTokCountryReport = {
       growthMultiplier: 9,
       trust: "high",
       videoNum: 1148,
-      topCountries: ["DE", "CO", "AT", "DZ", "CH"],
-    },
-    {
-      topic: "3 Bond hair styling product",
-      category: "Education",
-      subcategory: "School Education",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["DZ", "MA", "TN", "BR"],
+      topCountries: ["DE", "CO", "DZ", "AT", "US"],
     },
     {
       topic: "كوتي كوتي ايس كريم",
@@ -50,6 +41,15 @@ export const dzCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1124,
       topCountries: ["IQ", "EG", "SA", "DZ"],
+    },
+    {
+      topic: "3 Bond hair styling product",
+      category: "Education",
+      subcategory: "School Education",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["DZ", "MA", "TN", "BR"],
     },
     {
       topic: "Nostalgic cheer decor with flowers",
@@ -68,6 +68,15 @@ export const dzCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ZA", "DZ", "ET", "MA", "EG"],
+    },
+    {
+      topic: "classic and elegant menswear inspiration",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 535,
+      topCountries: ["DZ", "SO", "MA", "TN", "EG"],
     },
     {
       topic: "How i test perfume longevity",
@@ -95,15 +104,6 @@ export const dzCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 2351,
       topCountries: ["IQ", "EG", "LY", "SA", "DZ"],
-    },
-    {
-      topic: "Easy speaking practice for learners",
-      category: "Education",
-      subcategory: "Language Learning",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 374,
-      topCountries: ["DZ", "SA", "VN", "MA"],
     },
   ],
   methodologyNote:

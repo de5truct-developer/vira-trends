@@ -14,14 +14,14 @@ export const hobbiesBoardAndChessCardGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "king mechanics in strategy board games",
-      growthMultiplier: 1225,
+      growthMultiplier: 1254,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "GB", "CA"],

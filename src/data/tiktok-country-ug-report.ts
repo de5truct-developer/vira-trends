@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ugCountryReport: TikTokCountryReport = {
   country: "Uganda",
   countryCode: "UG",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "creator analytics for viral growth",
@@ -25,15 +25,6 @@ export const ugCountryReport: TikTokCountryReport = {
       topCountries: ["UG", "PK", "NG", "NP", "ID"],
     },
     {
-      topic: "beggar part 2 continue",
-      category: "TikTok's Featured Content",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 810,
-      topCountries: ["NG", "KE", "GH", "UG"],
-    },
-    {
       topic: "chess content creation ideas",
       category: "Personal Interests and Hobbies",
       subcategory: "Board and Chess/Card Games",
@@ -41,6 +32,15 @@ export const ugCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
+    },
+    {
+      topic: "beggar part 2 continue",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: 810,
+      topCountries: ["NG", "KE", "GH", "UG"],
     },
     {
       topic: "Office outfits with statement accessories",
@@ -61,12 +61,21 @@ export const ugCountryReport: TikTokCountryReport = {
       topCountries: ["ZA", "JM", "UG", "GH"],
     },
     {
+      topic: "speakercleaner10000000000hzandroid",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 531,
+      topCountries: ["UG", "TZ", "KZ", "ET"],
+    },
+    {
       topic: "viratiktiktok",
       category: "TikTok's Featured Content",
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 1327941,
+      videoNum: 1329028,
       topCountries: ["TR", "ID", "MM", "UG"],
     },
     {
@@ -75,7 +84,7 @@ export const ugCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 115423,
+      videoNum: 114613,
       topCountries: ["NG", "KE", "UG", "GH"],
     },
     {
@@ -95,15 +104,6 @@ export const ugCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "KE", "UG", "GH"],
-    },
-    {
-      topic: "Period care items worth keeping at home",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NG", "KE", "UG", "ZA", "SO"],
     },
   ],
   methodologyNote:

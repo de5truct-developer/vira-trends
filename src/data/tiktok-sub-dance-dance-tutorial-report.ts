@@ -14,10 +14,10 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "freestyle rap performance tutorials",
@@ -62,13 +62,6 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "US", "TR", "ID"],
     },
     {
-      topic: "easy solo dances to learn",
-      growthMultiplier: 77,
-      trust: "high",
-      videoNum: 362,
-      topCountries: ["US", "GB", "CA", "AU", "ZA"],
-    },
-    {
       topic: "martial arts dance choreography",
       growthMultiplier: 72,
       trust: "high",
@@ -88,6 +81,13 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "MY", "CA", "AU"],
+    },
+    {
+      topic: "Barbie tutorials and DIY ideas",
+      growthMultiplier: 61,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "GB", "JM", "CA", "AU"],
     },
   ],
   methodologyNote:

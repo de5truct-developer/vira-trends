@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const phCountryReport: TikTokCountryReport = {
   country: "Philippines",
   countryCode: "PH",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "sir is this your car chinese man",
@@ -91,7 +91,7 @@ export const phCountryReport: TikTokCountryReport = {
       topic: "glam no makeup makeup looks",
       category: "Fashion",
       subcategory: "Fashion News",
-      growthMultiplier: 612,
+      growthMultiplier: 568,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "CA", "AE", "JP"],
@@ -102,7 +102,7 @@ export const phCountryReport: TikTokCountryReport = {
       subcategory: "Astronomy Knowledge",
       growthMultiplier: 469,
       trust: "high",
-      videoNum: 967,
+      videoNum: 973,
       topCountries: ["US", "PH", "GB", "ID", "MY"],
     },
   ],

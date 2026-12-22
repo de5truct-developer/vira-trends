@@ -14,11 +14,18 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "climbing on steep alpine terrain",
+      growthMultiplier: 5756,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "ID"],
+    },
     {
       topic: "Chicago parks and visitor attractions",
       growthMultiplier: 3106,
@@ -37,12 +44,12 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       topic: "Disney parks attractions hotels shopping",
       growthMultiplier: 1021,
       trust: "high",
-      videoNum: null,
+      videoNum: 156,
       topCountries: ["US", "PR", "ID", "PH", "CA"],
     },
     {
       topic: "bridge landmarks and structures",
-      growthMultiplier: 1020,
+      growthMultiplier: 1019,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "PT", "RO"],
@@ -82,18 +89,11 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "MX", "ID", "AU"],
     },
-    {
-      topic: "Disney park comparisons",
-      growthMultiplier: 478,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "FR", "GB", "ES", "NL"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Chicago parks and visitor attractions",
-    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
+    topic: "climbing on steep alpine terrain",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

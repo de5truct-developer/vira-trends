@@ -14,10 +14,10 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "sticker banner editing tutorials",
@@ -53,6 +53,13 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MX", "ID", "MY"],
+    },
+    {
+      topic: "parrot and bird video compilations",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PK", "MY", "EG"],
     },
     {
       topic: "basketball themed stickers and decals",

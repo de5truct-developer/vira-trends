@@ -14,17 +14,17 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "nfr2026",
-      growthMultiplier: 8,
+      growthMultiplier: 11,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "ZA", "MX"],
+      topCountries: ["CA", "AU", "ZA", "MX", "BR"],
     },
     {
       topic: "2000s ads",
@@ -83,11 +83,11 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       topCountries: ["PH", "MY", "ID", "SG", "NP"],
     },
     {
-      topic: "actions and stuff etiquetas",
+      topic: "American pickpocket",
       growthMultiplier: 0,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "AR", "BR", "GT"],
+      topCountries: ["US", "IT", "GB", "DE", "PH"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "DIY project tutorial parts",
@@ -32,6 +32,13 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PK", "BD", "ID"],
+    },
+    {
+      topic: "chocolate themed slime creations",
+      growthMultiplier: 366,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA", "MY"],
     },
     {
       topic: "DIY craft and handmade ideas",
@@ -65,8 +72,15 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topic: "step-by-step DIY craft projects",
       growthMultiplier: 168,
       trust: "high",
-      videoNum: 334,
+      videoNum: 397,
       topCountries: ["US", "PK", "BD", "ID"],
+    },
+    {
+      topic: "digital and paper sticker creation tutorials",
+      growthMultiplier: 146,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "MX", "ID", "MY"],
     },
     {
       topic: "birthday letter and card ideas",
@@ -74,20 +88,6 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "PE", "CO", "EC", "VE"],
-    },
-    {
-      topic: "digital and paper sticker creation tutorials",
-      growthMultiplier: 132,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "MX", "ID", "MY"],
-    },
-    {
-      topic: "decorative paper craft techniques",
-      growthMultiplier: 129,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "US", "CA", "GB"],
     },
   ],
   methodologyNote:

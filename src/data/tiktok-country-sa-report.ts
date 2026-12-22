@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const saCountryReport: TikTokCountryReport = {
   country: "Saudi Arabia",
   countryCode: "SA",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -30,7 +30,7 @@ export const saCountryReport: TikTokCountryReport = {
       subcategory: "Films and TVs",
       growthMultiplier: 84,
       trust: "high",
-      videoNum: 808,
+      videoNum: 848,
       topCountries: ["ID", "MY", "VN", "SA", "PH"],
     },
     {
@@ -50,6 +50,15 @@ export const saCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "SA", "DE", "FR"],
+    },
+    {
+      topic: "Scenic dining venues in Riyadh",
+      category: "Tourism",
+      subcategory: "Tourism Sites",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "KW", "AE", "IQ"],
     },
     {
       topic: "cities in saudi arabia",
@@ -95,15 +104,6 @@ export const saCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1109,
       topCountries: ["SA", "IQ", "PK", "MX", "BR"],
-    },
-    {
-      topic: "Diamond ring cuts, settings and carat sizes",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "SA", "EG", "DZ"],
     },
   ],
   methodologyNote:

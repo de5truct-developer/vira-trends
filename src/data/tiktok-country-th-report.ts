@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "travel packing and bag essentials",
@@ -79,15 +79,6 @@ export const thCountryReport: TikTokCountryReport = {
       topCountries: ["TH", "ID", "PH", "BR"],
     },
     {
-      topic: "Turn leftovers into dinner fast",
-      category: "Gourmet",
-      subcategory: "Food Tutorials",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "TH", "MY", "NG"],
-    },
-    {
       topic: "no make up vs make up",
       category: "Fashion",
       subcategory: "Fashion Tutorials",
@@ -103,7 +94,16 @@ export const thCountryReport: TikTokCountryReport = {
       growthMultiplier: 12,
       trust: "high",
       videoNum: null,
-      topCountries: ["TH", "LA", "KR", "MY"],
+      topCountries: ["TH", "LA", "MM", "KR"],
+    },
+    {
+      topic: "Yamal dance",
+      category: "Dance",
+      subcategory: "Dance Trend",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 1063,
+      topCountries: ["ID", "MY", "TH", "PH", "VN"],
     },
   ],
   methodologyNote:

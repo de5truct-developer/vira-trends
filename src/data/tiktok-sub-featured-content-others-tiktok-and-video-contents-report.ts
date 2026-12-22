@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "discovering symbolic soul colors by birth month",
@@ -35,7 +35,7 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
     },
     {
       topic: "bag contents and essentials videos",
-      growthMultiplier: 1255,
+      growthMultiplier: 1276,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "JP", "ID", "TH", "PH"],

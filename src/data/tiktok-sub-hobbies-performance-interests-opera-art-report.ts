@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Kawasaki Ninja motorcycle colors and parts",
@@ -48,6 +48,13 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["ZA", "US", "ID", "PH", "TH"],
     },
     {
+      topic: "card tricks tutorials magic",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "ID", "GE", "ZA"],
+    },
+    {
       topic: "levitation flying tutorial",
       growthMultiplier: 1,
       trust: "high",
@@ -76,18 +83,11 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       topCountries: ["PH", "MX", "AU", "CA"],
     },
     {
-      topic: "kid magic trick scene",
+      topic: "failed magic tricks and mishaps",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US"],
-    },
-    {
-      topic: "magic is real",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 990,
-      topCountries: ["US", "PH", "CA", "ZA", "MX"],
+      topCountries: ["MY", "ID", "PH", "TH"],
     },
   ],
   methodologyNote:

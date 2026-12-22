@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -26,7 +26,7 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "savannah chrisley and jason galanis",
       subcategory: "Celebrity Entertainment",
-      growthMultiplier: 1008,
+      growthMultiplier: 1005,
       trust: "high",
       videoNum: 539,
       topCountries: ["US", "CA", "AU", "ZA", "NZ"],
@@ -44,7 +44,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 797,
       trust: "high",
-      videoNum: 17209,
+      videoNum: 17334,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {

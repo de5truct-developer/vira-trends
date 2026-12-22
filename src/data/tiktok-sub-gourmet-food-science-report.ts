@@ -14,10 +14,10 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "dietary sources of fiber",
@@ -55,6 +55,13 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "CA", "ZA"],
     },
     {
+      topic: "selfish behavior and personality traits",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: 277,
+      topCountries: ["US", "PH", "CA", "AU", "PR"],
+    },
+    {
       topic: "health benefits of different tea varieties",
       growthMultiplier: 7,
       trust: "high",
@@ -72,7 +79,7 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topic: "dry ice and freeze drying",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
+      videoNum: 592,
       topCountries: ["US", "PH", "MY", "ID", "ZA"],
     },
     {
@@ -81,13 +88,6 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 564,
       topCountries: ["US", "PH", "MY", "ID", "ZA"],
-    },
-    {
-      topic: "golden milk benefits",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 543,
-      topCountries: ["ET", "ZA", "SO", "KE", "SE"],
     },
   ],
   methodologyNote:

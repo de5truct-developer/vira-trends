@@ -14,10 +14,10 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Latest male celebrity hairstyles",
@@ -28,14 +28,14 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Celebrity nightgown fashion",
-      growthMultiplier: 778,
+      growthMultiplier: 879,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "NZ", "GB", "IE"],
+      topCountries: ["US", "ZA", "NZ", "IE", "CH"],
     },
     {
       topic: "glam no makeup makeup looks",
-      growthMultiplier: 635,
+      growthMultiplier: 589,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "CA", "AE", "JP"],
@@ -46,6 +46,13 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 778,
       topCountries: ["US", "PH", "DE", "ES", "SE"],
+    },
+    {
+      topic: "2026 fashion and media trends",
+      growthMultiplier: 162,
+      trust: "high",
+      videoNum: 550,
+      topCountries: ["TR", "MX", "US", "RU"],
     },
     {
       topic: "Celebrity and personal style outfit inspiration",
@@ -81,13 +88,6 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 406,
       topCountries: ["US", "GB", "CA", "PH", "PL"],
-    },
-    {
-      topic: "wyatt callow outfit",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "AU", "CA"],
     },
   ],
   methodologyNote:

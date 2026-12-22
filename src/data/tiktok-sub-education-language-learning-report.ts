@@ -14,10 +14,10 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "speaking people's language",
@@ -34,11 +34,11 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "AR", "CO", "PE", "CL"],
     },
     {
-      topic: "Sign language video resources",
-      growthMultiplier: 665,
+      topic: "Burmese language serialized movie recaps",
+      growthMultiplier: 493,
       trust: "high",
-      videoNum: 1062,
-      topCountries: ["US", "CA", "MX", "AU"],
+      videoNum: null,
+      topCountries: ["MM", "TH", "JP", "MY"],
     },
     {
       topic: "French conversation and speaking examples",
@@ -46,13 +46,6 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY", "SA"],
-    },
-    {
-      topic: "Burmese language serialized movie recaps",
-      growthMultiplier: 428,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MM", "TH", "JP", "MY"],
     },
     {
       topic: "inspirational reflections on life and love",
@@ -63,7 +56,7 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Burmese language movie recap series",
-      growthMultiplier: 289,
+      growthMultiplier: 329,
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "TH", "JP", "MY"],
@@ -74,6 +67,13 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 300,
       topCountries: ["US", "PH", "CA", "ID", "MY"],
+    },
+    {
+      topic: "definitions of unfamiliar medical conditions",
+      growthMultiplier: 252,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "CO", "AU", "PH"],
     },
     {
       topic: "Mayadere character archetype explained",

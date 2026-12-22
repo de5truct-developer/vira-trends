@@ -14,10 +14,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "exam results reaction moments",
@@ -51,7 +51,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topic: "homework motivation and encouragement",
       growthMultiplier: 43,
       trust: "high",
-      videoNum: null,
+      videoNum: 945,
       topCountries: ["GB", "CA", "MX", "MN", "IE"],
     },
     {
@@ -70,7 +70,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "At-home abdominal training routines",
-      growthMultiplier: 25,
+      growthMultiplier: 27,
       trust: "high",
       videoNum: null,
       topCountries: ["EG", "SA", "LY", "AE"],
@@ -87,7 +87,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 17,
       trust: "high",
       videoNum: 1244,
-      topCountries: ["PH", "MY", "ID", "GB"],
+      topCountries: ["US", "PH", "MY", "ID"],
     },
   ],
   methodologyNote:

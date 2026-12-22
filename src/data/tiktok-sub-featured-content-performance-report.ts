@@ -14,10 +14,10 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "funny viral meme clips",
@@ -42,17 +42,17 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "ComedyVideos",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
-      videoNum: 22098,
-      topCountries: ["PK", "BD", "ID", "MM"],
+      videoNum: 24443,
+      topCountries: ["PK", "ID", "BD", "MM"],
     },
     {
       topic: "most funny pranks of all time",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1067,
-      topCountries: ["ZA", "KE", "PK", "NG"],
+      topCountries: ["ZA", "US", "KE", "NG"],
     },
     {
       topic: "funny video part and 2 and 3 and 4",

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const educationReport: TikTokReport = {
   category: "Education",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "elementary schools and classroom activities",
@@ -28,7 +28,7 @@ export const educationReport: TikTokReport = {
       subcategory: "School Education",
       growthMultiplier: 1147,
       trust: "high",
-      videoNum: 658,
+      videoNum: 664,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
@@ -38,14 +38,6 @@ export const educationReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "NG", "PK"],
-    },
-    {
-      topic: "Student life and imagery in France",
-      subcategory: "Campus Life",
-      growthMultiplier: 894,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "RS", "SO"],
     },
     {
       topic: "speaking people\\'s language",
@@ -88,12 +80,20 @@ export const educationReport: TikTokReport = {
       topCountries: ["US", "CA", "AU", "RS", "PH"],
     },
     {
-      topic: "Sign language video resources",
-      subcategory: "Language Learning",
-      growthMultiplier: 665,
+      topic: "Student life and imagery in France",
+      subcategory: "Campus Life",
+      growthMultiplier: 674,
       trust: "high",
-      videoNum: 1062,
-      topCountries: ["US", "CA", "MX", "AU"],
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "RS", "SO"],
+    },
+    {
+      topic: "Sandy elementary school information",
+      subcategory: "School Education",
+      growthMultiplier: 674,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "AU", "PH", "CA"],
     },
   ],
   methodologyNote:

@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const clCountryReport: TikTokCountryReport = {
   country: "Chile",
   countryCode: "CL",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "elixir fragrance reviews and recommendations",
       category: "Fashion",
       subcategory: "Fashion Products",
-      growthMultiplier: 21,
+      growthMultiplier: 20,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CL", "GB", "AR", "PH"],
@@ -34,15 +34,6 @@ export const clCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "CO", "EC", "CL"],
     },
     {
-      topic: "regional Mexican accents by state",
-      category: "Education",
-      subcategory: "Language Learning",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "AR", "CO", "PE", "CL"],
-    },
-    {
       topic: "winter holiday gift wishlist ideas",
       category: "Personal Interests and Hobbies",
       subcategory: "Other Hobbies",
@@ -52,6 +43,15 @@ export const clCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "CL", "AR", "CO"],
     },
     {
+      topic: "regional Mexican accents by state",
+      category: "Education",
+      subcategory: "Language Learning",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
+    },
+    {
       topic: "massage techniques for wellness and pain relief",
       category: "Healthcare",
       subcategory: "Pan-health",
@@ -59,6 +59,15 @@ export const clCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "PE", "CO", "CL"],
+    },
+    {
+      topic: "football superstar highlights and fan merchandise",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "GT", "CL", "CO"],
     },
     {
       topic: "Vehicle brand representation in open-world games",
@@ -95,15 +104,6 @@ export const clCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 494,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
-    },
-    {
-      topic: "name and brand pronunciation guides",
-      category: "Education",
-      subcategory: "Language Learning",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 795,
-      topCountries: ["MX", "CL", "CO", "GT", "EC"],
     },
   ],
   methodologyNote:

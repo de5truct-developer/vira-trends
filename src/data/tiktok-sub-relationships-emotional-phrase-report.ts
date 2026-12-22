@@ -14,10 +14,10 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "i am not nice",
@@ -27,11 +27,25 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "GB", "MY", "SA", "NL"],
     },
     {
+      topic: "serialized life reflection stories",
+      growthMultiplier: 286,
+      trust: "high",
+      videoNum: 914,
+      topCountries: ["MX", "VE", "PE", "CO", "GT"],
+    },
+    {
+      topic: "happy sabbath quotes",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 538,
+      topCountries: ["JM", "KE", "ZA", "PH"],
+    },
+    {
       topic: "Positive Thinking Motivation",
-      growthMultiplier: 14,
+      growthMultiplier: 13,
       trust: "high",
       videoNum: 7587,
-      topCountries: ["US", "NP", "TR", "MX", "DE"],
+      topCountries: ["US", "NP", "TR", "MX", "ID"],
     },
     {
       topic: "self prioritization and personal growth",
@@ -55,13 +69,6 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topCountries: ["NG", "ZA", "GH", "KE", "PH"],
     },
     {
-      topic: "happy sabbath quotes",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 538,
-      topCountries: ["JM", "KE", "ZA", "PH"],
-    },
-    {
       topic: "self love and personal growth motivation",
       growthMultiplier: 6,
       trust: "high",
@@ -81,13 +88,6 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 43253,
       topCountries: ["US", "ZA", "NG", "CA", "KE"],
-    },
-    {
-      topic: "monthsary message for gf",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 382,
-      topCountries: ["PH", "BT", "SA", "JP"],
     },
   ],
   methodologyNote:

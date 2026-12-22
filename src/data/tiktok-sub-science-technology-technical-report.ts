@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "jet ski riding and watercraft types",
@@ -55,18 +55,18 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "PE", "BR", "CL"],
     },
     {
+      topic: "real diamond light test",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "PH", "CA", "NG"],
+    },
+    {
       topic: "innovative tech gadgets and product discovery",
       growthMultiplier: 5,
       trust: "high",
       videoNum: 4652,
       topCountries: ["US", "BD", "PK", "PH"],
-    },
-    {
-      topic: "real diamond light test",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "PH", "CA", "NG"],
     },
     {
       topic: "AI portrait generation in traditional clothing",

@@ -14,10 +14,10 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "train the algorithm with tako",
@@ -69,13 +69,6 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "ET", "QA", "JP", "SA"],
     },
     {
-      topic: "understand trends with tako",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 414281,
-      topCountries: ["PK", "BD", "MM", "MY", "NP"],
-    },
-    {
       topic: "rolo picture museum",
       growthMultiplier: 1,
       trust: "high",
@@ -88,6 +81,13 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 945,
       topCountries: ["US", "PK"],
+    },
+    {
+      topic: "How to do I love pretty with a passion",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 1192,
+      topCountries: ["US"],
     },
   ],
   methodologyNote:

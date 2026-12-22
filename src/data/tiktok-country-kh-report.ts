@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const khCountryReport: TikTokCountryReport = {
   country: "Cambodia",
   countryCode: "KH",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
-    {
-      topic: "Jobs that shaped my work journey",
-      category: "Workplace",
-      subcategory: "Working Industry Market",
-      growthMultiplier: 76,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["DE", "KH", "VN", "ID", "TH"],
-    },
     {
       topic: "career aspirations and occupational preferences",
       category: "Workplace",
@@ -39,7 +30,7 @@ export const khCountryReport: TikTokCountryReport = {
       subcategory: "Other-Workplace",
       growthMultiplier: 73,
       trust: "high",
-      videoNum: 1088,
+      videoNum: 1125,
       topCountries: ["DE", "KH", "VN", "ID", "MY"],
     },
     {
@@ -79,6 +70,15 @@ export const khCountryReport: TikTokCountryReport = {
       topCountries: ["DE", "KH", "VN", "ID", "GB"],
     },
     {
+      topic: "Jobs that shaped my work journey",
+      category: "Workplace",
+      subcategory: "Working Industry Market",
+      growthMultiplier: 73,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["KH", "DE", "VN", "TR", "GB"],
+    },
+    {
       topic: "dream jobs and ideal career paths",
       category: "Workplace",
       subcategory: "Other-Workplace",
@@ -97,19 +97,19 @@ export const khCountryReport: TikTokCountryReport = {
       topCountries: ["KH", "DE", "VN", "ID", "GB"],
     },
     {
-      topic: "konten rutinitas dan pengalaman kerja",
+      topic: "job type and career fit",
       category: "Workplace",
       subcategory: "Other-Workplace",
       growthMultiplier: 73,
       trust: "high",
-      videoNum: null,
+      videoNum: 1197,
       topCountries: ["KH", "DE", "VN", "GB", "ID"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Jobs that shaped my work journey",
+    topic: "career aspirations and occupational preferences",
     audience: "unknown 18-24, Cambodia (dominant segment, snapshot at collection date)",
   },
 };

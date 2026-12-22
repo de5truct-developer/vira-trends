@@ -14,10 +14,10 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "winning product selection for ecommerce",
@@ -27,8 +27,15 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MY", "ID", "ZA", "NG", "PK"],
     },
     {
+      topic: "coloring book business",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 1031,
+      topCountries: ["ZA", "PH", "CA", "NG", "JM"],
+    },
+    {
       topic: "small business advertising",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 8002,
       topCountries: ["ZA", "US", "NG", "BW", "UG"],
@@ -58,7 +65,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "tshirt business",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 9091,
+      videoNum: 9138,
       topCountries: ["US", "PH", "NG", "LK", "ZA"],
     },
     {
@@ -69,13 +76,6 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["TH", "LA", "MM", "MY"],
     },
     {
-      topic: "Small business owner",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 51263,
-      topCountries: ["US", "NG", "PH", "CA", "ZA"],
-    },
-    {
       topic: "small business ownership coaching",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +83,11 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "PH", "CA", "ZA"],
     },
     {
-      topic: "Printers and ideas for printing businesses",
+      topic: "Small business owner",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ZA", "MY", "PK"],
+      videoNum: 51263,
+      topCountries: ["US", "NG", "PH", "CA", "ZA"],
     },
   ],
   methodologyNote:

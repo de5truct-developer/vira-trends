@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const gourmetReport: TikTokReport = {
   category: "Gourmet",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "social media streak flame customization trends",
       subcategory: "Offline Catering",
       growthMultiplier: 23399,
       trust: "high",
-      videoNum: 913,
+      videoNum: 918,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -42,7 +42,7 @@ export const gourmetReport: TikTokReport = {
     {
       topic: "viral fire steak social media trend",
       subcategory: "Food Tutorials",
-      growthMultiplier: 4400,
+      growthMultiplier: 4401,
       trust: "high",
       videoNum: 797,
       topCountries: ["ID", "MY", "TL", "TW"],
@@ -56,20 +56,20 @@ export const gourmetReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "PL", "NL"],
     },
     {
+      topic: "Fried food and fajita mukbang videos",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 2879,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "NL", "SE"],
+    },
+    {
       topic: "chocolate drinks and dessert recipes",
       subcategory: "Food Tutorials",
       growthMultiplier: 2665,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "PE", "CL"],
-    },
-    {
-      topic: "Fried food and fajita mukbang videos",
-      subcategory: "Food Tutorials",
-      growthMultiplier: 2413,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
       topic: "multi-part food challenge videos",

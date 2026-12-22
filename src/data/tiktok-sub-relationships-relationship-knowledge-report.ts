@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "family conflicts during Thanksgiving gatherings",
@@ -31,7 +31,7 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       growthMultiplier: 42,
       trust: "high",
       videoNum: 442,
-      topCountries: ["MX", "AR", "PE", "PH", "CO"],
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
     {
       topic: "significado y ejemplos de red flags",

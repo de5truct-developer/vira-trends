@@ -14,10 +14,10 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Oreo cookie snack trends",
@@ -70,10 +70,17 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Christmas candy gift bag ideas",
-      growthMultiplier: 56,
+      growthMultiplier: 61,
       trust: "high",
       videoNum: 457,
       topCountries: ["US", "PH", "TT", "CA"],
+    },
+    {
+      topic: "horror character and actor comparisons",
+      growthMultiplier: 49,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "PH", "CA", "AU"],
     },
     {
       topic: "horror character casting and portrayals",
@@ -81,13 +88,6 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "PH", "CA", "AU"],
-    },
-    {
-      topic: "original content from social media creators",
-      growthMultiplier: 44,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "MX", "BR", "MY"],
     },
   ],
   methodologyNote:

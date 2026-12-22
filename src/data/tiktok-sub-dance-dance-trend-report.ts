@@ -14,16 +14,16 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "viral hand gesture dance choreography",
       growthMultiplier: 1565,
       trust: "high",
-      videoNum: 421,
+      videoNum: 485,
       topCountries: ["US", "PH", "MM", "CA"],
     },
     {
@@ -65,7 +65,7 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topic: "Dance 2026 Trend",
       growthMultiplier: 465,
       trust: "high",
-      videoNum: 933,
+      videoNum: 946,
       topCountries: ["ID", "PH", "US", "BR"],
     },
     {
@@ -76,18 +76,18 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "AR", "PE", "CO", "EC"],
     },
     {
-      topic: "2020 Jeep Renegade model information",
-      growthMultiplier: 381,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "MX", "AU", "CA"],
-    },
-    {
       topic: "Renault vehicle models and pickups",
       growthMultiplier: 381,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "BR", "PR", "MX"],
+    },
+    {
+      topic: "2020 Jeep Renegade model information",
+      growthMultiplier: 381,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "MX", "AU", "CA"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "finding celebrity and character lookalikes",
@@ -26,7 +26,7 @@ export const featuredContentReport: TikTokReport = {
     {
       topic: "sir is this your car chinese man",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 9496,
+      growthMultiplier: 8846,
       trust: "high",
       videoNum: 1800,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
@@ -40,6 +40,14 @@ export const featuredContentReport: TikTokReport = {
       topCountries: ["US", "GB", "PR", "GU"],
     },
     {
+      topic: "personal identity through color symbolism",
+      subcategory: "Trends/Challenges",
+      growthMultiplier: 7644,
+      trust: "high",
+      videoNum: 13094,
+      topCountries: ["US", "PH", "GB", "ID", "DE"],
+    },
+    {
       topic: "discovering symbolic soul colors by birth month",
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 7618,
@@ -48,20 +56,20 @@ export const featuredContentReport: TikTokReport = {
       topCountries: ["US", "PH", "GB", "ID", "DE"],
     },
     {
-      topic: "movie dialogue memes and clips",
-      subcategory: "Trends/Challenges",
-      growthMultiplier: 3741,
-      trust: "high",
-      videoNum: 289,
-      topCountries: ["US", "CA", "AU", "NZ", "PG"],
-    },
-    {
       topic: "Thanksgiving celebrations with friends",
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 3454,
       trust: "high",
       videoNum: 100,
       topCountries: ["US", "MX", "GB", "CA", "DE"],
+    },
+    {
+      topic: "pretending to shower",
+      subcategory: "Trends/Challenges",
+      growthMultiplier: 2809,
+      trust: "high",
+      videoNum: 3755,
+      topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
       topic: "TikTok trends and platform updates",
@@ -86,14 +94,6 @@ export const featuredContentReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
-    },
-    {
-      topic: "sleep inducing ASMR sounds and tingles",
-      subcategory: "Audio/BGM",
-      growthMultiplier: 2192,
-      trust: "high",
-      videoNum: 792,
-      topCountries: ["US", "GB", "DE", "PL", "IT"],
     },
   ],
   methodologyNote:

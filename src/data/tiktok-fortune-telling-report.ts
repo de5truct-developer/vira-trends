@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fortuneTellingReport: TikTokReport = {
   category: "Fortune telling",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "ColorOfTheYear2027",
@@ -22,6 +22,14 @@ export const fortuneTellingReport: TikTokReport = {
       trust: "high",
       videoNum: 180,
       topCountries: ["PH", "US", "CA", "AU", "GB"],
+    },
+    {
+      topic: "TaurusRising",
+      subcategory: "Uncategorized",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 523,
+      topCountries: ["TH", "PH", "BR", "ID", "SA"],
     },
     {
       topic: "CapricornZodiac",
@@ -61,7 +69,7 @@ export const fortuneTellingReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1140,
-      topCountries: ["PH", "ID", "MX", "ZA"],
+      topCountries: ["PH", "ID", "ZA", "MX"],
     },
     {
       topic: "TarotReading",
@@ -86,14 +94,6 @@ export const fortuneTellingReport: TikTokReport = {
       trust: "high",
       videoNum: 972,
       topCountries: ["PH", "ID", "ZA", "CA", "AU"],
-    },
-    {
-      topic: "UniverseMessage",
-      subcategory: "Uncategorized",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 928,
-      topCountries: ["MM", "PK", "US", "FR"],
     },
   ],
   methodologyNote:

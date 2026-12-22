@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const politicsReport: TikTokReport = {
   category: "Politics",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "PoliceStation",
@@ -22,6 +22,14 @@ export const politicsReport: TikTokReport = {
       trust: "high",
       videoNum: 722,
       topCountries: ["MM", "PK", "JM", "SA"],
+    },
+    {
+      topic: "DebateClips",
+      subcategory: "Political News",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 554,
+      topCountries: ["NG", "ZA", "VN", "ID"],
     },
     {
       topic: "Lewis Hamilton Desak Israel Buka Akses Gaza",

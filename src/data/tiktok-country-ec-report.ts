@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ecCountryReport: TikTokCountryReport = {
   country: "Ecuador",
   countryCode: "EC",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Clips virales de creadores de contenido",
@@ -52,6 +52,15 @@ export const ecCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "CO", "EC", "CL"],
     },
     {
+      topic: "cara lavada miss grand all stars",
+      category: "Entertainment",
+      subcategory: "Films and TVs",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["EC", "MX", "PE", "CO", "AR"],
+    },
+    {
       topic: "Christmas dishes and festive treat recipes",
       category: "Gourmet",
       subcategory: "Food Tutorials",
@@ -86,15 +95,6 @@ export const ecCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 588,
       topCountries: ["MX", "PE", "HN", "EC", "SV"],
-    },
-    {
-      topic: "precious metal recovery from spark plugs",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "EC", "VE", "PE", "CO"],
     },
     {
       topic: "turning a viral cake into a meme",

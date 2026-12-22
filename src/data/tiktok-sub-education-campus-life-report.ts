@@ -14,24 +14,24 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
-    {
-      topic: "Student life and imagery in France",
-      growthMultiplier: 894,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "RS", "SO"],
-    },
     {
       topic: "Images of student life in France",
       growthMultiplier: 678,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "RS", "PH"],
+    },
+    {
+      topic: "Student life and imagery in France",
+      growthMultiplier: 674,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "RS", "SO"],
     },
     {
       topic: "high school point of view videos",
@@ -63,23 +63,23 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Ideas de transiciones para videos de graduación",
-      growthMultiplier: 120,
+      growthMultiplier: 111,
       trust: "high",
       videoNum: null,
       topCountries: ["AR", "CO", "PE", "CL", "NI"],
     },
     {
       topic: "graduation video transition tutorials",
-      growthMultiplier: 68,
+      growthMultiplier: 63,
       trust: "high",
       videoNum: 261,
-      topCountries: ["AR", "CO", "PE", "CL", "NI"],
+      topCountries: ["AR", "CO", "PE", "CL", "PY"],
     },
     {
       topic: "graduation celebration highlight moments",
       growthMultiplier: 45,
       trust: "high",
-      videoNum: 550,
+      videoNum: 603,
       topCountries: ["PH", "ZA", "MY", "ID"],
     },
     {
@@ -93,7 +93,7 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Student life and imagery in France",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Images of student life in France",
+    audience: "female 25-34, United States of America (dominant segment, snapshot at collection date)",
   },
 };

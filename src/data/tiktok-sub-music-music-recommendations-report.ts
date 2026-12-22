@@ -14,14 +14,14 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "MusicSongs",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 131085,
       topCountries: ["MM", "ID", "BR", "US"],
@@ -69,13 +69,6 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       topCountries: ["BD", "NP", "ID", "NG"],
     },
     {
-      topic: "UndergroundMusic",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 43886,
-      topCountries: ["US", "ZA", "GB", "FR", "CA"],
-    },
-    {
       topic: "DiscoverNewMusic",
       growthMultiplier: 1,
       trust: "high",
@@ -88,6 +81,13 @@ export const musicMusicRecommendationsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 549,
       topCountries: ["MX", "CL", "PE", "AR", "CO"],
+    },
+    {
+      topic: "HouseMusic",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 7367,
+      topCountries: ["GB", "DE", "IT", "BR", "IE"],
     },
   ],
   methodologyNote:

@@ -14,11 +14,18 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "TikTok banner setup tutorials",
+      growthMultiplier: 21382,
+      trust: "high",
+      videoNum: 308,
+      topCountries: ["PH", "US", "GB", "MY", "CA"],
+    },
     {
       topic: "TikTok profile and video banner setup",
       growthMultiplier: 12812,
@@ -41,6 +48,13 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "VN", "PH", "ID", "MY"],
     },
     {
+      topic: "creating and adding social media banners",
+      growthMultiplier: 6982,
+      trust: "high",
+      videoNum: 735,
+      topCountries: ["US", "ID", "PH", "MY", "MX"],
+    },
+    {
       topic: "piano playing tutorials through apps and games",
       growthMultiplier: 6510,
       trust: "high",
@@ -53,13 +67,6 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "VN", "PH", "ID", "BR"],
-    },
-    {
-      topic: "creating and adding social media banners",
-      growthMultiplier: 5631,
-      trust: "high",
-      videoNum: 735,
-      topCountries: ["US", "ID", "PH", "MY", "MX"],
     },
     {
       topic: "TikTok Shop products, deals and creator tools",
@@ -77,23 +84,16 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "hair color try-on filters",
-      growthMultiplier: 1805,
+      growthMultiplier: 1804,
       trust: "high",
       videoNum: 728,
       topCountries: ["US", "GB", "DE", "MM", "AU"],
-    },
-    {
-      topic: "TikTok profile and community customization",
-      growthMultiplier: 1066,
-      trust: "high",
-      videoNum: 728,
-      topCountries: ["US", "PH", "GB", "PK", "ZA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "TikTok profile and video banner setup",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "TikTok banner setup tutorials",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

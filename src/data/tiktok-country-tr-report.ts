@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const trCountryReport: TikTokCountryReport = {
   country: "Turkey",
   countryCode: "TR",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "let's do my makeup",
@@ -61,6 +61,15 @@ export const trCountryReport: TikTokCountryReport = {
       topCountries: ["TR", "PK", "AZ", "PH"],
     },
     {
+      topic: "Homemade spicy sauce for street food",
+      category: "Gourmet",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 25,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["TR", "PL", "DE", "FR", "GB"],
+    },
+    {
       topic: "Budget decor from unexpected items",
       category: "Household",
       subcategory: "House Decoration",
@@ -94,16 +103,7 @@ export const trCountryReport: TikTokCountryReport = {
       growthMultiplier: 12,
       trust: "high",
       videoNum: 1166,
-      topCountries: ["TR", "MM", "ID", "BR", "TH"],
-    },
-    {
-      topic: "quidditch in real life",
-      category: "Tourism",
-      subcategory: "Tourism Sites",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 381,
-      topCountries: ["TR", "US", "MX", "PH", "CA"],
+      topCountries: ["TR", "MM", "ID", "CA", "TH"],
     },
   ],
   methodologyNote:

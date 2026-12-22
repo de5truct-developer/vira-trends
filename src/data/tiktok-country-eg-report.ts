@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Useful english phrases at a coffee shop",
@@ -28,7 +28,7 @@ export const egCountryReport: TikTokCountryReport = {
       topic: "At-home abdominal training routines",
       category: "Education",
       subcategory: "Education - Others",
-      growthMultiplier: 23,
+      growthMultiplier: 26,
       trust: "high",
       videoNum: null,
       topCountries: ["EG", "SA", "LY", "AE"],
@@ -41,6 +41,15 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 477,
       topCountries: ["IT", "US", "FR", "ID", "EG"],
+    },
+    {
+      topic: "temperature pronunciation",
+      category: "Education",
+      subcategory: "Language Learning",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["EG", "AE", "SA", "US", "KW"],
     },
     {
       topic: "six seas",
@@ -68,15 +77,6 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1025,
       topCountries: ["SA", "PK", "EG", "PH", "IQ"],
-    },
-    {
-      topic: "temperature pronunciation",
-      category: "Education",
-      subcategory: "Language Learning",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EG", "AE", "SA", "US", "KW"],
     },
     {
       topic: "Diamond ring cuts, settings and carat sizes",

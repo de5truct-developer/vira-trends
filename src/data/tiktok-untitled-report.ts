@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const untitledReport: TikTokReport = {
   category: "",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "facebook marketplace finds",
@@ -72,14 +72,6 @@ export const untitledReport: TikTokReport = {
       topCountries: ["LK", "PK", "KW", "AE"],
     },
     {
-      topic: "trading beginners",
-      subcategory: "Uncategorized",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 2664,
-      topCountries: ["US", "NG", "PH", "PK", "ZA"],
-    },
-    {
       topic: "car loan",
       subcategory: "Uncategorized",
       growthMultiplier: 1,
@@ -94,6 +86,14 @@ export const untitledReport: TikTokReport = {
       trust: "high",
       videoNum: 949,
       topCountries: ["US", "PH", "NG", "CA", "MY"],
+    },
+    {
+      topic: "teeth routine",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 974,
+      topCountries: ["PH", "CA", "AU", "ZA", "MY"],
     },
   ],
   methodologyNote:

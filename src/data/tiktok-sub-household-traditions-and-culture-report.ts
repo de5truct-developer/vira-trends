@@ -14,16 +14,16 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Christmas decoration trends and ideas",
       growthMultiplier: 414,
       trust: "high",
-      videoNum: 1325,
+      videoNum: 1347,
       topCountries: ["US", "PH", "MX", "CA", "AU"],
     },
     {
@@ -46,6 +46,13 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA", "AU"],
+    },
+    {
+      topic: "Christmas gift and stocking stuffer shopping",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH"],
     },
     {
       topic: "Christmas stocking stuffer gift ideas",
@@ -81,13 +88,6 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "AU", "CA", "PH"],
-    },
-    {
-      topic: "Creative Christmas tree designs and decorations",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BR", "US", "VN", "PH", "AU"],
     },
   ],
   methodologyNote:

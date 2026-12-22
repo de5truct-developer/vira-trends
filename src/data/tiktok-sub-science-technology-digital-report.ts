@@ -14,14 +14,14 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "iPhone model features, reviews, and rumors",
-      growthMultiplier: 3600,
+      growthMultiplier: 3601,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "PH", "VN", "MY"],
@@ -35,7 +35,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Google Pixel smartphone models and features",
-      growthMultiplier: 2713,
+      growthMultiplier: 2714,
       trust: "high",
       videoNum: 164,
       topCountries: ["MM", "KH", "PK", "BD"],
@@ -55,18 +55,18 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "MX", "VN", "GB"],
     },
     {
-      topic: "apple 20 iphone",
-      growthMultiplier: 1505,
-      trust: "high",
-      videoNum: 531,
-      topCountries: ["US", "ZA", "PH", "PK", "MX"],
-    },
-    {
       topic: "Xbox console models and features",
       growthMultiplier: 1427,
       trust: "high",
       videoNum: 301,
       topCountries: ["US", "MX", "ID", "BR", "DZ"],
+    },
+    {
+      topic: "apple 20 iphone",
+      growthMultiplier: 921,
+      trust: "high",
+      videoNum: 716,
+      topCountries: ["US", "ZA", "PH", "PK", "MX"],
     },
     {
       topic: "broken iPhone damage and repair",
@@ -83,11 +83,11 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "EG", "MY", "TW"],
     },
     {
-      topic: "Xiaomi camera performance tests and settings",
-      growthMultiplier: 333,
+      topic: "phone screen display test patterns",
+      growthMultiplier: 403,
       trust: "high",
-      videoNum: 473,
-      topCountries: ["VN", "MX", "PH", "TH", "MY"],
+      videoNum: 633,
+      topCountries: ["ET", "PH", "ID", "MX"],
     },
   ],
   methodologyNote:

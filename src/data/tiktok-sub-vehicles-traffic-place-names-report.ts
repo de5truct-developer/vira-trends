@@ -14,18 +14,11 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
-    {
-      topic: "Denver airport flights and airlines",
-      growthMultiplier: 189,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI"],
-    },
     {
       topic: "captain steve a380",
       growthMultiplier: 31,
@@ -42,7 +35,7 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Mexican routes and local destinations",
-      growthMultiplier: 7,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "PE", "VE"],
@@ -69,13 +62,6 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["NP", "AE", "JP", "IN"],
     },
     {
-      topic: "flyovers",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 571,
-      topCountries: ["US", "ZA", "GA", "GB", "PH"],
-    },
-    {
       topic: "TrafficStop",
       growthMultiplier: 3,
       trust: "high",
@@ -83,17 +69,31 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "SA", "VN", "MX"],
     },
     {
-      topic: "Denver airport flights and hotels",
+      topic: "cruceros y barcos de líneas turísticas",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI"],
+      topCountries: ["US", "PR", "CA", "CO", "PH"],
+    },
+    {
+      topic: "Airport locations in Portugal",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "DE", "ID", "CA", "PH"],
+    },
+    {
+      topic: "global airlines",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 823,
+      topCountries: ["GB", "US", "DE", "PH", "ID"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Denver airport flights and airlines",
-    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
+    topic: "captain steve a380",
+    audience: "male 35+, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

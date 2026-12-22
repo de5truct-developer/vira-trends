@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const musicReport: TikTokReport = {
   category: "Music",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "MoneyMoneyMoney",
@@ -24,12 +24,12 @@ export const musicReport: TikTokReport = {
       topCountries: ["ID", "VN", "PH", "TH", "MY"],
     },
     {
-      topic: "ItsJustBusiness",
-      subcategory: "Singles",
+      topic: "MusicSongs",
+      subcategory: "Music Recommendations",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 160,
-      topCountries: ["ID", "JP", "BR", "PH", "MY"],
+      videoNum: 131085,
+      topCountries: ["MM", "ID", "BR", "US"],
     },
     {
       topic: "LifeIsGreat",
@@ -40,12 +40,12 @@ export const musicReport: TikTokReport = {
       topCountries: ["US", "ID", "PH", "ZA"],
     },
     {
-      topic: "MusicSongs",
-      subcategory: "Music Recommendations",
+      topic: "ItsJustBusiness",
+      subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 131085,
-      topCountries: ["MM", "ID", "BR", "US"],
+      videoNum: 160,
+      topCountries: ["ID", "JP", "BR", "PH", "MY"],
     },
     {
       topic: "hereforyou",
@@ -53,15 +53,7 @@ export const musicReport: TikTokReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1809,
-      topCountries: ["ID", "NL", "JP", "MY"],
-    },
-    {
-      topic: "betterinstereo",
-      subcategory: "Singles",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 140,
-      topCountries: ["JP", "US", "BR", "ID", "PH"],
+      topCountries: ["ID", "US", "NL", "JP"],
     },
     {
       topic: "MusicProducers",
@@ -70,6 +62,14 @@ export const musicReport: TikTokReport = {
       trust: "high",
       videoNum: 9792,
       topCountries: ["NG", "US", "ZA", "GH"],
+    },
+    {
+      topic: "betterinstereo",
+      subcategory: "Singles",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 140,
+      topCountries: ["JP", "US", "BR", "ID", "PH"],
     },
     {
       topic: "RussianSongs",

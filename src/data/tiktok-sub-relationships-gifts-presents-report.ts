@@ -14,10 +14,10 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "gift exchange ideas for gatherings",
@@ -66,7 +66,7 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 20,
       trust: "high",
       videoNum: null,
-      topCountries: ["AU", "ZA", "NP", "CA", "PH"],
+      topCountries: ["US", "AU", "NP", "ZA", "CA"],
     },
     {
       topic: "anniversary gift ideas for romantic partners",

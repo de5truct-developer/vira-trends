@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const vehiclesReport: TikTokReport = {
   category: "Vehicles & Transportation",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Looksmaxxing physique and attractiveness ratings",
       subcategory: "Transport Equipment",
-      growthMultiplier: 13907,
+      growthMultiplier: 13901,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PL", "TR"],
@@ -46,14 +46,6 @@ export const vehiclesReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PL", "TR"],
-    },
-    {
-      topic: "passenger experiences of storm induced turbulence",
-      subcategory: "Traffic Services",
-      growthMultiplier: 7038,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "PH", "AU"],
     },
     {
       topic: "Honda scooter styling and customization",
@@ -94,6 +86,14 @@ export const vehiclesReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "NL", "ES"],
+    },
+    {
+      topic: "BMW M3 and M340i models",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 4251,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PL", "DE", "FR", "ES"],
     },
   ],
   methodologyNote:

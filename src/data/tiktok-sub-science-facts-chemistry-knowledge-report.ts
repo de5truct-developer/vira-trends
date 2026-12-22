@@ -14,10 +14,10 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "-1 sharpness",
@@ -41,25 +41,11 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["VN", "ID", "BR", "US", "MX"],
     },
     {
-      topic: "colossal bioscience",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 386,
-      topCountries: ["US", "ID", "MX", "PH", "PE"],
-    },
-    {
       topic: "Material phase transitions explained",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PE", "MX", "PH", "BR", "ID"],
-    },
-    {
-      topic: "functional groups organic chemistry",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 288,
-      topCountries: ["PH", "CA", "ZA", "PK", "MY"],
     },
     {
       topic: "inorganic chemistry",
@@ -69,11 +55,25 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       topCountries: ["PH", "MY", "ZA", "CA", "PK"],
     },
     {
+      topic: "functional groups organic chemistry",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 288,
+      topCountries: ["PH", "CA", "ZA", "MY", "PK"],
+    },
+    {
       topic: "how the paperfuge actually works",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW"],
+    },
+    {
+      topic: "colossal bioscience",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 386,
+      topCountries: ["US", "ID", "MX", "PH", "PE"],
     },
     {
       topic: "Green oil",

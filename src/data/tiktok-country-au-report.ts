@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const auCountryReport: TikTokCountryReport = {
   country: "Australia",
   countryCode: "AU",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -41,15 +41,6 @@ export const auCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 241,
       topCountries: ["US", "CA", "GB", "AU", "PH"],
-    },
-    {
-      topic: "Christmas advent calendars and games",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Other Hobbies",
-      growthMultiplier: 67,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "fashion brand bag styles and sizes",
@@ -97,13 +88,22 @@ export const auCountryReport: TikTokCountryReport = {
       topCountries: ["US", "CA", "AU", "PH", "NZ"],
     },
     {
-      topic: "Peyton now",
-      category: "Entertainment",
-      subcategory: "Celebrity Entertainment",
-      growthMultiplier: 51,
+      topic: "Haymitch marshmallow scene",
+      category: "Gourmet",
+      subcategory: "Food FMCG",
+      growthMultiplier: 47,
       trust: "high",
-      videoNum: 918,
-      topCountries: ["US", "AU", "GB", "CA", "PH"],
+      videoNum: null,
+      topCountries: ["CA", "AU", "PH", "US", "MX"],
+    },
+    {
+      topic: "realism tattoo styles and techniques",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 46,
+      trust: "high",
+      videoNum: 180,
+      topCountries: ["US", "CA", "GB", "AU", "ZA"],
     },
   ],
   methodologyNote:

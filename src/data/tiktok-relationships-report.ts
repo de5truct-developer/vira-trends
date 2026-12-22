@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -28,7 +28,7 @@ export const relationshipsReport: TikTokReport = {
       subcategory: "Other Relationship Contents",
       growthMultiplier: 2876,
       trust: "high",
-      videoNum: 903,
+      videoNum: 986,
       topCountries: ["US", "GB", "PH", "NP", "ID"],
     },
     {
@@ -38,6 +38,14 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 662,
       topCountries: ["ID", "GB", "MY", "SA", "NL"],
+    },
+    {
+      topic: "serialized life reflection stories",
+      subcategory: "Emotional Phrase",
+      growthMultiplier: 286,
+      trust: "high",
+      videoNum: 914,
+      topCountries: ["MX", "VE", "PE", "CO", "GT"],
     },
     {
       topic: "family conflicts during Thanksgiving gatherings",
@@ -85,15 +93,7 @@ export const relationshipsReport: TikTokReport = {
       growthMultiplier: 42,
       trust: "high",
       videoNum: 442,
-      topCountries: ["MX", "AR", "PE", "PH", "CO"],
-    },
-    {
-      topic: "Christmas gift and wishlist ideas for boys",
-      subcategory: "Gifts/Presents",
-      growthMultiplier: 39,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "CA", "PH", "AU"],
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
   ],
   methodologyNote:

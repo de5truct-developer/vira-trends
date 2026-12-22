@@ -14,10 +14,10 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "significado y concepto de verity",
@@ -34,13 +34,6 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "MY", "ZA", "GB"],
     },
     {
-      topic: "euphoria novel",
-      growthMultiplier: 50,
-      trust: "high",
-      videoNum: 818,
-      topCountries: ["RU", "BR", "VN", "SA", "TH"],
-    },
-    {
       topic: "Christmas books and advent calendars",
       growthMultiplier: 49,
       trust: "high",
@@ -53,6 +46,13 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 481,
       topCountries: ["US", "MX", "PR", "AU", "CA"],
+    },
+    {
+      topic: "euphoria novel",
+      growthMultiplier: 45,
+      trust: "high",
+      videoNum: 818,
+      topCountries: ["RU", "BR", "VN", "SA", "TH"],
     },
     {
       topic: "the wife he lost became his regret",
@@ -70,7 +70,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Dostoevsky books and reading recommendations",
-      growthMultiplier: 15,
+      growthMultiplier: 13,
       trust: "high",
       videoNum: 439,
       topCountries: ["US", "PH", "ID", "CA", "ZA"],
@@ -86,7 +86,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topic: "aphrodite percy jackson",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 459,
+      videoNum: 350,
       topCountries: ["US", "PH", "GB", "BR", "CA"],
     },
   ],

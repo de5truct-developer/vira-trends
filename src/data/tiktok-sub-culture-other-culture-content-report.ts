@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "home and personal fragrance application methods",
@@ -25,6 +25,13 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1041,
       topCountries: ["GB", "CA", "AU", "PH", "ZA"],
+    },
+    {
+      topic: "يبجي الولد وشكاك ذيالي",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 100,
+      topCountries: ["IQ", "SA", "KW", "AE", "JO"],
     },
     {
       topic: "traditional folklore stories and legends",
@@ -41,13 +48,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "GB", "DE", "ZA"],
     },
     {
-      topic: "يبجي الولد وشكاك ذيالي",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 100,
-      topCountries: ["IQ", "SA", "KW", "AE", "JO"],
-    },
-    {
       topic: "karma for bad people",
       growthMultiplier: 2,
       trust: "high",
@@ -60,6 +60,13 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 354,
       topCountries: ["US", "CA", "GB", "AU", "DE"],
+    },
+    {
+      topic: "WitchyTips",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 835,
+      topCountries: ["ZA", "TR", "CA", "PH"],
     },
     {
       topic: "wisdom and reproach poetry",
@@ -81,13 +88,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1167,
       topCountries: ["IQ", "TR", "SA", "EG"],
-    },
-    {
-      topic: "ابيات شعر",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1488,
-      topCountries: ["SA", "IQ", "EG", "YE"],
     },
   ],
   methodologyNote:

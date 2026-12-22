@@ -14,11 +14,18 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "Christian TikTok content and trends",
+      growthMultiplier: 55,
+      trust: "high",
+      videoNum: 3024,
+      topCountries: ["US", "NG", "ZA", "PK"],
+    },
     {
       topic: "Christian sermon ideas and evangelism",
       growthMultiplier: 21,
@@ -31,7 +38,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 10,
       trust: "high",
       videoNum: 502,
-      topCountries: ["KE", "ZA", "GH", "NG", "ZM"],
+      topCountries: ["ZA", "KE", "GH", "NG", "UG"],
     },
     {
       topic: "Islamic devotional videos for social sharing",
@@ -52,7 +59,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: 88881,
-      topCountries: ["PK", "BD", "SA", "SN"],
+      topCountries: ["PK", "BD", "SA", "IQ"],
     },
     {
       topic: "Christian discipleship and following Jesus",
@@ -82,18 +89,11 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       videoNum: 557,
       topCountries: ["ZA", "US", "KE", "CA"],
     },
-    {
-      topic: "quran verses for me",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 1171,
-      topCountries: ["PK", "MY", "EG", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Christian sermon ideas and evangelism",
-    audience: "unknown 25-34, Venezuela (dominant segment, snapshot at collection date)",
+    topic: "Christian TikTok content and trends",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

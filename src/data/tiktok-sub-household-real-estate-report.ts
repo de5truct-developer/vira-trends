@@ -14,17 +14,17 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "million-value homes and mansion inspiration",
-      growthMultiplier: 2237,
+      growthMultiplier: 2319,
       trust: "high",
       videoNum: 1492,
-      topCountries: ["US", "DE", "ZA", "GB", "PH"],
+      topCountries: ["US", "DE", "GB", "ZA", "FR"],
     },
     {
       topic: "public figures' current lives and whereabouts",
@@ -52,7 +52,7 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 350,
       trust: "high",
       videoNum: 100,
-      topCountries: ["US", "GB", "DE", "PH", "NL"],
+      topCountries: ["US", "GB", "DE", "NL", "PH"],
     },
     {
       topic: "three bedroom rental homes and apartments",
@@ -60,6 +60,13 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KE", "GM", "NG", "GH"],
+    },
+    {
+      topic: "apartment property and residence listings",
+      growthMultiplier: 289,
+      trust: "high",
+      videoNum: 188,
+      topCountries: ["US", "UG", "PH", "ID", "TZ"],
     },
     {
       topic: "luxury homes and their prices",
@@ -81,13 +88,6 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 104,
       topCountries: ["US", "PH", "GB", "DE", "MY"],
-    },
-    {
-      topic: "homes across different price ranges",
-      growthMultiplier: 118,
-      trust: "high",
-      videoNum: 108,
-      topCountries: ["US", "DE", "ZA", "GB", "PH"],
     },
   ],
   methodologyNote:

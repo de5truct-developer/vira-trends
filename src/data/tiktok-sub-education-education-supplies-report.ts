@@ -14,10 +14,10 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "school bag inspiration and packing essentials",
@@ -56,10 +56,17 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "pens ink and writing tools",
-      growthMultiplier: 58,
+      growthMultiplier: 62,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "DE"],
+    },
+    {
+      topic: "school essentials for boys",
+      growthMultiplier: 56,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "ZA", "MY"],
     },
     {
       topic: "biology and anatomy books",
@@ -80,14 +87,7 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 21,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ID", "MY", "MX", "BR"],
-    },
-    {
-      topic: "college backpack essentials and contents",
-      growthMultiplier: 15,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "MX", "PH", "CA", "MY"],
+      topCountries: ["PH", "US", "ID", "MY", "MX"],
     },
   ],
   methodologyNote:

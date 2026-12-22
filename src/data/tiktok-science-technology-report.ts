@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceTechnologyReport: TikTokReport = {
   category: "Science and Technology",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "TikTok banner setup tutorials",
+      subcategory: "Software",
+      growthMultiplier: 21382,
+      trust: "high",
+      videoNum: 308,
+      topCountries: ["PH", "US", "GB", "MY", "CA"],
+    },
     {
       topic: "TikTok profile and video banner setup",
       subcategory: "Software",
@@ -40,6 +48,14 @@ export const scienceTechnologyReport: TikTokReport = {
       topCountries: ["US", "VN", "PH", "ID", "MY"],
     },
     {
+      topic: "creating and adding social media banners",
+      subcategory: "Software",
+      growthMultiplier: 6982,
+      trust: "high",
+      videoNum: 735,
+      topCountries: ["US", "ID", "PH", "MY", "MX"],
+    },
+    {
       topic: "piano playing tutorials through apps and games",
       subcategory: "Software",
       growthMultiplier: 6510,
@@ -56,14 +72,6 @@ export const scienceTechnologyReport: TikTokReport = {
       topCountries: ["US", "VN", "PH", "ID", "BR"],
     },
     {
-      topic: "creating and adding social media banners",
-      subcategory: "Software",
-      growthMultiplier: 5631,
-      trust: "high",
-      videoNum: 735,
-      topCountries: ["US", "ID", "PH", "MY", "MX"],
-    },
-    {
       topic: "TikTok Shop products, deals and creator tools",
       subcategory: "Software",
       growthMultiplier: 4312,
@@ -76,21 +84,13 @@ export const scienceTechnologyReport: TikTokReport = {
       subcategory: "Web Recources Download",
       growthMultiplier: 3810,
       trust: "high",
-      videoNum: null,
+      videoNum: 1070,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {
       topic: "iPhone model features, reviews, and rumors",
       subcategory: "Digital",
-      growthMultiplier: 3600,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "PH", "VN", "MY"],
-    },
-    {
-      topic: "past and future iPhone model exploration",
-      subcategory: "Digital",
-      growthMultiplier: 3558,
+      growthMultiplier: 3601,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "PH", "VN", "MY"],
@@ -99,7 +99,7 @@ export const scienceTechnologyReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "TikTok profile and video banner setup",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "TikTok banner setup tutorials",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

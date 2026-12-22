@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gtCountryReport: TikTokCountryReport = {
   country: "Guatemala",
   countryCode: "GT",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -23,15 +23,6 @@ export const gtCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "GT", "PE", "CO"],
-    },
-    {
-      topic: "Mexican culture and local experiences",
-      category: "Local Life",
-      subcategory: "Shopping",
-      growthMultiplier: 46,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "GT", "CO", "HN", "NI"],
     },
     {
       topic: "athletic sneaker identification and styles",
@@ -73,7 +64,7 @@ export const gtCountryReport: TikTokCountryReport = {
       topic: "Du lịch đầu năm tại Việt Nam",
       category: "ACGN",
       subcategory: "Games",
-      growthMultiplier: 9,
+      growthMultiplier: 8,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "GT", "PE", "AR"],
@@ -104,6 +95,15 @@ export const gtCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 445,
       topCountries: ["MX", "US", "GT", "CO", "PE"],
+    },
+    {
+      topic: "Christmas wishes and holiday anticipation",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Other Hobbies",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "US", "EC", "GT"],
     },
   ],
   methodologyNote:

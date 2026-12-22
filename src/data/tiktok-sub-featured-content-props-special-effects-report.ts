@@ -14,10 +14,10 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "finding celebrity and character lookalikes",
@@ -62,18 +62,18 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "PH", "ID", "DE", "GB"],
     },
     {
-      topic: "try pomni filter",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "GB"],
-    },
-    {
       topic: "perfect lip sync",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 3890,
       topCountries: ["GB", "DE", "PH", "US", "PL"],
+    },
+    {
+      topic: "try pomni filter",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "MY", "GB"],
     },
     {
       topic: "your voice to type filtro",

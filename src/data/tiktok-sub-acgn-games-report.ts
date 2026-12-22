@@ -14,10 +14,10 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -28,16 +28,23 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "TikTok profile graphics and design inspiration",
-      growthMultiplier: 4211,
+      growthMultiplier: 4210,
       trust: "high",
       videoNum: 1103,
       topCountries: ["RU", "KZ", "UA", "BY", "KG"],
     },
     {
+      topic: "gta 6 funny moment",
+      growthMultiplier: 2421,
+      trust: "high",
+      videoNum: 721,
+      topCountries: ["US", "PH", "ID", "MX", "MY"],
+    },
+    {
       topic: "raymond gta 6",
       growthMultiplier: 2304,
       trust: "high",
-      videoNum: 1022,
+      videoNum: 1027,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
@@ -76,18 +83,11 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "DE", "FR"],
     },
     {
-      topic: "streamer scream clips",
-      growthMultiplier: 491,
+      topic: "john wick gta 6",
+      growthMultiplier: 429,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PR", "PH"],
-    },
-    {
-      topic: "Grand Theft Auto character interaction scenes",
-      growthMultiplier: 235,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "IT", "DE", "MX"],
+      topCountries: ["US", "GB", "FR", "MX", "DE"],
     },
   ],
   methodologyNote:

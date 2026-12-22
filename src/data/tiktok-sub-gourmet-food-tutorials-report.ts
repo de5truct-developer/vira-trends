@@ -14,10 +14,10 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "flaming steak social media trend",
@@ -35,10 +35,17 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "viral fire steak social media trend",
-      growthMultiplier: 4400,
+      growthMultiplier: 4401,
       trust: "high",
       videoNum: 797,
       topCountries: ["ID", "MY", "TL", "TW"],
+    },
+    {
+      topic: "Fried food and fajita mukbang videos",
+      growthMultiplier: 2879,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
       topic: "chocolate drinks and dessert recipes",
@@ -46,13 +53,6 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "PE", "CL"],
-    },
-    {
-      topic: "Fried food and fajita mukbang videos",
-      growthMultiplier: 2413,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
       topic: "brownie batter preparation videos",
@@ -84,7 +84,7 @@ export const gourmetFoodTutorialsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "high fiber foods and recipes",
-      growthMultiplier: 1150,
+      growthMultiplier: 1149,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "NG", "ZA", "ET"],

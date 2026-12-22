@@ -14,10 +14,10 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "trading account types and setup",
@@ -66,7 +66,7 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1031,
-      topCountries: ["PK", "US", "PH", "ZA", "MY"],
+      topCountries: ["PK", "US", "PH", "MY"],
     },
     {
       topic: "TradingPsychology",
@@ -76,18 +76,18 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "MM", "ZA", "ID"],
     },
     {
+      topic: "trading and investment basics",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 774,
+      topCountries: ["PH", "NG", "PK", "ID", "ZA"],
+    },
+    {
       topic: "trading courses and beginner mentorship",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "US", "ID", "ET", "PH"],
-    },
-    {
-      topic: "stock and options trading strategies",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "ZA", "ID", "KE"],
     },
   ],
   methodologyNote:

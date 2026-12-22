@@ -14,16 +14,16 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "brother identities and sibling relationships",
       growthMultiplier: 2876,
       trust: "high",
-      videoNum: 903,
+      videoNum: 986,
       topCountries: ["US", "GB", "PH", "NP", "ID"],
     },
     {
@@ -42,10 +42,17 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
     },
     {
       topic: "jackson asking preslee to be his gf",
-      growthMultiplier: 6,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: 969,
-      topCountries: ["AU", "CA", "ZA", "NZ", "SA"],
+      topCountries: ["AU", "CA", "ZA", "NZ"],
+    },
+    {
+      topic: "chloe walsh and her husband",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 269,
+      topCountries: ["US", "AU", "CA", "ZA"],
     },
     {
       topic: "quick holiday gifting ideas and inspiration",
@@ -53,6 +60,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "ZW", "PH", "AU"],
+    },
+    {
+      topic: "motivational content and life encouragement",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 811,
+      topCountries: ["US", "ZA", "CA", "AU", "TT"],
     },
     {
       topic: "Mums flowers",
@@ -73,21 +87,7 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       growthMultiplier: 1,
       trust: "high",
       videoNum: 773,
-      topCountries: ["PH", "MY", "ID", "KH", "ZA"],
-    },
-    {
-      topic: "juliano valdi and his girlfriend",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 132,
-      topCountries: ["US", "ZA", "PH", "CA"],
-    },
-    {
-      topic: "homie ",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 799,
-      topCountries: ["US", "UG", "NG", "RU", "VN"],
+      topCountries: ["PH", "MY", "ID", "US", "KH"],
     },
   ],
   methodologyNote:

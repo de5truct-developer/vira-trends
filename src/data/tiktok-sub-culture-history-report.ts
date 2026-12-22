@@ -14,14 +14,14 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "lucia in real life",
-      growthMultiplier: 456,
+      growthMultiplier: 426,
       trust: "high",
       videoNum: 668,
       topCountries: ["US", "DE", "FR", "GB", "IT"],
@@ -32,6 +32,13 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "MY", "PH", "DE"],
+    },
+    {
+      topic: "1000 days until war",
+      growthMultiplier: 75,
+      trust: "high",
+      videoNum: 140,
+      topCountries: ["US", "GB", "AU", "PH", "MP"],
     },
     {
       topic: "london british part to 2 3 4 4568 next",
@@ -55,6 +62,13 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "US", "VN", "PH", "MY"],
     },
     {
+      topic: "1890s",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 499,
+      topCountries: ["GB", "PH", "CA", "AU", "TH"],
+    },
+    {
       topic: "Morgan family",
       growthMultiplier: 1,
       trust: "high",
@@ -74,20 +88,6 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 6252,
       topCountries: ["BD", "PK", "PH", "US"],
-    },
-    {
-      topic: "Greek epic hero identity revelation scenes",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
-    },
-    {
-      topic: "mythological hero identity reveal scenes",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
     },
   ],
   methodologyNote:

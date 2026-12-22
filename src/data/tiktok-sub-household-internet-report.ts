@@ -14,17 +14,17 @@ export const householdInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "cute illustrated profile picture ideas",
-      growthMultiplier: 32,
+      growthMultiplier: 36,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CL", "PE", "CO", "ES"],
+      topCountries: ["MX", "CL", "PE", "CO", "EC"],
     },
     {
       topic: "Streamer bedroom transformation videos",
@@ -38,7 +38,7 @@ export const householdInternetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 709,
-      topCountries: ["PH", "ID", "PK", "MY", "ZA"],
+      topCountries: ["US", "PH", "ID", "PK", "MY"],
     },
     {
       topic: "TikTok home screen interface",

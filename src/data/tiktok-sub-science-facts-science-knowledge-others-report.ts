@@ -14,10 +14,10 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "adult animated comedy scenes",
@@ -62,13 +62,6 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       topCountries: ["PH", "BD", "MY", "ID", "CA"],
     },
     {
-      topic: "19 theory trend explanations",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 626,
-      topCountries: ["US", "GB", "CA", "DE", "ZA"],
-    },
-    {
       topic: "what is the 19 theory",
       growthMultiplier: 3,
       trust: "high",
@@ -76,18 +69,25 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       topCountries: ["US", "GB", "CA", "ZA", "DE"],
     },
     {
+      topic: "19 theory trend explanations",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 626,
+      topCountries: ["US", "GB", "CA", "DE", "ZA"],
+    },
+    {
       topic: "why does deja vu happen",
-      growthMultiplier: 2,
+      growthMultiplier: 3,
       trust: "high",
       videoNum: 640,
       topCountries: ["US", "PH", "ZA", "ID"],
     },
     {
-      topic: "extreme paper folding simulations",
+      topic: "matrix meaning",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "PH", "CA", "ID", "AU"],
+      videoNum: 838,
+      topCountries: ["PH", "ZA", "KE", "GH", "SA"],
     },
   ],
   methodologyNote:

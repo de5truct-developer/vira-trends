@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const acgnReport: TikTokReport = {
   category: "ACGN (Anime, Comics, Games & Novels)",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -24,20 +24,20 @@ export const acgnReport: TikTokReport = {
       topCountries: ["US", "GB", "FR", "DE", "BR"],
     },
     {
-      topic: "TikTok profile graphics and design inspiration",
-      subcategory: "Games",
-      growthMultiplier: 4211,
-      trust: "high",
-      videoNum: 1103,
-      topCountries: ["RU", "KZ", "UA", "BY", "KG"],
-    },
-    {
       topic: "anime character resemblance comparisons",
       subcategory: "Leisure and Entertainment",
-      growthMultiplier: 4108,
+      growthMultiplier: 4326,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "FR", "PL", "IT"],
+    },
+    {
+      topic: "TikTok profile graphics and design inspiration",
+      subcategory: "Games",
+      growthMultiplier: 4210,
+      trust: "high",
+      videoNum: 1103,
+      topCountries: ["RU", "KZ", "UA", "BY", "KG"],
     },
     {
       topic: "Overgeared web novel and manhwa",
@@ -50,17 +50,25 @@ export const acgnReport: TikTokReport = {
     {
       topic: "JoJo Stand identification and abilities",
       subcategory: "Animation and Comics",
-      growthMultiplier: 2884,
+      growthMultiplier: 2878,
       trust: "high",
       videoNum: 1030,
       topCountries: ["VN", "US", "BR", "FR", "GB"],
+    },
+    {
+      topic: "gta 6 funny moment",
+      subcategory: "Games",
+      growthMultiplier: 2421,
+      trust: "high",
+      videoNum: 721,
+      topCountries: ["US", "PH", "ID", "MX", "MY"],
     },
     {
       topic: "raymond gta 6",
       subcategory: "Games",
       growthMultiplier: 2304,
       trust: "high",
-      videoNum: 1022,
+      videoNum: 1027,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
@@ -86,14 +94,6 @@ export const acgnReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "PL"],
-    },
-    {
-      topic: "GTA 6 comedy and humorous gameplay clips",
-      subcategory: "Games",
-      growthMultiplier: 1399,
-      trust: "high",
-      videoNum: 994,
-      topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ghCountryReport: TikTokCountryReport = {
   country: "Ghana",
   countryCode: "GH",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "features fans want in football games",
@@ -48,7 +48,7 @@ export const ghCountryReport: TikTokCountryReport = {
       subcategory: "Stories/Posting Captions",
       growthMultiplier: 24,
       trust: "high",
-      videoNum: 1606,
+      videoNum: 1775,
       topCountries: ["US", "ZA", "NG", "GH"],
     },
     {
@@ -59,6 +59,15 @@ export const ghCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ZA", "NG", "TH", "GH"],
+    },
+    {
+      topic: "Billionaire-themed drama recaps and reviews",
+      category: "TikTok's Featured Content",
+      subcategory: "Trends/Challenges",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 635,
+      topCountries: ["ZA", "NG", "GH", "KE"],
     },
     {
       topic: "phototech installment continuation",
@@ -95,15 +104,6 @@ export const ghCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "GH", "KE", "NG"],
-    },
-    {
-      topic: "tailgating app information and features",
-      category: "Science and Technology",
-      subcategory: "Software",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "NG", "CA", "GH"],
     },
   ],
   methodologyNote:

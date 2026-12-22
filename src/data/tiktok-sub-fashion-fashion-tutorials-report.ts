@@ -14,24 +14,24 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
-      topic: "modest campus outfit ideas",
-      growthMultiplier: 3160,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["ID", "MY", "EG", "JP"],
-    },
-    {
       topic: "flared jeans styles and outfit ideas",
-      growthMultiplier: 2728,
+      growthMultiplier: 2727,
       trust: "high",
       videoNum: 100,
       topCountries: ["DE", "PH", "US", "IT", "ES"],
+    },
+    {
+      topic: "modest campus outfit ideas",
+      growthMultiplier: 2641,
+      trust: "high",
+      videoNum: 152,
+      topCountries: ["ID", "MY", "EG", "JP"],
     },
     {
       topic: "lotus themed nail designs",
@@ -39,6 +39,13 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "GB", "CA"],
+    },
+    {
+      topic: "afro textured hair care styles",
+      growthMultiplier: 1581,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
       topic: "lucia hairstyles",
@@ -82,18 +89,11 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["DE", "PH", "IT", "ES", "PL"],
     },
-    {
-      topic: "dramatic false eyelash styles and inspiration",
-      growthMultiplier: 921,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "PL", "IT"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "modest campus outfit ideas",
-    audience: "unknown 25-34, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "flared jeans styles and outfit ideas",
+    audience: "unknown 18-24, Germany (dominant segment, snapshot at collection date)",
   },
 };

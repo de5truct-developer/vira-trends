@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const itCountryReport: TikTokCountryReport = {
   country: "Italy",
   countryCode: "IT",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "gta 6 night club",
@@ -67,7 +67,7 @@ export const itCountryReport: TikTokCountryReport = {
       growthMultiplier: 10,
       trust: "high",
       videoNum: 1963,
-      topCountries: ["RO", "US", "DE", "IT", "MD"],
+      topCountries: ["RO", "US", "IT", "DE", "MD"],
     },
     {
       topic: "613 and .13 hair color shades",

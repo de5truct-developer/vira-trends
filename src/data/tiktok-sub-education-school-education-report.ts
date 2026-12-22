@@ -14,10 +14,10 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "elementary schools and classroom activities",
@@ -30,7 +30,7 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topic: "elementary school information and classrooms",
       growthMultiplier: 1147,
       trust: "high",
-      videoNum: 658,
+      videoNum: 664,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
@@ -39,6 +39,13 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
+    },
+    {
+      topic: "Sandy elementary school information",
+      growthMultiplier: 674,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "AU", "PH", "CA"],
     },
     {
       topic: "educational institution information",
@@ -55,15 +62,15 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
-      topic: "Sandy elementary school information",
-      growthMultiplier: 516,
+      topic: "Understanding classroom grading calculators",
+      growthMultiplier: 361,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "AU", "PH", "CA"],
+      videoNum: 152,
+      topCountries: ["CA", "US", "AU", "GB", "PL"],
     },
     {
       topic: "aviation school and pilot training",
-      growthMultiplier: 402,
+      growthMultiplier: 345,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "NL", "ES"],
@@ -81,13 +88,6 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "IT", "MY", "AU"],
-    },
-    {
-      topic: "local high school information",
-      growthMultiplier: 263,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BD", "KW", "SA"],
     },
   ],
   methodologyNote:

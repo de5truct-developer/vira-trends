@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "understanding infant communication and language development",
+      subcategory: "Maternal and Infant Care",
+      growthMultiplier: 1445,
+      trust: "high",
+      videoNum: 378,
+      topCountries: ["PK", "BD", "PH", "NP", "ET"],
+    },
     {
       topic: "Christmas activities and advent for kids",
       subcategory: "Maternal and Infant Care",
@@ -34,7 +42,7 @@ export const parentingReport: TikTokReport = {
     {
       topic: "baby term meanings and definitions",
       subcategory: "Maternal and Infant Care",
-      growthMultiplier: 63,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "ZA", "PH", "CA"],
@@ -87,19 +95,11 @@ export const parentingReport: TikTokReport = {
       videoNum: 966,
       topCountries: ["CA", "AU", "ZA", "PH"],
     },
-    {
-      topic: "life with kids",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 27301,
-      topCountries: ["US", "SA", "ID", "MY"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Christmas activities and advent for kids",
-    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "understanding infant communication and language development",
+    audience: "unknown 25-34, Pakistan (dominant segment, snapshot at collection date)",
   },
 };

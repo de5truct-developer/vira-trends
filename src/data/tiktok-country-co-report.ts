@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const coCountryReport: TikTokCountryReport = {
   country: "Colombia",
   countryCode: "CO",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "viewing TikTok likes and liked video history",
@@ -23,6 +23,15 @@ export const coCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1004,
       topCountries: ["CO", "MX", "VE", "PE", "EC"],
+    },
+    {
+      topic: "c windows\\systen32",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 96,
+      trust: "high",
+      videoNum: 312,
+      topCountries: ["MX", "AR", "PE", "PH", "CO"],
     },
     {
       topic: "La Llorona sightings and folklore",
@@ -41,15 +50,6 @@ export const coCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CO", "PE", "MX", "HN", "GT"],
-    },
-    {
-      topic: "c windows\\systen32",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 52,
-      trust: "high",
-      videoNum: 312,
-      topCountries: ["MX", "AR", "PE", "PH", "CO"],
     },
     {
       topic: "pink toned hair color inspiration",

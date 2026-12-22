@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const hobbiesReport: TikTokReport = {
   category: "Personal Interests and Hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "rock and geode cracking videos",
@@ -32,19 +32,19 @@ export const hobbiesReport: TikTokReport = {
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
-      topic: "crunchy soap squishies and squeezing videos",
-      subcategory: "Toys",
-      growthMultiplier: 3058,
-      trust: "high",
-      videoNum: 449,
-      topCountries: ["US", "GB", "PH", "DE", "CA"],
-    },
-    {
       topic: "soaked soap squishy",
       subcategory: "Toys",
       growthMultiplier: 3058,
       trust: "high",
-      videoNum: 1129,
+      videoNum: 1130,
+      topCountries: ["US", "GB", "PH", "DE", "CA"],
+    },
+    {
+      topic: "crunchy soap squishies and squeezing videos",
+      subcategory: "Toys",
+      growthMultiplier: 3057,
+      trust: "high",
+      videoNum: 449,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
@@ -82,18 +82,18 @@ export const hobbiesReport: TikTokReport = {
     {
       topic: "king mechanics in strategy board games",
       subcategory: "Board and Chess/Card Games",
-      growthMultiplier: 1225,
+      growthMultiplier: 1254,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "GB", "CA"],
     },
     {
-      topic: "pink lamborghini toy car",
-      subcategory: "Toys",
-      growthMultiplier: 1200,
+      topic: "color combination ideas and tools",
+      subcategory: "Art related Interests",
+      growthMultiplier: 1194,
       trust: "high",
-      videoNum: 873,
-      topCountries: ["US", "ID", "PH", "MY"],
+      videoNum: 881,
+      topCountries: ["US", "PH", "MX", "RU", "ID"],
     },
   ],
   methodologyNote:

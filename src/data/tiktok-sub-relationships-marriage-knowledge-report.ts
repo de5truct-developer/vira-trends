@@ -14,10 +14,10 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -31,7 +31,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 4,
       trust: "high",
       videoNum: 1565,
-      topCountries: ["ZA", "NG", "ZM", "PH", "KE"],
+      topCountries: ["PH", "US", "ZA", "CA", "KE"],
     },
     {
       topic: "husband and wife sexualities",

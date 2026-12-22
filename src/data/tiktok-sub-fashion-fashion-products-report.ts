@@ -14,10 +14,10 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "jacket and outerwear brands",
@@ -63,7 +63,7 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "the north face ad tent",
-      growthMultiplier: 2309,
+      growthMultiplier: 2117,
       trust: "high",
       videoNum: 413,
       topCountries: ["US", "CA", "PH", "AU", "GB"],

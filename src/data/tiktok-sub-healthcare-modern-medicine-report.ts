@@ -14,10 +14,10 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "The Strongest Battlegrounds movement mechanics",
@@ -25,27 +25,6 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "SE", "NL"],
-    },
-    {
-      topic: "coffin birth medical explanation",
-      growthMultiplier: 442,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "PH", "CA", "GB"],
-    },
-    {
-      topic: "Postmortem fetal extrusion explained",
-      growthMultiplier: 442,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "PH", "AU", "CA"],
-    },
-    {
-      topic: "coffin birth phenomenon explanations",
-      growthMultiplier: 440,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "AU", "PH", "CA"],
     },
     {
       topic: "coffin birth medical phenomenon",
@@ -57,6 +36,27 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
     {
       topic: "postmortem coffin birth explanation",
       growthMultiplier: 382,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "AU", "PH", "CA"],
+    },
+    {
+      topic: "Postmortem fetal extrusion explained",
+      growthMultiplier: 377,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "PH", "AU", "CA"],
+    },
+    {
+      topic: "coffin birth medical explanation",
+      growthMultiplier: 377,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "PH", "CA", "GB"],
+    },
+    {
+      topic: "coffin birth phenomenon explanations",
+      growthMultiplier: 375,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "AU", "PH", "CA"],

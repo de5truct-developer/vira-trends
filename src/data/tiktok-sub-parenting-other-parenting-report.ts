@@ -14,10 +14,10 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "personal morning routine videos",
@@ -39,6 +39,13 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "PK", "VN", "PH"],
+    },
+    {
+      topic: "one little pigeon sitting in a tree",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 652,
+      topCountries: ["US", "PH", "BR", "ID", "MX"],
     },
     {
       topic: "What is your name",

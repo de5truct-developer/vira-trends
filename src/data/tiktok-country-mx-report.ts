@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mxCountryReport: TikTokCountryReport = {
   country: "Mexico",
   countryCode: "MX",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Christmas books and advent calendars",
@@ -41,6 +41,24 @@ export const mxCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "GT", "PE", "CO"],
+    },
+    {
+      topic: "digital and paper sticker creation tutorials",
+      category: "Personal Interests and Hobbies",
+      subcategory: "DIY",
+      growthMultiplier: 497,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "MX", "ID", "MY"],
+    },
+    {
+      topic: "c windows\\systen32",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 436,
+      trust: "high",
+      videoNum: 312,
+      topCountries: ["MX", "AR", "PE", "PH", "CO"],
     },
     {
       topic: "sticker banner editing tutorials",
@@ -86,24 +104,6 @@ export const mxCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "PE", "AR", "IT"],
-    },
-    {
-      topic: "c windows\\systen32",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 171,
-      trust: "high",
-      videoNum: 312,
-      topCountries: ["MX", "AR", "PE", "PH", "CO"],
-    },
-    {
-      topic: "jeans styles and brand collections",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 151,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MX", "ZA", "PH"],
     },
   ],
   methodologyNote:

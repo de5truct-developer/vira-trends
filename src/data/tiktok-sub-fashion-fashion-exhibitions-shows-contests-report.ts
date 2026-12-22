@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "me as a model",
@@ -55,18 +55,18 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topCountries: ["NG", "MM", "GH", "US"],
     },
     {
-      topic: "FashionShow",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1213,
-      topCountries: ["US", "VN", "JP", "SA", "PH"],
-    },
-    {
       topic: "behind the scenes of a dress launch",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["SA", "AE", "KW", "BH", "IQ"],
+    },
+    {
+      topic: "FashionShow",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1213,
+      topCountries: ["US", "VN", "JP", "SA", "ID"],
     },
     {
       topic: "Fashion Runway",

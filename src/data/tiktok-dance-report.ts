@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const danceReport: TikTokReport = {
   category: "Dance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "partner dance routines and choreography",
@@ -28,7 +28,7 @@ export const danceReport: TikTokReport = {
       subcategory: "Dance Trend",
       growthMultiplier: 1565,
       trust: "high",
-      videoNum: 421,
+      videoNum: 485,
       topCountries: ["US", "PH", "MM", "CA"],
     },
     {

@@ -14,10 +14,10 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "delivery services and merchant guidance",
@@ -34,18 +34,18 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "GT", "PE", "EC", "CO"],
     },
     {
-      topic: "Food Delivery",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 4945,
-      topCountries: ["US", "CA", "NG", "UA", "GH"],
-    },
-    {
       topic: "Trying indian delivery for the first time",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "FR", "MX", "ZA"],
+    },
+    {
+      topic: "Food Delivery",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 4945,
+      topCountries: ["US", "CA", "NG", "UA", "GH"],
     },
     {
       topic: "What Is Too Good To Go",

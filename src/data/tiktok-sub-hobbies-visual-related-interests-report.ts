@@ -14,10 +14,10 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "results of behind the scenes video",
@@ -76,18 +76,18 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "NG", "ID", "PH", "GH"],
     },
     {
+      topic: "bamboo canon",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "KH", "MM", "GB"],
+    },
+    {
       topic: "creating TikTok videos with viral potential",
       growthMultiplier: 19,
       trust: "high",
       videoNum: 722,
       topCountries: ["MX", "AR", "ES", "CO", "VE"],
-    },
-    {
-      topic: "How to pose better in mirror selfies",
-      growthMultiplier: 18,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "ZA"],
     },
   ],
   methodologyNote:

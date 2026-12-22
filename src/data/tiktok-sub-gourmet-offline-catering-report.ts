@@ -14,16 +14,16 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "social media streak flame customization trends",
       growthMultiplier: 23399,
       trust: "high",
-      videoNum: 913,
+      videoNum: 918,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
     },
     {
@@ -63,10 +63,17 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "local restaurant recommendations across Japan",
-      growthMultiplier: 123,
+      growthMultiplier: 142,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "JP", "DE", "AU"],
+    },
+    {
+      topic: "taco dishes and taco restaurants",
+      growthMultiplier: 137,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PK", "CA", "ES", "AU"],
     },
     {
       topic: "steak dishes and cooking styles",
@@ -76,18 +83,11 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topCountries: ["AU", "CA", "GB", "ZA", "PH"],
     },
     {
-      topic: "taco dishes and taco restaurants",
-      growthMultiplier: 107,
+      topic: "Hawaiian food and local dishes",
+      growthMultiplier: 81,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PK", "CA", "ES", "AU"],
-    },
-    {
-      topic: "Mexican-inspired fast food dishes",
-      growthMultiplier: 89,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "MX", "PH"],
+      topCountries: ["US", "AU", "CA", "NG", "MY"],
     },
   ],
   methodologyNote:

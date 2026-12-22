@@ -14,10 +14,10 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "lip makeup inspiration and care",
@@ -32,13 +32,6 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "AU", "IE", "DE", "IT"],
-    },
-    {
-      topic: "French inspired layered hairstyles and bangs",
-      growthMultiplier: 44,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "DE", "US", "ES", "FR"],
     },
     {
       topic: "photoshoot concepts and inspiration",
@@ -58,15 +51,8 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topic: "BeautyCamp",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: 626,
+      videoNum: 633,
       topCountries: ["ID", "PH", "MY", "MX"],
-    },
-    {
-      topic: "Saudi Arabian landmarks and leisure venues",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["SA", "YE", "EG", "AE"],
     },
     {
       topic: "men get their head shaved in new york",
@@ -74,6 +60,13 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "NL", "SE"],
+    },
+    {
+      topic: "Saudi Arabian landmarks and leisure venues",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "YE", "EG", "AE"],
     },
     {
       topic: "trendy haircut styles and techniques",
@@ -88,6 +81,13 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "JM", "AU", "ZA", "BR"],
+    },
+    {
+      topic: "haircut salons and barbershops",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 221,
+      topCountries: ["PH", "ID", "PK", "LK"],
     },
   ],
   methodologyNote:

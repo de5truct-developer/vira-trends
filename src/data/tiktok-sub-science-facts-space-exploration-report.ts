@@ -14,24 +14,24 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "nibiru real footage",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 495,
+      topCountries: ["PH", "ZA", "CA", "MY", "KE"],
+    },
     {
       topic: "NASA daily astronomy photo archive",
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["ZA", "BR", "US", "KE", "ZW"],
-    },
-    {
-      topic: "nibiru real footage",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 495,
-      topCountries: ["PH", "ZA", "CA", "MY", "KE"],
     },
     {
       topic: "nasa found hell in space",
@@ -52,14 +52,14 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 672,
-      topCountries: ["GH", "GB", "ZA", "NG", "PH"],
+      topCountries: ["GH", "GB", "ZA", "PH", "NG"],
     },
     {
       topic: "paranormal and space real footage",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 523,
-      topCountries: ["PH", "CA", "NG", "AU", "PK"],
+      topCountries: ["US", "PH", "CA", "PK"],
     },
     {
       topic: "stephenson 218",
@@ -93,7 +93,7 @@ export const scienceFactsSpaceExplorationSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "NASA daily astronomy photo archive",
-    audience: "female 25-34, South Africa (dominant segment, snapshot at collection date)",
+    topic: "nibiru real footage",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,18 +14,11 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
-    {
-      topic: "PSG logo and mascot",
-      growthMultiplier: 4851,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NL", "FR", "GB", "BE", "PL"],
-    },
     {
       topic: "football club logo updates",
       growthMultiplier: 2425,
@@ -89,11 +82,18 @@ export const sportsPhysicalSportsSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "AU"],
     },
+    {
+      topic: "TikTok profile banner setup and customization",
+      growthMultiplier: 814,
+      trust: "high",
+      videoNum: 637,
+      topCountries: ["US", "GB", "ES", "PL", "IT"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "PSG logo and mascot",
+    topic: "football club logo updates",
     audience: "unknown 18-24, Netherlands (dominant segment, snapshot at collection date)",
   },
 };

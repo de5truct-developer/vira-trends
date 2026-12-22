@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const mediaAccountsReport: TikTokReport = {
   category: "Media Accounts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "thegrimlover",
       subcategory: "Personal Media Accounts",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: 827,
+      videoNum: 836,
       topCountries: ["ID", "TH", "VN", "BR", "PH"],
     },
     {
@@ -29,7 +29,7 @@ export const mediaAccountsReport: TikTokReport = {
       growthMultiplier: 8,
       trust: "high",
       videoNum: 1075,
-      topCountries: ["PK", "ID", "SA", "MY"],
+      topCountries: ["PK", "ID", "US", "SA"],
     },
     {
       topic: "EverydayMoments",
@@ -53,7 +53,7 @@ export const mediaAccountsReport: TikTokReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["CA", "AU", "ZA", "MM", "EG"],
+      topCountries: ["AU", "CA", "ZA", "EG", "PH"],
     },
     {
       topic: "coolkicks",
@@ -88,12 +88,12 @@ export const mediaAccountsReport: TikTokReport = {
       topCountries: ["ID", "VN", "JP", "MY"],
     },
     {
-      topic: "GoodMotivation",
+      topic: "MissAttitude",
       subcategory: "Personal Media Accounts",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 9090,
-      topCountries: ["MX", "PE", "CO", "VE"],
+      videoNum: 650,
+      topCountries: ["PK", "TT", "GY", "KE"],
     },
   ],
   methodologyNote:

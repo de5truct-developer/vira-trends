@@ -14,11 +14,18 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "folk dance performances and traditions",
+      growthMultiplier: 149,
+      trust: "high",
+      videoNum: 297,
+      topCountries: ["MX", "EC", "CL", "BO", "GT"],
+    },
     {
       topic: "French rap culture and community",
       growthMultiplier: 145,
@@ -32,13 +39,6 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 289,
       topCountries: ["MX", "CL", "AR", "PE", "ES"],
-    },
-    {
-      topic: "folk dance performances and traditions",
-      growthMultiplier: 112,
-      trust: "high",
-      videoNum: 297,
-      topCountries: ["MX", "EC", "CL", "BO", "GT"],
     },
     {
       topic: "Harlem Shake dance performances and origins",
@@ -62,13 +62,6 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "GT", "HN", "CA"],
     },
     {
-      topic: "African masquerade dance meanings and traditions",
-      growthMultiplier: 36,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "AR", "CO", "BR"],
-    },
-    {
       topic: "Sudanese traditional dance styles",
       growthMultiplier: 34,
       trust: "high",
@@ -83,6 +76,13 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GU", "AS"],
     },
     {
+      topic: "African masquerade dance meanings and traditions",
+      growthMultiplier: 26,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "AR", "CO", "BR"],
+    },
+    {
       topic: "Contexto del baile viral del demonio africano",
       growthMultiplier: 22,
       trust: "high",
@@ -93,7 +93,7 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "French rap culture and community",
-    audience: "male 25-34, United States of America (dominant segment, snapshot at collection date)",
+    topic: "folk dance performances and traditions",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

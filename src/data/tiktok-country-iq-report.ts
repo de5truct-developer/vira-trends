@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const iqCountryReport: TikTokCountryReport = {
   country: "Iraq",
   countryCode: "IQ",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "2026 Nissan models and releases",
@@ -88,21 +88,21 @@ export const iqCountryReport: TikTokCountryReport = {
       topCountries: ["EG", "SD", "IQ", "YE"],
     },
     {
+      topic: "يبجي الولد وشكاك ذيالي",
+      category: "Culture",
+      subcategory: "Other Culture Content",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 100,
+      topCountries: ["IQ", "SA", "KW", "AE", "JO"],
+    },
+    {
       topic: "Push-up variations without equipment",
       category: "Sports",
       subcategory: "Fitness",
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["EG", "SA", "IQ", "DZ"],
-    },
-    {
-      topic: "How i test perfume longevity",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 413,
       topCountries: ["EG", "SA", "IQ", "DZ"],
     },
   ],

@@ -14,10 +14,10 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "camping chairs and folding seats",
@@ -27,18 +27,18 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "MM", "SG", "AE"],
     },
     {
-      topic: "stand-up paddle board product information",
-      growthMultiplier: 31,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "ES", "IT"],
-    },
-    {
       topic: "Practical camping tips and equipment hacks",
       growthMultiplier: 25,
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "US", "ZA", "AU"],
+    },
+    {
+      topic: "stand-up paddle board product information",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "ES", "IT"],
     },
     {
       topic: "travel finds worth bringing home",
@@ -52,14 +52,14 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 11,
       trust: "high",
       videoNum: null,
-      topCountries: ["AU", "ZA", "CA", "PH", "NZ"],
+      topCountries: ["US", "ZA", "AU", "CA", "PH"],
     },
     {
       topic: "upuan for camping",
       growthMultiplier: 11,
       trust: "high",
       videoNum: 297,
-      topCountries: ["PH", "ID", "JP", "TH"],
+      topCountries: ["PH", "ID", "ZA", "JP", "TH"],
     },
     {
       topic: "travel neck pillow features and comfort",

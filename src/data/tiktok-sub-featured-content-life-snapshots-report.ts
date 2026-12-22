@@ -14,10 +14,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "urban exploration of deserted locations",
@@ -25,6 +25,13 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 764,
       topCountries: ["US", "GB", "PH", "ID", "MY"],
+    },
+    {
+      topic: "somerset tiktok spot",
+      growthMultiplier: 181,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SG", "MY", "ID", "PH", "AU"],
     },
     {
       topic: "preppy Christmas fashion and decor inspiration",
@@ -77,17 +84,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Day In My Life Vlogs",
-      growthMultiplier: 25,
+      growthMultiplier: 24,
       trust: "high",
       videoNum: null,
       topCountries: ["ZA", "NG", "CA", "KE"],
-    },
-    {
-      topic: "Simple local travel vlog ideas",
-      growthMultiplier: 19,
-      trust: "high",
-      videoNum: 405,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
   ],
   methodologyNote:

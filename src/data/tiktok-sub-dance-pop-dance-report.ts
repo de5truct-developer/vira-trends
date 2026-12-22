@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -32,6 +32,13 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "PH", "US", "VN", "BR"],
+    },
+    {
+      topic: "love-themed dance trends",
+      growthMultiplier: 89,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "ID", "BD", "MY"],
     },
     {
       topic: "viral food tutorial videos",
@@ -76,15 +83,8 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MX", "AR"],
     },
     {
-      topic: "angel bang hairstyle tutorials",
-      growthMultiplier: 25,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["JP", "EG", "TH", "KR"],
-    },
-    {
       topic: "K-pop group history and choreography",
-      growthMultiplier: 24,
+      growthMultiplier: 26,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "MY", "ID", "BR", "CA"],

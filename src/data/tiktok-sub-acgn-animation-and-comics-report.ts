@@ -14,10 +14,10 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "Overgeared web novel and manhwa",
@@ -28,7 +28,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "JoJo Stand identification and abilities",
-      growthMultiplier: 2884,
+      growthMultiplier: 2878,
       trust: "high",
       videoNum: 1030,
       topCountries: ["VN", "US", "BR", "FR", "GB"],
@@ -41,13 +41,6 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "PH", "PL"],
     },
     {
-      topic: "Solo Leveling character scenes and pairings",
-      growthMultiplier: 821,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "US", "MY", "FR"],
-    },
-    {
       topic: "Disney baby character generator",
       growthMultiplier: 771,
       trust: "high",
@@ -55,15 +48,22 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "PH", "US", "MX"],
     },
     {
-      topic: "Sonic franchise movies and trailers",
-      growthMultiplier: 292,
+      topic: "Solo Leveling character scenes and pairings",
+      growthMultiplier: 613,
       trust: "high",
       videoNum: null,
+      topCountries: ["ID", "PH", "US", "MY", "FR"],
+    },
+    {
+      topic: "Sonic franchise movies and trailers",
+      growthMultiplier: 251,
+      trust: "high",
+      videoNum: 491,
       topCountries: ["US", "GB", "MX", "MY", "FR"],
     },
     {
       topic: "JoJo stands and character abilities",
-      growthMultiplier: 164,
+      growthMultiplier: 163,
       trust: "high",
       videoNum: 1034,
       topCountries: ["VN", "US", "BR", "FR", "GB"],

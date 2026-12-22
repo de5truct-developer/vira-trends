@@ -14,10 +14,10 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "gold prices and investment funds",
@@ -30,7 +30,7 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
       topic: "diamond auction",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 553,
+      videoNum: 591,
       topCountries: ["US", "GB", "CA", "AU", "MX"],
     },
     {
@@ -45,7 +45,14 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1096,
-      topCountries: ["GB", "DE", "PH", "AU", "CA"],
+      topCountries: ["GB", "PH", "DE", "AU", "CA"],
+    },
+    {
+      topic: "Investing in gold and gold jewelry",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 7485,
+      topCountries: ["PH", "MY", "NG", "LK", "PK"],
     },
     {
       topic: "gold investment strategies and basics",
@@ -60,13 +67,6 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 7461,
       topCountries: ["PH", "MY", "NG", "TW", "LK"],
-    },
-    {
-      topic: "Investing in gold and gold jewelry",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 7485,
-      topCountries: ["PH", "MY", "NG", "LK", "PK"],
     },
     {
       topic: "common mistakes buying gold",

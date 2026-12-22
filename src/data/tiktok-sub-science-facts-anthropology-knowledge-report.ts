@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "mexico dangeous",
@@ -38,7 +38,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1157,
-      topCountries: ["US", "CA", "TT", "JM", "NG"],
+      topCountries: ["US", "CA", "TT", "JM", "SR"],
     },
     {
       topic: "the hierarchy",
@@ -59,7 +59,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       growthMultiplier: 1,
       trust: "high",
       videoNum: 811,
-      topCountries: ["PH", "ID", "ZA", "CA"],
+      topCountries: ["PH", "ID", "ZA", "AU"],
     },
     {
       topic: "southsudanese",

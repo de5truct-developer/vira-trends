@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "aerated water swimming tests",
@@ -34,7 +34,7 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "pigeon nursery rhyme videos",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 3148,
+      growthMultiplier: 3147,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "ID", "MX"],
@@ -52,7 +52,7 @@ export const scienceFactsReport: TikTokReport = {
       subcategory: "Astronomy Knowledge",
       growthMultiplier: 2460,
       trust: "high",
-      videoNum: 4566,
+      videoNum: 4596,
       topCountries: ["US", "PH", "GB", "MX", "BR"],
     },
     {
@@ -76,16 +76,16 @@ export const scienceFactsReport: TikTokReport = {
       subcategory: "Astronomy Knowledge",
       growthMultiplier: 744,
       trust: "high",
-      videoNum: 967,
+      videoNum: 973,
       topCountries: ["US", "PH", "GB", "ID", "MY"],
     },
     {
       topic: "Snow and Tigris relationship and actions",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 686,
+      growthMultiplier: 687,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "CA", "NL"],
+      topCountries: ["US", "GB", "DE", "NL", "CA"],
     },
     {
       topic: "dingo animal definition and meaning",

@@ -10,11 +10,19 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const tourismReport: TikTokReport = {
   category: "Tourism",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
+    {
+      topic: "climbing on steep alpine terrain",
+      subcategory: "Tourism Sites",
+      growthMultiplier: 5756,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "MY", "ID"],
+    },
     {
       topic: "Chicago parks and visitor attractions",
       subcategory: "Tourism Sites",
@@ -26,7 +34,7 @@ export const tourismReport: TikTokReport = {
     {
       topic: "family-friendly beach resort accommodations",
       subcategory: "Tourism Service",
-      growthMultiplier: 2123,
+      growthMultiplier: 1913,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TH", "PR", "AU", "GU"],
@@ -80,14 +88,6 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "PH", "MY", "SA"],
     },
     {
-      topic: "Mars missions and space exploration",
-      subcategory: "Administrative Division",
-      growthMultiplier: 1230,
-      trust: "high",
-      videoNum: 913,
-      topCountries: ["US", "ID", "CR"],
-    },
-    {
       topic: "hotel listings and accommodation reviews",
       subcategory: "Tourism Service",
       growthMultiplier: 1203,
@@ -99,7 +99,7 @@ export const tourismReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Chicago parks and visitor attractions",
-    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
+    topic: "climbing on steep alpine terrain",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

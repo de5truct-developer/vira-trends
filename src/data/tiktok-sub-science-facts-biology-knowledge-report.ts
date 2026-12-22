@@ -14,14 +14,14 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "pigeon nursery rhyme videos",
-      growthMultiplier: 3148,
+      growthMultiplier: 3147,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "ID", "MX"],
@@ -35,10 +35,10 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Snow and Tigris relationship and actions",
-      growthMultiplier: 686,
+      growthMultiplier: 687,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "CA", "NL"],
+      topCountries: ["US", "GB", "DE", "NL", "CA"],
     },
     {
       topic: "dingo animal definition and meaning",
@@ -62,14 +62,14 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "CA", "AU"],
     },
     {
-      topic: "Meaning and explanation of Yozma",
+      topic: "what Yozma means",
       growthMultiplier: 107,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "DE"],
     },
     {
-      topic: "what Yozma means",
+      topic: "Meaning and explanation of Yozma",
       growthMultiplier: 107,
       trust: "high",
       videoNum: null,

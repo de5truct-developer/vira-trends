@@ -14,23 +14,23 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "the jupiter incident",
       growthMultiplier: 2460,
       trust: "high",
-      videoNum: 4566,
+      videoNum: 4596,
       topCountries: ["US", "PH", "GB", "MX", "BR"],
     },
     {
       topic: "Jupiter incident",
       growthMultiplier: 744,
       trust: "high",
-      videoNum: 967,
+      videoNum: 973,
       topCountries: ["US", "PH", "GB", "ID", "MY"],
     },
     {

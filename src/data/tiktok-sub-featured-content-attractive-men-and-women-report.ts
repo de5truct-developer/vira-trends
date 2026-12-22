@@ -14,10 +14,10 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "the most handsome man according to science",
@@ -25,6 +25,20 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       trust: "high",
       videoNum: 4948,
       topCountries: ["US", "PH", "GB", "MY", "PL"],
+    },
+    {
+      topic: "Brazilian-themed social media edits",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 555,
+      topCountries: ["BR", "SA", "TR", "AR", "CA"],
+    },
+    {
+      topic: "Palestinian women and their lives",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
     },
     {
       topic: "east african beauty",
@@ -55,17 +69,17 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       topCountries: ["PH", "MX", "ZA", "ID", "CA"],
     },
     {
-      topic: "Mexican men and masculine beauty",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MX", "ZA", "ID", "CA"],
-    },
-    {
       topic: "mexican men",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 871,
+      topCountries: ["PH", "MX", "ZA", "ID", "CA"],
+    },
+    {
+      topic: "Mexican men and masculine beauty",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
       topCountries: ["PH", "MX", "ZA", "ID", "CA"],
     },
     {
@@ -74,20 +88,6 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "CA", "AU", "PH"],
-    },
-    {
-      topic: "female beauty and style showcases",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 519,
-      topCountries: ["US", "ZA", "NG", "GB", "ID"],
-    },
-    {
-      topic: "ethiopianwomen",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1234,
-      topCountries: ["ET", "SA", "CA", "AE"],
     },
   ],
   methodologyNote:

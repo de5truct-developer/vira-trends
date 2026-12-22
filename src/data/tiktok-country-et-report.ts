@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const etCountryReport: TikTokCountryReport = {
   country: "Ethiopia",
   countryCode: "ET",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
-    {
-      topic: "speaker cleaner sound'",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 59,
-      trust: "high",
-      videoNum: 160,
-      topCountries: ["ES", "US", "ET", "PK"],
-    },
     {
       topic: "5KChallenge",
       category: "Sports",
@@ -70,15 +61,6 @@ export const etCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "ID", "ZA", "UG"],
     },
     {
-      topic: "city highlights vs today",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 619,
-      topCountries: ["ET", "GH", "ZW", "KE"],
-    },
-    {
       topic: "photo hacks that boost engagement",
       category: "Personal Interests and Hobbies",
       subcategory: "Visual related Interests",
@@ -102,14 +84,32 @@ export const etCountryReport: TikTokCountryReport = {
       subcategory: "Internet",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 187837,
+      videoNum: 185564,
       topCountries: ["ET", "NP", "CD", "CI", "PK"],
+    },
+    {
+      topic: "content creator guidance and creator insights",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: 1084,
+      topCountries: ["PK", "ET", "NP", "NG"],
+    },
+    {
+      topic: "man u fans reaction today",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 799,
+      topCountries: ["NG", "KE", "ZA", "UG", "ET"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "speaker cleaner sound'",
+    topic: "5KChallenge",
     audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
   },
 };

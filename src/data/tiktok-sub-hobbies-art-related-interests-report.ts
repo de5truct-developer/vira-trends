@@ -14,10 +14,10 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-20T15:50:26Z",
+  computedAt: "2026-12-21T12:31:29Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "color combination ideas and palettes",
@@ -69,13 +69,6 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "US", "PH", "ID", "MX"],
     },
     {
-      topic: "car drawing tutorials and ideas",
-      growthMultiplier: 807,
-      trust: "high",
-      videoNum: 352,
-      topCountries: ["US", "PH", "PK", "ID"],
-    },
-    {
       topic: "grease pencil",
       growthMultiplier: 336,
       trust: "high",
@@ -88,6 +81,13 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PH", "BR", "CR"],
+    },
+    {
+      topic: "oil painting artworks",
+      growthMultiplier: 241,
+      trust: "high",
+      videoNum: 390,
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
   ],
   methodologyNote:

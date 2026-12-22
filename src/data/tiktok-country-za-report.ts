@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const zaCountryReport: TikTokCountryReport = {
   country: "South Africa",
   countryCode: "ZA",
-  computedAt: "2026-12-20T15:50:26Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-21T12:31:29Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   topics: [
     {
       topic: "raymond gta 6",
@@ -21,7 +21,7 @@ export const zaCountryReport: TikTokCountryReport = {
       subcategory: "Games",
       growthMultiplier: 193,
       trust: "high",
-      videoNum: 1022,
+      videoNum: 1027,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
@@ -61,6 +61,15 @@ export const zaCountryReport: TikTokCountryReport = {
       topCountries: ["ZA", "PK", "NG", "GH"],
     },
     {
+      topic: "barrel-leg denim shopping and styling inspiration",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 133,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "MX", "ZA", "PH"],
+    },
+    {
       topic: "plant-based turkey preparation and taste reviews",
       category: "Gourmet",
       subcategory: "Food Tutorials",
@@ -95,15 +104,6 @@ export const zaCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ZA", "NG"],
-    },
-    {
-      topic: "jeans styles and brand collections",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 79,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MX", "ZA", "PH"],
     },
   ],
   methodologyNote:
