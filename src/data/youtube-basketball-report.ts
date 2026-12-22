@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBasketballReport: YoutubeNicheReport = {
   niche: "Basketball",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Undrafted League.",
@@ -49,11 +49,11 @@ export const youtubeBasketballReport: YoutubeNicheReport = {
     {
       channelName: "Prime Larry Bird",
       channelUrl: "https://www.youtube.com/channel/UCfupuEugQb1-mZdKsRI1zfA",
-      topic: "Basketball, Sport",
-      subscribers: 90600,
-      subsGained30d: 16100,
-      growthPct: 21.6,
-      viewsGained30d: 32924997,
+      topic: "Sport, Basketball",
+      subscribers: 92000,
+      subsGained30d: 15600,
+      growthPct: 20.4,
+      viewsGained30d: 33475141,
       channelCreatedAt: "2022-01-23",
     },
     {
@@ -113,7 +113,7 @@ export const youtubeBasketballReport: YoutubeNicheReport = {
       subscribers: 126000,
       subsGained30d: 10000,
       growthPct: 8.6,
-      viewsGained30d: 30830123,
+      viewsGained30d: 31578680,
       channelCreatedAt: "2023-04-01",
     },
   ],

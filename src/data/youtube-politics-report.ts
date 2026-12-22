@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubePoliticsReport: YoutubeNicheReport = {
   niche: "Politics",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "MindShare GTV",
@@ -39,11 +39,11 @@ export const youtubePoliticsReport: YoutubeNicheReport = {
     {
       channelName: "J.R. Majewski",
       channelUrl: "https://www.youtube.com/channel/UCLiHlJKCevSODpJbzuPY16w",
-      topic: "Society, Politics",
-      subscribers: 57200,
-      subsGained30d: 35500,
-      growthPct: 163.6,
-      viewsGained30d: 3451909,
+      topic: "Politics, Society",
+      subscribers: 57900,
+      subsGained30d: 36100,
+      growthPct: 165.6,
+      viewsGained30d: 3552992,
       channelCreatedAt: "2014-02-12",
     },
     {
@@ -109,11 +109,11 @@ export const youtubePoliticsReport: YoutubeNicheReport = {
     {
       channelName: "Umesh Dhande",
       channelUrl: "https://www.youtube.com/channel/UCGwGZJbs7cHqdig-UxgYopQ",
-      topic: "Society, Politics",
-      subscribers: 669000,
-      subsGained30d: 242000,
-      growthPct: 56.7,
-      viewsGained30d: 411955192,
+      topic: "Politics, Society",
+      subscribers: 673000,
+      subsGained30d: 238000,
+      growthPct: 54.7,
+      viewsGained30d: 411674507,
       channelCreatedAt: "2019-05-26",
     },
   ],

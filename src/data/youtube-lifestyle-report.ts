@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeLifestyleReport: YoutubeNicheReport = {
   niche: "Lifestyle (sociology)",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Orbit Row",
@@ -60,10 +60,10 @@ export const youtubeLifestyleReport: YoutubeNicheReport = {
       channelName: "Zippi Mini Makers Club",
       channelUrl: "https://www.youtube.com/channel/UCschyvq5amdQmhrsHwwusmQ",
       topic: "Hobby, Lifestyle (sociology)",
-      subscribers: 372000,
-      subsGained30d: 275900,
-      growthPct: 287.1,
-      viewsGained30d: 492877257,
+      subscribers: 378000,
+      subsGained30d: 280400,
+      growthPct: 287.3,
+      viewsGained30d: 498703363,
       channelCreatedAt: "2026-02-25",
     },
     {
@@ -87,16 +87,6 @@ export const youtubeLifestyleReport: YoutubeNicheReport = {
       channelCreatedAt: "2019-02-27",
     },
     {
-      channelName: "WQ Crafts",
-      channelUrl: "https://www.youtube.com/channel/UCkfYCwEyIeEDiAN-Y1Xc8Pg",
-      topic: "Hobby, Lifestyle (sociology)",
-      subscribers: 103000,
-      subsGained30d: 73600,
-      growthPct: 250.3,
-      viewsGained30d: 116124168,
-      channelCreatedAt: "2022-12-16",
-    },
-    {
       channelName: "MIXIのサブチャンネル",
       channelUrl: "https://www.youtube.com/channel/UCJVN8owlRiWLuBFUTOEA_YQ",
       topic: "Entertainment, Lifestyle (sociology)",
@@ -105,6 +95,16 @@ export const youtubeLifestyleReport: YoutubeNicheReport = {
       growthPct: 245.9,
       viewsGained30d: 2739827,
       channelCreatedAt: "2026-03-10",
+    },
+    {
+      channelName: "Sensei Ranks",
+      channelUrl: "https://www.youtube.com/channel/UCQoP4i8IubpnZk0VszDHZtw",
+      topic: "Lifestyle (sociology), Entertainment",
+      subscribers: 209000,
+      subsGained30d: 147100,
+      growthPct: 237.6,
+      viewsGained30d: 122111565,
+      channelCreatedAt: "2026-03-20",
     },
     {
       channelName: "Sonu tilok",

@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeIceHockeyReport: YoutubeNicheReport = {
   niche: "Ice hockey",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Secret Sauce Hockey",
@@ -39,11 +39,11 @@ export const youtubeIceHockeyReport: YoutubeNicheReport = {
     {
       channelName: "The PWHL",
       channelUrl: "https://www.youtube.com/channel/UCNKUkQV2R0JKakyE1vuC1lQ",
-      topic: "Sport, Ice hockey",
-      subscribers: 300000,
-      subsGained30d: 36000,
-      growthPct: 13.6,
-      viewsGained30d: 1775975,
+      topic: "Ice hockey, Sport",
+      subscribers: 301000,
+      subsGained30d: 37000,
+      growthPct: 14.0,
+      viewsGained30d: 1735507,
       channelCreatedAt: "2023-08-24",
     },
     {

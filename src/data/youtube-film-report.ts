@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeFilmReport: YoutubeNicheReport = {
   niche: "Film",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Nikkoo",
@@ -29,11 +29,11 @@ export const youtubeFilmReport: YoutubeNicheReport = {
     {
       channelName: "北极熊剧场",
       channelUrl: "https://www.youtube.com/channel/UCW0OT2BfTAqYKQAH0OLuQXg",
-      topic: "Entertainment, Film",
-      subscribers: 65700,
-      subsGained30d: 45700,
-      growthPct: 228.5,
-      viewsGained30d: 11238327,
+      topic: "Film, Entertainment",
+      subscribers: 67100,
+      subsGained30d: 46600,
+      growthPct: 227.3,
+      viewsGained30d: 11557034,
       channelCreatedAt: "2026-02-26",
     },
     {

@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeMmaReport: YoutubeNicheReport = {
   niche: "Mixed martial arts",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "PRATAPGARH SELF-DEFENSE",
@@ -29,11 +29,11 @@ export const youtubeMmaReport: YoutubeNicheReport = {
     {
       channelName: "Магомед Исмаилов",
       channelUrl: "https://www.youtube.com/channel/UC0nLPszORl2flVcrwdgIqnQ",
-      topic: "Entertainment, Mixed martial arts",
+      topic: "Mixed martial arts, Entertainment",
       subscribers: 324000,
       subsGained30d: 7000,
       growthPct: 2.2,
-      viewsGained30d: 6971247,
+      viewsGained30d: 7027783,
       channelCreatedAt: "2019-10-29",
     },
     {

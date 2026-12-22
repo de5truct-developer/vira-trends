@@ -14,18 +14,8 @@ export const youtubeMusicReport: YoutubeNicheReport = {
   niche: "Music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   channels: [
-    {
-      channelName: "Roots Music",
-      channelUrl: "https://www.youtube.com/channel/UCr_k21QbZ-yXEKrb6Cy9pcw",
-      topic: "Music of Asia, Music",
-      subscribers: 108000,
-      subsGained30d: 70100,
-      growthPct: 185.0,
-      viewsGained30d: 830846,
-      channelCreatedAt: "2025-01-17",
-    },
     {
       channelName: "Fruggoal MIL",
       channelUrl: "https://www.youtube.com/channel/UCFoom9r47shZqPODCMF8tHQ",
@@ -116,11 +106,21 @@ export const youtubeMusicReport: YoutubeNicheReport = {
       viewsGained30d: 7036487,
       channelCreatedAt: "2026-07-04",
     },
+    {
+      channelName: "Kids Fun Galaxy",
+      channelUrl: "https://www.youtube.com/channel/UCjnjBNwTt-J9EvLHz1BLoYw",
+      topic: "Music, Lifestyle (sociology)",
+      subscribers: 75600,
+      subsGained30d: 28000,
+      growthPct: 58.8,
+      viewsGained30d: 17981900,
+      channelCreatedAt: "2023-08-07",
+    },
   ],
   methodologyNote:
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
-    channelName: "Roots Music",
-    note: "a newer channel (created 2025) that gained 70,100 subscribers in 30 days, more than its entire subscriber base a month earlier",
+    channelName: "Fruggoal MIL",
+    note: "an established channel (created 2015) that gained 70,000 subscribers in 30 days, more than its entire subscriber base a month earlier",
   },
 };

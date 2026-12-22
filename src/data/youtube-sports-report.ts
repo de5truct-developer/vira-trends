@@ -13,17 +13,17 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeSportsReport: YoutubeNicheReport = {
   niche: "Sport",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "DN Sports",
       channelUrl: "https://www.youtube.com/channel/UCfHSo2aFJlqEufPW_jC7Pwg",
-      topic: "Sport, Association football",
-      subscribers: 77000,
-      subsGained30d: 49600,
-      growthPct: 181.0,
-      viewsGained30d: 85633626,
+      topic: "Association football, Sport",
+      subscribers: 78600,
+      subsGained30d: 50400,
+      growthPct: 178.7,
+      viewsGained30d: 86517448,
       channelCreatedAt: "2024-09-03",
     },
     {
@@ -99,11 +99,11 @@ export const youtubeSportsReport: YoutubeNicheReport = {
     {
       channelName: "Iman Alam",
       channelUrl: "https://www.youtube.com/channel/UCjxS5zPUiSvmu2FKSzhn76Q",
-      topic: "Sport, Association football",
-      subscribers: 95900,
-      subsGained30d: 44400,
-      growthPct: 86.2,
-      viewsGained30d: 65420887,
+      topic: "Association football, Sport",
+      subscribers: 98600,
+      subsGained30d: 46500,
+      growthPct: 89.3,
+      viewsGained30d: 67653200,
       channelCreatedAt: "2017-12-02",
     },
     {
@@ -121,6 +121,6 @@ export const youtubeSportsReport: YoutubeNicheReport = {
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
     channelName: "DN Sports",
-    note: "an established channel (created 2024) that gained 49,600 subscribers in 30 days, more than its entire subscriber base a month earlier",
+    note: "an established channel (created 2024) that gained 50,400 subscribers in 30 days, more than its entire subscriber base a month earlier",
   },
 };

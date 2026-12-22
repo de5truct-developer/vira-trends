@@ -17,9 +17,19 @@ export const youtubeMusicVideoGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
+    {
+      channelName: "Immersive Dance Mode",
+      channelUrl: "https://www.youtube.com/channel/UCZOkj01ds87IaYU_ZMKnWdw",
+      topic: "Video game culture, Music video game",
+      subscribers: 110000,
+      subsGained30d: 17800,
+      growthPct: 19.3,
+      viewsGained30d: 11738503,
+      channelCreatedAt: "2024-06-10",
+    },
     {
       channelName: "wakeupvoid",
       channelUrl: "https://www.youtube.com/channel/UCbvpRLxcPXGFLeBhReUbt7g",
@@ -110,21 +120,11 @@ export const youtubeMusicVideoGameSubReport: YoutubeSubgenreReport = {
       viewsGained30d: 5914069,
       channelCreatedAt: "2024-07-19",
     },
-    {
-      channelName: "SKXLUX",
-      channelUrl: "https://www.youtube.com/channel/UCZ469gPEBBXCiAqLRFHxWTQ",
-      topic: "Music video game, Video game culture",
-      subscribers: 99900,
-      subsGained30d: 3300,
-      growthPct: 3.4,
-      viewsGained30d: 2811194,
-      channelCreatedAt: "2023-12-23",
-    },
   ],
   methodologyNote:
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline, filtered to this one subgenre tag nested inside the broader Video game culture niche. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the match tight.",
   highlightChannel: {
-    channelName: "wakeupvoid",
-    note: "an established channel (created 2020) that gained 6,100 subscribers in 30 days, a 9.7% increase over its subscriber base a month earlier",
+    channelName: "Immersive Dance Mode",
+    note: "an established channel (created 2024) that gained 17,800 subscribers in 30 days, a 19.3% increase over its subscriber base a month earlier",
   },
 };

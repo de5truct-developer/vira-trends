@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeFitnessReport: YoutubeNicheReport = {
   niche: "Physical fitness",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "TOGIEXTRAS",
@@ -50,10 +50,10 @@ export const youtubeFitnessReport: YoutubeNicheReport = {
       channelName: "Bert Wang",
       channelUrl: "https://www.youtube.com/channel/UCYi4CKDlS-U1dENoAzEqqmw",
       topic: "Lifestyle (sociology), Physical fitness",
-      subscribers: 199000,
-      subsGained30d: 37000,
-      growthPct: 22.8,
-      viewsGained30d: 119285123,
+      subscribers: 200000,
+      subsGained30d: 38000,
+      growthPct: 23.5,
+      viewsGained30d: 119795311,
       channelCreatedAt: "2006-05-29",
     },
     {
@@ -109,11 +109,11 @@ export const youtubeFitnessReport: YoutubeNicheReport = {
     {
       channelName: "The Slavic Iceman",
       channelUrl: "https://www.youtube.com/channel/UCziidv92hXLIu9NJcF17sjA",
-      topic: "Lifestyle (sociology), Physical fitness",
-      subscribers: 79800,
-      subsGained30d: 10500,
-      growthPct: 15.2,
-      viewsGained30d: 8124953,
+      topic: "Physical fitness, Lifestyle (sociology)",
+      subscribers: 79900,
+      subsGained30d: 10100,
+      growthPct: 14.5,
+      viewsGained30d: 8035493,
       channelCreatedAt: "2009-03-22",
     },
   ],

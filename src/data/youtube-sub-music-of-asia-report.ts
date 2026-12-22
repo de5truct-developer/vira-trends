@@ -18,18 +18,8 @@ export const youtubeMusicOfAsiaSubReport: YoutubeSubgenreReport = {
   parentSlug: "music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   channels: [
-    {
-      channelName: "Roots Music",
-      channelUrl: "https://www.youtube.com/channel/UCr_k21QbZ-yXEKrb6Cy9pcw",
-      topic: "Music of Asia, Music",
-      subscribers: 108000,
-      subsGained30d: 70100,
-      growthPct: 185.0,
-      viewsGained30d: 830846,
-      channelCreatedAt: "2025-01-17",
-    },
     {
       channelName: "Toon Tots TV",
       channelUrl: "https://www.youtube.com/channel/UCd3Mpe1uEOqD5dJzocncwUA",
@@ -120,11 +110,21 @@ export const youtubeMusicOfAsiaSubReport: YoutubeSubgenreReport = {
       viewsGained30d: 9700803,
       channelCreatedAt: "2012-10-14",
     },
+    {
+      channelName: "Orbit Music",
+      channelUrl: "https://www.youtube.com/channel/UCD67veb6W69K0TXoRiIxDgA",
+      topic: "Music, Music of Asia",
+      subscribers: 66400,
+      subsGained30d: 13300,
+      growthPct: 25.0,
+      viewsGained30d: 9105346,
+      channelCreatedAt: "2023-02-21",
+    },
   ],
   methodologyNote:
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline, filtered to this one subgenre tag nested inside the broader Music niche. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the match tight.",
   highlightChannel: {
-    channelName: "Roots Music",
-    note: "a newer channel (created 2025) that gained 70,100 subscribers in 30 days, more than its entire subscriber base a month earlier",
+    channelName: "Toon Tots TV",
+    note: "a newer channel (created 2026) that gained 42,400 subscribers in 30 days, a 73.6% increase over its subscriber base a month earlier",
   },
 };

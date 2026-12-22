@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBaseballReport: YoutubeNicheReport = {
   niche: "Baseball",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Adam Ottavino",
@@ -33,7 +33,7 @@ export const youtubeBaseballReport: YoutubeNicheReport = {
       subscribers: 111000,
       subsGained30d: 16700,
       growthPct: 17.7,
-      viewsGained30d: 6275368,
+      viewsGained30d: 7294937,
       channelCreatedAt: "2025-03-29",
     },
     {
@@ -70,10 +70,10 @@ export const youtubeBaseballReport: YoutubeNicheReport = {
       channelName: "60eraguy",
       channelUrl: "https://www.youtube.com/channel/UCulRLUXEhx_Qhnc7DyV4g3Q",
       topic: "Baseball, Sport",
-      subscribers: 81700,
-      subsGained30d: 4900,
-      growthPct: 6.4,
-      viewsGained30d: 2688430,
+      subscribers: 81800,
+      subsGained30d: 4700,
+      growthPct: 6.1,
+      viewsGained30d: 2616803,
       channelCreatedAt: "2016-04-25",
     },
     {
@@ -107,14 +107,14 @@ export const youtubeBaseballReport: YoutubeNicheReport = {
       channelCreatedAt: "2025-11-28",
     },
     {
-      channelName: "Llistening News Club",
-      channelUrl: "https://www.youtube.com/channel/UCgNpQnkDuCSdb9mcW1Q7dgw",
-      topic: "Baseball, Sport",
-      subscribers: 51400,
-      subsGained30d: 1900,
-      growthPct: 3.8,
-      viewsGained30d: 6616985,
-      channelCreatedAt: "2021-12-26",
+      channelName: "ALL THE SMOKE BASEBALL",
+      channelUrl: "https://www.youtube.com/channel/UCJA_EalIDqNzFTzmGUSfQ_Q",
+      topic: "Sport, Baseball",
+      subscribers: 106000,
+      subsGained30d: 4000,
+      growthPct: 3.9,
+      viewsGained30d: 7211492,
+      channelCreatedAt: "2026-03-06",
     },
   ],
   methodologyNote:

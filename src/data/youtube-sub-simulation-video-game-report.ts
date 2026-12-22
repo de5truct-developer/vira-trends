@@ -17,8 +17,8 @@ export const youtubeSimulationVideoGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Skorax",
@@ -41,16 +41,6 @@ export const youtubeSimulationVideoGameSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2024-10-18",
     },
     {
-      channelName: "toca soph!",
-      channelUrl: "https://www.youtube.com/channel/UC34jXbjHWIxTmE3--3YWDdQ",
-      topic: "Video game culture, Simulation video game",
-      subscribers: 184000,
-      subsGained30d: 47000,
-      growthPct: 34.3,
-      viewsGained30d: 15816879,
-      channelCreatedAt: "2026-05-22",
-    },
-    {
       channelName: "Ayush Gamer 1M",
       channelUrl: "https://www.youtube.com/channel/UCFfhz1Y6k6xph5XfywD4Iww",
       topic: "Video game culture, Simulation video game",
@@ -59,6 +49,16 @@ export const youtubeSimulationVideoGameSubReport: YoutubeSubgenreReport = {
       growthPct: 33.1,
       viewsGained30d: 1831029,
       channelCreatedAt: "2025-07-15",
+    },
+    {
+      channelName: "toca soph!",
+      channelUrl: "https://www.youtube.com/channel/UC34jXbjHWIxTmE3--3YWDdQ",
+      topic: "Video game culture, Simulation video game",
+      subscribers: 186000,
+      subsGained30d: 46000,
+      growthPct: 32.9,
+      viewsGained30d: 15842951,
+      channelCreatedAt: "2026-05-22",
     },
     {
       channelName: "Vishal Big",
@@ -93,11 +93,11 @@ export const youtubeSimulationVideoGameSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Haley World",
       channelUrl: "https://www.youtube.com/channel/UC1N1QY1wOcFnbLteB1sOSww",
-      topic: "Video game culture, Simulation video game",
-      subscribers: 79400,
-      subsGained30d: 9100,
-      growthPct: 12.9,
-      viewsGained30d: 3888041,
+      topic: "Simulation video game, Video game culture",
+      subscribers: 79800,
+      subsGained30d: 9000,
+      growthPct: 12.7,
+      viewsGained30d: 3906059,
       channelCreatedAt: "2026-06-02",
     },
     {

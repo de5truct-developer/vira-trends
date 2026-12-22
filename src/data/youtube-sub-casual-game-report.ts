@@ -17,8 +17,8 @@ export const youtubeCasualGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Mini Lion CUTE",
@@ -34,10 +34,10 @@ export const youtubeCasualGameSubReport: YoutubeSubgenreReport = {
       channelName: "Scruffy Juega",
       channelUrl: "https://www.youtube.com/channel/UCo67y42847CEn4qmvApwUmA",
       topic: "Casual game, Video game culture",
-      subscribers: 182000,
+      subscribers: 183000,
       subsGained30d: 20000,
       growthPct: 12.3,
-      viewsGained30d: 16717317,
+      viewsGained30d: 16775240,
       channelCreatedAt: "2026-06-14",
     },
     {
@@ -77,7 +77,7 @@ export const youtubeCasualGameSubReport: YoutubeSubgenreReport = {
       subscribers: 130000,
       subsGained30d: 7000,
       growthPct: 5.7,
-      viewsGained30d: 1264668,
+      viewsGained30d: 1330494,
       channelCreatedAt: "2022-04-25",
     },
     {

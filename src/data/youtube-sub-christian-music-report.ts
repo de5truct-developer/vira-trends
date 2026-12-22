@@ -18,7 +18,7 @@ export const youtubeChristianMusicSubReport: YoutubeSubgenreReport = {
   parentSlug: "music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Christmas music TV",
@@ -91,16 +91,6 @@ export const youtubeChristianMusicSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2020-07-17",
     },
     {
-      channelName: "Rachats classic",
-      channelUrl: "https://www.youtube.com/channel/UC9yn-Qj47yCdBgmaLDX4m5A",
-      topic: "Christian music, Music",
-      subscribers: 108000,
-      subsGained30d: 5000,
-      growthPct: 4.9,
-      viewsGained30d: 2364262,
-      channelCreatedAt: "2021-05-03",
-    },
-    {
       channelName: "Umunyarwanda Tunes🎙️",
       channelUrl: "https://www.youtube.com/channel/UCWoYKFoQalQ7f94BqHqQzzw",
       topic: "Music, Christian music",
@@ -119,6 +109,16 @@ export const youtubeChristianMusicSubReport: YoutubeSubgenreReport = {
       growthPct: 3.2,
       viewsGained30d: 3594559,
       channelCreatedAt: "2012-01-21",
+    },
+    {
+      channelName: "MENYA  BYINSHI BITANDUKANYE",
+      channelUrl: "https://www.youtube.com/channel/UCupJOiAPzRrO4EEI6mRjIXA",
+      topic: "Music, Christian music",
+      subscribers: 67700,
+      subsGained30d: 2000,
+      growthPct: 3.0,
+      viewsGained30d: 108686,
+      channelCreatedAt: "2020-12-14",
     },
   ],
   methodologyNote:

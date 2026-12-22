@@ -13,8 +13,8 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeFashionReport: YoutubeNicheReport = {
   niche: "Fashion",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "sugargodness",
@@ -49,11 +49,11 @@ export const youtubeFashionReport: YoutubeNicheReport = {
     {
       channelName: "Kerri Lavine",
       channelUrl: "https://www.youtube.com/channel/UCu2p6zPljxytU_n3UVtCJVg",
-      topic: "Lifestyle (sociology), Fashion",
-      subscribers: 151000,
-      subsGained30d: 45000,
-      growthPct: 42.5,
-      viewsGained30d: 16301785,
+      topic: "Fashion, Lifestyle (sociology)",
+      subscribers: 152000,
+      subsGained30d: 44000,
+      growthPct: 40.7,
+      viewsGained30d: 16384338,
       channelCreatedAt: "2024-03-11",
     },
     {

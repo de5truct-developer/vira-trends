@@ -17,8 +17,8 @@ export const youtubeClassicalMusicSubReport: YoutubeSubgenreReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "Farro Deep",
@@ -63,11 +63,11 @@ export const youtubeClassicalMusicSubReport: YoutubeSubgenreReport = {
     {
       channelName: "Hochrhein Musikfestival Productions",
       channelUrl: "https://www.youtube.com/channel/UCJ2afR207TLtowqYIuLUGmw",
-      topic: "Classical music, Music",
+      topic: "Music, Classical music",
       subscribers: 103000,
       subsGained30d: 14400,
       growthPct: 16.3,
-      viewsGained30d: 7573901,
+      viewsGained30d: 7651822,
       channelCreatedAt: "2015-08-13",
     },
     {
@@ -91,16 +91,6 @@ export const youtubeClassicalMusicSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2024-03-30",
     },
     {
-      channelName: "Poviolinist",
-      channelUrl: "https://www.youtube.com/channel/UCMXg1cFPK2VkGfomkWdqBOA",
-      topic: "Classical music, Music",
-      subscribers: 861000,
-      subsGained30d: 83000,
-      growthPct: 10.7,
-      viewsGained30d: 39101377,
-      channelCreatedAt: "2022-02-23",
-    },
-    {
       channelName: "Roman Piano Kid",
       channelUrl: "https://www.youtube.com/channel/UCwGDobUp45y_3fBPzxi3iCw",
       topic: "Music, Classical music",
@@ -109,6 +99,16 @@ export const youtubeClassicalMusicSubReport: YoutubeSubgenreReport = {
       growthPct: 10.5,
       viewsGained30d: 252586,
       channelCreatedAt: "2026-01-26",
+    },
+    {
+      channelName: "Poviolinist",
+      channelUrl: "https://www.youtube.com/channel/UCMXg1cFPK2VkGfomkWdqBOA",
+      topic: "Music, Classical music",
+      subscribers: 863000,
+      subsGained30d: 81000,
+      growthPct: 10.4,
+      viewsGained30d: 39200560,
+      channelCreatedAt: "2022-02-23",
     },
     {
       channelName: "Pro-Am Strings Violin School",

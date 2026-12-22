@@ -17,8 +17,8 @@ export const youtubeRolePlayingVideoGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "ROXY BLOX",
@@ -111,14 +111,14 @@ export const youtubeRolePlayingVideoGameSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2022-06-19",
     },
     {
-      channelName: "Dec 14",
-      channelUrl: "https://www.youtube.com/channel/UCCBaVpgH2OF0oZyKtAhS94A",
+      channelName: "Сhill Mobile",
+      channelUrl: "https://www.youtube.com/channel/UCzLkWz9I3oID3oB8_UssjJg",
       topic: "Role-playing video game, Video game culture",
-      subscribers: 339000,
-      subsGained30d: 81000,
-      growthPct: 31.4,
-      viewsGained30d: 9039503,
-      channelCreatedAt: "2025-12-17",
+      subscribers: 52500,
+      subsGained30d: 13200,
+      growthPct: 33.6,
+      viewsGained30d: 10632545,
+      channelCreatedAt: "2024-02-08",
     },
   ],
   methodologyNote:

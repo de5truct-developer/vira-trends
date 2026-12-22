@@ -17,17 +17,17 @@ export const youtubeSportsGameSubReport: YoutubeSubgenreReport = {
   parentCategory: "Video game culture",
   parentSlug: "gaming",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "KING PLAYER",
       channelUrl: "https://www.youtube.com/channel/UCrhzIFmFwvb9Xegt_q561aw",
       topic: "Video game culture, Sports game",
-      subscribers: 318000,
-      subsGained30d: 87000,
-      growthPct: 37.7,
-      viewsGained30d: 195875396,
+      subscribers: 320000,
+      subsGained30d: 85000,
+      growthPct: 36.2,
+      viewsGained30d: 195162160,
       channelCreatedAt: "2020-02-01",
     },
     {
@@ -91,6 +91,16 @@ export const youtubeSportsGameSubReport: YoutubeSubgenreReport = {
       channelCreatedAt: "2025-03-24",
     },
     {
+      channelName: "EF RAHIM",
+      channelUrl: "https://www.youtube.com/channel/UCdRC0dTSlJFBrIAlPylh3-Q",
+      topic: "Sports game, Video game culture",
+      subscribers: 73500,
+      subsGained30d: 11600,
+      growthPct: 18.7,
+      viewsGained30d: 22058076,
+      channelCreatedAt: "2021-12-26",
+    },
+    {
       channelName: "BR7 FC GAMER",
       channelUrl: "https://www.youtube.com/channel/UCHA94o4eH6qCvunwx2pUSYw",
       topic: "Sports game, Video game culture",
@@ -99,16 +109,6 @@ export const youtubeSportsGameSubReport: YoutubeSubgenreReport = {
       growthPct: 16.9,
       viewsGained30d: 13145877,
       channelCreatedAt: "2021-09-09",
-    },
-    {
-      channelName: "EF RAHIM",
-      channelUrl: "https://www.youtube.com/channel/UCdRC0dTSlJFBrIAlPylh3-Q",
-      topic: "Sports game, Video game culture",
-      subscribers: 71500,
-      subsGained30d: 9900,
-      growthPct: 16.1,
-      viewsGained30d: 19608367,
-      channelCreatedAt: "2021-12-26",
     },
     {
       channelName: "BD PES PRO",
@@ -125,6 +125,6 @@ export const youtubeSportsGameSubReport: YoutubeSubgenreReport = {
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline, filtered to this one subgenre tag nested inside the broader Video game culture niche. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the match tight.",
   highlightChannel: {
     channelName: "KING PLAYER",
-    note: "an established channel (created 2020) that gained 87,000 subscribers in 30 days, a 37.7% increase over its subscriber base a month earlier",
+    note: "an established channel (created 2020) that gained 85,000 subscribers in 30 days, a 36.2% increase over its subscriber base a month earlier",
   },
 };

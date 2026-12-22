@@ -13,17 +13,17 @@ import type { YoutubeNicheReport } from "./youtube-report-types";
 export const youtubeBoxingReport: YoutubeNicheReport = {
   niche: "Boxing",
   region: "global",
-  dataAsOf: "2026-12-21",
-  updatedAt: "2026-12-21",
+  dataAsOf: "2026-12-22",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "DailyMotivationDosis",
       channelUrl: "https://www.youtube.com/channel/UC5OVttCuY0z5oUXbleFfQqQ",
       topic: "Boxing, Entertainment",
-      subscribers: 421000,
-      subsGained30d: 122000,
-      growthPct: 40.8,
-      viewsGained30d: 355472311,
+      subscribers: 425000,
+      subsGained30d: 124000,
+      growthPct: 41.2,
+      viewsGained30d: 360714885,
       channelCreatedAt: "2024-07-22",
     },
     {
@@ -81,6 +81,6 @@ export const youtubeBoxingReport: YoutubeNicheReport = {
     "YouTube public channel statistics (subscribers, views), collected daily by Vira's own channel-tracking pipeline. Growth % = subscribers gained in the last 30 days divided by the subscriber count 30 days ago, shown only for channels with a complete 30-day history and at least 50,000 current subscribers. Topic is YouTube's own classification for the channel, not Vira's; channels with more than 2 topic tags are excluded to keep the niche match tight.",
   highlightChannel: {
     channelName: "DailyMotivationDosis",
-    note: "an established channel (created 2024) that gained 122,000 subscribers in 30 days, a 40.8% increase over its subscriber base a month earlier",
+    note: "an established channel (created 2024) that gained 124,000 subscribers in 30 days, a 41.2% increase over its subscriber base a month earlier",
   },
 };

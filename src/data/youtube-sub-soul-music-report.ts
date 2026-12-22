@@ -18,7 +18,7 @@ export const youtubeSoulMusicSubReport: YoutubeSubgenreReport = {
   parentSlug: "music",
   region: "global",
   dataAsOf: "2026-12-19",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   channels: [
     {
       channelName: "GEEDKA NABADA",
