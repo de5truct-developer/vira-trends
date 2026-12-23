@@ -14,10 +14,10 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "gym and recreation center locations",
@@ -28,7 +28,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "HYROX training and competition preparation",
-      growthMultiplier: 2031,
+      growthMultiplier: 2032,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "PL", "AT"],
@@ -41,15 +41,8 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "FR", "ES", "GB", "DE"],
     },
     {
-      topic: "back extension exercises and technique",
-      growthMultiplier: 1303,
-      trust: "high",
-      videoNum: 537,
-      topCountries: ["US", "PR", "SA", "PH", "GU"],
-    },
-    {
       topic: "capped shoulder training and aesthetics",
-      growthMultiplier: 1227,
+      growthMultiplier: 1023,
       trust: "high",
       videoNum: 269,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -69,6 +62,13 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "IT", "PL", "NG", "PH"],
     },
     {
+      topic: "james harrison diamond gym i did",
+      growthMultiplier: 768,
+      trust: "high",
+      videoNum: 809,
+      topCountries: ["US", "GB", "CA", "AU", "SA"],
+    },
+    {
       topic: "abdominal muscle asymmetry and appearance",
       growthMultiplier: 578,
       trust: "high",
@@ -84,7 +84,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "dead bug exercise technique",
-      growthMultiplier: 253,
+      growthMultiplier: 249,
       trust: "high",
       videoNum: 1276,
       topCountries: ["US", "GB", "DE", "PH", "NL"],

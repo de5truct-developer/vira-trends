@@ -14,14 +14,21 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
+      topic: "relaxing ASMR sounds and videos",
+      growthMultiplier: 20057,
+      trust: "high",
+      videoNum: 591,
+      topCountries: ["US", "MX", "JP", "VN"],
+    },
+    {
       topic: "relaxing ASMR sounds for deep sleep",
-      growthMultiplier: 1269,
+      growthMultiplier: 1268,
       trust: "high",
       videoNum: 300,
       topCountries: ["US", "GB", "DE", "PL", "IT"],
@@ -65,15 +72,8 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topic: "Asmr bubble",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1011,
+      videoNum: 1014,
       topCountries: ["US", "ID", "CA", "MY", "AU"],
-    },
-    {
-      topic: "ASMR creator and character content",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "BR", "PH", "CA", "TR"],
     },
     {
       topic: "ASMR footwear cleaning videos",
@@ -93,7 +93,7 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "relaxing ASMR sounds for deep sleep",
-    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "relaxing ASMR sounds and videos",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

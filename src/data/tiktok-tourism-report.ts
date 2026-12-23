@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const tourismReport: TikTokReport = {
   category: "Tourism",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "climbing on steep alpine terrain",
@@ -24,12 +24,28 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "PH", "GB", "MY", "ID"],
     },
     {
+      topic: "comedy film hotel settings and scenes",
+      subcategory: "Tourism Service",
+      growthMultiplier: 4965,
+      trust: "high",
+      videoNum: 156,
+      topCountries: ["US"],
+    },
+    {
       topic: "Chicago parks and visitor attractions",
       subcategory: "Tourism Sites",
       growthMultiplier: 3106,
       trust: "high",
       videoNum: 265,
       topCountries: ["US", "CA", "MX", "NG"],
+    },
+    {
+      topic: "family-friendly beach resort stays",
+      subcategory: "Tourism Service",
+      growthMultiplier: 2725,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "SA"],
     },
     {
       topic: "family-friendly beach resort accommodations",
@@ -42,7 +58,7 @@ export const tourismReport: TikTokReport = {
     {
       topic: "notable bridges around the world",
       subcategory: "Tourism Sites",
-      growthMultiplier: 1743,
+      growthMultiplier: 1735,
       trust: "high",
       videoNum: 100,
       topCountries: ["US", "DE", "GB", "PT", "RO"],
@@ -64,28 +80,12 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "ID", "CA", "GB", "SA"],
     },
     {
-      topic: "comedy film hotel settings and scenes",
-      subcategory: "Tourism Service",
-      growthMultiplier: 1500,
-      trust: "high",
-      videoNum: 156,
-      topCountries: ["US"],
-    },
-    {
       topic: "Whittier location and local places",
       subcategory: "Administrative Division",
-      growthMultiplier: 1411,
+      growthMultiplier: 1509,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "VN", "FR", "MX"],
-    },
-    {
-      topic: "family-friendly beach resort stays",
-      subcategory: "Tourism Service",
-      growthMultiplier: 1308,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "SA"],
     },
     {
       topic: "hotel listings and accommodation reviews",
@@ -93,7 +93,7 @@ export const tourismReport: TikTokReport = {
       growthMultiplier: 1203,
       trust: "high",
       videoNum: 518,
-      topCountries: ["US", "ID", "MY", "VN"],
+      topCountries: ["US", "ID", "BR", "IL"],
     },
   ],
   methodologyNote:

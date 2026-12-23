@@ -14,16 +14,16 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "DIY project tutorial parts",
       growthMultiplier: 895,
       trust: "high",
-      videoNum: 1129,
+      videoNum: 1130,
       topCountries: ["US", "PK", "BD", "ID"],
     },
     {
@@ -41,18 +41,18 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "CA", "MY"],
     },
     {
-      topic: "DIY craft and handmade ideas",
-      growthMultiplier: 325,
-      trust: "high",
-      videoNum: 1048,
-      topCountries: ["MX", "AR", "CL", "CO"],
-    },
-    {
       topic: "multipart DIY project tutorials",
       growthMultiplier: 297,
       trust: "high",
       videoNum: 673,
       topCountries: ["US", "PK", "BD", "ID"],
+    },
+    {
+      topic: "DIY craft and handmade ideas",
+      growthMultiplier: 264,
+      trust: "high",
+      videoNum: 1048,
+      topCountries: ["MX", "AR", "CL", "CO"],
     },
     {
       topic: "scrapbook making tutorials and tips",
@@ -66,13 +66,13 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       growthMultiplier: 169,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "NP", "PH", "GB"],
+      topCountries: ["ZA", "US", "PH", "NP"],
     },
     {
       topic: "step-by-step DIY craft projects",
       growthMultiplier: 168,
       trust: "high",
-      videoNum: 397,
+      videoNum: 334,
       topCountries: ["US", "PK", "BD", "ID"],
     },
     {

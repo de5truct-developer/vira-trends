@@ -14,10 +14,10 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "television types and features",
@@ -28,14 +28,14 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "television brands and products",
-      growthMultiplier: 4711,
+      growthMultiplier: 4671,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "FR", "GB"],
     },
     {
       topic: "gaming chairs used by Chinese streamers",
-      growthMultiplier: 3321,
+      growthMultiplier: 3360,
       trust: "high",
       videoNum: 555,
       topCountries: ["US", "GB", "DE", "NL", "PL"],
@@ -69,6 +69,13 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "SE", "NL"],
     },
     {
+      topic: "stress cleaning and anxious cleaning behavior",
+      growthMultiplier: 567,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ZA", "AU", "CA"],
+    },
+    {
       topic: "soap product reviews and evaluations",
       growthMultiplier: 548,
       trust: "high",
@@ -81,13 +88,6 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 909,
       topCountries: ["US", "PH", "CA", "ZA", "MX"],
-    },
-    {
-      topic: "Model photos and social media content",
-      growthMultiplier: 484,
-      trust: "high",
-      videoNum: 276,
-      topCountries: ["US", "GB", "CA", "AU", "ZA"],
     },
   ],
   methodologyNote:

@@ -14,17 +14,24 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "SemiCasualShow",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "NG", "CA", "IR", "JM"],
+    },
     {
       topic: "me as a model",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 898,
-      topCountries: ["PH", "US", "IR", "BR", "BD"],
+      topCountries: ["PH", "IR", "BR", "ID", "BD"],
     },
     {
       topic: "standout looks from paris fashion week",
@@ -51,7 +58,7 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       topic: "FashionDesigners",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 22096,
+      videoNum: 22235,
       topCountries: ["NG", "MM", "GH", "US"],
     },
     {
@@ -60,6 +67,13 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: null,
       topCountries: ["SA", "AE", "KW", "BH", "IQ"],
+    },
+    {
+      topic: "fashion expo moments from karachi",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 300,
+      topCountries: ["PK", "BD", "AE", "SA"],
     },
     {
       topic: "FashionShow",
@@ -75,25 +89,11 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       videoNum: 1190,
       topCountries: ["PH", "US", "JP", "NG", "BR"],
     },
-    {
-      topic: "prada villain runway",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 802,
-      topCountries: ["US", "GB", "DE", "FR", "IT"],
-    },
-    {
-      topic: "model lifestyle vlogs",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 983,
-      topCountries: ["BR", "US", "RU", "ZA", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "me as a model",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "SemiCasualShow",
+    audience: "male 25-34, United States of America (dominant segment, snapshot at collection date)",
   },
 };

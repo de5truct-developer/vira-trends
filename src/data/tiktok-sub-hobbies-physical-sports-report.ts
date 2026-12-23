@@ -14,10 +14,10 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Puma shoes and football boots",
@@ -55,17 +55,10 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PK", "ZA", "AU", "NG"],
     },
     {
-      topic: "techniques for drawing basketball fouls",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "SA", "ID", "CA"],
-    },
-    {
       topic: "horse riding gear and tack",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 835,
+      videoNum: 829,
       topCountries: ["US", "BR", "AU", "SA", "NG"],
     },
     {
@@ -88,6 +81,13 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "CA", "AU", "TH"],
+    },
+    {
+      topic: "Chess strategies inspired by elite players",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "ID", "MY", "TH"],
     },
   ],
   methodologyNote:

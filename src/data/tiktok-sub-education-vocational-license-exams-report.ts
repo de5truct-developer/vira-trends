@@ -14,10 +14,10 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "international relations degree information",
@@ -25,6 +25,13 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "GB", "KH", "MM", "MY"],
+    },
+    {
+      topic: "influencer SAT scores",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CA", "ID", "AU", "AE", "PH"],
     },
     {
       topic: "ilt 2026 schedule",
@@ -48,13 +55,6 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["KZ", "RU", "UZ", "UA", "KG"],
     },
     {
-      topic: "guessing sat scores",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "PH", "PR"],
-    },
-    {
       topic: "language proficiency exam preparation and registration",
       growthMultiplier: 2,
       trust: "high",
@@ -76,18 +76,18 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["DE", "GB", "PH", "PE", "AT"],
     },
     {
+      topic: "guessing sat scores",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH", "PR"],
+    },
+    {
       topic: "SAT scores and test preparation",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "TH", "AE", "EG", "SA"],
-    },
-    {
-      topic: "Act test",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 637,
-      topCountries: ["US", "KZ", "ID", "TH", "AE"],
     },
   ],
   methodologyNote:

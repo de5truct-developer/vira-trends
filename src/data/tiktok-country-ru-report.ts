@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ruCountryReport: TikTokCountryReport = {
   country: "Russia",
   countryCode: "RU",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "explaining diamond dresser use",
@@ -28,7 +28,7 @@ export const ruCountryReport: TikTokCountryReport = {
       topic: "C://windows/system32",
       category: "Science and Technology",
       subcategory: "Software",
-      growthMultiplier: 134,
+      growthMultiplier: 118,
       trust: "high",
       videoNum: 373,
       topCountries: ["RU", "UA", "BY", "US", "DE"],
@@ -48,7 +48,7 @@ export const ruCountryReport: TikTokCountryReport = {
       subcategory: "Food FMCG",
       growthMultiplier: 53,
       trust: "high",
-      videoNum: 942,
+      videoNum: 955,
       topCountries: ["RU", "PH", "UA", "US", "ID"],
     },
     {
@@ -59,6 +59,15 @@ export const ruCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 144,
       topCountries: ["US", "MX", "BR", "AR"],
+    },
+    {
+      topic: "Easy street",
+      category: "Local Life",
+      subcategory: "Shopping",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: 481,
+      topCountries: ["US", "GB", "RU", "PH", "CA"],
     },
     {
       topic: "euphoria novel",
@@ -95,15 +104,6 @@ export const ruCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["RU", "UA", "BY", "KZ", "KG"],
-    },
-    {
-      topic: "theknocker",
-      category: "Entertainment",
-      subcategory: "Films and TVs",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "RU", "AR", "BR", "TH"],
     },
   ],
   methodologyNote:

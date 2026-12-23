@@ -14,10 +14,10 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "train the algorithm with tako",
@@ -28,10 +28,10 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "brainstorm with tako",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: 19879,
-      topCountries: ["PK", "ID", "LA", "LB", "IL"],
+      topCountries: ["PK", "ID", "SO", "LB", "LA"],
     },
     {
       topic: "Stream with Tako",
@@ -55,11 +55,11 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "MM"],
     },
     {
-      topic: "stay relevant with tako",
+      topic: "rolo picture museum",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 3651,
-      topCountries: ["PK", "MM", "ID", "NP"],
+      videoNum: null,
+      topCountries: ["PK", "NP", "AE", "VN", "CA"],
     },
     {
       topic: "Translate with Tako",
@@ -69,11 +69,18 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "ET", "QA", "JP", "SA"],
     },
     {
-      topic: "rolo picture museum",
+      topic: "stay relevant with tako",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "NP", "AE", "VN", "CA"],
+      videoNum: 3651,
+      topCountries: ["PK", "MM", "ID", "NP"],
+    },
+    {
+      topic: "amelie desai peptide review",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 10845,
+      topCountries: ["CA", "AU", "SO", "NZ", "MX"],
     },
     {
       topic: "emily grace barn review",
@@ -81,13 +88,6 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 945,
       topCountries: ["US", "PK"],
-    },
-    {
-      topic: "How to do I love pretty with a passion",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: 1192,
-      topCountries: ["US"],
     },
   ],
   methodologyNote:

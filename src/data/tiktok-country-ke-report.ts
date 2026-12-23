@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const keCountryReport: TikTokCountryReport = {
   country: "Kenya",
   countryCode: "KE",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "imara mall christmas decorations",
@@ -88,6 +88,15 @@ export const keCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "FR", "US", "KE"],
     },
     {
+      topic: "continue to part 3 of the story reviews",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 910,
+      topCountries: ["US", "GB", "NG", "KE"],
+    },
+    {
       topic: "Billionaire-themed drama recaps and reviews",
       category: "TikTok's Featured Content",
       subcategory: "Trends/Challenges",
@@ -95,15 +104,6 @@ export const keCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 635,
       topCountries: ["ZA", "NG", "GH", "KE"],
-    },
-    {
-      topic: "iphone 20 leak design",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 184,
-      topCountries: ["PK", "KE", "ZA", "PH", "MY"],
     },
   ],
   methodologyNote:

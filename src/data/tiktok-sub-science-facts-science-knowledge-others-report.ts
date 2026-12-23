@@ -14,10 +14,10 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "adult animated comedy scenes",
@@ -52,7 +52,7 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "VN", "PE", "ID", "BR"],
+      topCountries: ["US", "PH", "VN", "PE", "ID"],
     },
     {
       topic: "water experiments",

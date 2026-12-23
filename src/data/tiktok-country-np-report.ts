@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const npCountryReport: TikTokCountryReport = {
   country: "Nepal",
   countryCode: "NP",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "trending content creation templates",
       category: "Science and Technology",
       subcategory: "Software",
-      growthMultiplier: 141,
+      growthMultiplier: 210,
       trust: "high",
       videoNum: 3636,
       topCountries: ["PK", "NP", "LK", "BD", "IN"],

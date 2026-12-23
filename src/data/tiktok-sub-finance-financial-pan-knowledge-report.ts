@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "home purchase and construction budgets",
@@ -37,7 +37,7 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "property investment and housing insurance",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 5175,
+      videoNum: 5152,
       topCountries: ["US", "AU", "MY", "ZA", "PH"],
     },
     {
@@ -55,18 +55,18 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["NG", "GB", "GH", "US"],
     },
     {
-      topic: "personal budgeting and financial wellbeing",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "MY", "MX", "BR"],
-    },
-    {
       topic: "sales and trading finance careers",
       growthMultiplier: 10,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "BR", "SG", "AU"],
+    },
+    {
+      topic: "personal budgeting and financial wellbeing",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "MY", "MX", "BR"],
     },
     {
       topic: "buying and reselling cars for profit",

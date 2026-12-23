@@ -14,10 +14,10 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -30,7 +30,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topic: "TikTok profile graphics and design inspiration",
       growthMultiplier: 4210,
       trust: "high",
-      videoNum: 1103,
+      videoNum: 1107,
       topCountries: ["RU", "KZ", "UA", "BY", "KG"],
     },
     {
@@ -55,29 +55,22 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
-      topic: "Franklin and Lamar scene clips",
-      growthMultiplier: 1948,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "IT", "DE", "MX"],
-    },
-    {
       topic: "GTA 6 comedy and humorous gameplay clips",
       growthMultiplier: 1399,
       trust: "high",
-      videoNum: 994,
+      videoNum: 997,
       topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
     {
       topic: "G T A 6",
-      growthMultiplier: 1350,
+      growthMultiplier: 1349,
       trust: "high",
       videoNum: 1246,
       topCountries: ["US", "MX", "EG", "RU", "ZA"],
     },
     {
       topic: "social media influencers' romantic partners",
-      growthMultiplier: 492,
+      growthMultiplier: 531,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "FR"],
@@ -88,6 +81,13 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "FR", "MX", "DE"],
+    },
+    {
+      topic: "streamer scream clips",
+      growthMultiplier: 383,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "PR", "PH"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -26,7 +26,7 @@ export const relationshipsReport: TikTokReport = {
     {
       topic: "brother identities and sibling relationships",
       subcategory: "Other Relationship Contents",
-      growthMultiplier: 2876,
+      growthMultiplier: 2877,
       trust: "high",
       videoNum: 986,
       topCountries: ["US", "GB", "PH", "NP", "ID"],
@@ -38,6 +38,14 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 662,
       topCountries: ["ID", "GB", "MY", "SA", "NL"],
+    },
+    {
+      topic: "alter ego identity and fandom edits",
+      subcategory: "Psychology",
+      growthMultiplier: 313,
+      trust: "high",
+      videoNum: 948,
+      topCountries: ["US", "BR", "ID", "PH", "MX"],
     },
     {
       topic: "serialized life reflection stories",
@@ -54,6 +62,14 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 364,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
+    },
+    {
+      topic: "best friend appreciation expressions",
+      subcategory: "Emotional Phrase",
+      growthMultiplier: 218,
+      trust: "high",
+      videoNum: 348,
+      topCountries: ["MX", "PE", "CO", "AR", "EC"],
     },
     {
       topic: "gift exchange ideas for gatherings",
@@ -78,22 +94,6 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 603,
       topCountries: ["SO", "KE", "ET", "US", "ZA"],
-    },
-    {
-      topic: "romantic partner gifts and surprise ideas",
-      subcategory: "Gifts/Presents",
-      growthMultiplier: 46,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "CO", "PE", "AR"],
-    },
-    {
-      topic: "having feelings for a friend",
-      subcategory: "Relationship Knowledge",
-      growthMultiplier: 42,
-      trust: "high",
-      videoNum: 442,
-      topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
   ],
   methodologyNote:

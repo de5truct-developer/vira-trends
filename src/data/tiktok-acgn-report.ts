@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const acgnReport: TikTokReport = {
   category: "ACGN (Anime, Comics, Games & Novels)",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -36,7 +36,7 @@ export const acgnReport: TikTokReport = {
       subcategory: "Games",
       growthMultiplier: 4210,
       trust: "high",
-      videoNum: 1103,
+      videoNum: 1107,
       topCountries: ["RU", "KZ", "UA", "BY", "KG"],
     },
     {
@@ -80,20 +80,20 @@ export const acgnReport: TikTokReport = {
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
-      topic: "Franklin and Lamar scene clips",
-      subcategory: "Games",
-      growthMultiplier: 1948,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "IT", "DE", "MX"],
-    },
-    {
       topic: "Deadlock The Other POV content",
       subcategory: "Animation and Comics",
       growthMultiplier: 1464,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "PL"],
+    },
+    {
+      topic: "GTA 6 comedy and humorous gameplay clips",
+      subcategory: "Games",
+      growthMultiplier: 1399,
+      trust: "high",
+      videoNum: 997,
+      topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
   ],
   methodologyNote:

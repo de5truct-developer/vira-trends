@@ -14,11 +14,25 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "comedy film hotel settings and scenes",
+      growthMultiplier: 4965,
+      trust: "high",
+      videoNum: 156,
+      topCountries: ["US"],
+    },
+    {
+      topic: "family-friendly beach resort stays",
+      growthMultiplier: 2725,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "SA"],
+    },
     {
       topic: "family-friendly beach resort accommodations",
       growthMultiplier: 1913,
@@ -41,25 +55,11 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "CA", "GB", "SA"],
     },
     {
-      topic: "comedy film hotel settings and scenes",
-      growthMultiplier: 1500,
-      trust: "high",
-      videoNum: 156,
-      topCountries: ["US"],
-    },
-    {
-      topic: "family-friendly beach resort stays",
-      growthMultiplier: 1308,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "SA"],
-    },
-    {
       topic: "hotel listings and accommodation reviews",
       growthMultiplier: 1203,
       trust: "high",
       videoNum: 518,
-      topCountries: ["US", "ID", "MY", "VN"],
+      topCountries: ["US", "ID", "BR", "IL"],
     },
     {
       topic: "Hotel recommendations and distinctive accommodation",
@@ -72,7 +72,7 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topic: "Caribe and Caravelle beach resorts",
       growthMultiplier: 1052,
       trust: "high",
-      videoNum: null,
+      videoNum: 13106,
       topCountries: ["US", "MM", "KH", "SA", "PK"],
     },
     {
@@ -93,7 +93,7 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "family-friendly beach resort accommodations",
+    topic: "comedy film hotel settings and scenes",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

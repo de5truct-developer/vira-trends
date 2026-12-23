@@ -14,11 +14,18 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "cozy room decor inspiration",
+      growthMultiplier: 5183,
+      trust: "high",
+      videoNum: 727,
+      topCountries: ["US", "PR", "PH", "CA", "AU"],
+    },
     {
       topic: "swimming pool attractions and viral clips",
       growthMultiplier: 2808,
@@ -82,18 +89,11 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       videoNum: 788,
       topCountries: ["GB", "PH", "DE", "SE", "NL"],
     },
-    {
-      topic: "living room carpets and rugs",
-      growthMultiplier: 280,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MY", "GB", "DE", "SG"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "swimming pool attractions and viral clips",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "cozy room decor inspiration",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,17 +14,17 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
-      topic: "gold prices and investment funds",
-      growthMultiplier: 1,
+      topic: "pink and purple gemstone identification",
+      growthMultiplier: 15,
       trust: "high",
-      videoNum: 2360,
-      topCountries: ["GB", "ET", "MM", "GH", "PK"],
+      videoNum: null,
+      topCountries: ["US", "MM", "PH", "MX", "ID"],
     },
     {
       topic: "diamond auction",
@@ -69,6 +69,13 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "NG", "TW", "LK"],
     },
     {
+      topic: "gold prices and investment funds",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 2360,
+      topCountries: ["GB", "ET", "MM", "GH", "PK"],
+    },
+    {
       topic: "common mistakes buying gold",
       growthMultiplier: 0,
       trust: "high",
@@ -79,7 +86,7 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "gold prices and investment funds",
-    audience: "male 25-34, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "pink and purple gemstone identification",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

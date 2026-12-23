@@ -14,10 +14,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "luxury convenience store concept and origins",
@@ -28,7 +28,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "luxury bodegas and upscale convenience stores",
-      growthMultiplier: 595,
+      growthMultiplier: 974,
       trust: "high",
       videoNum: 1190,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
@@ -45,11 +45,11 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 269,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "GT", "HN", "SV"],
+      topCountries: ["MX", "US", "GT", "HN"],
     },
     {
       topic: "food market shopping and dining",
-      growthMultiplier: 179,
+      growthMultiplier: 191,
       trust: "high",
       videoNum: 356,
       topCountries: ["US", "MY", "PH", "AU", "CA"],

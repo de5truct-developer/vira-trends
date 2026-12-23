@@ -14,14 +14,14 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Whittier location and local places",
-      growthMultiplier: 1411,
+      growthMultiplier: 1509,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "VN", "FR", "MX"],
@@ -55,14 +55,14 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "FR", "DE", "PH", "BE"],
     },
     {
-      topic: "panoramic viewpoints in Copenhagen",
+      topic: "Copenhagen landmarks and sightseeing attractions",
       growthMultiplier: 623,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "FR", "DE", "PH", "BE"],
     },
     {
-      topic: "Copenhagen landmarks and sightseeing attractions",
+      topic: "panoramic viewpoints in Copenhagen",
       growthMultiplier: 623,
       trust: "high",
       videoNum: null,
@@ -79,7 +79,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topic: "Lapland travel and tourism",
       growthMultiplier: 447,
       trust: "high",
-      videoNum: null,
+      videoNum: 1285,
       topCountries: ["US", "GB", "AU", "NL", "DE"],
     },
     {

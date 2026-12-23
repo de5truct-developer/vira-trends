@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "dream job discovery and ideas",
       subcategory: "Working Industry Market",
       growthMultiplier: 1926,
       trust: "high",
-      videoNum: 549,
+      videoNum: 481,
       topCountries: ["US", "VN", "PH", "CA", "AU"],
     },
     {
@@ -28,7 +28,7 @@ export const workplaceReport: TikTokReport = {
       subcategory: "Working Industry Market",
       growthMultiplier: 1639,
       trust: "high",
-      videoNum: 533,
+      videoNum: 409,
       topCountries: ["PK", "BD", "LK", "ZA"],
     },
     {
@@ -74,7 +74,7 @@ export const workplaceReport: TikTokReport = {
     {
       topic: "discovering ideal careers and dream jobs",
       subcategory: "Special Work Types",
-      growthMultiplier: 464,
+      growthMultiplier: 476,
       trust: "high",
       videoNum: 4377,
       topCountries: ["VN", "US", "PH", "MX", "ID"],

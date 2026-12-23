@@ -14,10 +14,10 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "partner dance routines and choreography",
@@ -44,7 +44,7 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topic: "Nutcracker themed collectibles and costumes",
       growthMultiplier: 138,
       trust: "high",
-      videoNum: 567,
+      videoNum: null,
       topCountries: ["US", "PH", "ID", "GB", "MM"],
     },
     {
@@ -69,13 +69,6 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "AR", "GT", "CL", "CO"],
     },
     {
-      topic: "Debutante ball appearances and highlights",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "PH", "ID"],
-    },
-    {
       topic: "The rockettes",
       growthMultiplier: 7,
       trust: "high",
@@ -88,6 +81,13 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "IT", "ES"],
+    },
+    {
+      topic: "Spanish sweets and breakfast foods",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 172,
+      topCountries: ["MX", "AR", "GT", "CL", "CO"],
     },
   ],
   methodologyNote:

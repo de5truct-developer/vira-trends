@@ -14,14 +14,14 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Latest male celebrity hairstyles",
-      growthMultiplier: 989,
+      growthMultiplier: 2217,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "DE"],
@@ -41,17 +41,10 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "CA", "AE", "JP"],
     },
     {
-      topic: "celebrity fashion photoshoots",
-      growthMultiplier: 390,
-      trust: "high",
-      videoNum: 778,
-      topCountries: ["US", "PH", "DE", "ES", "SE"],
-    },
-    {
       topic: "2026 fashion and media trends",
       growthMultiplier: 162,
       trust: "high",
-      videoNum: 550,
+      videoNum: 610,
       topCountries: ["TR", "MX", "US", "RU"],
     },
     {
@@ -86,8 +79,15 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       topic: "women's fashion trends and clothing styles",
       growthMultiplier: 27,
       trust: "high",
-      videoNum: 406,
+      videoNum: 445,
       topCountries: ["US", "GB", "CA", "PH", "PL"],
+    },
+    {
+      topic: "wyatt callow outfit",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "AU", "CA"],
     },
   ],
   methodologyNote:

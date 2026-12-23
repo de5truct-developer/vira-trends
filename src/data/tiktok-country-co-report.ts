@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const coCountryReport: TikTokCountryReport = {
   country: "Colombia",
   countryCode: "CO",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "viewing TikTok likes and liked video history",
@@ -61,6 +61,24 @@ export const coCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "CO", "PE", "US"],
     },
     {
+      topic: "footballer family origin information",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 50,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CO", "VE", "US", "EC", "ES"],
+    },
+    {
+      topic: "athlete nationality and family origin",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 49,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CO", "VE", "US", "EC", "ES"],
+    },
+    {
       topic: "my man type",
       category: "Relationship and Psychology",
       subcategory: "Relationship Knowledge",
@@ -86,24 +104,6 @@ export const coCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "GT", "EC", "PE"],
-    },
-    {
-      topic: "Toyota 2013",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 37,
-      trust: "high",
-      videoNum: 873,
-      topCountries: ["MX", "AR", "VE", "US", "CO"],
-    },
-    {
-      topic: "footballer family origin information",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 35,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CO", "VE", "US", "EC", "ES"],
     },
   ],
   methodologyNote:

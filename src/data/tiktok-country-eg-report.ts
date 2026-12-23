@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "learning techniques using simplified explanations",
+      category: "Education",
+      subcategory: "Education - Others",
+      growthMultiplier: 66,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VN", "IQ", "EG", "SA"],
+    },
     {
       topic: "Useful english phrases at a coffee shop",
       category: "Education",
@@ -57,7 +66,7 @@ export const egCountryReport: TikTokCountryReport = {
       subcategory: "Tourism Sites",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 807,
+      videoNum: 836,
       topCountries: ["ET", "EG", "PK", "SA", "IQ"],
     },
     {
@@ -96,20 +105,11 @@ export const egCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["ET", "EG", "SA", "YE"],
     },
-    {
-      topic: "online marketplace shopping and fashion storefronts",
-      category: "Science and Technology",
-      subcategory: "Internet",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 324,
-      topCountries: ["US", "EG", "BR", "MX"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Useful english phrases at a coffee shop",
-    audience: "unknown 25-34, Egypt (dominant segment, snapshot at collection date)",
+    topic: "learning techniques using simplified explanations",
+    audience: "unknown 25-34, Iraq (dominant segment, snapshot at collection date)",
   },
 };

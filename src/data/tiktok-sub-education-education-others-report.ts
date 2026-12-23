@@ -14,11 +14,25 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "education connections",
+      growthMultiplier: 2377,
+      trust: "high",
+      videoNum: 574,
+      topCountries: ["US", "CA", "PR", "AU", "PH"],
+    },
+    {
+      topic: "education career and job guidance",
+      growthMultiplier: 2366,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH", "ID"],
+    },
     {
       topic: "exam results reaction moments",
       growthMultiplier: 895,
@@ -28,7 +42,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "YouTube video discovery and viewing",
-      growthMultiplier: 164,
+      growthMultiplier: 158,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "GT", "VE", "US"],
@@ -75,25 +89,11 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["EG", "SA", "LY", "AE"],
     },
-    {
-      topic: "creative writing prompts and inspiration",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: 140,
-      topCountries: ["US", "AU", "CA", "BR", "PH"],
-    },
-    {
-      topic: "School emblem video trends and tutorials",
-      growthMultiplier: 17,
-      trust: "high",
-      videoNum: 1244,
-      topCountries: ["US", "PH", "MY", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "exam results reaction moments",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "education connections",
+    audience: "unspecified audience, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "aerated water swimming tests",
@@ -42,7 +42,7 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "electronic musical instruments and gear",
       subcategory: "Music Teaching",
-      growthMultiplier: 2994,
+      growthMultiplier: 2993,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "GB", "MY"],
@@ -52,7 +52,7 @@ export const scienceFactsReport: TikTokReport = {
       subcategory: "Astronomy Knowledge",
       growthMultiplier: 2460,
       trust: "high",
-      videoNum: 4596,
+      videoNum: 4584,
       topCountries: ["US", "PH", "GB", "MX", "BR"],
     },
     {
@@ -76,7 +76,7 @@ export const scienceFactsReport: TikTokReport = {
       subcategory: "Astronomy Knowledge",
       growthMultiplier: 744,
       trust: "high",
-      videoNum: 973,
+      videoNum: 966,
       topCountries: ["US", "PH", "GB", "ID", "MY"],
     },
     {
@@ -90,7 +90,7 @@ export const scienceFactsReport: TikTokReport = {
     {
       topic: "dingo animal definition and meaning",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 554,
+      growthMultiplier: 563,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "ZA", "DE"],

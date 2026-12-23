@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mmCountryReport: TikTokCountryReport = {
   country: "Myanmar",
   countryCode: "MM",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Burmese language serialized movie recaps",
@@ -43,6 +43,15 @@ export const mmCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "MM", "KH", "MY", "BR"],
     },
     {
+      topic: "Henley shirt fits and outfit styling",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 62,
+      trust: "high",
+      videoNum: 601,
+      topCountries: ["US", "DE", "GB", "PH", "MM"],
+    },
+    {
       topic: "how to join social media trends",
       category: "Science and Technology",
       subcategory: "Internet",
@@ -61,15 +70,6 @@ export const mmCountryReport: TikTokCountryReport = {
       topCountries: ["MM", "TH", "JP", "MY"],
     },
     {
-      topic: "Henley shirt fits and outfit styling",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 60,
-      trust: "high",
-      videoNum: 601,
-      topCountries: ["US", "DE", "GB", "PH", "MM"],
-    },
-    {
       topic: "best activities at a beach resort",
       category: "Tourism",
       subcategory: "Tourist Guide",
@@ -82,7 +82,7 @@ export const mmCountryReport: TikTokCountryReport = {
       topic: "men's Henley shirt styles and fit",
       category: "Fashion",
       subcategory: "Fashion Products",
-      growthMultiplier: 42,
+      growthMultiplier: 37,
       trust: "high",
       videoNum: 451,
       topCountries: ["US", "DE", "PH", "GB", "MM"],
@@ -97,13 +97,13 @@ export const mmCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "ET", "ML", "MM"],
     },
     {
-      topic: "miss universe 2026 swimsuit",
-      category: "Fashion",
-      subcategory: "Fashion News",
+      topic: "banner background",
+      category: "Science and Technology",
+      subcategory: "Web Recources Download",
       growthMultiplier: 17,
       trust: "high",
-      videoNum: 1206,
-      topCountries: ["MM", "PH", "VN", "TH", "KH"],
+      videoNum: 887,
+      topCountries: ["PH", "MM", "ID", "MY", "PK"],
     },
   ],
   methodologyNote:

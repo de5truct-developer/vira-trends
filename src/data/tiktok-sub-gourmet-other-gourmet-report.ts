@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "reaction videos to popular songs",
@@ -28,7 +28,7 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "continuation episodes of serialized stories",
-      growthMultiplier: 85,
+      growthMultiplier: 74,
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "NG", "BD", "ZA"],
@@ -62,18 +62,18 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "SA", "PH", "CA", "AE"],
     },
     {
-      topic: "creator eating video content",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MY", "ID", "BR"],
-    },
-    {
       topic: "funa a nestle",
       growthMultiplier: 7,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CL", "PE", "CO", "EC"],
+    },
+    {
+      topic: "creator eating video content",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "ID", "BR"],
     },
     {
       topic: "james calling out food brand",

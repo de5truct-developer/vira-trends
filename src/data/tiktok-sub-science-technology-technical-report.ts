@@ -14,14 +14,21 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
+      topic: "AI portrait generation in traditional clothing",
+      growthMultiplier: 214,
+      trust: "high",
+      videoNum: 756,
+      topCountries: ["TH", "KR", "LA", "MY"],
+    },
+    {
       topic: "jet ski riding and watercraft types",
-      growthMultiplier: 168,
+      growthMultiplier: 105,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "NG", "PH", "KE"],
@@ -39,13 +46,6 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1013,
       topCountries: ["MX", "PH", "BR", "AR"],
-    },
-    {
-      topic: "consumer technology product recommendations",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MM", "PH", "ID", "BD"],
     },
     {
       topic: "the understudy emei",
@@ -69,13 +69,6 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BD", "PK", "PH"],
     },
     {
-      topic: "AI portrait generation in traditional clothing",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 756,
-      topCountries: ["TH", "KR", "LA", "MY"],
-    },
-    {
       topic: "simple solar panel maintenance tips",
       growthMultiplier: 3,
       trust: "high",
@@ -89,11 +82,18 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       videoNum: 377,
       topCountries: ["PE", "MX", "BR", "MY", "ID"],
     },
+    {
+      topic: "smart home technology and devices",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DE", "ID", "FR", "MY"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "jet ski riding and watercraft types",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "AI portrait generation in traditional clothing",
+    audience: "unknown 35+, Thailand (dominant segment, snapshot at collection date)",
   },
 };

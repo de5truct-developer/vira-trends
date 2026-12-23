@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const mediaAccountsReport: TikTokReport = {
   category: "Media Accounts",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "thegrimlover",
@@ -37,7 +37,7 @@ export const mediaAccountsReport: TikTokReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["BD", "NG", "MM", "ID"],
+      topCountries: ["BD", "ID", "NG", "ZA"],
     },
     {
       topic: "UnknownContact",
@@ -84,7 +84,7 @@ export const mediaAccountsReport: TikTokReport = {
       subcategory: "Personal Media Accounts",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 33032,
+      videoNum: 45786,
       topCountries: ["ID", "VN", "JP", "MY"],
     },
     {

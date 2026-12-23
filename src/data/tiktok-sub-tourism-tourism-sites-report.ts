@@ -14,10 +14,10 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "climbing on steep alpine terrain",
@@ -35,14 +35,14 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "notable bridges around the world",
-      growthMultiplier: 1743,
+      growthMultiplier: 1735,
       trust: "high",
       videoNum: 100,
       topCountries: ["US", "DE", "GB", "PT", "RO"],
     },
     {
       topic: "Disney parks attractions hotels shopping",
-      growthMultiplier: 1021,
+      growthMultiplier: 1171,
       trust: "high",
       videoNum: 156,
       topCountries: ["US", "PR", "ID", "PH", "CA"],
@@ -55,13 +55,6 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "DE", "GB", "PT", "RO"],
     },
     {
-      topic: "famous bridge landmarks and architecture",
-      growthMultiplier: 907,
-      trust: "high",
-      videoNum: 640,
-      topCountries: ["US", "GB", "ID", "RO", "NL"],
-    },
-    {
       topic: "Chicago area neighborhood and park guides",
       growthMultiplier: 885,
       trust: "high",
@@ -69,11 +62,18 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "GT", "CA"],
     },
     {
-      topic: "Universal Studios Flying Dinosaur ride",
-      growthMultiplier: 743,
+      topic: "london christmas tree 2026",
+      growthMultiplier: 674,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "IS", "GB", "ID", "AU"],
+      videoNum: 433,
+      topCountries: ["US", "GB", "PL", "LT", "RO"],
+    },
+    {
+      topic: "famous bridge landmarks and architecture",
+      growthMultiplier: 670,
+      trust: "high",
+      videoNum: 640,
+      topCountries: ["US", "GB", "ID", "RO", "NL"],
     },
     {
       topic: "Comparación de parques y castillos Disney",

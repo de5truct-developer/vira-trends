@@ -14,10 +14,10 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "cryptocurrency today",
@@ -34,6 +34,13 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "CA", "AU", "NG", "ZA"],
     },
     {
+      topic: "trading bot creation and monetization",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 132,
+      topCountries: ["ZA", "UG", "KE", "JM"],
+    },
+    {
       topic: "bitcoin price and value",
       growthMultiplier: 1,
       trust: "high",
@@ -48,11 +55,11 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       topCountries: ["TR", "NG", "US", "PK", "BD"],
     },
     {
-      topic: "PredictionMarket",
-      growthMultiplier: 1,
+      topic: "building automated trading bots",
+      growthMultiplier: 0,
       trust: "high",
-      videoNum: 592,
-      topCountries: ["BR", "US", "IT", "PH", "CA"],
+      videoNum: 409,
+      topCountries: ["ZA", "UG", "KE", "NG", "US"],
     },
     {
       topic: "Automated financial trading software development",
@@ -69,18 +76,18 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "US", "PH", "GH", "NG"],
     },
     {
+      topic: "PredictionMarket",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: 592,
+      topCountries: ["BR", "US", "IT", "PH", "CA"],
+    },
+    {
       topic: "trading strategies and methods",
       growthMultiplier: 0,
       trust: "high",
       videoNum: 906,
       topCountries: ["US", "NG", "KE", "CA", "GH"],
-    },
-    {
-      topic: "crypto for beginners",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "NG", "AU", "CA", "ID"],
     },
   ],
   methodologyNote:

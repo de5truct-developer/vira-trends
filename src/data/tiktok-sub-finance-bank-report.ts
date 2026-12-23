@@ -14,10 +14,10 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Credit score",
@@ -83,11 +83,11 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
       topCountries: ["SA", "EG", "MY", "US"],
     },
     {
-      topic: "credit card basics and options",
-      growthMultiplier: 0,
+      topic: "copterbank popularity",
+      growthMultiplier: 1,
       trust: "high",
-      videoNum: 1077,
-      topCountries: ["VE", "MX", "CO", "DO"],
+      videoNum: null,
+      topCountries: ["ID", "PH", "MM", "TH", "MY"],
     },
   ],
   methodologyNote:

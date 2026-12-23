@@ -14,14 +14,14 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "turning graphite into graphene",
-      growthMultiplier: 4,
+      growthMultiplier: 5,
       trust: "high",
       videoNum: 902,
       topCountries: ["US", "PH", "CA", "AU", "MY"],
@@ -49,17 +49,10 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "sand dredging",
-      growthMultiplier: 1,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: 672,
       topCountries: ["US", "ZA", "PH", "AU", "CA"],
-    },
-    {
-      topic: "so7 explained",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 120,
-      topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {
       topic: "Kinetic energy",
@@ -67,6 +60,13 @@ export const scienceFactsPhysicsKnowledgeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 603,
       topCountries: ["PH", "UA", "CA", "AU", "TH"],
+    },
+    {
+      topic: "so7 explained",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 120,
+      topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {
       topic: "steganography clancy",

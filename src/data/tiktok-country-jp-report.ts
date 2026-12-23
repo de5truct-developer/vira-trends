@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const jpCountryReport: TikTokCountryReport = {
   country: "Japan",
   countryCode: "JP",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "study session content",
+      category: "Education",
+      subcategory: "Campus Life",
+      growthMultiplier: 131,
+      trust: "high",
+      videoNum: 1053,
+      topCountries: ["JP", "ZA", "PH", "EG"],
+    },
     {
       topic: "FunnyMoment",
       category: "TikTok's Featured Content",
@@ -40,7 +49,7 @@ export const jpCountryReport: TikTokCountryReport = {
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
-      topCountries: ["JP", "PH", "MY", "NP", "SG"],
+      topCountries: ["JP", "PH", "MY", "NP", "ID"],
     },
     {
       topic: "graduation countdown calendars and notes",
@@ -76,7 +85,7 @@ export const jpCountryReport: TikTokCountryReport = {
       growthMultiplier: 9,
       trust: "high",
       videoNum: 667,
-      topCountries: ["VN", "KR", "JP", "EG"],
+      topCountries: ["VN", "JP", "KR", "EG"],
     },
     {
       topic: "boyfriend gift ideas across budgets and occasions",
@@ -96,20 +105,11 @@ export const jpCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["JP", "CA", "MY", "CN"],
     },
-    {
-      topic: "winter accessory gifts for romantic partners",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["JP", "KR", "VN", "HK"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "FunnyMoment",
+    topic: "study session content",
     audience: "unknown 18-24, Japan (dominant segment, snapshot at collection date)",
   },
 };

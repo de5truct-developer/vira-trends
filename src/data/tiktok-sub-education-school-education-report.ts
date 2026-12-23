@@ -14,14 +14,14 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "elementary schools and classroom activities",
-      growthMultiplier: 4546,
+      growthMultiplier: 2388,
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
@@ -30,7 +30,7 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topic: "elementary school information and classrooms",
       growthMultiplier: 1147,
       trust: "high",
-      videoNum: 664,
+      videoNum: 658,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
@@ -69,6 +69,13 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["CA", "US", "AU", "GB", "PL"],
     },
     {
+      topic: "elementary school information and background",
+      growthMultiplier: 353,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "AU", "PH", "CA"],
+    },
+    {
       topic: "aviation school and pilot training",
       growthMultiplier: 345,
       trust: "high",
@@ -76,18 +83,11 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "NL", "ES"],
     },
     {
-      topic: "elementary school information and background",
-      growthMultiplier: 297,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "AU", "PH", "CA"],
-    },
-    {
       topic: "beauty and cosmetology vocational education",
       growthMultiplier: 296,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ID", "IT", "MY", "AU"],
+      topCountries: ["PH", "ID", "US", "IT", "MY"],
     },
   ],
   methodologyNote:

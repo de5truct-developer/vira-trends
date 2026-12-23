@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const itCountryReport: TikTokCountryReport = {
   country: "Italy",
   countryCode: "IT",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "gta 6 night club",
@@ -52,6 +52,15 @@ export const itCountryReport: TikTokCountryReport = {
       topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
+      topic: "ride hailing service options",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 1963,
+      topCountries: ["RO", "US", "IT", "DE", "MD"],
+    },
+    {
       topic: "Dyson hair styling and household devices",
       category: "Household",
       subcategory: "Home Life",
@@ -59,15 +68,6 @@ export const itCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["FR", "DE", "IT", "TR", "MX"],
-    },
-    {
-      topic: "ride hailing service options",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 1963,
-      topCountries: ["RO", "US", "IT", "DE", "MD"],
     },
     {
       topic: "613 and .13 hair color shades",

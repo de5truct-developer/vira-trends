@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const saCountryReport: TikTokCountryReport = {
   country: "Saudi Arabia",
   countryCode: "SA",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -37,19 +37,10 @@ export const saCountryReport: TikTokCountryReport = {
       topic: "swords weapons and blade designs",
       category: "Local Life",
       subcategory: "Shopping",
-      growthMultiplier: 56,
+      growthMultiplier: 64,
       trust: "high",
       videoNum: null,
       topCountries: ["SA", "KW", "AE", "QA"],
-    },
-    {
-      topic: "daquancequences",
-      category: "Dance",
-      subcategory: "Dance Trend",
-      growthMultiplier: 28,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "SA", "DE", "FR"],
     },
     {
       topic: "Scenic dining venues in Riyadh",
@@ -79,13 +70,13 @@ export const saCountryReport: TikTokCountryReport = {
       topCountries: ["RU", "BR", "VN", "SA", "TH"],
     },
     {
-      topic: "Confidence tips for bold summer style",
-      category: "Fashion",
-      subcategory: "Fashion Tutorials",
+      topic: "Diamond ring cuts, settings and carat sizes",
+      category: "Household",
+      subcategory: "Home Life",
       growthMultiplier: 12,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "EG", "VN", "SA", "IQ"],
+      topCountries: ["PH", "ID", "SA", "EG", "DZ"],
     },
     {
       topic: "Lucia would never",
@@ -104,6 +95,15 @@ export const saCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1109,
       topCountries: ["SA", "IQ", "PK", "MX", "BR"],
+    },
+    {
+      topic: "JAX District Riyadh visitor information",
+      category: "Local Life",
+      subcategory: "Shopping",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "KW", "AE", "IQ"],
     },
   ],
   methodologyNote:

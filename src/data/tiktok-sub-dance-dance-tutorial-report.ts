@@ -14,14 +14,14 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "freestyle rap performance tutorials",
-      growthMultiplier: 843,
+      growthMultiplier: 883,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "PE", "AR", "IT"],
@@ -30,7 +30,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       topic: "Tutorials for trending TikTok dances",
       growthMultiplier: 593,
       trust: "high",
-      videoNum: 1018,
+      videoNum: 1016,
       topCountries: ["US", "ZA", "KE", "PH"],
     },
     {
@@ -56,7 +56,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Football player signature dance tutorials",
-      growthMultiplier: 103,
+      growthMultiplier: 104,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "TR", "ID"],

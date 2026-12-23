@@ -14,10 +14,10 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "holiday gift wishlist ideas and inspiration",
@@ -28,7 +28,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Japanese mythical creatures and folklore",
-      growthMultiplier: 1965,
+      growthMultiplier: 2471,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "PH", "MY", "ID"],
@@ -51,7 +51,7 @@ export const cultureTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topic: "Christmas shopping and gift ideas",
       growthMultiplier: 98,
       trust: "high",
-      videoNum: 898,
+      videoNum: 900,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
     {

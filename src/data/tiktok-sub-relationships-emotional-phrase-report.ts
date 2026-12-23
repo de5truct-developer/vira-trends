@@ -14,10 +14,10 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "i am not nice",
@@ -32,6 +32,13 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 914,
       topCountries: ["MX", "VE", "PE", "CO", "GT"],
+    },
+    {
+      topic: "best friend appreciation expressions",
+      growthMultiplier: 218,
+      trust: "high",
+      videoNum: 348,
+      topCountries: ["MX", "PE", "CO", "AR", "EC"],
     },
     {
       topic: "happy sabbath quotes",
@@ -81,13 +88,6 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 642,
       topCountries: ["MX", "BR", "ID", "PH", "PE"],
-    },
-    {
-      topic: "daily motivation and inspiration",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 43253,
-      topCountries: ["US", "ZA", "NG", "CA", "KE"],
     },
   ],
   methodologyNote:

@@ -14,18 +14,11 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
-    {
-      topic: "captain steve a380",
-      growthMultiplier: 31,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "PH"],
-    },
     {
       topic: "Norse Atlantic airline information",
       growthMultiplier: 13,
@@ -34,18 +27,18 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "TH", "GB", "ID", "PH"],
     },
     {
+      topic: "captain steve a380",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
+    },
+    {
       topic: "Mexican routes and local destinations",
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "PE", "VE"],
-    },
-    {
-      topic: "tama station japan",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "NP", "JP", "KR", "PH"],
     },
     {
       topic: "Indonesian smoked beef restaurant locations",
@@ -69,18 +62,11 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "SA", "VN", "MX"],
     },
     {
-      topic: "cruceros y barcos de líneas turísticas",
+      topic: "tama station japan",
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "CA", "CO", "PH"],
-    },
-    {
-      topic: "Airport locations in Portugal",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "DE", "ID", "CA", "PH"],
+      topCountries: ["US", "NP", "JP", "KR", "PH"],
     },
     {
       topic: "global airlines",
@@ -89,11 +75,25 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       videoNum: 823,
       topCountries: ["GB", "US", "DE", "PH", "ID"],
     },
+    {
+      topic: "cruceros y barcos de líneas turísticas",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "CA", "CO", "PH"],
+    },
+    {
+      topic: "Airport locations in Portugal",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "DE", "ID", "CA", "PH"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "captain steve a380",
-    audience: "male 35+, United Kingdom (dominant segment, snapshot at collection date)",
+    topic: "Norse Atlantic airline information",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

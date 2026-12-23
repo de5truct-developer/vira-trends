@@ -14,10 +14,10 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "mechanic story continuation episodes",
@@ -41,13 +41,6 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "CA", "ID"],
     },
     {
-      topic: "Professional wedding objection services explained",
-      growthMultiplier: 23,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PH", "DE"],
-    },
-    {
       topic: "Closing",
       growthMultiplier: 22,
       trust: "high",
@@ -59,14 +52,14 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 20,
       trust: "high",
       videoNum: 168,
-      topCountries: ["PH", "ZA", "AU", "CA"],
+      topCountries: ["US", "PH", "ZA", "AU"],
     },
     {
       topic: "fuel stations and self service options",
       growthMultiplier: 16,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "RO", "PH", "CA"],
+      topCountries: ["US", "ID", "RO", "BR", "PH"],
     },
     {
       topic: "WhatABossWants",
@@ -88,6 +81,13 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 3375,
       topCountries: ["KE", "NG", "VN", "ID", "UG"],
+    },
+    {
+      topic: "Professional wedding objection services explained",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "DE"],
     },
   ],
   methodologyNote:

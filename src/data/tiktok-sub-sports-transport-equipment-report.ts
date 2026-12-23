@@ -14,10 +14,10 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Carlos Prates fight match coverage",
@@ -41,18 +41,18 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "VN", "MY"],
     },
     {
+      topic: "portable Bluetooth speaker model comparisons",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 822,
+      topCountries: ["US", "MX", "TH", "ID", "PH"],
+    },
+    {
       topic: "reactions to competitive gaming highlights",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 100,
       topCountries: ["US", "ID", "GB", "ZA", "AU"],
-    },
-    {
-      topic: "portable Bluetooth speaker model comparisons",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 819,
-      topCountries: ["US", "MX", "TH", "ID", "PH"],
     },
     {
       topic: "commuter motorcycle pricing and customization",
@@ -79,7 +79,7 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
       topic: "Motorcycle and ATV model lineups",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 575,
       topCountries: ["AR", "MX", "CA", "AE", "SA"],
     },
     {

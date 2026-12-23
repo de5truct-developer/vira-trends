@@ -14,10 +14,10 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "dietary sources of fiber",
@@ -32,13 +32,6 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "AU", "NL", "CA"],
-    },
-    {
-      topic: "apple cider vinegar uses",
-      growthMultiplier: 30,
-      trust: "high",
-      videoNum: 804,
-      topCountries: ["MX", "CO", "AR", "VE"],
     },
     {
       topic: "high fiber foods and examples",
@@ -88,6 +81,13 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 564,
       topCountries: ["US", "PH", "MY", "ID", "ZA"],
+    },
+    {
+      topic: "golden milk benefits",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 543,
+      topCountries: ["US", "ET", "ZA", "SE", "KE"],
     },
   ],
   methodologyNote:

@@ -14,17 +14,24 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Hunger Games character information",
-      growthMultiplier: 2596,
+      growthMultiplier: 2235,
       trust: "high",
       videoNum: 148,
       topCountries: ["US", "GB", "PH", "MX", "FR"],
+    },
+    {
+      topic: "jasons voice actor",
+      growthMultiplier: 1670,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "katie and claire",
@@ -48,13 +55,6 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "IT", "DE"],
     },
     {
-      topic: "jasons voice actor",
-      growthMultiplier: 414,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
-    },
-    {
       topic: "Family conflicts during Thanksgiving celebrations",
       growthMultiplier: 243,
       trust: "high",
@@ -65,8 +65,15 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "wellie hunger games",
       growthMultiplier: 113,
       trust: "high",
-      videoNum: 1069,
+      videoNum: 1072,
       topCountries: ["US", "GB", "PH", "MX", "CA"],
+    },
+    {
+      topic: "woodbine hunger games",
+      growthMultiplier: 106,
+      trust: "high",
+      videoNum: 1086,
+      topCountries: ["US", "BR", "GB", "DE", "CA"],
     },
     {
       topic: "TheSubstitute",
@@ -81,13 +88,6 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1182,
       topCountries: ["US", "GB", "DE", "FR", "CA"],
-    },
-    {
-      topic: "clashing through the snow",
-      growthMultiplier: 38,
-      trust: "high",
-      videoNum: 565,
-      topCountries: ["US", "GB", "DE", "ID", "PH"],
     },
   ],
   methodologyNote:

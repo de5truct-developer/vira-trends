@@ -14,18 +14,11 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
-    {
-      topic: "school bag inspiration and packing essentials",
-      growthMultiplier: 729,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "CA", "NZ", "PH"],
-    },
     {
       topic: "back to school routines and hauls",
       growthMultiplier: 500,
@@ -37,7 +30,7 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       topic: "clothing styles and textile differences",
       growthMultiplier: 252,
       trust: "high",
-      videoNum: 277,
+      videoNum: null,
       topCountries: ["MX", "US", "PE", "EC", "GT"],
     },
     {
@@ -89,11 +82,18 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["PH", "US", "ID", "MY", "MX"],
     },
+    {
+      topic: "persiapan kembali ke sekolah",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: 457,
+      topCountries: ["ZA", "AU", "MY", "PH"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "school bag inspiration and packing essentials",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "back to school routines and hauls",
+    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
   },
 };

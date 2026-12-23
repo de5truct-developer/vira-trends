@@ -14,10 +14,10 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "influencer swimming pool stunt videos",
@@ -49,10 +49,17 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "Italian caves and underground attractions",
-      growthMultiplier: 305,
+      growthMultiplier: 454,
       trust: "high",
       videoNum: null,
       topCountries: ["US"],
+    },
+    {
+      topic: "musical road attractions and experiences",
+      growthMultiplier: 227,
+      trust: "high",
+      videoNum: 822,
+      topCountries: ["PH", "US", "MY", "CA", "AU"],
     },
     {
       topic: "wildlife park visitor information",
@@ -76,18 +83,11 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "CA", "AU", "GB", "SA"],
     },
     {
-      topic: "lantern festival events and attractions",
-      growthMultiplier: 154,
+      topic: "luxury bathrooms and jacuzzi villas",
+      growthMultiplier: 203,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "FR", "TH"],
-    },
-    {
-      topic: "Thông tin cửa hàng The Loop",
-      growthMultiplier: 143,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VN", "JP", "KR", "KH"],
+      topCountries: ["MX", "PE", "CO", "EC", "GT"],
     },
   ],
   methodologyNote:

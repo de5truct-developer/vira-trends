@@ -14,10 +14,10 @@ export const hobbiesHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Christmas decoration and DIY ideas",
@@ -30,7 +30,7 @@ export const hobbiesHouseDecorationSubReport: TikTokSubcategoryReport = {
       topic: "Christmas decoration designs and DIY ideas",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 820,
+      videoNum: 834,
       topCountries: ["PH", "AE", "SA", "MY"],
     },
     {
@@ -39,13 +39,6 @@ export const hobbiesHouseDecorationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 647,
       topCountries: ["MX", "AR", "CO", "GT", "PE"],
-    },
-    {
-      topic: "mirror prices and cost estimates",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VN", "EG", "KH", "JP"],
     },
     {
       topic: "Christmas wreath and tree decoration ideas",
@@ -60,6 +53,13 @@ export const hobbiesHouseDecorationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "CA"],
+    },
+    {
+      topic: "mirror prices and cost estimates",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VN", "EG", "KH", "JP"],
     },
     {
       topic: "DIY basketball equipment and court projects",

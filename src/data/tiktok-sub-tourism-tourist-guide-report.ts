@@ -14,10 +14,10 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Chicago area parks and visitor attractions",
@@ -25,13 +25,6 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "CA", "CO"],
-    },
-    {
-      topic: "China travel packages and itineraries",
-      growthMultiplier: 235,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "AE", "SA", "MY"],
     },
     {
       topic: "birthday trip ideas in november",
@@ -45,13 +38,20 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 222,
       trust: "high",
       videoNum: null,
-      topCountries: ["KR", "PH", "ID", "ZA", "NG"],
+      topCountries: ["KR", "US", "PH", "ID", "ZA"],
     },
     {
       topic: "China vacation planning and entry requirements",
       growthMultiplier: 218,
       trust: "high",
       videoNum: 344,
+      topCountries: ["PK", "AE", "SA", "MY"],
+    },
+    {
+      topic: "China travel packages and itineraries",
+      growthMultiplier: 217,
+      trust: "high",
+      videoNum: null,
       topCountries: ["PK", "AE", "SA", "MY"],
     },
     {

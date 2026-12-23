@@ -14,11 +14,18 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "viral funny videos",
+      growthMultiplier: 114,
+      trust: "high",
+      videoNum: 29594,
+      topCountries: ["PK", "MM", "SN", "BD"],
+    },
     {
       topic: "funny viral meme clips",
       growthMultiplier: 34,
@@ -34,18 +41,18 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "TH", "ES", "US", "PE"],
     },
     {
+      topic: "ComedyVideos",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 22435,
+      topCountries: ["PK", "ID", "BD", "MM"],
+    },
+    {
       topic: "shock humor",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 868,
       topCountries: ["US", "PH", "CA", "AU", "ID"],
-    },
-    {
-      topic: "ComedyVideos",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 24443,
-      topCountries: ["PK", "ID", "BD", "MM"],
     },
     {
       topic: "most funny pranks of all time",
@@ -59,7 +66,7 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 542,
-      topCountries: ["PK", "NG", "ID", "NP"],
+      topCountries: ["PK", "NG", "NP", "ID"],
     },
     {
       topic: "punjabi lip sync",
@@ -82,18 +89,11 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "SA", "TH"],
     },
-    {
-      topic: "FunnyClips",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1219,
-      topCountries: ["PK", "ID", "BD", "MM"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "funny viral meme clips",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    topic: "viral funny videos",
+    audience: "not enough audience data for this topic",
   },
 };

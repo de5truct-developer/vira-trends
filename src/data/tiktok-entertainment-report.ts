@@ -10,18 +10,26 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Hunger Games character information",
       subcategory: "Films and TVs",
-      growthMultiplier: 2596,
+      growthMultiplier: 2235,
       trust: "high",
       videoNum: 148,
       topCountries: ["US", "GB", "PH", "MX", "FR"],
+    },
+    {
+      topic: "jasons voice actor",
+      subcategory: "Films and TVs",
+      growthMultiplier: 1670,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "savannah chrisley and jason galanis",
@@ -44,7 +52,7 @@ export const entertainmentReport: TikTokReport = {
       subcategory: "Celebrity Entertainment",
       growthMultiplier: 797,
       trust: "high",
-      videoNum: 17334,
+      videoNum: 17234,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -64,14 +72,6 @@ export const entertainmentReport: TikTokReport = {
       topCountries: ["US", "GB", "FR", "ZA", "BR"],
     },
     {
-      topic: "aaron taylor and his wife",
-      subcategory: "Celebrity Entertainment",
-      growthMultiplier: 599,
-      trust: "high",
-      videoNum: 507,
-      topCountries: ["US", "CA", "PH", "SA", "ID"],
-    },
-    {
       topic: "in this town everyone has a monster",
       subcategory: "Films and TVs",
       growthMultiplier: 586,
@@ -80,12 +80,12 @@ export const entertainmentReport: TikTokReport = {
       topCountries: ["US", "PH", "GB", "IT", "DE"],
     },
     {
-      topic: "jasons voice actor",
-      subcategory: "Films and TVs",
-      growthMultiplier: 414,
+      topic: "aaron taylor and his wife",
+      subcategory: "Celebrity Entertainment",
+      growthMultiplier: 400,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PH", "AU"],
+      videoNum: 507,
+      topCountries: ["US", "CA", "PH", "SA", "ID"],
     },
     {
       topic: "nora in real life",

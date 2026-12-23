@@ -14,10 +14,10 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "overseas travel emotional videos",
@@ -51,7 +51,7 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       topic: "travel trends and inspiration",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 318,
+      videoNum: 353,
       topCountries: ["SA", "EG", "IQ", "DZ"],
     },
     {

@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const myCountryReport: TikTokCountryReport = {
   country: "Malaysia",
   countryCode: "MY",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "banner background images and designs",
       category: "Science and Technology",
       subcategory: "Web Recources Download",
-      growthMultiplier: 779,
+      growthMultiplier: 778,
       trust: "high",
       videoNum: 2162,
       topCountries: ["US", "PH", "ID", "MY", "CA"],
@@ -30,7 +30,7 @@ export const myCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 178,
       trust: "high",
-      videoNum: 618,
+      videoNum: 625,
       topCountries: ["ID", "MY", "PH", "US"],
     },
     {

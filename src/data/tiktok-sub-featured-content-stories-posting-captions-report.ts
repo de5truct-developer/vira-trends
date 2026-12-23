@@ -14,10 +14,10 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "i never ran from the din",
@@ -65,14 +65,14 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       topic: "relatablerepost",
       growthMultiplier: 41,
       trust: "high",
-      videoNum: 4530,
+      videoNum: 4654,
       topCountries: ["ID", "PH", "MY", "CA", "AU"],
     },
     {
       topic: "foryourpageシ゚viral",
-      growthMultiplier: 28,
+      growthMultiplier: 31,
       trust: "high",
-      videoNum: 19098,
+      videoNum: 19480,
       topCountries: ["UG", "MM", "ID", "BR"],
     },
     {

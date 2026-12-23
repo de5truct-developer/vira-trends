@@ -14,10 +14,10 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "multi-part food challenge videos",
@@ -28,7 +28,7 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "birth month food trend content",
-      growthMultiplier: 1339,
+      growthMultiplier: 524,
       trust: "high",
       videoNum: 377,
       topCountries: ["US", "PH", "ZA", "PR"],
@@ -55,6 +55,13 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       topCountries: ["CA", "US", "AU", "ZA"],
     },
     {
+      topic: "storytelling while eating videos",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "US", "TH", "GT"],
+    },
+    {
       topic: "Thanksgiving Dinner",
       growthMultiplier: 11,
       trust: "high",
@@ -66,7 +73,7 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 10,
       trust: "high",
       videoNum: 667,
-      topCountries: ["VN", "KR", "JP", "EG"],
+      topCountries: ["VN", "JP", "KR", "EG"],
     },
     {
       topic: "christmas treats for coworkers",
@@ -76,18 +83,11 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "CA", "PH", "NZ"],
     },
     {
-      topic: "Christmas sweets and festive presentation ideas",
-      growthMultiplier: 6,
+      topic: "Rock Paper Scissors Fast Food Challenge",
+      growthMultiplier: 7,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "AU", "CA", "PH"],
-    },
-    {
-      topic: "2 part christmas dinner",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "GB", "PH", "KE"],
+      topCountries: ["ZA", "GB", "PH", "CA"],
     },
   ],
   methodologyNote:

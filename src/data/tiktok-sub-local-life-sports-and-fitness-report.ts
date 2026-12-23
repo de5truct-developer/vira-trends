@@ -14,10 +14,10 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "personal gym and physique branding",
@@ -27,18 +27,18 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "PE", "AR", "CO", "CL"],
     },
     {
+      topic: "Atlanta stadium and arena locations",
+      growthMultiplier: 1036,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "KE", "PR", "VI"],
+    },
+    {
       topic: "Atlanta sports arenas and event venues",
       growthMultiplier: 352,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "VI", "GU"],
-    },
-    {
-      topic: "Atlanta stadium and arena locations",
-      growthMultiplier: 327,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "KE", "PR", "VI"],
     },
     {
       topic: "World Cup stadium venues",
@@ -62,18 +62,18 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ZA", "MY", "CA"],
     },
     {
-      topic: "stadium locations and venues",
-      growthMultiplier: 105,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GT", "MY", "CA", "ID"],
-    },
-    {
       topic: "fitness gym profiles and facilities",
-      growthMultiplier: 93,
+      growthMultiplier: 101,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "GB", "AU"],
+    },
+    {
+      topic: "stadium locations and venues",
+      growthMultiplier: 100,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GT", "MY", "CA", "ID"],
     },
     {
       topic: "football venues and playing field landmarks",

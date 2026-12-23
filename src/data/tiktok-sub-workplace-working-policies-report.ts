@@ -14,10 +14,10 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "sales career salaries across industries",
@@ -27,14 +27,14 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "CA", "MX"],
     },
     {
-      topic: "client gift card billing formats",
+      topic: "client billing templates for gift cards",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "GB", "GH", "US"],
     },
     {
-      topic: "client billing templates for gift cards",
+      topic: "client gift card billing formats",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
@@ -55,6 +55,13 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "NG", "GH", "ZA"],
     },
     {
+      topic: "United States economic indicators",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 919,
+      topCountries: ["US", "CA", "ID", "PH", "VN"],
+    },
+    {
       topic: "2026 salary and wage benchmarks",
       growthMultiplier: 3,
       trust: "high",
@@ -67,13 +74,6 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "DE", "BR", "ID"],
-    },
-    {
-      topic: "United States economic indicators",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 925,
-      topCountries: ["US", "CA", "ID", "PH", "VN"],
     },
     {
       topic: "copterbank interview",

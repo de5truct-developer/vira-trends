@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-28",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "online money making methods",
@@ -34,7 +34,7 @@ export const financeReport: TikTokReport = {
     {
       topic: "Japanese company and brand information",
       subcategory: "Commercial Insurance",
-      growthMultiplier: 103,
+      growthMultiplier: 111,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "MY", "PH"],
@@ -76,7 +76,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 5175,
+      videoNum: 5152,
       topCountries: ["US", "AU", "MY", "ZA", "PH"],
     },
     {
@@ -88,12 +88,12 @@ export const financeReport: TikTokReport = {
       topCountries: ["AE", "ZA", "PK", "CA", "TR"],
     },
     {
-      topic: "real estate and home reviews",
-      subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 13,
+      topic: "pink and purple gemstone identification",
+      subcategory: "Precious Metal",
+      growthMultiplier: 15,
       trust: "high",
-      videoNum: 381,
-      topCountries: ["NG", "GB", "GH", "US"],
+      videoNum: null,
+      topCountries: ["US", "MM", "PH", "MX", "ID"],
     },
   ],
   methodologyNote:

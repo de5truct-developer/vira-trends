@@ -14,17 +14,24 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "children's entertainer videos and viral memes",
-      growthMultiplier: 15,
+      growthMultiplier: 23,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "PH"],
+    },
+    {
+      topic: "toddler educational activities and materials",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 741,
+      topCountries: ["ID", "PH", "PK", "MY"],
     },
     {
       topic: "children's videos and educational content",
@@ -39,6 +46,13 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 586,
       topCountries: ["US", "GB", "PH", "CA", "AU"],
+    },
+    {
+      topic: "children's entertainer videos and parody memes",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "DE", "PL"],
     },
     {
       topic: "children's educational toys books activities",
@@ -62,13 +76,6 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "DZ", "ZA"],
     },
     {
-      topic: "children's entertainer videos and parody memes",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "DE", "PL"],
-    },
-    {
       topic: "sensory pages for fine motor play",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 935,
       topCountries: ["US", "BR", "MX", "CA", "TR"],
-    },
-    {
-      topic: "Kids reading",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1256,
-      topCountries: ["US", "PH", "CA", "ZA", "AU"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ugCountryReport: TikTokCountryReport = {
   country: "Uganda",
   countryCode: "UG",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "creator analytics for viral growth",
@@ -49,16 +49,7 @@ export const ugCountryReport: TikTokCountryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["NG", "PK", "UG", "GH"],
-    },
-    {
-      topic: "phototech installment continuation",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 249,
-      topCountries: ["ZA", "JM", "UG", "GH"],
+      topCountries: ["NG", "PK", "UG", "ID"],
     },
     {
       topic: "speakercleaner10000000000hzandroid",
@@ -79,12 +70,21 @@ export const ugCountryReport: TikTokCountryReport = {
       topCountries: ["TR", "ID", "MM", "UG"],
     },
     {
+      topic: "phototech installment continuation",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 249,
+      topCountries: ["ZA", "JM", "UG", "GH"],
+    },
+    {
       topic: "CapCut Try This Template",
       category: "Science and Technology",
       subcategory: "Software",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 114613,
+      videoNum: 115467,
       topCountries: ["NG", "KE", "UG", "GH"],
     },
     {

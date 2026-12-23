@@ -14,17 +14,17 @@ export const featuredContentAttractiveMenAndWomenSubReport: TikTokSubcategoryRep
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "the most handsome man according to science",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 4948,
-      topCountries: ["US", "PH", "GB", "MY", "PL"],
+      topCountries: ["PH", "US", "GB", "PL", "DE"],
     },
     {
       topic: "Brazilian-themed social media edits",

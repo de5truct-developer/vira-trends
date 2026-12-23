@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const frCountryReport: TikTokCountryReport = {
   country: "France",
   countryCode: "FR",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "fortnite 2",
@@ -39,7 +39,7 @@ export const frCountryReport: TikTokCountryReport = {
       subcategory: "History",
       growthMultiplier: 20,
       trust: "high",
-      videoNum: 668,
+      videoNum: 686,
       topCountries: ["US", "DE", "FR", "GB", "IT"],
     },
     {
@@ -58,7 +58,7 @@ export const frCountryReport: TikTokCountryReport = {
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ID", "MY", "US", "FR"],
+      topCountries: ["PH", "ID", "US", "MY", "FR"],
     },
     {
       topic: "easy grammar that improves fluency fast",

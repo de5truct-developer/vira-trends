@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const householdReport: TikTokReport = {
   category: "Household",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "television types and features",
@@ -24,9 +24,17 @@ export const householdReport: TikTokReport = {
       topCountries: ["US", "BR", "PH", "FR", "GB"],
     },
     {
+      topic: "cozy room decor inspiration",
+      subcategory: "House Decoration",
+      growthMultiplier: 5183,
+      trust: "high",
+      videoNum: 727,
+      topCountries: ["US", "PR", "PH", "CA", "AU"],
+    },
+    {
       topic: "television brands and products",
       subcategory: "Home Life",
-      growthMultiplier: 4711,
+      growthMultiplier: 4671,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "FR", "GB"],
@@ -34,7 +42,7 @@ export const householdReport: TikTokReport = {
     {
       topic: "gaming chairs used by Chinese streamers",
       subcategory: "Home Life",
-      growthMultiplier: 3321,
+      growthMultiplier: 3360,
       trust: "high",
       videoNum: 555,
       topCountries: ["US", "GB", "DE", "NL", "PL"],
@@ -86,14 +94,6 @@ export const householdReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PK", "US", "ZA", "BD"],
-    },
-    {
-      topic: "public figures\\' current lives and whereabouts",
-      subcategory: "Real Estate",
-      growthMultiplier: 755,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "DE", "CA", "PL"],
     },
   ],
   methodologyNote:

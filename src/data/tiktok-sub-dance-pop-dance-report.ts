@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -42,7 +42,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "viral food tutorial videos",
-      growthMultiplier: 52,
+      growthMultiplier: 61,
       trust: "high",
       videoNum: 526,
       topCountries: ["BR", "MX", "AR", "CL", "PE"],
@@ -56,7 +56,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "group dance choreography ideas",
-      growthMultiplier: 45,
+      growthMultiplier: 46,
       trust: "high",
       videoNum: 711,
       topCountries: ["US", "MM", "PH", "ID"],
@@ -83,11 +83,11 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MX", "AR"],
     },
     {
-      topic: "K-pop group history and choreography",
-      growthMultiplier: 26,
+      topic: "viral music and dance performances",
+      growthMultiplier: 35,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "MY", "ID", "BR", "CA"],
+      topCountries: ["ZA", "BW", "LS", "ZW"],
     },
   ],
   methodologyNote:

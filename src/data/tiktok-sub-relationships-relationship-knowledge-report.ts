@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "family conflicts during Thanksgiving gatherings",
@@ -55,13 +55,6 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       topCountries: ["MX", "AR", "CO", "VE"],
     },
     {
-      topic: "confessing feelings to a crush",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: 1038,
-      topCountries: ["PH", "ZA", "MY", "CA"],
-    },
-    {
       topic: "blind date glow up",
       growthMultiplier: 11,
       trust: "high",
@@ -88,6 +81,13 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU"],
+    },
+    {
+      topic: "lucia gt6 relationship",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 293,
+      topCountries: ["US", "SE", "CA", "AU", "GB"],
     },
   ],
   methodologyNote:

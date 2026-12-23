@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const musicReport: TikTokReport = {
   category: "Music",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "MoneyMoneyMoney",
       subcategory: "Singles",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 1228,
+      videoNum: 1226,
       topCountries: ["ID", "VN", "PH", "TH", "MY"],
     },
     {
@@ -84,16 +84,16 @@ export const musicReport: TikTokReport = {
       subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 5919,
+      videoNum: 6090,
       topCountries: ["US", "ZA", "NG", "BR"],
     },
     {
-      topic: "princeton grip the original",
+      topic: "It’s Christmas time",
       subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "BR", "ID", "MX"],
+      videoNum: 1134,
+      topCountries: ["US", "CA", "AU", "IL", "UG"],
     },
   ],
   methodologyNote:

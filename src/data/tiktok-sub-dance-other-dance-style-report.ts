@@ -14,10 +14,10 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "folk dance performances and traditions",
@@ -46,6 +46,13 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "JP", "KH"],
+    },
+    {
+      topic: "traditional Andean dance step tutorials",
+      growthMultiplier: 61,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "US", "PE", "GT", "EC"],
     },
     {
       topic: "Mark and Whitney Samba content",
@@ -81,13 +88,6 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "PE", "AR", "CO", "BR"],
-    },
-    {
-      topic: "Contexto del baile viral del demonio africano",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "AR", "VE"],
     },
   ],
   methodologyNote:

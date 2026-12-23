@@ -14,16 +14,16 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "MoneyMoneyMoney",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 1228,
+      videoNum: 1226,
       topCountries: ["ID", "VN", "PH", "TH", "MY"],
     },
     {
@@ -58,8 +58,15 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topic: "PrettyGirlie",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 5919,
+      videoNum: 6090,
       topCountries: ["US", "ZA", "NG", "BR"],
+    },
+    {
+      topic: "It’s Christmas time",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1134,
+      topCountries: ["US", "CA", "AU", "IL", "UG"],
     },
     {
       topic: "princeton grip the original",
@@ -76,18 +83,11 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "TH", "MY", "PH", "VN"],
     },
     {
-      topic: "StressedOut",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 614,
-      topCountries: ["MX", "ID", "BR", "RU", "MY"],
-    },
-    {
       topic: "RockInRoll",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 781,
-      topCountries: ["BR", "PH", "ID", "TR", "TH"],
+      topCountries: ["BR", "PH", "ID", "US", "TR"],
     },
   ],
   methodologyNote:

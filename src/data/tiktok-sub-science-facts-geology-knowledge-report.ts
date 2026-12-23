@@ -14,10 +14,10 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "aerated water swimming tests",
@@ -66,7 +66,7 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 17,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "PH", "DE", "MY", "CA"],
+      topCountries: ["GB", "PH", "US", "DE", "MY"],
     },
     {
       topic: "pacific ocean at night",

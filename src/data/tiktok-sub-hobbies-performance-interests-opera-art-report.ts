@@ -14,10 +14,10 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Kawasaki Ninja motorcycle colors and parts",
@@ -32,6 +32,13 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "ES", "AR", "PE"],
+    },
+    {
+      topic: "HAIROGRAPHY",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 261,
+      topCountries: ["ID", "US", "PH", "MY", "BR"],
     },
     {
       topic: "How to do Juhoon’s card trick",
@@ -80,14 +87,7 @@ export const hobbiesPerformanceInterestsOperaArtSubReport: TikTokSubcategoryRepo
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "MX", "AU", "CA"],
-    },
-    {
-      topic: "failed magic tricks and mishaps",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MY", "ID", "PH", "TH"],
+      topCountries: ["PH", "US", "MX", "AU"],
     },
   ],
   methodologyNote:

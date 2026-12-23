@@ -14,10 +14,10 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "understanding infant communication and language development",
@@ -37,7 +37,7 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       topic: "Christmas content and products for kids",
       growthMultiplier: 157,
       trust: "high",
-      videoNum: 1009,
+      videoNum: 987,
       topCountries: ["US", "MX", "PH", "BR", "CA"],
     },
     {
@@ -48,13 +48,6 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "GB", "ZA", "PH", "CA"],
     },
     {
-      topic: "parent conflict stories and discussions",
-      growthMultiplier: 53,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PL", "IT", "DE"],
-    },
-    {
       topic: "easy feeding finds for parents",
       growthMultiplier: 23,
       trust: "high",
@@ -62,15 +55,22 @@ export const parentingMaternalAndInfantCareSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "PK", "PH", "ZA"],
     },
     {
+      topic: "parent conflict stories and discussions",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "PL", "IT", "DE"],
+    },
+    {
       topic: "when i think about having babies",
       growthMultiplier: 14,
       trust: "high",
-      videoNum: 776,
+      videoNum: 782,
       topCountries: ["US", "GB", "AU", "CA", "BR"],
     },
     {
       topic: "ms rachel issue",
-      growthMultiplier: 11,
+      growthMultiplier: 13,
       trust: "high",
       videoNum: 370,
       topCountries: ["PH", "AE", "SA", "CA", "TW"],

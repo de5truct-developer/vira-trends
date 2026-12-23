@@ -14,14 +14,14 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "pop-up live music performances",
-      growthMultiplier: 205,
+      growthMultiplier: 1730,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "DE", "FR", "NL", "SE"],

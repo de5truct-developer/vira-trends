@@ -14,10 +14,10 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "soap squishy videos and products",
@@ -28,7 +28,7 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "soaked soap squishy",
-      growthMultiplier: 3058,
+      growthMultiplier: 3057,
       trust: "high",
       videoNum: 1130,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
@@ -70,14 +70,14 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "clay cracking craft tutorials",
-      growthMultiplier: 562,
+      growthMultiplier: 559,
       trust: "high",
       videoNum: 759,
       topCountries: ["US", "PH", "ID", "CA", "AU"],
     },
     {
       topic: "Christmas advent calendars and seasonal gifts",
-      growthMultiplier: 540,
+      growthMultiplier: 541,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "GB", "PH", "MX"],

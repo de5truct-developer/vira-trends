@@ -14,16 +14,16 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Christmas decoration trends and ideas",
       growthMultiplier: 414,
       trust: "high",
-      videoNum: 1347,
+      videoNum: 1327,
       topCountries: ["US", "PH", "MX", "CA", "AU"],
     },
     {

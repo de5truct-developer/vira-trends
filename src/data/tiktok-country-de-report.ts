@@ -10,27 +10,18 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const deCountryReport: TikTokCountryReport = {
   country: "Germany",
   countryCode: "DE",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "shorts for petite body sizes",
       category: "Fashion",
       subcategory: "Fashion Products",
-      growthMultiplier: 97,
+      growthMultiplier: 74,
       trust: "high",
       videoNum: 1223,
-      topCountries: ["US", "GB", "DE", "PL", "PH"],
-    },
-    {
-      topic: "XXS athletic shorts sizing",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 56,
-      trust: "high",
-      videoNum: 6940,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
@@ -52,12 +43,21 @@ export const deCountryReport: TikTokCountryReport = {
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
+      topic: "XXS athletic shorts sizing",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 56,
+      trust: "high",
+      videoNum: 6950,
+      topCountries: ["US", "GB", "DE", "PL", "PH"],
+    },
+    {
       topic: "shorts size options",
       category: "Fashion",
       subcategory: "Fashion Products",
       growthMultiplier: 56,
       trust: "high",
-      videoNum: 112,
+      videoNum: 612,
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {

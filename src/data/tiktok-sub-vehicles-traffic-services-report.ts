@@ -14,10 +14,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "driving without a license issues",
@@ -37,7 +37,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topic: "severe turbulence",
       growthMultiplier: 85,
       trust: "high",
-      videoNum: 945,
+      videoNum: 943,
       topCountries: ["US", "GB", "AU", "CA", "NL"],
     },
     {
@@ -65,7 +65,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topic: "fantasy depictions of cars in space",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: 795,
+      videoNum: 575,
       topCountries: ["US", "ID", "PR", "MY"],
     },
     {

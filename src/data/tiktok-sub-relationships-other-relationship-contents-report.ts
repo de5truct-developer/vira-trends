@@ -14,14 +14,14 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "brother identities and sibling relationships",
-      growthMultiplier: 2876,
+      growthMultiplier: 2877,
       trust: "high",
       videoNum: 986,
       topCountries: ["US", "GB", "PH", "NP", "ID"],
@@ -46,6 +46,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       trust: "high",
       videoNum: 969,
       topCountries: ["AU", "CA", "ZA", "NZ"],
+    },
+    {
+      topic: "but we're both boys",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 714,
+      topCountries: ["US", "PH", "GB", "ID", "MY"],
     },
     {
       topic: "chloe walsh and her husband",
@@ -76,18 +83,11 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["CA", "US", "AU", "SA", "MX"],
     },
     {
-      topic: "wlw women",
+      topic: "moment of happiness",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 9112,
-      topCountries: ["US", "PH", "ZA", "BR", "SA"],
-    },
-    {
-      topic: "my life has been better since i met you",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 773,
-      topCountries: ["PH", "MY", "ID", "US", "KH"],
+      videoNum: 1121,
+      topCountries: ["SA", "ID", "VN", "TH", "US"],
     },
   ],
   methodologyNote:

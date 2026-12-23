@@ -14,14 +14,14 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "7 deadly sins test website",
-      growthMultiplier: 2230,
+      growthMultiplier: 2183,
       trust: "high",
       videoNum: 354,
       topCountries: ["US", "GB", "DE", "IT", "PL"],
@@ -62,18 +62,18 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["UG", "PK", "NG", "NP", "ID"],
     },
     {
+      topic: "Sweatmates meaning and explanation",
+      growthMultiplier: 178,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "IT", "NL"],
+    },
+    {
       topic: "best time for social posting",
       growthMultiplier: 144,
       trust: "high",
       videoNum: 1175,
       topCountries: ["DZ", "SA", "US", "MA", "EG"],
-    },
-    {
-      topic: "Sweatmates meaning and explanation",
-      growthMultiplier: 112,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "IT", "NL"],
     },
     {
       topic: "Chinese streamer chair reviews",

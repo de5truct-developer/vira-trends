@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "worst termite inspection",
@@ -21,7 +21,7 @@ export const productionAndManufacturingReport: TikTokReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "AU"],
+      topCountries: ["GB", "PH", "US", "CA", "AU"],
     },
     {
       topic: "john cooper works",

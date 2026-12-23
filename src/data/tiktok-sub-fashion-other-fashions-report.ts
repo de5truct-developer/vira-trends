@@ -14,10 +14,10 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "haircuts suited to hair and face types",
@@ -46,6 +46,13 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "IT", "FR"],
+    },
+    {
+      topic: "ide streak media sosial untuk cowok",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "EG"],
     },
     {
       topic: "hairstyle changes and appearance transformation",
@@ -81,13 +88,6 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 519,
       topCountries: ["US", "NG", "ZA", "MN", "PR"],
-    },
-    {
-      topic: "90s minimalism",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 749,
-      topCountries: ["BR", "MX", "ID", "PH", "DE"],
     },
   ],
   methodologyNote:

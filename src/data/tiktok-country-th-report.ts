@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "travel packing and bag essentials",
@@ -57,7 +57,7 @@ export const thCountryReport: TikTokCountryReport = {
       subcategory: "Life Snapshots",
       growthMultiplier: 24,
       trust: "high",
-      videoNum: 1164,
+      videoNum: 1165,
       topCountries: ["VN", "ID", "TH", "KH", "BR"],
     },
     {
@@ -79,6 +79,15 @@ export const thCountryReport: TikTokCountryReport = {
       topCountries: ["TH", "ID", "PH", "BR"],
     },
     {
+      topic: "TheMelodyOfLove",
+      category: "Entertainment",
+      subcategory: "Films and TVs",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: 760,
+      topCountries: ["ID", "TH", "MY", "PH", "MM"],
+    },
+    {
       topic: "no make up vs make up",
       category: "Fashion",
       subcategory: "Fashion Tutorials",
@@ -95,15 +104,6 @@ export const thCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["TH", "LA", "MM", "KR"],
-    },
-    {
-      topic: "Yamal dance",
-      category: "Dance",
-      subcategory: "Dance Trend",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: 1063,
-      topCountries: ["ID", "MY", "TH", "PH", "VN"],
     },
   ],
   methodologyNote:

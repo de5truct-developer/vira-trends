@@ -14,10 +14,10 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "pigeon nursery rhyme videos",
@@ -42,7 +42,7 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "dingo animal definition and meaning",
-      growthMultiplier: 554,
+      growthMultiplier: 563,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "ZA", "DE"],
@@ -62,14 +62,14 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "CA", "AU"],
     },
     {
-      topic: "what Yozma means",
+      topic: "Meaning and explanation of Yozma",
       growthMultiplier: 107,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "DE"],
     },
     {
-      topic: "Meaning and explanation of Yozma",
+      topic: "what Yozma means",
       growthMultiplier: 107,
       trust: "high",
       videoNum: null,

@@ -14,23 +14,23 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "dream job discovery and ideas",
       growthMultiplier: 1926,
       trust: "high",
-      videoNum: 549,
+      videoNum: 481,
       topCountries: ["US", "VN", "PH", "CA", "AU"],
     },
     {
       topic: "career types and personal job fit",
       growthMultiplier: 1639,
       trust: "high",
-      videoNum: 533,
+      videoNum: 409,
       topCountries: ["PK", "BD", "LK", "ZA"],
     },
     {
@@ -69,13 +69,6 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "ID", "PH", "MY", "CA"],
     },
     {
-      topic: "actuary career information",
-      growthMultiplier: 102,
-      trust: "high",
-      videoNum: 120,
-      topCountries: ["US", "PH", "GB", "CA", "NL"],
-    },
-    {
       topic: "Remote and freelance job opportunities in 2026",
       growthMultiplier: 64,
       trust: "high",
@@ -88,6 +81,13 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "CA", "KE"],
+    },
+    {
+      topic: "job application location and directions",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VE", "MX", "CO", "PE"],
     },
   ],
   methodologyNote:

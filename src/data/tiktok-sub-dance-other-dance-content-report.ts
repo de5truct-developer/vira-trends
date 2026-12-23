@@ -14,14 +14,14 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "dancing with stars couples",
-      growthMultiplier: 627,
+      growthMultiplier: 897,
       trust: "high",
       videoNum: 1024,
       topCountries: ["US", "CA", "GU", "BR", "IL"],
@@ -37,7 +37,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topic: "videos of people dancing",
       growthMultiplier: 103,
       trust: "high",
-      videoNum: 1210,
+      videoNum: 1211,
       topCountries: ["MX", "CO", "GT", "AR", "PE"],
     },
     {
@@ -52,7 +52,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 81,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "PE", "EC", "AR"],
+      topCountries: ["MX", "CO", "PE", "EC", "US"],
     },
     {
       topic: "funny dance performances and clips",
@@ -87,7 +87,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 23,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "SA", "CA", "KZ", "AE"],
+      topCountries: ["US", "PH", "SA", "CA", "EG"],
     },
   ],
   methodologyNote:

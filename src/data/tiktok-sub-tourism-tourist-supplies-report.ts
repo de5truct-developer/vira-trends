@@ -14,10 +14,10 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "camping chairs and folding seats",
@@ -63,7 +63,7 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "travel neck pillow features and comfort",
-      growthMultiplier: 6,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "CA", "GB", "AU"],

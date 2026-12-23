@@ -14,10 +14,10 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "sticker banner editing tutorials",
@@ -31,7 +31,7 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 8,
       trust: "high",
       videoNum: null,
-      topCountries: ["RU", "KZ", "BY", "KG", "UA"],
+      topCountries: ["RU", "KZ", "US", "BY", "KG"],
     },
     {
       topic: "music themed drawing ideas",
@@ -41,18 +41,18 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "PH", "CA"],
     },
     {
-      topic: "DIY birthday gifts and decorations",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 245,
-      topCountries: ["US", "PH", "CA", "ID", "MY"],
-    },
-    {
       topic: "custom sticker and banner creation tutorials",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "MX", "ID", "MY"],
+    },
+    {
+      topic: "DIY birthday gifts and decorations",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 245,
+      topCountries: ["US", "PH", "CA", "ID", "MY"],
     },
     {
       topic: "parrot and bird video compilations",

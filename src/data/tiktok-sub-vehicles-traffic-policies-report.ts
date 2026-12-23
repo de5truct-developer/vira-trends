@@ -14,11 +14,18 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "car inspection process",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 788,
+      topCountries: ["TH", "IQ", "TR", "SA", "ID"],
+    },
     {
       topic: "fl new license plate",
       growthMultiplier: 2,
@@ -31,7 +38,7 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 702,
-      topCountries: ["PK", "ID", "TR", "MY"],
+      topCountries: ["PK", "NP", "CA", "ID"],
     },
     {
       topic: "insurance claims after car crash",
@@ -82,18 +89,11 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["PK", "PH", "US", "ID"],
     },
-    {
-      topic: "driver adjustments for more forgiveness",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "BR", "MX", "CA"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "fl new license plate",
-    audience: "not enough audience data for this topic",
+    topic: "car inspection process",
+    audience: "male 25-34, Thailand (dominant segment, snapshot at collection date)",
   },
 };

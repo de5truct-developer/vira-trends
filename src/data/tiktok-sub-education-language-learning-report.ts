@@ -14,14 +14,14 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "speaking people's language",
-      growthMultiplier: 892,
+      growthMultiplier: 810,
       trust: "high",
       videoNum: 650,
       topCountries: ["US", "ID", "MY", "PH", "ZA"],
@@ -83,11 +83,11 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "CA", "US", "GB"],
     },
     {
-      topic: "sign language moments",
-      growthMultiplier: 81,
+      topic: "what is covey",
+      growthMultiplier: 65,
       trust: "high",
-      videoNum: 124,
-      topCountries: ["ID", "MY", "PH", "TH", "VN"],
+      videoNum: 288,
+      topCountries: ["US", "CA", "PH", "MX", "AU"],
     },
   ],
   methodologyNote:

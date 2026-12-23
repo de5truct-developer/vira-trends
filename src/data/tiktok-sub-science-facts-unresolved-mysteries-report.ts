@@ -14,10 +14,10 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "giant ocean animals and creatures",
@@ -41,18 +41,18 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "MX", "CO", "PR"],
     },
     {
-      topic: "serialized stories featuring sinister female characters",
-      growthMultiplier: 21,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "VE", "PE"],
-    },
-    {
       topic: "gateway arch monument information",
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "PH", "CA", "PL", "AU"],
+    },
+    {
+      topic: "serialized stories featuring sinister female characters",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "VE", "PE"],
     },
     {
       topic: "signs alien walks by alley",
@@ -69,6 +69,13 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       topCountries: ["GB", "AU", "CA", "PH"],
     },
     {
+      topic: "mythical sea creatures caught on camera",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 498,
+      topCountries: ["US", "GB", "PH", "ZA"],
+    },
+    {
       topic: "third eye spiritual practices",
       growthMultiplier: 3,
       trust: "high",
@@ -81,13 +88,6 @@ export const scienceFactsUnresolvedMysteriesSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 362,
       topCountries: ["US", "CO", "PE", "MX", "VE"],
-    },
-    {
-      topic: "spiritual awakening and extrasensory perception techniques",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "VN", "CA"],
     },
   ],
   methodologyNote:

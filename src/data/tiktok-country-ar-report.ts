@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -34,12 +34,30 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "CO", "PE", "US"],
     },
     {
+      topic: "free preview",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 85,
+      trust: "high",
+      videoNum: 639,
+      topCountries: ["BR", "MX", "AR", "CL", "PE"],
+    },
+    {
+      topic: "mckenna grace eenie meenie",
+      category: "Entertainment",
+      subcategory: "Celebrity Entertainment",
+      growthMultiplier: 76,
+      trust: "high",
+      videoNum: 1095,
+      topCountries: ["US", "MX", "GB", "DE", "AR"],
+    },
+    {
       topic: "Testing viral sound cleaning hacks",
       category: "Household",
       subcategory: "Home Life",
       growthMultiplier: 75,
       trust: "high",
-      videoNum: 651,
+      videoNum: 665,
       topCountries: ["PK", "ET", "US", "AR"],
     },
     {
@@ -59,15 +77,6 @@ export const arCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 522,
       topCountries: ["PK", "ET", "US", "AR"],
-    },
-    {
-      topic: "free preview",
-      category: "Science and Technology",
-      subcategory: "Internet",
-      growthMultiplier: 74,
-      trust: "high",
-      videoNum: 639,
-      topCountries: ["BR", "MX", "AR", "CL", "PE"],
     },
     {
       topic: "graduation video transition tutorials",
@@ -95,15 +104,6 @@ export const arCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "PE", "CO", "AR", "VE"],
-    },
-    {
-      topic: "solo dance routines and moves",
-      category: "Dance",
-      subcategory: "Dance Trend",
-      growthMultiplier: 30,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ES", "VN", "MX", "AR", "CL"],
     },
   ],
   methodologyNote:

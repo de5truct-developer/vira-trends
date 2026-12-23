@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const etCountryReport: TikTokCountryReport = {
   country: "Ethiopia",
   countryCode: "ET",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
-    {
-      topic: "5KChallenge",
-      category: "Sports",
-      subcategory: "Fitness",
-      growthMultiplier: 33,
-      trust: "high",
-      videoNum: 40356,
-      topCountries: ["ET", "NG", "BD", "ZA"],
-    },
     {
       topic: "simple ways to make your home safer",
       category: "Household",
@@ -32,6 +23,15 @@ export const etCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 470,
       topCountries: ["ID", "PH", "DZ", "ET"],
+    },
+    {
+      topic: "5KChallenge",
+      category: "Sports",
+      subcategory: "Fitness",
+      growthMultiplier: 32,
+      trust: "high",
+      videoNum: 40356,
+      topCountries: ["ET", "NG", "BD", "ZA"],
     },
     {
       topic: "customer service codes made simple",
@@ -61,6 +61,15 @@ export const etCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "ID", "ZA", "UG"],
     },
     {
+      topic: "12billionlikes",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: 15286,
+      topCountries: ["NG", "ID", "ET", "US"],
+    },
+    {
       topic: "photo hacks that boost engagement",
       category: "Personal Interests and Hobbies",
       subcategory: "Visual related Interests",
@@ -79,15 +88,6 @@ export const etCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "US", "EG", "PK"],
     },
     {
-      topic: "30000 followers on tiktok",
-      category: "Science and Technology",
-      subcategory: "Internet",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 185564,
-      topCountries: ["ET", "NP", "CD", "CI", "PK"],
-    },
-    {
       topic: "content creator guidance and creator insights",
       category: "TikTok's Featured Content",
       subcategory: "Others TikTok and Video Contents",
@@ -97,19 +97,19 @@ export const etCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "ET", "NP", "NG"],
     },
     {
-      topic: "man u fans reaction today",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 7,
+      topic: "30000 followers on tiktok",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 8,
       trust: "high",
-      videoNum: 799,
-      topCountries: ["NG", "KE", "ZA", "UG", "ET"],
+      videoNum: 187828,
+      topCountries: ["ET", "NP", "CD", "CI", "PK"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "5KChallenge",
-    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
+    topic: "simple ways to make your home safer",
+    audience: "unknown 25-34, Egypt (dominant segment, snapshot at collection date)",
   },
 };

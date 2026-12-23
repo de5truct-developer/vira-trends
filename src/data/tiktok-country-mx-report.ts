@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mxCountryReport: TikTokCountryReport = {
   country: "Mexico",
   countryCode: "MX",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Christmas books and advent calendars",
@@ -61,6 +61,15 @@ export const mxCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "PE", "PH", "CO"],
     },
     {
+      topic: "hailey bieber interview",
+      category: "Entertainment",
+      subcategory: "Celebrity Entertainment",
+      growthMultiplier: 273,
+      trust: "high",
+      videoNum: 17234,
+      topCountries: ["US", "PH", "CA", "AU", "MX"],
+    },
+    {
       topic: "sticker banner editing tutorials",
       category: "Personal Interests and Hobbies",
       subcategory: "Software",
@@ -70,22 +79,22 @@ export const mxCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "US", "MX", "ID", "MY"],
     },
     {
+      topic: "Christmas gift bags and packaging",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 245,
+      trust: "high",
+      videoNum: 316,
+      topCountries: ["US", "MX", "GB", "PH", "MY"],
+    },
+    {
       topic: "easy audio care for your phone",
       category: "Science and Technology",
       subcategory: "Digital",
-      growthMultiplier: 212,
+      growthMultiplier: 225,
       trust: "high",
       videoNum: 288,
       topCountries: ["US", "AR", "MX", "VE"],
-    },
-    {
-      topic: "Toyota 2013",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 201,
-      trust: "high",
-      videoNum: 873,
-      topCountries: ["MX", "AR", "VE", "US", "CO"],
     },
     {
       topic: "pink toned hair color inspiration",
@@ -95,15 +104,6 @@ export const mxCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "CO", "PE", "US"],
-    },
-    {
-      topic: "freestyle rap performance tutorials",
-      category: "Dance",
-      subcategory: "Dance Tutorial",
-      growthMultiplier: 173,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "PE", "AR", "IT"],
     },
   ],
   methodologyNote:

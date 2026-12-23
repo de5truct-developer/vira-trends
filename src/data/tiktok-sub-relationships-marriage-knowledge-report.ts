@@ -14,10 +14,10 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -42,7 +42,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
     },
     {
       topic: "dream wedding inspiration and moments",
-      growthMultiplier: 2,
+      growthMultiplier: 1,
       trust: "high",
       videoNum: 960,
       topCountries: ["NG", "US", "GH", "ID", "KE"],

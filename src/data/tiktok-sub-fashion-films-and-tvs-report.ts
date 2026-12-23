@@ -14,10 +14,10 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Certámenes de belleza y candidatas venezolanas",
@@ -55,6 +55,13 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "PE", "GT", "EC"],
     },
     {
+      topic: "disaster preparedness checklists and emergency kits",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "AU", "MY", "ID", "ZA"],
+    },
+    {
       topic: "movie and thriller reviews",
       growthMultiplier: 2,
       trust: "high",
@@ -79,7 +86,7 @@ export const fashionFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "film and TV show reviews",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 538,
+      videoNum: 557,
       topCountries: ["US", "ZA", "FR", "GB"],
     },
   ],

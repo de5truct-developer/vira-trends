@@ -14,10 +14,10 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "personal morning routine videos",
@@ -52,7 +52,7 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 827,
-      topCountries: ["VN", "PH", "GB", "ID", "CA"],
+      topCountries: ["VN", "GB", "PH", "ID", "CA"],
     },
     {
       topic: "Kids music",

@@ -14,10 +14,10 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "savannah chrisley and jason galanis",
@@ -30,7 +30,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topic: "hailey bieber interview",
       growthMultiplier: 797,
       trust: "high",
-      videoNum: 17334,
+      videoNum: 17234,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -42,7 +42,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
     },
     {
       topic: "aaron taylor and his wife",
-      growthMultiplier: 599,
+      growthMultiplier: 400,
       trust: "high",
       videoNum: 507,
       topCountries: ["US", "CA", "PH", "SA", "ID"],
@@ -77,9 +77,9 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
     },
     {
       topic: "xxtentacion corny",
-      growthMultiplier: 110,
+      growthMultiplier: 157,
       trust: "high",
-      videoNum: 397,
+      videoNum: 362,
       topCountries: ["US", "GB", "CA", "AU", "ZA"],
     },
     {

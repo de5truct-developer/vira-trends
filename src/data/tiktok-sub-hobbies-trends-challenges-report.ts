@@ -14,10 +14,10 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "pet themed social media trends",
@@ -41,6 +41,13 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "BR", "CA", "GB"],
     },
     {
+      topic: "cat meme clips and formats",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "CO", "EC", "CL"],
+    },
+    {
       topic: "funny pictures and memes",
       growthMultiplier: 5,
       trust: "high",
@@ -60,6 +67,13 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "MY"],
+    },
+    {
+      topic: "family Christmas celebration ideas and traditions",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "CA", "AU"],
     },
     {
       topic: "boyfriend gift and card tutorials",

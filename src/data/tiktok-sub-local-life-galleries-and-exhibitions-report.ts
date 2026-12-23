@@ -14,17 +14,17 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
-      topic: "early humans museum",
-      growthMultiplier: 556,
+      topic: "Corvette museum exhibits and visitor information",
+      growthMultiplier: 617,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "PH", "GU"],
+      topCountries: ["US", "CA", "PH", "ID", "MX"],
     },
     {
       topic: "glass architecture and interior installations",
@@ -34,15 +34,8 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "GB", "DE", "PL", "PH"],
     },
     {
-      topic: "themed museum exhibits and visitor experiences",
-      growthMultiplier: 157,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "PH", "SA", "CA"],
-    },
-    {
       topic: "British Museum visitor information",
-      growthMultiplier: 139,
+      growthMultiplier: 140,
       trust: "high",
       videoNum: null,
       topCountries: ["IT", "FR", "ES", "GB", "US"],
@@ -53,6 +46,20 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: 136,
       topCountries: ["US", "PH", "ID", "MY", "AU"],
+    },
+    {
+      topic: "early humans museum",
+      growthMultiplier: 82,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PR", "PH", "GU"],
+    },
+    {
+      topic: "themed museum exhibits and visitor experiences",
+      growthMultiplier: 72,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "PH", "SA", "CA"],
     },
     {
       topic: "Museums and cultural attractions to visit",
@@ -82,18 +89,11 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       videoNum: null,
       topCountries: ["US", "PH", "GB", "ID", "CA"],
     },
-    {
-      topic: "Museum collections and art exhibitions",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: 180,
-      topCountries: ["MX", "AR", "ID", "CL", "CO"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "early humans museum",
+    topic: "Corvette museum exhibits and visitor information",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

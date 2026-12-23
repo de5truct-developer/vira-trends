@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const trCountryReport: TikTokCountryReport = {
   country: "Turkey",
   countryCode: "TR",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "let's do my makeup",
@@ -28,19 +28,10 @@ export const trCountryReport: TikTokCountryReport = {
       topic: "Adventure park activities to try",
       category: "Tourism",
       subcategory: "Tourism Sites",
-      growthMultiplier: 95,
+      growthMultiplier: 96,
       trust: "high",
       videoNum: 477,
       topCountries: ["TR", "PH", "AZ", "MX", "ID"],
-    },
-    {
-      topic: "cozy morning routine with coffee",
-      category: "Gourmet",
-      subcategory: "Food Tutorials",
-      growthMultiplier: 61,
-      trust: "high",
-      videoNum: 750,
-      topCountries: ["VN", "TR", "ID", "PH"],
     },
     {
       topic: "beauty retailer advent calendars",
@@ -48,7 +39,7 @@ export const trCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 57,
       trust: "high",
-      videoNum: 831,
+      videoNum: 833,
       topCountries: ["US", "TR", "CA", "GB", "MX"],
     },
     {
@@ -104,6 +95,15 @@ export const trCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1166,
       topCountries: ["TR", "MM", "ID", "CA", "TH"],
+    },
+    {
+      topic: "whimsical girl",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: 1571,
+      topCountries: ["PH", "ZA", "MX", "ID", "TR"],
     },
   ],
   methodologyNote:

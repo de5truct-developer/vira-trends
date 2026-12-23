@@ -14,10 +14,10 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "RN to MD",
@@ -28,7 +28,7 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "wilsons surgrey for kid grey anatomy",
-      growthMultiplier: 3,
+      growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB"],
@@ -62,18 +62,18 @@ export const healthcareOtherHealthcareContentSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "PH", "ZA", "ID", "CA"],
     },
     {
-      topic: "how do they test for rabies vet",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1137,
-      topCountries: ["US", "PR", "GU", "AS"],
-    },
-    {
       topic: "medical bills that spiral fast",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 192,
       topCountries: ["PH", "ID", "CA", "MX", "AU"],
+    },
+    {
+      topic: "free paletstine explained",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 523,
+      topCountries: ["US"],
     },
     {
       topic: "medical technology",

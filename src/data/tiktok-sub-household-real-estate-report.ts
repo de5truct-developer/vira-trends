@@ -14,10 +14,10 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "million-value homes and mansion inspiration",
@@ -28,7 +28,7 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "public figures' current lives and whereabouts",
-      growthMultiplier: 755,
+      growthMultiplier: 737,
       trust: "high",
       videoNum: null,
       topCountries: ["GB", "US", "DE", "CA", "PL"],
@@ -56,7 +56,7 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "three bedroom rental homes and apartments",
-      growthMultiplier: 314,
+      growthMultiplier: 308,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "KE", "GM", "NG", "GH"],
@@ -70,24 +70,24 @@ export const householdRealEstateSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "luxury homes and their prices",
-      growthMultiplier: 243,
+      growthMultiplier: 249,
       trust: "high",
       videoNum: 534,
       topCountries: ["PH", "US", "GB", "DE", "MY"],
     },
     {
-      topic: "New Zealand homes and accommodation tours",
-      growthMultiplier: 174,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "NP", "TH"],
-    },
-    {
       topic: "luxury homes across purchase budgets",
-      growthMultiplier: 130,
+      growthMultiplier: 133,
       trust: "high",
       videoNum: 104,
       topCountries: ["US", "PH", "GB", "DE", "MY"],
+    },
+    {
+      topic: "homes across different price ranges",
+      growthMultiplier: 122,
+      trust: "high",
+      videoNum: 108,
+      topCountries: ["US", "DE", "GB", "ZA", "FR"],
     },
   ],
   methodologyNote:

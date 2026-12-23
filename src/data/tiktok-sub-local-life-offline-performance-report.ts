@@ -14,16 +14,23 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "Taylor Swift Kansas City appearances",
+      growthMultiplier: 1970,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "BR"],
+    },
     {
       topic: "concert tour transition video trends",
       growthMultiplier: 195,
       trust: "high",
-      videoNum: 1195,
+      videoNum: 1196,
       topCountries: ["PK", "BD", "EG", "IQ"],
     },
     {
@@ -55,18 +62,18 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "US", "MY", "CO"],
     },
     {
+      topic: "Krampus celebrations and festival events",
+      growthMultiplier: 106,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "ID", "PH", "MY"],
+    },
+    {
       topic: "Krampus celebrations around the world",
       growthMultiplier: 106,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "ID", "AR", "PH"],
-    },
-    {
-      topic: "Krampus festival events",
-      growthMultiplier: 106,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "ID", "PH", "MY"],
     },
     {
       topic: "horror themed festivals and celebrations",
@@ -76,15 +83,8 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "ID", "AR", "PH"],
     },
     {
-      topic: "Halloween horror theme park festivals",
+      topic: "Krampus festival events",
       growthMultiplier: 106,
-      trust: "high",
-      videoNum: 217,
-      topCountries: ["US", "MX", "ID", "PH", "AR"],
-    },
-    {
-      topic: "Krampus celebrations and festival events",
-      growthMultiplier: 103,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "ID", "PH", "MY"],
@@ -93,7 +93,7 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "concert tour transition video trends",
-    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
+    topic: "Taylor Swift Kansas City appearances",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

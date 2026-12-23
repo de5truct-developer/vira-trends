@@ -14,11 +14,18 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "alter ego identity and fandom edits",
+      growthMultiplier: 313,
+      trust: "high",
+      videoNum: 948,
+      topCountries: ["US", "BR", "ID", "PH", "MX"],
+    },
     {
       topic: "always complaining",
       growthMultiplier: 48,
@@ -63,7 +70,7 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "overcoming shyness and building confidence",
-      growthMultiplier: 8,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: 353,
       topCountries: ["US", "CA", "AU", "PH", "SA"],
@@ -72,7 +79,7 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topic: "positive mindset affirmations",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 9811,
+      videoNum: 9850,
       topCountries: ["PH", "US", "GB", "PL", "DE"],
     },
     {
@@ -82,18 +89,11 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       videoNum: 467,
       topCountries: ["US", "GB", "PH", "AU", "CA"],
     },
-    {
-      topic: "narcissistic personality subtypes and behavioral traits",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "CA", "ID", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "always complaining",
-    audience: "male 18-24, Somalia (dominant segment, snapshot at collection date)",
+    topic: "alter ego identity and fandom edits",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

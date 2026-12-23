@@ -14,31 +14,17 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
-      topic: "The Strongest Battlegrounds movement mechanics",
-      growthMultiplier: 467,
+      topic: "what is tms therapy",
+      growthMultiplier: 753,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "DE", "GB", "SE", "NL"],
-    },
-    {
-      topic: "coffin birth medical phenomenon",
-      growthMultiplier: 382,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "AU", "PH", "CA"],
-    },
-    {
-      topic: "postmortem coffin birth explanation",
-      growthMultiplier: 382,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "AU", "PH", "CA"],
+      videoNum: 611,
+      topCountries: ["US", "CA", "ZA", "AU", "PH"],
     },
     {
       topic: "Postmortem fetal extrusion explained",
@@ -56,6 +42,20 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "coffin birth phenomenon explanations",
+      growthMultiplier: 375,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "AU", "PH", "CA"],
+    },
+    {
+      topic: "coffin birth medical phenomenon",
+      growthMultiplier: 375,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "AU", "PH", "CA"],
+    },
+    {
+      topic: "postmortem coffin birth explanation",
       growthMultiplier: 375,
       trust: "high",
       videoNum: null,
@@ -93,7 +93,7 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "The Strongest Battlegrounds movement mechanics",
+    topic: "what is tms therapy",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

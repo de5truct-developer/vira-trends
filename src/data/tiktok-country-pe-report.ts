@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const peCountryReport: TikTokCountryReport = {
   country: "Peru",
   countryCode: "PE",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "monogram wallet and handbag styles",
@@ -73,7 +73,7 @@ export const peCountryReport: TikTokCountryReport = {
       topic: "nacho hat food presentation",
       category: "Fashion",
       subcategory: "Fashion Products",
-      growthMultiplier: 24,
+      growthMultiplier: 28,
       trust: "high",
       videoNum: 144,
       topCountries: ["MX", "PE", "BR", "AR", "CO"],

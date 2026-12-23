@@ -14,10 +14,10 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "winning product selection for ecommerce",
@@ -41,17 +41,24 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "US", "NG", "BW", "UG"],
     },
     {
+      topic: "entrepreneurship and business ownership",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 671,
+      topCountries: ["MX", "CO", "GT", "VE", "PE"],
+    },
+    {
       topic: "starting and running hair businesses",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 2967,
+      videoNum: 2912,
       topCountries: ["ZA", "NG", "CA", "JM", "BS"],
     },
     {
       topic: "support my small business",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 155618,
+      videoNum: 155879,
       topCountries: ["ZA", "JM", "US", "NG", "KE"],
     },
     {
@@ -65,7 +72,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "tshirt business",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 9138,
+      videoNum: 9097,
       topCountries: ["US", "PH", "NG", "LK", "ZA"],
     },
     {
@@ -80,13 +87,6 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 188,
-      topCountries: ["US", "NG", "PH", "CA", "ZA"],
-    },
-    {
-      topic: "Small business owner",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 51263,
       topCountries: ["US", "NG", "PH", "CA", "ZA"],
     },
   ],

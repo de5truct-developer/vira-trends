@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "mexico dangeous",
@@ -45,7 +45,7 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       growthMultiplier: 1,
       trust: "high",
       videoNum: 745,
-      topCountries: ["PH", "ID", "VN", "MY", "GB"],
+      topCountries: ["US", "PH", "VN", "ID", "MY"],
     },
     {
       topic: "asian look younger than their age",

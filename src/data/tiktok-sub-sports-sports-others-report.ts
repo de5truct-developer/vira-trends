@@ -14,14 +14,14 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "sports themed advertisement clips",
-      growthMultiplier: 109,
+      growthMultiplier: 108,
       trust: "high",
       videoNum: 553,
       topCountries: ["US", "CA", "AU", "NZ", "ZA"],
@@ -69,13 +69,6 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "AU", "CA", "PH"],
     },
     {
-      topic: "FunnySports",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 507,
-      topCountries: ["BD", "ET", "IQ", "BR"],
-    },
-    {
       topic: "What I pack for a long game day",
       growthMultiplier: 2,
       trust: "high",
@@ -88,6 +81,13 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "IQ", "ID", "BD"],
+    },
+    {
+      topic: "Marlon gym videos and appearances",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 152,
+      topCountries: ["US", "ID", "GB", "PH", "BR"],
     },
   ],
   methodologyNote:

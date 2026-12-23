@@ -14,10 +14,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "discovering symbolic soul colors by birth month",
@@ -63,17 +63,10 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
     },
     {
       topic: "we just felt the mog",
-      growthMultiplier: 270,
+      growthMultiplier: 291,
       trust: "high",
       videoNum: 707,
       topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
-    {
-      topic: "ve dem re original",
-      growthMultiplier: 241,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "SO", "BR", "ID", "NP"],
     },
     {
       topic: "Christmas gift inspiration for men",
@@ -81,6 +74,13 @@ export const featuredContentOthersTiktokAndVideoContentsSubReport: TikTokSubcate
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "NZ", "PH"],
+    },
+    {
+      topic: "Definitions and usage of marked",
+      growthMultiplier: 110,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "PH", "CA", "ZA"],
     },
     {
       topic: "significado y uso de bare minimum",

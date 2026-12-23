@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const cultureReport: TikTokReport = {
   category: "Culture",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "significado y concepto de verity",
@@ -34,7 +34,7 @@ export const cultureReport: TikTokReport = {
     {
       topic: "Japanese mythical creatures and folklore",
       subcategory: "Traditions and Culture",
-      growthMultiplier: 1965,
+      growthMultiplier: 2471,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "PH", "MY", "ID"],
@@ -52,7 +52,7 @@ export const cultureReport: TikTokReport = {
       subcategory: "History",
       growthMultiplier: 426,
       trust: "high",
-      videoNum: 668,
+      videoNum: 686,
       topCountries: ["US", "DE", "FR", "GB", "IT"],
     },
     {
@@ -72,6 +72,14 @@ export const cultureReport: TikTokReport = {
       topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
+      topic: "Japanese kappa folklore and mythology",
+      subcategory: "History",
+      growthMultiplier: 111,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "MY", "PH", "DE"],
+    },
+    {
       topic: "Christmas wishlist ideas and planning",
       subcategory: "Traditions and Culture",
       growthMultiplier: 110,
@@ -80,19 +88,11 @@ export const cultureReport: TikTokReport = {
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
     {
-      topic: "Japanese kappa folklore and mythology",
-      subcategory: "History",
-      growthMultiplier: 103,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MY", "PH", "DE"],
-    },
-    {
       topic: "Christmas shopping and gift ideas",
       subcategory: "Traditions and Culture",
       growthMultiplier: 98,
       trust: "high",
-      videoNum: 898,
+      videoNum: 900,
       topCountries: ["US", "GB", "CA", "AU", "IE"],
     },
   ],

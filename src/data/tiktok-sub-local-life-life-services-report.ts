@@ -14,14 +14,14 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-22T12:23:25Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "lip makeup inspiration and care",
-      growthMultiplier: 121,
+      growthMultiplier: 201,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "CL", "CO", "PE"],
@@ -31,7 +31,7 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 94,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "AU", "IE", "DE", "IT"],
+      topCountries: ["US", "GB", "IE", "AU", "DE"],
     },
     {
       topic: "photoshoot concepts and inspiration",
@@ -51,7 +51,7 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topic: "BeautyCamp",
       growthMultiplier: 15,
       trust: "high",
-      videoNum: 633,
+      videoNum: 626,
       topCountries: ["ID", "PH", "MY", "MX"],
     },
     {
@@ -76,18 +76,18 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PL", "GB", "DE", "ZA"],
     },
     {
-      topic: "Hot Star Hair",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "JM", "AU", "ZA", "BR"],
-    },
-    {
       topic: "haircut salons and barbershops",
       growthMultiplier: 7,
       trust: "high",
       videoNum: 221,
       topCountries: ["PH", "ID", "PK", "LK"],
+    },
+    {
+      topic: "beautymaxxing tips and guidance",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "CA", "GB"],
     },
   ],
   methodologyNote:

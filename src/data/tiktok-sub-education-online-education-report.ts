@@ -14,10 +14,10 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "video game character jiggle physics",
@@ -55,6 +55,13 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "NG", "ET", "PH", "CA"],
     },
     {
+      topic: "virtual academic support and lessons",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 409,
+      topCountries: ["ZA", "NG", "ET", "PH", "CA"],
+    },
+    {
       topic: "online business follower growth tutorials",
       growthMultiplier: 2,
       trust: "high",
@@ -67,13 +74,6 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 2072,
       topCountries: ["ZA", "NG", "ET", "PH", "KE"],
-    },
-    {
-      topic: "virtual academic support and lessons",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 409,
-      topCountries: ["ZA", "NG", "ET", "PH", "CA"],
     },
     {
       topic: "football player presentation videos",

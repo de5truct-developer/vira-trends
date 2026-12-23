@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "katie and claire",
@@ -43,21 +43,21 @@ export const brCountryReport: TikTokCountryReport = {
       topCountries: ["VN", "US", "BR", "FR", "GB"],
     },
     {
-      topic: "cute cartoon character calendars",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Toys",
-      growthMultiplier: 242,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "BR", "PH", "GB"],
-    },
-    {
       topic: "Cute cat-themed stationery and accessories",
       category: "Personal Interests and Hobbies",
       subcategory: "Other Hobbies",
       growthMultiplier: 242,
       trust: "high",
       videoNum: 112,
+      topCountries: ["US", "MX", "BR", "PH", "GB"],
+    },
+    {
+      topic: "cute cartoon character calendars",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Toys",
+      growthMultiplier: 242,
+      trust: "high",
+      videoNum: null,
       topCountries: ["US", "MX", "BR", "PH", "GB"],
     },
     {
@@ -70,15 +70,6 @@ export const brCountryReport: TikTokCountryReport = {
       topCountries: ["BR", "PY", "BO", "AR", "MZ"],
     },
     {
-      topic: "resuming school life after breaks",
-      category: "Education",
-      subcategory: "Campus Life",
-      growthMultiplier: 167,
-      trust: "high",
-      videoNum: 358,
-      topCountries: ["US", "BR", "FR", "DE", "PH"],
-    },
-    {
       topic: "returning to school stories",
       category: "Education",
       subcategory: "Campus Life",
@@ -88,12 +79,21 @@ export const brCountryReport: TikTokCountryReport = {
       topCountries: ["US", "BR", "FR", "DE", "PH"],
     },
     {
+      topic: "resuming school life after breaks",
+      category: "Education",
+      subcategory: "Campus Life",
+      growthMultiplier: 167,
+      trust: "high",
+      videoNum: 358,
+      topCountries: ["US", "BR", "FR", "DE", "PH"],
+    },
+    {
       topic: "Christmas content and products for kids",
       category: "Nursing and Parenting",
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 131,
       trust: "high",
-      videoNum: 1009,
+      videoNum: 987,
       topCountries: ["US", "MX", "PH", "BR", "CA"],
     },
     {

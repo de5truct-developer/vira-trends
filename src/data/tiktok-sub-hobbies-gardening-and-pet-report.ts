@@ -14,11 +14,18 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
+    {
+      topic: "fish and aquatic species identification",
+      growthMultiplier: 1678,
+      trust: "high",
+      videoNum: 641,
+      topCountries: ["MX", "CO", "PE", "ES", "AR"],
+    },
     {
       topic: "cane corso barking sound",
       growthMultiplier: 956,
@@ -28,7 +35,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "singing chihuahua",
-      growthMultiplier: 697,
+      growthMultiplier: 675,
       trust: "high",
       videoNum: 548,
       topCountries: ["US", "GB", "ZA", "CA", "PH"],
@@ -82,18 +89,11 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["ZA", "ID", "US", "PH"],
     },
-    {
-      topic: "Puma Speedcat shoe models and prices",
-      growthMultiplier: 184,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "ID", "US", "PH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "cane corso barking sound",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "fish and aquatic species identification",
+    audience: "male 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

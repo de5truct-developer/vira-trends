@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const iqCountryReport: TikTokCountryReport = {
   country: "Iraq",
   countryCode: "IQ",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "2026 Nissan models and releases",
@@ -30,7 +30,7 @@ export const iqCountryReport: TikTokCountryReport = {
       subcategory: "Tourism Sites",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: 807,
+      videoNum: 836,
       topCountries: ["ET", "EG", "PK", "SA", "IQ"],
     },
     {
@@ -40,7 +40,7 @@ export const iqCountryReport: TikTokCountryReport = {
       growthMultiplier: 15,
       trust: "high",
       videoNum: 1013,
-      topCountries: ["IQ", "PH", "DZ", "PK"],
+      topCountries: ["IQ", "US", "PH", "CA"],
     },
     {
       topic: "Confidence tips for bold summer style",

@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ecCountryReport: TikTokCountryReport = {
   country: "Ecuador",
   countryCode: "EC",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
-    {
-      topic: "Clips virales de creadores de contenido",
-      category: "TikTok's Featured Content",
-      subcategory: "Others TikTok and Video Contents",
-      growthMultiplier: 143,
-      trust: "high",
-      videoNum: 281,
-      topCountries: ["EC", "CR", "PE", "MX"],
-    },
     {
       topic: "viewing TikTok likes and liked video history",
       category: "Science and Technology",
@@ -105,11 +96,20 @@ export const ecCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["CO", "MX", "VE", "EC", "PE"],
     },
+    {
+      topic: "precious metal recovery from spark plugs",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "EC", "VE", "PE", "CO"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Clips virales de creadores de contenido",
-    audience: "female 18-24, Ecuador (dominant segment, snapshot at collection date)",
+    topic: "viewing TikTok likes and liked video history",
+    audience: "female 18-24, Colombia (dominant segment, snapshot at collection date)",
   },
 };

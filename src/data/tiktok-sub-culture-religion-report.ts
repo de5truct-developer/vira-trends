@@ -14,10 +14,10 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-21T12:31:29Z",
+  computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   topics: [
     {
       topic: "Christian TikTok content and trends",
@@ -62,18 +62,18 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "BD", "SA", "IQ"],
     },
     {
-      topic: "Christian discipleship and following Jesus",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 990,
-      topCountries: ["US", "PH", "ZA", "CA"],
-    },
-    {
       topic: "what is sunnah in islam",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 1029,
       topCountries: ["NG", "PH", "NE", "GH"],
+    },
+    {
+      topic: "Christian discipleship and following Jesus",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 990,
+      topCountries: ["US", "PH", "ZA", "CA"],
     },
     {
       topic: "daily prayers and devotions",
