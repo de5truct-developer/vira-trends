@@ -17,7 +17,7 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-24",
   topics: [
     {
       topic: "Barbie cosplay and costume ideas",

@@ -17,7 +17,7 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-24",
   topics: [
     {
       topic: "relaxing ASMR sounds and videos",
@@ -62,20 +62,6 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "IR", "ZA", "PH"],
     },
     {
-      topic: "ASMR waxing",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 978,
-      topCountries: ["US", "ID", "ZA", "PK"],
-    },
-    {
-      topic: "Asmr bubble",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1014,
-      topCountries: ["US", "ID", "CA", "MY", "AU"],
-    },
-    {
       topic: "ASMR footwear cleaning videos",
       growthMultiplier: 1,
       trust: "high",
@@ -88,6 +74,20 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 699,
       topCountries: ["PH", "ID", "MY", "ZA", "TH"],
+    },
+    {
+      topic: "ASMR creator and character content",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "BR", "PH", "CA", "TR"],
+    },
+    {
+      topic: "ASMR waxing",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 978,
+      topCountries: ["US", "ID", "ZA", "PK"],
     },
   ],
   methodologyNote:

@@ -13,7 +13,7 @@ export const localLifeReport: TikTokReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-24",
   topics: [
     {
       topic: "personal gym and physique branding",

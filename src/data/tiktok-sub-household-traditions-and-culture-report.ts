@@ -17,7 +17,7 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-24",
   topics: [
     {
       topic: "Christmas decoration trends and ideas",
@@ -69,18 +69,18 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "MX", "PH", "CA"],
     },
     {
-      topic: "Christmas homeware and festive decorating inspiration",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "MX", "CA", "LK"],
-    },
-    {
       topic: "funny christmas decorations",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 481,
       topCountries: ["US", "PH", "AU", "CA"],
+    },
+    {
+      topic: "Christmas homeware and festive decorating inspiration",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "MX", "CA", "LK"],
     },
     {
       topic: "whimsical Christmas tree decorating ideas",
