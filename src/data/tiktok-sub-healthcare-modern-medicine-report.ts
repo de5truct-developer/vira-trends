@@ -17,7 +17,7 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-24",
+  updatedAt: "2026-12-25",
   topics: [
     {
       topic: "what is tms therapy",
@@ -27,18 +27,18 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "ZA", "AU", "PH"],
     },
     {
-      topic: "Postmortem fetal extrusion explained",
-      growthMultiplier: 377,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "PH", "AU", "CA"],
-    },
-    {
       topic: "coffin birth medical explanation",
       growthMultiplier: 377,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "PH", "CA", "GB"],
+    },
+    {
+      topic: "Postmortem fetal extrusion explained",
+      growthMultiplier: 377,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "PH", "AU", "CA"],
     },
     {
       topic: "coffin birth phenomenon explanations",

@@ -17,7 +17,7 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-24",
+  updatedAt: "2026-12-25",
   topics: [
     {
       topic: "Credit score",
@@ -55,17 +55,17 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "MX", "CA", "NG"],
     },
     {
-      topic: "self employment business loans",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1121,
-      topCountries: ["SA", "EG", "MY", "US"],
-    },
-    {
       topic: "self employment work loans",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1102,
+      topCountries: ["SA", "EG", "MY", "US"],
+    },
+    {
+      topic: "self employment business loans",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1121,
       topCountries: ["SA", "EG", "MY", "US"],
     },
     {

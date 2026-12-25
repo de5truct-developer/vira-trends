@@ -17,7 +17,7 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-24",
+  updatedAt: "2026-12-25",
   topics: [
     {
       topic: "AI tools and interactions in job interviews",
@@ -62,14 +62,14 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "NG", "GB"],
     },
     {
-      topic: "interview series part continuation",
+      topic: "interview series third installment",
       growthMultiplier: 169,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "NG", "GB"],
     },
     {
-      topic: "interview series third installment",
+      topic: "interview series part continuation",
       growthMultiplier: 169,
       trust: "high",
       videoNum: null,

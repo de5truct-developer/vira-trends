@@ -17,7 +17,7 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-24",
+  updatedAt: "2026-12-25",
   topics: [
     {
       topic: "sales career salaries across industries",
@@ -27,14 +27,14 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ZA", "CA", "MX"],
     },
     {
-      topic: "client billing templates for gift cards",
+      topic: "client gift card billing formats",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "GB", "GH", "US"],
     },
     {
-      topic: "client gift card billing formats",
+      topic: "client billing templates for gift cards",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
