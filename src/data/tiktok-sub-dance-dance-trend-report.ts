@@ -17,7 +17,7 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-25",
+  updatedAt: "2026-12-26",
   topics: [
     {
       topic: "Trending TikTok choreography tutorials for 2026",
@@ -69,6 +69,13 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "US", "ES", "GT", "CO"],
     },
     {
+      topic: "compact SUV information and recalls",
+      growthMultiplier: 381,
+      trust: "high",
+      videoNum: 457,
+      topCountries: ["US", "BR", "MX", "AU", "CA"],
+    },
+    {
       topic: "Jeep Renegade 2020 information",
       growthMultiplier: 381,
       trust: "high",
@@ -80,13 +87,6 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 381,
       trust: "high",
       videoNum: 437,
-      topCountries: ["US", "BR", "MX", "AU", "CA"],
-    },
-    {
-      topic: "compact SUV information and recalls",
-      growthMultiplier: 381,
-      trust: "high",
-      videoNum: 457,
       topCountries: ["US", "BR", "MX", "AU", "CA"],
     },
   ],
