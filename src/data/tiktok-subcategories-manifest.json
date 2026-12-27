@@ -190,6 +190,16 @@
     "dataFile": "tiktok-sub-education-education-supplies-report.ts"
   },
   {
+    "slug": "education-fashion-products",
+    "subcategory": "Fashion Products",
+    "parentSlug": "education",
+    "parentCategory": "Education",
+    "catL1": "Education",
+    "catL2": "Fashion Products",
+    "exportName": "educationFashionProductsSubReport",
+    "dataFile": "tiktok-sub-education-fashion-products-report.ts"
+  },
+  {
     "slug": "education-language-learning",
     "subcategory": "Language Learning",
     "parentSlug": "education",
@@ -328,6 +338,16 @@
     "catL2": "Other Fashions",
     "exportName": "fashionOtherFashionsSubReport",
     "dataFile": "tiktok-sub-fashion-other-fashions-report.ts"
+  },
+  {
+    "slug": "fashion-shopping",
+    "subcategory": "Shopping",
+    "parentSlug": "fashion",
+    "parentCategory": "Fashion",
+    "catL1": "Fashion",
+    "catL2": "Shopping",
+    "exportName": "fashionShoppingSubReport",
+    "dataFile": "tiktok-sub-fashion-shopping-report.ts"
   },
   {
     "slug": "featured-content-asmr",
@@ -660,6 +680,16 @@
     "dataFile": "tiktok-sub-hobbies-diy-report.ts"
   },
   {
+    "slug": "hobbies-fashion-products",
+    "subcategory": "Fashion Products",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Fashion Products",
+    "exportName": "hobbiesFashionProductsSubReport",
+    "dataFile": "tiktok-sub-hobbies-fashion-products-report.ts"
+  },
+  {
     "slug": "hobbies-fashion-tutorials",
     "subcategory": "Fashion Tutorials",
     "parentSlug": "hobbies",
@@ -678,6 +708,26 @@
     "catL2": "Gardening and Pet",
     "exportName": "hobbiesGardeningAndPetSubReport",
     "dataFile": "tiktok-sub-hobbies-gardening-and-pet-report.ts"
+  },
+  {
+    "slug": "hobbies-gifts-presents",
+    "subcategory": "Gifts/Presents",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Gifts/Presents",
+    "exportName": "hobbiesGiftsPresentsSubReport",
+    "dataFile": "tiktok-sub-hobbies-gifts-presents-report.ts"
+  },
+  {
+    "slug": "hobbies-home-life",
+    "subcategory": "Home Life",
+    "parentSlug": "hobbies",
+    "parentCategory": "Personal Interests and Hobbies",
+    "catL1": "Personal Interests and Hobbies",
+    "catL2": "Home Life",
+    "exportName": "hobbiesHomeLifeSubReport",
+    "dataFile": "tiktok-sub-hobbies-home-life-report.ts"
   },
   {
     "slug": "hobbies-house-decoration",
@@ -968,6 +1018,26 @@
     "catL2": "Other Parenting",
     "exportName": "parentingOtherParentingSubReport",
     "dataFile": "tiktok-sub-parenting-other-parenting-report.ts"
+  },
+  {
+    "slug": "production-and-manufacturing-manufacturing-industry",
+    "subcategory": "Manufacturing Industry",
+    "parentSlug": "production-and-manufacturing",
+    "parentCategory": "Production and Manufacturing",
+    "catL1": "Production and Manufacturing",
+    "catL2": "Manufacturing Industry",
+    "exportName": "productionAndManufacturingManufacturingIndustrySubReport",
+    "dataFile": "tiktok-sub-production-and-manufacturing-manufacturing-industry-report.ts"
+  },
+  {
+    "slug": "production-and-manufacturing-production-and-manufacturing-others",
+    "subcategory": "Production and Manufacturing - Others",
+    "parentSlug": "production-and-manufacturing",
+    "parentCategory": "Production and Manufacturing",
+    "catL1": "Production and Manufacturing",
+    "catL2": "Production and Manufacturing - Others",
+    "exportName": "productionAndManufacturingProductionAndManufacturingOthersSubReport",
+    "dataFile": "tiktok-sub-production-and-manufacturing-production-and-manufacturing-others-report.ts"
   },
   {
     "slug": "relationships-emotional-phrase",

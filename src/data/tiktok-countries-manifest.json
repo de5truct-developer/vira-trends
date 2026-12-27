@@ -1,5 +1,12 @@
 [
   {
+    "slug": "ae",
+    "name": "United Arab Emirates",
+    "code": "AE",
+    "exportName": "aeCountryReport",
+    "dataFile": "tiktok-country-ae-report.ts"
+  },
+  {
     "slug": "ar",
     "name": "Argentina",
     "code": "AR",
@@ -161,6 +168,13 @@
     "dataFile": "tiktok-country-kh-report.ts"
   },
   {
+    "slug": "kz",
+    "name": "Kazakhstan",
+    "code": "KZ",
+    "exportName": "kzCountryReport",
+    "dataFile": "tiktok-country-kz-report.ts"
+  },
+  {
     "slug": "mm",
     "name": "Myanmar",
     "code": "MM",
@@ -250,6 +264,13 @@
     "code": "TR",
     "exportName": "trCountryReport",
     "dataFile": "tiktok-country-tr-report.ts"
+  },
+  {
+    "slug": "ua",
+    "name": "Ukraine",
+    "code": "UA",
+    "exportName": "uaCountryReport",
+    "dataFile": "tiktok-country-ua-report.ts"
   },
   {
     "slug": "ug",
