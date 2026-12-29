@@ -13,7 +13,7 @@ export const scienceTechnologyReport: TikTokReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-28",
+  updatedAt: "2026-12-29",
   topics: [
     {
       topic: "TikTok banner setup tutorials",
