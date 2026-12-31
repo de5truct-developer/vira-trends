@@ -13,7 +13,7 @@ export const khCountryReport: TikTokCountryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-30",
+  updatedAt: "2026-12-31",
   topics: [
     {
       topic: "work life and job identity",
@@ -97,12 +97,12 @@ export const khCountryReport: TikTokCountryReport = {
       topCountries: ["KH", "DE", "VN", "GB", "ID"],
     },
     {
-      topic: "job type and career fit",
+      topic: "konten rutinitas dan pengalaman kerja",
       category: "Workplace",
       subcategory: "Other-Workplace",
       growthMultiplier: 73,
       trust: "high",
-      videoNum: 1197,
+      videoNum: null,
       topCountries: ["KH", "DE", "VN", "GB", "ID"],
     },
   ],

@@ -13,7 +13,7 @@ export const aeCountryReport: TikTokCountryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-30",
+  updatedAt: "2026-12-31",
   topics: [
     {
       topic: "healthy meal plan for the whole day",

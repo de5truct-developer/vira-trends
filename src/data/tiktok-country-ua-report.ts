@@ -13,7 +13,7 @@ export const uaCountryReport: TikTokCountryReport = {
   computedAt: "2026-12-22T12:23:25Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-30",
+  updatedAt: "2026-12-31",
   topics: [
     {
       topic: "explaining diamond dresser use",
