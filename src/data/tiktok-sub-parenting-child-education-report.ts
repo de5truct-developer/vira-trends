@@ -14,23 +14,23 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "children's entertainer videos and viral memes",
-      growthMultiplier: 23,
+      growthMultiplier: 22,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "DE", "PH"],
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "toddler educational activities and materials",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 741,
+      videoNum: 927,
       topCountries: ["ID", "PH", "PK", "MY"],
     },
     {
@@ -38,7 +38,7 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1966,
-      topCountries: ["US", "MX", "CO", "GT", "CA"],
+      topCountries: ["US", "MX", "CO", "GH", "CA"],
     },
     {
       topic: "The kindergarten theory",
@@ -52,7 +52,7 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "CA", "DE", "PL"],
+      topCountries: ["US", "GB", "CA", "PH", "DE"],
     },
     {
       topic: "children's educational toys books activities",
@@ -76,18 +76,18 @@ export const parentingChildEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "DZ", "ZA"],
     },
     {
+      topic: "Teaching kids confidence through projects",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 196,
+      topCountries: ["US", "ID", "BR", "VN"],
+    },
+    {
       topic: "sensory pages for fine motor play",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "PE", "VE", "EC"],
-    },
-    {
-      topic: "Kindke",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 935,
-      topCountries: ["US", "BR", "MX", "CA", "TR"],
     },
   ],
   methodologyNote:

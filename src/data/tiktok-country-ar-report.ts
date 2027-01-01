@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -23,6 +23,15 @@ export const arCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 288,
       topCountries: ["US", "AR", "MX", "VE"],
+    },
+    {
+      topic: "2011 fashion and clothing styles",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 105,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
     },
     {
       topic: "pink toned hair color inspiration",
@@ -58,7 +67,7 @@ export const arCountryReport: TikTokCountryReport = {
       growthMultiplier: 75,
       trust: "high",
       videoNum: 665,
-      topCountries: ["PK", "ET", "US", "AR"],
+      topCountries: ["PK", "ET", "US", "MX"],
     },
     {
       topic: "Easy speaker cleaning with your phone",
@@ -67,7 +76,7 @@ export const arCountryReport: TikTokCountryReport = {
       growthMultiplier: 75,
       trust: "high",
       videoNum: 494,
-      topCountries: ["PK", "ET", "US", "AR"],
+      topCountries: ["PK", "ET", "US", "MX"],
     },
     {
       topic: "before and after speaker sound test",
@@ -76,7 +85,7 @@ export const arCountryReport: TikTokCountryReport = {
       growthMultiplier: 75,
       trust: "high",
       videoNum: 522,
-      topCountries: ["PK", "ET", "US", "AR"],
+      topCountries: ["PK", "ET", "US", "MX"],
     },
     {
       topic: "graduation video transition tutorials",
@@ -95,15 +104,6 @@ export const arCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "CL", "AR", "PE"],
-    },
-    {
-      topic: "Contexto del baile viral del demonio africano",
-      category: "Dance",
-      subcategory: "Other Dance Style",
-      growthMultiplier: 37,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "AR", "VE"],
     },
   ],
   methodologyNote:

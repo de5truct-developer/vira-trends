@@ -14,10 +14,10 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "folk dance performances and traditions",
@@ -55,6 +55,13 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "US", "PE", "GT", "EC"],
     },
     {
+      topic: "cultural dance performances and tutorials",
+      growthMultiplier: 60,
+      trust: "high",
+      videoNum: 414,
+      topCountries: ["PH", "SN", "IT", "CI", "FR"],
+    },
+    {
       topic: "Mark and Whitney Samba content",
       growthMultiplier: 46,
       trust: "high",
@@ -81,13 +88,6 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "AS"],
-    },
-    {
-      topic: "African masquerade dance meanings and traditions",
-      growthMultiplier: 26,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "AR", "CO", "BR"],
     },
   ],
   methodologyNote:

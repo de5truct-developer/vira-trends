@@ -14,11 +14,18 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "how farsighted vision looks",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: 486,
+      topCountries: ["MX", "TH", "GT", "LA"],
+    },
     {
       topic: "-1 sharpness",
       growthMultiplier: 3,
@@ -82,18 +89,11 @@ export const scienceFactsChemistryKnowledgeSubReport: TikTokSubcategoryReport = 
       videoNum: 625,
       topCountries: ["PH", "ID", "MY", "TH", "ZA"],
     },
-    {
-      topic: "Fireball results",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "MY", "TH", "VN"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "-1 sharpness",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "how farsighted vision looks",
+    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

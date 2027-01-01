@@ -10,25 +10,33 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "dream job aspirations",
+      subcategory: "Special Work Types",
+      growthMultiplier: 6935,
+      trust: "high",
+      videoNum: 523,
+      topCountries: ["VN", "US", "PH", "CA", "AU"],
+    },
     {
       topic: "dream job discovery and ideas",
       subcategory: "Working Industry Market",
-      growthMultiplier: 1926,
+      growthMultiplier: 1925,
       trust: "high",
       videoNum: 481,
-      topCountries: ["US", "VN", "PH", "CA", "AU"],
+      topCountries: ["VN", "US", "PH", "CA", "AU"],
     },
     {
       topic: "career types and personal job fit",
       subcategory: "Working Industry Market",
       growthMultiplier: 1639,
       trust: "high",
-      videoNum: 409,
+      videoNum: 755,
       topCountries: ["PK", "BD", "LK", "ZA"],
     },
     {
@@ -46,14 +54,6 @@ export const workplaceReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "JM", "CA"],
-    },
-    {
-      topic: "mechanic story continuation episodes",
-      subcategory: "Other-Workplace",
-      growthMultiplier: 684,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VE", "ES", "MX", "PE"],
     },
     {
       topic: "career aspirations and ideal occupations",
@@ -99,7 +99,7 @@ export const workplaceReport: TikTokReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "dream job discovery and ideas",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "dream job aspirations",
+    audience: "female 18-24, Vietnam (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,16 +14,16 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Carlos Prates fight match coverage",
       growthMultiplier: 1321,
       trust: "high",
-      videoNum: 756,
+      videoNum: 759,
       topCountries: ["US", "BR", "ID", "GB", "FR"],
     },
     {
@@ -39,13 +39,6 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 393,
       topCountries: ["PH", "ID", "VN", "MY"],
-    },
-    {
-      topic: "portable Bluetooth speaker model comparisons",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 822,
-      topCountries: ["US", "MX", "TH", "ID", "PH"],
     },
     {
       topic: "reactions to competitive gaming highlights",

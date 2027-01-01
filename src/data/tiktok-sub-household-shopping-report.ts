@@ -14,10 +14,10 @@ export const householdShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Furniture and home improvement store shopping",
@@ -60,6 +60,13 @@ export const householdShoppingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 414,
       topCountries: ["PK", "CA", "AU", "PH"],
+    },
+    {
+      topic: "Christmas shopping and decorations at Target",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "MX", "BR"],
     },
     {
       topic: "Christmas trees and seasonal home decorations",

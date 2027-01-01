@@ -14,11 +14,18 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "school friendships and shared experiences",
+      growthMultiplier: 992,
+      trust: "high",
+      videoNum: 595,
+      topCountries: ["GB", "US", "AU", "CA", "IE"],
+    },
     {
       topic: "high school point of view videos",
       growthMultiplier: 718,
@@ -51,7 +58,7 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       topic: "resuming school life after breaks",
       growthMultiplier: 125,
       trust: "high",
-      videoNum: 358,
+      videoNum: 393,
       topCountries: ["US", "BR", "FR", "DE", "PH"],
     },
     {
@@ -79,21 +86,14 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       topic: "graduation celebration highlight moments",
       growthMultiplier: 45,
       trust: "high",
-      videoNum: 603,
+      videoNum: 624,
       topCountries: ["PH", "ZA", "MY", "ID"],
-    },
-    {
-      topic: "college dorm rooms and tours",
-      growthMultiplier: 38,
-      trust: "high",
-      videoNum: 497,
-      topCountries: ["PH", "ID", "GB", "MY", "ZA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "high school point of view videos",
+    topic: "school friendships and shared experiences",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

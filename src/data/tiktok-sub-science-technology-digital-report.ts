@@ -14,32 +14,11 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
-    {
-      topic: "iPhone model features, reviews, and rumors",
-      growthMultiplier: 3601,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "PH", "VN", "MY"],
-    },
-    {
-      topic: "past and future iPhone model exploration",
-      growthMultiplier: 3558,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "PH", "VN", "MY"],
-    },
-    {
-      topic: "Google Pixel smartphone models and features",
-      growthMultiplier: 2714,
-      trust: "high",
-      videoNum: 164,
-      topCountries: ["MM", "KH", "PK", "BD"],
-    },
     {
       topic: "Xbox console models and specifications",
       growthMultiplier: 2475,
@@ -52,7 +31,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1841,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "VN", "GB"],
+      topCountries: ["US", "ID", "MX", "PH", "GB"],
     },
     {
       topic: "Xbox console models and features",
@@ -63,10 +42,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "apple 20 iphone",
-      growthMultiplier: 921,
+      growthMultiplier: 1023,
       trust: "high",
-      videoNum: 716,
-      topCountries: ["US", "ZA", "PH", "PK", "MX"],
+      videoNum: 758,
+      topCountries: ["US", "ZA", "PH", "PK", "KZ"],
     },
     {
       topic: "broken iPhone damage and repair",
@@ -89,11 +68,32 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       videoNum: 633,
       topCountries: ["ET", "PH", "ID", "MX"],
     },
+    {
+      topic: "Xiaomi camera performance tests and settings",
+      growthMultiplier: 333,
+      trust: "high",
+      videoNum: 473,
+      topCountries: ["VN", "MX", "PH", "TH", "MY"],
+    },
+    {
+      topic: "audio speaker products",
+      growthMultiplier: 237,
+      trust: "high",
+      videoNum: 461,
+      topCountries: ["PH", "ID", "MY", "GB", "US"],
+    },
+    {
+      topic: "gaming PCs and laptops",
+      growthMultiplier: 189,
+      trust: "high",
+      videoNum: 519,
+      topCountries: ["US", "PH", "MM", "MY", "DE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "iPhone model features, reviews, and rumors",
+    topic: "Xbox console models and specifications",
     audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

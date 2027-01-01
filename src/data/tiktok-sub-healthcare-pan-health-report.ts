@@ -14,10 +14,10 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "what is a dry robe",
@@ -34,11 +34,32 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["DE", "US", "IT", "FR", "PL"],
     },
     {
+      topic: "Maddies first headache topic",
+      growthMultiplier: 111,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "IE", "NL"],
+    },
+    {
+      topic: "stories of first headache experiences",
+      growthMultiplier: 111,
+      trust: "high",
+      videoNum: 156,
+      topCountries: ["US", "GB", "DE", "IE", "NL"],
+    },
+    {
+      topic: "Maddie’s first experience with a headache",
+      growthMultiplier: 103,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "IE", "NL"],
+    },
+    {
       topic: "skincare treatments for post-acne discoloration",
       growthMultiplier: 49,
       trust: "high",
       videoNum: 856,
-      topCountries: ["PH", "PK", "US", "NP", "MY"],
+      topCountries: ["PH", "PK", "NP", "US", "MY"],
     },
     {
       topic: "Hand mobility exercises for dementia care",
@@ -55,13 +76,6 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "SA", "AE", "KW"],
     },
     {
-      topic: "what is a kuru",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: 515,
-      topCountries: ["PH", "ID", "MY", "US", "VN"],
-    },
-    {
       topic: "acne marks treatment and skincare",
       growthMultiplier: 12,
       trust: "high",
@@ -74,20 +88,6 @@ export const healthcarePanHealthSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "KH", "TL"],
-    },
-    {
-      topic: "massage techniques for wellness and pain relief",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "AR", "PE", "CO", "CL"],
-    },
-    {
-      topic: "family lifestyle vlog content",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "NP", "AE", "BD"],
     },
   ],
   methodologyNote:

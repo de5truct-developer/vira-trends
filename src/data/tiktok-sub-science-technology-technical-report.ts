@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "AI portrait generation in traditional clothing",
@@ -38,7 +38,7 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 29,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "MX", "SA", "BR", "ID"],
+      topCountries: ["PH", "ID", "SA", "MX", "BR"],
     },
     {
       topic: "decorative crystal clocks and calendars",
@@ -69,25 +69,25 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BD", "PK", "PH"],
     },
     {
+      topic: "puck screen accessories for coffee brewing",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "TH", "VN", "MY", "PH"],
+    },
+    {
+      topic: "puck screens for coffee brewing",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "TH", "VN", "MY", "PH"],
+    },
+    {
       topic: "simple solar panel maintenance tips",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 209,
       topCountries: ["PH", "PK", "MY", "CA"],
-    },
-    {
-      topic: "atlas robot",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 377,
-      topCountries: ["PE", "MX", "BR", "MY", "ID"],
-    },
-    {
-      topic: "smart home technology and devices",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "DE", "ID", "FR", "MY"],
     },
   ],
   methodologyNote:

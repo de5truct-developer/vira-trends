@@ -14,10 +14,10 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "adult animated comedy scenes",
@@ -28,10 +28,10 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
     },
     {
       topic: "grape plasma experiment",
-      growthMultiplier: 61,
+      growthMultiplier: 36,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "MY", "CA"],
+      topCountries: ["PH", "US", "GB", "MY", "CA"],
     },
     {
       topic: "philanthropy meaning",
@@ -73,7 +73,7 @@ export const scienceFactsScienceKnowledgeOthersSubReport: TikTokSubcategoryRepor
       growthMultiplier: 3,
       trust: "high",
       videoNum: 626,
-      topCountries: ["US", "GB", "CA", "DE", "ZA"],
+      topCountries: ["US", "GB", "CA", "ZA", "DE"],
     },
     {
       topic: "why does deja vu happen",

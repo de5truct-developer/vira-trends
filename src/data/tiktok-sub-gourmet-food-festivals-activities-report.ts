@@ -14,10 +14,10 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "multi-part food challenge videos",
@@ -45,7 +45,7 @@ export const gourmetFoodFestivalsActivitiesSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 115,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "ID", "AU"],
+      topCountries: ["US", "CA", "PH", "ID", "ZA"],
     },
     {
       topic: "festive Christmas meal planning ideas",

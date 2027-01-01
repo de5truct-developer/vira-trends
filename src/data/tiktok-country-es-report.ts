@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const esCountryReport: TikTokCountryReport = {
   country: "Spain",
   countryCode: "ES",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "tacon gt6",
@@ -40,7 +40,7 @@ export const esCountryReport: TikTokCountryReport = {
       growthMultiplier: 14,
       trust: "high",
       videoNum: 229,
-      topCountries: ["ES", "MX", "PE", "VE", "CO"],
+      topCountries: ["ES", "PE", "VE", "MX", "CO"],
     },
     {
       topic: "famous bridges and overpasses",
@@ -49,7 +49,7 @@ export const esCountryReport: TikTokCountryReport = {
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "ES", "PT", "DE"],
+      topCountries: ["US", "GB", "DE", "PT", "RO"],
     },
     {
       topic: "Suzuki car styling and themed edits",
@@ -75,7 +75,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: 494,
+      videoNum: null,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {
@@ -88,13 +88,13 @@ export const esCountryReport: TikTokCountryReport = {
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
     {
-      topic: "dragon symbols on national flags",
-      category: "Sports",
-      subcategory: "Fitness",
-      growthMultiplier: 8,
+      topic: "Handbag features worth the price",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 9,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "FR", "GB", "ES", "PL"],
+      topCountries: ["MY", "US", "ES", "GB", "MX"],
     },
     {
       topic: "dragon flags",
@@ -102,7 +102,7 @@ export const esCountryReport: TikTokCountryReport = {
       subcategory: "Fitness",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 8985,
+      videoNum: 8909,
       topCountries: ["US", "FR", "GB", "ES", "PL"],
     },
   ],

@@ -14,31 +14,45 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
-      topic: "banner background images and designs",
-      growthMultiplier: 1015,
+      topic: "Christmas wallpaper designs and inspiration",
+      growthMultiplier: 3332,
       trust: "high",
-      videoNum: 2162,
-      topCountries: ["US", "PH", "ID", "MY", "CA"],
+      videoNum: 277,
+      topCountries: ["US", "PH", "ZA", "UG"],
     },
     {
       topic: "Christmas themed profile picture inspiration",
-      growthMultiplier: 930,
+      growthMultiplier: 929,
       trust: "high",
       videoNum: 104,
       topCountries: ["PH", "US", "MM", "ZA", "GB"],
+    },
+    {
+      topic: "Animated wallpapers and background effects",
+      growthMultiplier: 681,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "ID", "PK"],
+    },
+    {
+      topic: "Animated background ideas and effects",
+      growthMultiplier: 681,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "ID", "PK"],
     },
     {
       topic: "TikTok Live Photo banner setup guides",
       growthMultiplier: 373,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "BR", "MX", "MY"],
+      topCountries: ["PH", "US", "BR", "MY", "MX"],
     },
     {
       topic: "live photo images and wallpapers",
@@ -46,20 +60,6 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
       trust: "high",
       videoNum: 650,
       topCountries: ["PH", "MM", "KH", "DE", "BR"],
-    },
-    {
-      topic: "Animated wallpapers and background effects",
-      growthMultiplier: 316,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "PK"],
-    },
-    {
-      topic: "Animated background ideas and effects",
-      growthMultiplier: 315,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "PK"],
     },
     {
       topic: "Vlogmas intros and daily vlog inspiration",
@@ -93,7 +93,7 @@ export const scienceTechnologyWebRecourcesDownloadSubReport: TikTokSubcategoryRe
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "banner background images and designs",
+    topic: "Christmas wallpaper designs and inspiration",
     audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,11 +14,18 @@ export const fashionShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "luxury designer fashion and accessories",
+      growthMultiplier: 1190,
+      trust: "high",
+      videoNum: 393,
+      topCountries: ["US", "MX", "TH", "TR", "PH"],
+    },
     {
       topic: "women's skirt shopping options",
       growthMultiplier: 50,
@@ -48,17 +55,24 @@ export const fashionShoppingSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "QA", "AU", "ZA", "SG"],
     },
     {
+      topic: "Amazon shopping haul videos",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "EG", "CA", "AU", "SA"],
+    },
+    {
       topic: "luxury brand boutiques and outlet shopping",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PR", "AE", "PH"],
+      topCountries: ["US", "CA", "PR", "AE", "MX"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "women's skirt shopping options",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "luxury designer fashion and accessories",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

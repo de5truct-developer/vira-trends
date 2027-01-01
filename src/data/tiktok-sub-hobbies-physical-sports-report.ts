@@ -14,24 +14,24 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Puma shoes and football boots",
       growthMultiplier: 322,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "ID", "US", "PH"],
+      topCountries: ["ID", "US", "PH", "ZA"],
     },
     {
       topic: "world chess player rankings and achievements",
       growthMultiplier: 14,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "AU"],
+      topCountries: ["US", "PH", "ID", "AU", "CA"],
     },
     {
       topic: "basketball themed fuse bead patterns",
@@ -53,6 +53,13 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 803,
       topCountries: ["US", "PK", "ZA", "AU", "NG"],
+    },
+    {
+      topic: "content creator chess gameplay",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "ID", "CA", "AU"],
     },
     {
       topic: "horse riding gear and tack",
@@ -82,18 +89,11 @@ export const hobbiesPhysicalSportsSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["PH", "ID", "CA", "AU", "TH"],
     },
-    {
-      topic: "Chess strategies inspired by elite players",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ID", "MY", "TH"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "Puma shoes and football boots",
-    audience: "unknown 18-24, South Africa (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

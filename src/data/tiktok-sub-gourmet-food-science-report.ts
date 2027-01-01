@@ -14,10 +14,10 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "dietary sources of fiber",
@@ -25,13 +25,6 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "NG", "ZA", "ET"],
-    },
-    {
-      topic: "eating eggs late at night",
-      growthMultiplier: 54,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "AU", "NL", "CA"],
     },
     {
       topic: "high fiber foods and examples",
@@ -48,11 +41,18 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "CA", "ZA"],
     },
     {
+      topic: "apple cider vinegar uses",
+      growthMultiplier: 17,
+      trust: "high",
+      videoNum: 804,
+      topCountries: ["MX", "CO", "AR", "VE"],
+    },
+    {
       topic: "selfish behavior and personality traits",
-      growthMultiplier: 14,
+      growthMultiplier: 16,
       trust: "high",
       videoNum: 277,
-      topCountries: ["US", "PH", "CA", "AU", "PR"],
+      topCountries: ["US", "PH", "CA", "VI"],
     },
     {
       topic: "health benefits of different tea varieties",

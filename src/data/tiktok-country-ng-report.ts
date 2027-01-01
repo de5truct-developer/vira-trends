@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ngCountryReport: TikTokCountryReport = {
   country: "Nigeria",
   countryCode: "NG",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "ronaldinho today match 2026",
@@ -23,6 +23,15 @@ export const ngCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 640,
       topCountries: ["NG", "ZA", "SO", "GH", "KE"],
+    },
+    {
+      topic: "how to reload used apple card",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 125,
+      trust: "high",
+      videoNum: 465,
+      topCountries: ["NG", "GB", "DE", "GH", "PL"],
     },
     {
       topic: "interview story part three continuation",
@@ -70,6 +79,15 @@ export const ngCountryReport: TikTokCountryReport = {
       topCountries: ["NG", "GH", "ET", "ZA"],
     },
     {
+      topic: "viral content growth strategies",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 81,
+      trust: "high",
+      videoNum: 1540,
+      topCountries: ["US", "PH", "GB", "ZA", "NG"],
+    },
+    {
       topic: "creator analytics for viral growth",
       category: "Science and Technology",
       subcategory: "Internet",
@@ -86,24 +104,6 @@ export const ngCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1010,
       topCountries: ["NG", "PK", "GH", "US"],
-    },
-    {
-      topic: "what i need right now",
-      category: "Relationship and Psychology",
-      subcategory: "Emotional Phrase",
-      growthMultiplier: 67,
-      trust: "high",
-      videoNum: 1044,
-      topCountries: ["NG", "ZA", "GH", "KE", "PH"],
-    },
-    {
-      topic: "Jetour Dashing",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 57,
-      trust: "high",
-      videoNum: 813,
-      topCountries: ["ZA", "NG", "GH", "KE", "RO"],
     },
   ],
   methodologyNote:

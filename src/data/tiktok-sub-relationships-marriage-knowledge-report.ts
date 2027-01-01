@@ -14,10 +14,10 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -37,7 +37,7 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       topic: "husband and wife sexualities",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 696,
+      videoNum: 712,
       topCountries: ["NG", "ZA", "PK", "KE"],
     },
     {
@@ -59,7 +59,14 @@ export const relationshipsMarriageKnowledgeSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1084,
-      topCountries: ["PH", "BD", "US", "BR"],
+      topCountries: ["PH", "BD", "US", "ID"],
+    },
+    {
+      topic: "protect your marriage",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 986,
+      topCountries: ["US", "ZA", "PH", "GH", "KE"],
     },
     {
       topic: "marital apologies and reconciliation",

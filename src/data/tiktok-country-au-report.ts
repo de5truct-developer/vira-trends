@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const auCountryReport: TikTokCountryReport = {
   country: "Australia",
   countryCode: "AU",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
-    {
-      topic: "hailey bieber interview",
-      category: "Entertainment",
-      subcategory: "Celebrity Entertainment",
-      growthMultiplier: 598,
-      trust: "high",
-      videoNum: 17234,
-      topCountries: ["US", "PH", "CA", "AU", "MX"],
-    },
     {
       topic: "chairs used by Chinese livestreamers",
       category: "Household",
@@ -52,6 +43,15 @@ export const auCountryReport: TikTokCountryReport = {
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
+      topic: "Christmas advent calendars and games",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Other Hobbies",
+      growthMultiplier: 67,
+      trust: "high",
+      videoNum: 152,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
+    },
+    {
       topic: "fashion brand bag styles and sizes",
       category: "Fashion",
       subcategory: "Fashion Products",
@@ -59,15 +59,6 @@ export const auCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "PH"],
-    },
-    {
-      topic: "GAP handbags and bag styles",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 64,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "DE"],
     },
     {
       topic: "Is an all-inclusive trip worth it",
@@ -97,6 +88,15 @@ export const auCountryReport: TikTokCountryReport = {
       topCountries: ["US", "AU", "CA", "NZ", "MX"],
     },
     {
+      topic: "tetanus symptoms and health information",
+      category: "Healthcare",
+      subcategory: "Modern Medicine",
+      growthMultiplier: 48,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "ID"],
+    },
+    {
       topic: "Haymitch marshmallow scene",
       category: "Gourmet",
       subcategory: "Food FMCG",
@@ -109,7 +109,7 @@ export const auCountryReport: TikTokCountryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "hailey bieber interview",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "chairs used by Chinese livestreamers",
+    audience: "male 18-24, Canada (dominant segment, snapshot at collection date)",
   },
 };

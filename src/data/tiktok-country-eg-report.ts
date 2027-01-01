@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "learning techniques using simplified explanations",
@@ -70,6 +70,24 @@ export const egCountryReport: TikTokCountryReport = {
       topCountries: ["ET", "EG", "PK", "SA", "IQ"],
     },
     {
+      topic: "Summer stilettos and mani pairing",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VN", "EG", "SA", "BR", "IQ"],
+    },
+    {
+      topic: "Easy glam look with stilettos",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VN", "EG", "SA", "BR", "IQ"],
+    },
+    {
       topic: "Confidence tips for bold summer style",
       category: "Fashion",
       subcategory: "Fashion Tutorials",
@@ -86,24 +104,6 @@ export const egCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1025,
       topCountries: ["SA", "PK", "EG", "PH", "IQ"],
-    },
-    {
-      topic: "Diamond ring cuts, settings and carat sizes",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "SA", "EG", "DZ"],
-    },
-    {
-      topic: "theme park ticket installment plans",
-      category: "Workplace",
-      subcategory: "Recruitment Information",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ET", "EG", "SA", "YE"],
     },
   ],
   methodologyNote:

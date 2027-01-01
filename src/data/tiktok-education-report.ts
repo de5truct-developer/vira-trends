@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const educationReport: TikTokReport = {
   category: "Education",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "elementary schools and classroom activities",
       subcategory: "School Education",
-      growthMultiplier: 2388,
+      growthMultiplier: 26695,
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
@@ -48,12 +48,20 @@ export const educationReport: TikTokReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
-      topic: "exam results reaction moments",
-      subcategory: "Education - Others",
-      growthMultiplier: 895,
+      topic: "school friendships and shared experiences",
+      subcategory: "Campus Life",
+      growthMultiplier: 992,
+      trust: "high",
+      videoNum: 595,
+      topCountries: ["GB", "US", "AU", "CA", "IE"],
+    },
+    {
+      topic: "French conversation and speaking examples",
+      subcategory: "Language Learning",
+      growthMultiplier: 931,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "NG", "PK"],
+      topCountries: ["US", "PH", "ID", "MY", "SA"],
     },
     {
       topic: "elementary school classroom and campus scenes",
@@ -86,14 +94,6 @@ export const educationReport: TikTokReport = {
       trust: "high",
       videoNum: 112,
       topCountries: ["MX", "AR", "CO", "PE", "CL"],
-    },
-    {
-      topic: "Images of student life in France",
-      subcategory: "Campus Life",
-      growthMultiplier: 681,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "RS", "PH"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const productionAndManufacturingProductionAndManufacturingOthersSubReport
   parentCategory: "Production and Manufacturing",
   parentSlug: "production-and-manufacturing",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "worst termite inspection",
@@ -32,6 +32,20 @@ export const productionAndManufacturingProductionAndManufacturingOthersSubReport
       trust: "high",
       videoNum: 301,
       topCountries: ["IT", "CL", "BR", "MX", "TR"],
+    },
+    {
+      topic: "Packaging ideas for growing brands",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 397,
+      topCountries: ["US", "ID", "BR", "VN"],
+    },
+    {
+      topic: "how plastic waste becomes new material",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 713,
+      topCountries: ["BD", "US", "ID", "PK"],
     },
     {
       topic: "china products wholesalers",

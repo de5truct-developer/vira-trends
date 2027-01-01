@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "family conflicts during Thanksgiving gatherings",
@@ -45,7 +45,7 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       growthMultiplier: 22,
       trust: "high",
       videoNum: 680,
-      topCountries: ["US", "CA", "PH", "AU", "SA"],
+      topCountries: ["US", "CA", "AU", "PH", "SA"],
     },
     {
       topic: "self-love and romantic relationships",
@@ -53,6 +53,20 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 196,
       topCountries: ["MX", "AR", "CO", "VE"],
+    },
+    {
+      topic: "recognizing and managing romantic attraction",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: 328,
+      topCountries: ["MX", "AR", "CO", "VE", "PE"],
+    },
+    {
+      topic: "Dating experiences with Armenian men",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
       topic: "blind date glow up",
@@ -74,20 +88,6 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       trust: "high",
       videoNum: 1109,
       topCountries: ["SA", "IQ", "PK", "MX", "BR"],
-    },
-    {
-      topic: "what to tell my bf i want for christmas",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU"],
-    },
-    {
-      topic: "lucia gt6 relationship",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 293,
-      topCountries: ["US", "SE", "CA", "AU", "GB"],
     },
   ],
   methodologyNote:

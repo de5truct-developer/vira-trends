@@ -14,14 +14,14 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "elementary schools and classroom activities",
-      growthMultiplier: 2388,
+      growthMultiplier: 26695,
       trust: "high",
       videoNum: 128,
       topCountries: ["US", "PH", "CA", "AU", "GB"],
@@ -62,13 +62,6 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
-      topic: "Understanding classroom grading calculators",
-      growthMultiplier: 361,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["CA", "US", "AU", "GB", "PL"],
-    },
-    {
       topic: "elementary school information and background",
       growthMultiplier: 353,
       trust: "high",
@@ -88,6 +81,13 @@ export const educationSchoolEducationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "ID", "US", "IT", "MY"],
+    },
+    {
+      topic: "local high school information",
+      growthMultiplier: 263,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BD", "KW", "SA"],
     },
   ],
   methodologyNote:

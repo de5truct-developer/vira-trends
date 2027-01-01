@@ -14,10 +14,10 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "luxury convenience store concept and origins",
@@ -30,8 +30,15 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       topic: "luxury bodegas and upscale convenience stores",
       growthMultiplier: 974,
       trust: "high",
-      videoNum: 1190,
+      videoNum: 1191,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
+    },
+    {
+      topic: "weekly retail product disappointment roundups",
+      growthMultiplier: 660,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "PH", "CA", "DE"],
     },
     {
       topic: "Fashion boutiques and retail stores",
@@ -55,6 +62,13 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MY", "PH", "AU", "CA"],
     },
     {
+      topic: "Miami shopping malls and outlets",
+      growthMultiplier: 170,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "BR", "ZA"],
+    },
+    {
       topic: "Ralph Lauren fashion and shopping",
       growthMultiplier: 158,
       trust: "high",
@@ -65,7 +79,7 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       topic: "shopping wishlists and product picks",
       growthMultiplier: 148,
       trust: "high",
-      videoNum: null,
+      videoNum: 249,
       topCountries: ["PH", "US", "GB", "CA", "ZA"],
     },
     {
@@ -74,20 +88,6 @@ export const localLifeShoppingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CO", "MX", "PE", "AR", "GT"],
-    },
-    {
-      topic: "local farmers market information",
-      growthMultiplier: 116,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MY", "SG", "ID"],
-    },
-    {
-      topic: "Walter White clothing style outfits",
-      growthMultiplier: 98,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "BD", "LK", "NZ"],
     },
   ],
   methodologyNote:

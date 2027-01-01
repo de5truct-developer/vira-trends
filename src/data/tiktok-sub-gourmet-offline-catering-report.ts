@@ -14,10 +14,10 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "social media streak flame customization trends",
@@ -51,8 +51,15 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topic: "Dubai dining and restaurant recommendations",
       growthMultiplier: 488,
       trust: "high",
-      videoNum: 1030,
+      videoNum: 1067,
       topCountries: ["PH", "AE", "US", "CA", "SA"],
+    },
+    {
+      topic: "buying food through Facebook Marketplace",
+      growthMultiplier: 152,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DK", "PR", "ID", "CA"],
     },
     {
       topic: "burger menu items and recipes",
@@ -65,7 +72,7 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       topic: "local restaurant recommendations across Japan",
       growthMultiplier: 142,
       trust: "high",
-      videoNum: null,
+      videoNum: 188,
       topCountries: ["US", "GB", "JP", "DE", "AU"],
     },
     {
@@ -81,13 +88,6 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PK", "CA", "ES", "AU"],
-    },
-    {
-      topic: "Hawaiian food and local dishes",
-      growthMultiplier: 81,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "AU", "CA", "NG", "MY"],
     },
   ],
   methodologyNote:

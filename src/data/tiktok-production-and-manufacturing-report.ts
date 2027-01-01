@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "worst termite inspection",
@@ -60,7 +60,7 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Agriculture",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 7953,
+      videoNum: 8072,
       topCountries: ["PH", "ZA", "MY", "US", "NG"],
     },
     {
@@ -88,12 +88,12 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["VN", "PH", "ID", "BR", "GB"],
     },
     {
-      topic: "vertical farming for small spaces",
-      subcategory: "Agriculture",
+      topic: "Packaging ideas for growing brands",
+      subcategory: "Production and Manufacturing - Others",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 112,
-      topCountries: ["ID", "PH", "MY", "MX"],
+      videoNum: 397,
+      topCountries: ["US", "ID", "BR", "VN"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const healthcareCosmeticMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "chess streamer laser eyes reaction memes",
@@ -48,6 +48,13 @@ export const healthcareCosmeticMedicineSubReport: TikTokSubcategoryReport = {
       topCountries: ["TR", "US", "GB", "VN", "DE"],
     },
     {
+      topic: "julie chrisley facelift",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB"],
+    },
+    {
       topic: "sundus before and after",
       growthMultiplier: 0,
       trust: "high",
@@ -55,11 +62,11 @@ export const healthcareCosmeticMedicineSubReport: TikTokSubcategoryReport = {
       topCountries: ["SO", "KE", "ET", "DE", "US"],
     },
     {
-      topic: "julie chrisley facelift",
+      topic: "rhinophyma before after",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "VI"],
+      videoNum: 895,
+      topCountries: ["US", "GB", "AU", "CA", "IE"],
     },
   ],
   methodologyNote:

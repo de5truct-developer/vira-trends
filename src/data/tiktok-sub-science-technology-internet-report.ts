@@ -14,10 +14,10 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "7 deadly sins test website",
@@ -37,8 +37,15 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       topic: "reddit story freesky",
       growthMultiplier: 380,
       trust: "high",
-      videoNum: 517,
+      videoNum: 566,
       topCountries: ["US", "CA", "AU", "VN", "ZA"],
+    },
+    {
+      topic: "how to reload used apple card",
+      growthMultiplier: 324,
+      trust: "high",
+      videoNum: 465,
+      topCountries: ["NG", "GB", "DE", "GH", "PL"],
     },
     {
       topic: "YouTube channel and content recommendations",
@@ -55,18 +62,18 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "DE", "PH", "CA"],
     },
     {
+      topic: "Practical guidance for content creators",
+      growthMultiplier: 274,
+      trust: "high",
+      videoNum: 1169,
+      topCountries: ["ID", "PK", "MM", "BD", "NP"],
+    },
+    {
       topic: "creator analytics for viral growth",
       growthMultiplier: 180,
       trust: "high",
       videoNum: 241,
       topCountries: ["UG", "PK", "NG", "NP", "ID"],
-    },
-    {
-      topic: "Sweatmates meaning and explanation",
-      growthMultiplier: 178,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "DE", "IT", "NL"],
     },
     {
       topic: "best time for social posting",
@@ -76,18 +83,11 @@ export const scienceTechnologyInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["DZ", "SA", "US", "MA", "EG"],
     },
     {
-      topic: "Chinese streamer chair reviews",
-      growthMultiplier: 102,
+      topic: "Sweatmates meaning and explanation",
+      growthMultiplier: 118,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "NL", "PL"],
-    },
-    {
-      topic: "social media post ideas",
-      growthMultiplier: 99,
-      trust: "high",
-      videoNum: 3607,
-      topCountries: ["GB", "AU", "CA", "ZA", "PH"],
+      topCountries: ["US", "GB", "DE", "CA", "NL"],
     },
   ],
   methodologyNote:

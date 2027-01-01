@@ -14,10 +14,10 @@ export const hobbiesHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Christmas decoration and DIY ideas",
@@ -30,7 +30,7 @@ export const hobbiesHouseDecorationSubReport: TikTokSubcategoryReport = {
       topic: "Christmas decoration designs and DIY ideas",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 834,
+      videoNum: null,
       topCountries: ["PH", "AE", "SA", "MY"],
     },
     {
@@ -45,14 +45,14 @@ export const hobbiesHouseDecorationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "JM", "AU"],
+      topCountries: ["US", "CA", "AU", "JM", "ZA"],
     },
     {
       topic: "Christmas decoration and dinner ideas",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA"],
+      topCountries: ["US", "PH", "ZA", "CA"],
     },
     {
       topic: "mirror prices and cost estimates",

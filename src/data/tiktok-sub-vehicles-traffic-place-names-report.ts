@@ -14,10 +14,10 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Norse Atlantic airline information",
@@ -55,6 +55,27 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["NP", "AE", "JP", "IN"],
     },
     {
+      topic: "international airport videos and notable features",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "GB", "AU"],
+    },
+    {
+      topic: "international airport tours and traveler experiences",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "GB", "AU"],
+    },
+    {
+      topic: "Denver International Airport information and rumors",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "GB", "AU"],
+    },
+    {
       topic: "TrafficStop",
       growthMultiplier: 3,
       trust: "high",
@@ -62,32 +83,11 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "SA", "VN", "MX"],
     },
     {
-      topic: "tama station japan",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "NP", "JP", "KR", "PH"],
-    },
-    {
       topic: "global airlines",
       growthMultiplier: 3,
       trust: "high",
       videoNum: 823,
       topCountries: ["GB", "US", "DE", "PH", "ID"],
-    },
-    {
-      topic: "cruceros y barcos de líneas turísticas",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "CA", "CO", "PH"],
-    },
-    {
-      topic: "Airport locations in Portugal",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "DE", "ID", "CA", "PH"],
     },
   ],
   methodologyNote:

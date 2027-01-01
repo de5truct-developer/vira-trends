@@ -14,17 +14,17 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "alter ego identity and fandom edits",
-      growthMultiplier: 313,
+      growthMultiplier: 268,
       trust: "high",
-      videoNum: 948,
-      topCountries: ["US", "BR", "ID", "PH", "MX"],
+      videoNum: 952,
+      topCountries: ["US", "BR", "ID", "MX", "PH"],
     },
     {
       topic: "always complaining",
@@ -59,7 +59,7 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       growthMultiplier: 13,
       trust: "high",
       videoNum: 628,
-      topCountries: ["US", "GB", "CA", "AU", "TR"],
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
       topic: "self improvement motivation and discipline",
@@ -79,7 +79,7 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topic: "positive mindset affirmations",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 9850,
+      videoNum: 12394,
       topCountries: ["PH", "US", "GB", "PL", "DE"],
     },
     {

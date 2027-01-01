@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gtCountryReport: TikTokCountryReport = {
   country: "Guatemala",
   countryCode: "GT",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -43,6 +43,15 @@ export const gtCountryReport: TikTokCountryReport = {
       topCountries: ["CO", "PE", "MX", "HN", "GT"],
     },
     {
+      topic: "basic photography tips and techniques",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Visual related Interests",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "GT", "CO", "PE", "EC"],
+    },
+    {
       topic: "Videos de baile de comotooze",
       category: "Dance",
       subcategory: "Dance Tutorial",
@@ -66,8 +75,17 @@ export const gtCountryReport: TikTokCountryReport = {
       subcategory: "Religion",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 1160,
+      videoNum: 1132,
       topCountries: ["GT", "VE", "CO", "PE"],
+    },
+    {
+      topic: "Latin American capes and points",
+      category: "Dance",
+      subcategory: "Other Dance Style",
+      growthMultiplier: 11,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["HN", "NI", "GT", "MX"],
     },
     {
       topic: "luxury bathrooms and jacuzzi villas",
@@ -86,24 +104,6 @@ export const gtCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "GT", "PE", "AR"],
-    },
-    {
-      topic: "motorcycle running and riding clips",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "GT", "VE"],
-    },
-    {
-      topic: "nature videos and scenery",
-      category: "Science Knowledge",
-      subcategory: "Geology Knowledge",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 823,
-      topCountries: ["MX", "CO", "PE", "AR", "GT"],
     },
   ],
   methodologyNote:

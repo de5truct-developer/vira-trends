@@ -14,11 +14,25 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "beginner friendly everyday hairstyling tutorials",
+      growthMultiplier: 12501,
+      trust: "high",
+      videoNum: 538,
+      topCountries: ["MX", "CO", "PE", "EC"],
+    },
+    {
+      topic: "Afro textured haircare styling and extensions",
+      growthMultiplier: 7904,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA", "DE"],
+    },
     {
       topic: "flared jeans styles and outfit ideas",
       growthMultiplier: 2727,
@@ -45,7 +59,7 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1581,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA", "AU"],
+      topCountries: ["US", "PH", "GB", "CA", "DE"],
     },
     {
       topic: "lucia hairstyles",
@@ -56,7 +70,7 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "nail shape selection and shaping techniques",
-      growthMultiplier: 1477,
+      growthMultiplier: 1414,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "GB", "CA"],
@@ -66,7 +80,7 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1335,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "PL"],
+      topCountries: ["US", "GB", "DE", "PH"],
     },
     {
       topic: "nail shapes and shaping guide",
@@ -75,25 +89,11 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       videoNum: 2409,
       topCountries: ["US", "ZA", "GB", "CA"],
     },
-    {
-      topic: "viral hair braiding video origins",
-      growthMultiplier: 1133,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "RU"],
-    },
-    {
-      topic: "flared denim styling and shopping inspiration",
-      growthMultiplier: 983,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["DE", "PH", "IT", "ES", "PL"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "flared jeans styles and outfit ideas",
-    audience: "unknown 18-24, Germany (dominant segment, snapshot at collection date)",
+    topic: "beginner friendly everyday hairstyling tutorials",
+    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

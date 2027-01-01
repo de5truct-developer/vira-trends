@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const aeCountryReport: TikTokCountryReport = {
   country: "United Arab Emirates",
   countryCode: "AE",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "healthy meal plan for the whole day",
@@ -23,6 +23,15 @@ export const aeCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 334,
       topCountries: ["LB", "SA", "IL", "IQ", "AE"],
+    },
+    {
+      topic: "dre nijat drama",
+      category: "Entertainment",
+      subcategory: "Films and TVs",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 750,
+      topCountries: ["PK", "GB", "SA", "AE"],
     },
     {
       topic: "what to pack for a valley tour",
@@ -79,6 +88,15 @@ export const aeCountryReport: TikTokCountryReport = {
       topCountries: ["SA", "IQ", "AE", "KW"],
     },
     {
+      topic: "Moroccan hammam rituals and spa treatments",
+      category: "Tourism",
+      subcategory: "Administrative Division",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 358,
+      topCountries: ["US", "AE", "GB", "CA", "AU"],
+    },
+    {
       topic: "moroccan hammam experience",
       category: "Local Life",
       subcategory: "Leisure and Entertainment",
@@ -86,24 +104,6 @@ export const aeCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 334,
       topCountries: ["GB", "US", "NL", "AE", "DE"],
-    },
-    {
-      topic: "shade twins concealer",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 502,
-      topCountries: ["SA", "PH", "AE", "EG", "CA"],
-    },
-    {
-      topic: "struggling to pass math",
-      category: "Education",
-      subcategory: "Education - Others",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CA", "AU", "PH", "AE", "ZA"],
     },
   ],
   methodologyNote:

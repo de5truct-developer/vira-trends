@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ghCountryReport: TikTokCountryReport = {
   country: "Ghana",
   countryCode: "GH",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "features fans want in football games",
@@ -32,6 +32,15 @@ export const ghCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1044,
       topCountries: ["NG", "ZA", "GH", "KE", "PH"],
+    },
+    {
+      topic: "how to erase tiktok saved videos",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 30,
+      trust: "high",
+      videoNum: 583,
+      topCountries: ["ZA", "GH", "GB", "PH", "NG"],
     },
     {
       topic: "How to prep a steak like a pro",
@@ -57,7 +66,7 @@ export const ghCountryReport: TikTokCountryReport = {
       subcategory: "Stories/Posting Captions",
       growthMultiplier: 24,
       trust: "high",
-      videoNum: 1638,
+      videoNum: 1694,
       topCountries: ["US", "ZA", "NG", "GH"],
     },
     {
@@ -66,7 +75,7 @@ export const ghCountryReport: TikTokCountryReport = {
       subcategory: "Food Tutorials",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 1003,
+      videoNum: 1001,
       topCountries: ["US", "ZA", "GH", "GB", "PK"],
     },
     {
@@ -95,15 +104,6 @@ export const ghCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 249,
       topCountries: ["ZA", "JM", "UG", "GH"],
-    },
-    {
-      topic: "Jetour Dashing",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 813,
-      topCountries: ["ZA", "NG", "GH", "KE", "RO"],
     },
   ],
   methodologyNote:

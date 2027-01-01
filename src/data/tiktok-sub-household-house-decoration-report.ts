@@ -14,10 +14,10 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "cozy room decor inspiration",
@@ -34,6 +34,13 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "ZA", "NG"],
     },
     {
+      topic: "window curtain product options",
+      growthMultiplier: 1413,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "MY", "MX"],
+    },
+    {
       topic: "faux plant decor",
       growthMultiplier: 897,
       trust: "high",
@@ -41,11 +48,11 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "NG", "SG"],
     },
     {
-      topic: "window curtain product options",
-      growthMultiplier: 703,
+      topic: "New Year home decoration ideas",
+      growthMultiplier: 690,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "MX", "PH", "MY"],
+      videoNum: 406,
+      topCountries: ["RU", "BY", "KZ", "UA"],
     },
     {
       topic: "romantic bedroom styling for couples",
@@ -73,7 +80,7 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 378,
       trust: "high",
       videoNum: 288,
-      topCountries: ["US", "CA", "MX", "PR"],
+      topCountries: ["US", "PR", "MX", "CA", "PH"],
     },
     {
       topic: "IKEA kitchen design and accessories",
@@ -81,13 +88,6 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "SE", "NO", "DK"],
-    },
-    {
-      topic: "chandelier christmas tree",
-      growthMultiplier: 303,
-      trust: "high",
-      videoNum: 788,
-      topCountries: ["GB", "PH", "DE", "SE", "NL"],
     },
   ],
   methodologyNote:

@@ -14,25 +14,11 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
-    {
-      topic: "Whittier location and local places",
-      growthMultiplier: 1509,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "VN", "FR", "MX"],
-    },
-    {
-      topic: "Mars missions and space exploration",
-      growthMultiplier: 1184,
-      trust: "high",
-      videoNum: 913,
-      topCountries: ["US", "ID", "CR"],
-    },
     {
       topic: "Chicago parks and nearby attractions",
       growthMultiplier: 882,
@@ -56,14 +42,14 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Copenhagen landmarks and sightseeing attractions",
-      growthMultiplier: 623,
+      growthMultiplier: 624,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "FR", "DE", "PH", "BE"],
     },
     {
       topic: "panoramic viewpoints in Copenhagen",
-      growthMultiplier: 623,
+      growthMultiplier: 624,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "FR", "DE", "PH", "BE"],
@@ -77,7 +63,7 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Lapland travel and tourism",
-      growthMultiplier: 447,
+      growthMultiplier: 451,
       trust: "high",
       videoNum: 1285,
       topCountries: ["US", "GB", "AU", "NL", "DE"],
@@ -89,11 +75,25 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["ID", "BR", "JP", "KR"],
     },
+    {
+      topic: "Mexican cities and local landmarks",
+      growthMultiplier: 234,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "US", "GT", "CO"],
+    },
+    {
+      topic: "real and fictional countries and regions",
+      growthMultiplier: 209,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "DE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Whittier location and local places",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "Chicago parks and nearby attractions",
+    audience: "female 35+, United States of America (dominant segment, snapshot at collection date)",
   },
 };

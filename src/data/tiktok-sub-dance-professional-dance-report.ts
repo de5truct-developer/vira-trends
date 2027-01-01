@@ -14,16 +14,16 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "partner dance routines and choreography",
       growthMultiplier: 2272,
       trust: "high",
-      videoNum: null,
+      videoNum: 168,
       topCountries: ["ES", "MX", "AR", "CO", "CL"],
     },
     {
@@ -32,6 +32,13 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CO", "PE", "MX", "EC", "VE"],
+    },
+    {
+      topic: "walnut wood polishing and finish",
+      growthMultiplier: 160,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "AU", "CA"],
     },
     {
       topic: "dance routine tutorials and performances",
@@ -51,8 +58,8 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topic: "Christmas movies and holiday entertainment",
       growthMultiplier: 54,
       trust: "high",
-      videoNum: 437,
-      topCountries: ["US", "SN", "CA", "AU"],
+      videoNum: 483,
+      topCountries: ["US", "CA", "SN", "AU"],
     },
     {
       topic: "bachata dance learning and practice",
@@ -81,13 +88,6 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "IT", "ES"],
-    },
-    {
-      topic: "Spanish sweets and breakfast foods",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 172,
-      topCountries: ["MX", "AR", "GT", "CL", "CO"],
     },
   ],
   methodologyNote:

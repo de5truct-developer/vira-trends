@@ -14,17 +14,17 @@ export const financePreciousMetalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "pink and purple gemstone identification",
       growthMultiplier: 15,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MM", "PH", "MX", "ID"],
+      topCountries: ["US", "MM", "ID", "PH", "MX"],
     },
     {
       topic: "diamond auction",

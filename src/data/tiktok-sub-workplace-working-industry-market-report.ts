@@ -14,23 +14,23 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "dream job discovery and ideas",
-      growthMultiplier: 1926,
+      growthMultiplier: 1925,
       trust: "high",
       videoNum: 481,
-      topCountries: ["US", "VN", "PH", "CA", "AU"],
+      topCountries: ["VN", "US", "PH", "CA", "AU"],
     },
     {
       topic: "career types and personal job fit",
       growthMultiplier: 1639,
       trust: "high",
-      videoNum: 409,
+      videoNum: 755,
       topCountries: ["PK", "BD", "LK", "ZA"],
     },
     {
@@ -55,6 +55,13 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       topCountries: ["MX", "US", "PE", "CO"],
     },
     {
+      topic: "job titles and role definitions",
+      growthMultiplier: 165,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "GB", "AU", "PH"],
+    },
+    {
       topic: "future career and dream job",
       growthMultiplier: 137,
       trust: "high",
@@ -66,7 +73,7 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 109,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "PH", "MY", "CA"],
+      topCountries: ["US", "ID", "CA", "PH", "MY"],
     },
     {
       topic: "Remote and freelance job opportunities in 2026",
@@ -80,20 +87,13 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 39,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "CA", "KE"],
-    },
-    {
-      topic: "job application location and directions",
-      growthMultiplier: 24,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VE", "MX", "CO", "PE"],
+      topCountries: ["US", "ZA", "CA", "AU"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "dream job discovery and ideas",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "female 18-24, Vietnam (dominant segment, snapshot at collection date)",
   },
 };

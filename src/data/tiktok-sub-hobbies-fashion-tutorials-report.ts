@@ -14,10 +14,10 @@ export const hobbiesFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "New Year holiday decoration ideas",
@@ -37,7 +37,7 @@ export const hobbiesFashionTutorialsSubReport: TikTokSubcategoryReport = {
       topic: "DIY paper craft project tutorials",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 192,
       topCountries: ["US", "PH", "ZA", "CA"],
     },
     {

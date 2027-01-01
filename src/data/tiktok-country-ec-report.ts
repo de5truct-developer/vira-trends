@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ecCountryReport: TikTokCountryReport = {
   country: "Ecuador",
   countryCode: "EC",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "viewing TikTok likes and liked video history",
@@ -58,7 +58,7 @@ export const ecCountryReport: TikTokCountryReport = {
       growthMultiplier: 12,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "EC", "AR", "PE"],
+      topCountries: ["CO", "MX", "EC", "PE", "AR"],
     },
     {
       topic: "Ideas para celebraciones navideñas infantiles",

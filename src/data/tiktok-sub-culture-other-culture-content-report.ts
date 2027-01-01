@@ -14,10 +14,10 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "home and personal fragrance application methods",
@@ -62,6 +62,13 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "GB", "AU", "DE"],
     },
     {
+      topic: "stories of supernatural encounters",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "FR", "CA", "AU", "MU"],
+    },
+    {
       topic: "WitchyTips",
       growthMultiplier: 2,
       trust: "high",
@@ -81,13 +88,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 471,
       topCountries: ["YE", "SA", "IQ", "EG"],
-    },
-    {
-      topic: "sweet and romantic Arabic poetry",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1167,
-      topCountries: ["IQ", "TR", "SA", "EG"],
     },
   ],
   methodologyNote:

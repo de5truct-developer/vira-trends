@@ -14,10 +14,10 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "camping chairs and folding seats",
@@ -66,14 +66,21 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 7,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "CA", "GB", "AU"],
+      topCountries: ["US", "GB", "PH", "CA", "AU"],
+    },
+    {
+      topic: "road trip preparation and packing",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 521,
+      topCountries: ["PH", "ZA", "CA", "AU"],
     },
     {
       topic: "campervan living and interior tours",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "MX", "AU"],
+      topCountries: ["US", "CA", "PH", "MX", "BR"],
     },
     {
       topic: "camping gear and camper options",
@@ -81,13 +88,6 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "VN", "TH", "PH"],
-    },
-    {
-      topic: "premium travel experiences and packing essentials",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MY", "ID", "PH", "SA", "VN"],
     },
   ],
   methodologyNote:

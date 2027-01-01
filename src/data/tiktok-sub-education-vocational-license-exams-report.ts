@@ -14,10 +14,10 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "international relations degree information",
@@ -45,7 +45,7 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       growthMultiplier: 12,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "ID", "AU", "AE"],
+      topCountries: ["US", "CA", "ID", "AU", "PH"],
     },
     {
       topic: "exam prediction questions for 2026",
@@ -76,18 +76,18 @@ export const educationVocationalLicenseExamsSubReport: TikTokSubcategoryReport =
       topCountries: ["DE", "GB", "PH", "PE", "AT"],
     },
     {
+      topic: "Q&A sessions with Dereje Haile",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ET", "AE", "TR", "SA"],
+    },
+    {
       topic: "guessing sat scores",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PH", "PR"],
-    },
-    {
-      topic: "SAT scores and test preparation",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TH", "AE", "EG", "SA"],
     },
   ],
   methodologyNote:

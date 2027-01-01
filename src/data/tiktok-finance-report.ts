@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "online money making methods",
@@ -29,7 +29,7 @@ export const financeReport: TikTokReport = {
       growthMultiplier: 196,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ZA", "US", "GB", "CA"],
+      topCountries: ["GB", "PH", "US", "ZA", "DE"],
     },
     {
       topic: "Japanese company and brand information",
@@ -37,7 +37,23 @@ export const financeReport: TikTokReport = {
       growthMultiplier: 111,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MY", "PH"],
+      topCountries: ["US", "PH", "ID", "MY"],
+    },
+    {
+      topic: "affiliate marketing beginner guides 2026",
+      subcategory: "Financial Pan Knowledge",
+      growthMultiplier: 72,
+      trust: "high",
+      videoNum: 1048,
+      topCountries: ["NG", "GH", "KE", "SL", "UG"],
+    },
+    {
+      topic: "beginner financial trading guides",
+      subcategory: "Stock",
+      growthMultiplier: 45,
+      trust: "high",
+      videoNum: 116,
+      topCountries: ["ZA", "KE", "NG", "CA", "PH"],
     },
     {
       topic: "trading account types and setup",
@@ -45,7 +61,7 @@ export const financeReport: TikTokReport = {
       growthMultiplier: 42,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "KH", "ZA", "PH", "MM"],
+      topCountries: ["US", "ZA", "UG", "NG", "PK"],
     },
     {
       topic: "trading app recommendations and beginner guides",
@@ -76,24 +92,8 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 5152,
+      videoNum: 5156,
       topCountries: ["US", "AU", "MY", "ZA", "PH"],
-    },
-    {
-      topic: "UAE residential properties and investment opportunities",
-      subcategory: "Financial Pan Knowledge",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: 100,
-      topCountries: ["AE", "ZA", "PK", "CA", "TR"],
-    },
-    {
-      topic: "pink and purple gemstone identification",
-      subcategory: "Precious Metal",
-      growthMultiplier: 15,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MM", "PH", "MX", "ID"],
     },
   ],
   methodologyNote:

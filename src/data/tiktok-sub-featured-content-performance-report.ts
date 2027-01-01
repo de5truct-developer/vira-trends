@@ -14,16 +14,16 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "viral funny videos",
       growthMultiplier: 114,
       trust: "high",
-      videoNum: 29594,
+      videoNum: 28131,
       topCountries: ["PK", "MM", "SN", "BD"],
     },
     {
@@ -31,14 +31,21 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 34,
       trust: "high",
       videoNum: 1109,
-      topCountries: ["PH", "MY", "ID", "US", "CA"],
+      topCountries: ["PH", "MY", "US", "ID", "CA"],
+    },
+    {
+      topic: "funnyvideostrend",
+      growthMultiplier: 24,
+      trust: "high",
+      videoNum: 1698,
+      topCountries: ["TW", "ID", "MM", "TZ"],
     },
     {
       topic: "humorous holiday gift ideas",
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "TH", "ES", "US", "PE"],
+      topCountries: ["MX", "ES", "TH", "CO", "PE"],
     },
     {
       topic: "ComedyVideos",
@@ -81,13 +88,6 @@ export const featuredContentPerformanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 12454,
       topCountries: ["PK", "KH", "SN", "ID"],
-    },
-    {
-      topic: "Humorous and awkward musical performance clips",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "SA", "TH"],
     },
   ],
   methodologyNote:

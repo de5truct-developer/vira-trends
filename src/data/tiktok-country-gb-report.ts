@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gbCountryReport: TikTokCountryReport = {
   country: "United Kingdom",
   countryCode: "GB",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "organizing saved favorites and files",
@@ -76,7 +76,16 @@ export const gbCountryReport: TikTokCountryReport = {
       growthMultiplier: 29,
       trust: "high",
       videoNum: 172,
-      topCountries: ["US", "PH", "ID", "GB", "DE"],
+      topCountries: ["US", "PH", "GB", "ID", "DE"],
+    },
+    {
+      topic: "what does getting marked mean",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 28,
+      trust: "high",
+      videoNum: 661,
+      topCountries: ["US", "GB", "CA", "PH", "ZA"],
     },
     {
       topic: "litefeet",
@@ -95,15 +104,6 @@ export const gbCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 646,
       topCountries: ["GB", "RO", "DE", "IT", "CA"],
-    },
-    {
-      topic: "Keyboard fidget toys and collectible keychains",
-      category: "Personal Interests and Hobbies",
-      subcategory: "Toys",
-      growthMultiplier: 26,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "US", "PH", "IE", "NL"],
     },
   ],
   methodologyNote:

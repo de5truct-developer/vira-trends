@@ -14,10 +14,10 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "winning product selection for ecommerce",
@@ -34,10 +34,24 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "PH", "CA", "NG", "JM"],
     },
     {
+      topic: "Accessory business ideas and product sourcing",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 2869,
+      topCountries: ["IQ", "PH", "TN", "ID"],
+    },
+    {
+      topic: "small business idea inspiration",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 891,
+      topCountries: ["PH", "GH", "PK", "MY"],
+    },
+    {
       topic: "small business advertising",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 8002,
+      videoNum: 8041,
       topCountries: ["ZA", "US", "NG", "BW", "UG"],
     },
     {
@@ -46,6 +60,13 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 671,
       topCountries: ["MX", "CO", "GT", "VE", "PE"],
+    },
+    {
+      topic: "finding online wholesale suppliers",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["KE", "NG", "GH", "PK"],
     },
     {
       topic: "starting and running hair businesses",
@@ -58,7 +79,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "support my small business",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 155879,
+      videoNum: 155984,
       topCountries: ["ZA", "JM", "US", "NG", "KE"],
     },
     {
@@ -67,27 +88,6 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 10398,
       topCountries: ["MM", "ID", "PH", "BR"],
-    },
-    {
-      topic: "tshirt business",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 9097,
-      topCountries: ["US", "PH", "NG", "LK", "ZA"],
-    },
-    {
-      topic: "Craft ideas that support local income",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["TH", "LA", "MM", "MY"],
-    },
-    {
-      topic: "small business ownership coaching",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 188,
-      topCountries: ["US", "NG", "PH", "CA", "ZA"],
     },
   ],
   methodologyNote:

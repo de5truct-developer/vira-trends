@@ -14,10 +14,10 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "haircuts suited to hair and face types",
@@ -37,7 +37,7 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       topic: "my modelً",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 933,
+      videoNum: 1001,
       topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
@@ -46,6 +46,13 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "IT", "FR"],
+    },
+    {
+      topic: "modeling agency recruitment and selection criteria",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "ZA"],
     },
     {
       topic: "ide streak media sosial untuk cowok",
@@ -81,13 +88,6 @@ export const fashionOtherFashionsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 478,
       topCountries: ["PH", "NG", "MY", "GH", "ZA"],
-    },
-    {
-      topic: "stylist social media content ideas",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 519,
-      topCountries: ["US", "NG", "ZA", "MN", "PR"],
     },
   ],
   methodologyNote:

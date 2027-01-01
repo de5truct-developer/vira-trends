@@ -14,10 +14,10 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "dancing with stars couples",
@@ -27,17 +27,24 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "GU", "BR", "IL"],
     },
     {
-      topic: "dance routines and performance videos",
-      growthMultiplier: 241,
+      topic: "woman dancing video clips",
+      growthMultiplier: 207,
       trust: "high",
-      videoNum: 273,
-      topCountries: ["PH", "SN", "IT", "FR", "CI"],
+      videoNum: 217,
+      topCountries: ["SA", "EG", "IQ", "LY", "TR"],
+    },
+    {
+      topic: "girl dancing viral clip",
+      growthMultiplier: 149,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "CO", "AR", "VE"],
     },
     {
       topic: "videos of people dancing",
       growthMultiplier: 103,
       trust: "high",
-      videoNum: 1211,
+      videoNum: 1216,
       topCountries: ["MX", "CO", "GT", "AR", "PE"],
     },
     {
@@ -80,14 +87,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 32,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CO", "PE", "MX", "VE"],
-    },
-    {
-      topic: "girls’ dance performances and abilities",
-      growthMultiplier: 23,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "SA", "CA", "EG"],
+      topCountries: ["US", "CO", "PE", "VE", "MX"],
     },
   ],
   methodologyNote:

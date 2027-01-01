@@ -14,11 +14,18 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "passenger experiences of storm induced turbulence",
+      growthMultiplier: 6634,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "AU", "MY", "CA"],
+    },
     {
       topic: "driving without a license issues",
       growthMultiplier: 203,
@@ -27,18 +34,18 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "US", "CO", "GT", "EC"],
     },
     {
-      topic: "maritime disasters and vessel sinking accounts",
-      growthMultiplier: 119,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["GB", "PH", "US", "DE", "MY"],
-    },
-    {
       topic: "severe turbulence",
       growthMultiplier: 85,
       trust: "high",
       videoNum: 943,
-      topCountries: ["US", "GB", "AU", "CA", "NL"],
+      topCountries: ["US", "GB", "CA", "NL", "AU"],
+    },
+    {
+      topic: "maritime disasters and vessel sinking accounts",
+      growthMultiplier: 60,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "GB", "US", "DE", "MY"],
     },
     {
       topic: "railway locomotive information and overviews",
@@ -59,14 +66,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 19,
       trust: "high",
       videoNum: 124,
-      topCountries: ["US", "PH", "CA", "MY", "ID"],
-    },
-    {
-      topic: "fantasy depictions of cars in space",
-      growthMultiplier: 15,
-      trust: "high",
-      videoNum: 575,
-      topCountries: ["US", "ID", "PR", "MY"],
+      topCountries: ["US", "PH", "CA", "ZA", "MY"],
     },
     {
       topic: "driving in texas",
@@ -76,24 +76,24 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "PH", "ZA", "ID"],
     },
     {
+      topic: "fantasy depictions of cars in space",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: 799,
+      topCountries: ["US", "ID", "MY", "KH"],
+    },
+    {
       topic: "Christmas tree train decorations and setup",
       growthMultiplier: 10,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
-    {
-      topic: "gaming streamer coverage of upcoming games",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 599,
-      topCountries: ["US", "GB", "CA", "AU", "DE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "driving without a license issues",
-    audience: "male 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "passenger experiences of storm induced turbulence",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

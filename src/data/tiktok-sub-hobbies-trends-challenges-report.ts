@@ -14,10 +14,10 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "pet themed social media trends",
@@ -55,6 +55,13 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "BD", "PK", "KH", "ID"],
     },
     {
+      topic: "Christmas celebration inspiration and gift ideas",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "ES", "AR", "CO", "CL"],
+    },
+    {
       topic: "present ideas for festive gift exchanges",
       growthMultiplier: 3,
       trust: "high",
@@ -69,25 +76,18 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "ID", "MY"],
     },
     {
+      topic: "Christmas gift and wish list ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 700,
+      topCountries: ["US", "TH", "MY", "PH", "ID"],
+    },
+    {
       topic: "family Christmas celebration ideas and traditions",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "CA", "AU"],
-    },
-    {
-      topic: "boyfriend gift and card tutorials",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 172,
-      topCountries: ["US", "BR", "MX", "AR", "CL"],
-    },
-    {
-      topic: "sharing favorite hobbies and personal interests",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MY", "PH", "MM"],
     },
   ],
   methodologyNote:

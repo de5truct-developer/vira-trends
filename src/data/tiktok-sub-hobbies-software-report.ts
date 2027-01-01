@@ -14,10 +14,10 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "sticker banner editing tutorials",
@@ -38,7 +38,7 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: 353,
-      topCountries: ["US", "MX", "PH", "CA"],
+      topCountries: ["US", "PH", "MX", "CA"],
     },
     {
       topic: "custom sticker and banner creation tutorials",
@@ -52,7 +52,14 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 245,
-      topCountries: ["US", "PH", "CA", "ID", "MY"],
+      topCountries: ["US", "PH", "CA", "MY", "ID"],
+    },
+    {
+      topic: "Artbox products and lucky boxes",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "IQ", "EG", "LY"],
     },
     {
       topic: "parrot and bird video compilations",

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mmCountryReport: TikTokCountryReport = {
   country: "Myanmar",
   countryCode: "MM",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Burmese language serialized movie recaps",
@@ -49,7 +49,7 @@ export const mmCountryReport: TikTokCountryReport = {
       growthMultiplier: 62,
       trust: "high",
       videoNum: 601,
-      topCountries: ["US", "DE", "GB", "PH", "MM"],
+      topCountries: ["US", "ES", "GB", "DE", "PH"],
     },
     {
       topic: "how to join social media trends",
@@ -85,7 +85,7 @@ export const mmCountryReport: TikTokCountryReport = {
       growthMultiplier: 37,
       trust: "high",
       videoNum: 451,
-      topCountries: ["US", "DE", "PH", "GB", "MM"],
+      topCountries: ["US", "ES", "GB", "DE", "PH"],
     },
     {
       topic: "speaker cleaner sound'",
@@ -103,7 +103,7 @@ export const mmCountryReport: TikTokCountryReport = {
       growthMultiplier: 17,
       trust: "high",
       videoNum: 887,
-      topCountries: ["PH", "MM", "ID", "MY", "PK"],
+      topCountries: ["PH", "MM", "ID", "PK", "ZA"],
     },
   ],
   methodologyNote:

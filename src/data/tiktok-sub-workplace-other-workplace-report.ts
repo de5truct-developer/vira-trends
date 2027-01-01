@@ -14,18 +14,11 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
-    {
-      topic: "mechanic story continuation episodes",
-      growthMultiplier: 684,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VE", "ES", "MX", "PE"],
-    },
     {
       topic: "ATM internal structure and components",
       growthMultiplier: 440,
@@ -65,7 +58,7 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topic: "WhatABossWants",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 437,
+      videoNum: 627,
       topCountries: ["ID", "TH", "MY", "PH"],
     },
     {
@@ -79,7 +72,7 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       topic: "B2B sales and reseller sourcing",
       growthMultiplier: 7,
       trust: "high",
-      videoNum: 3375,
+      videoNum: 3374,
       topCountries: ["KE", "NG", "VN", "ID", "UG"],
     },
     {
@@ -89,11 +82,18 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "DE"],
     },
+    {
+      topic: "what is sideshift",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 479,
+      topCountries: ["US", "PH", "GB", "ZA", "CA"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "mechanic story continuation episodes",
-    audience: "unknown 35+, Spain (dominant segment, snapshot at collection date)",
+    topic: "ATM internal structure and components",
+    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

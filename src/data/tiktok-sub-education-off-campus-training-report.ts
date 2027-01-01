@@ -14,10 +14,10 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "school excursion packing checklists",
@@ -30,7 +30,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topic: "Scout activity and chant ideas",
       growthMultiplier: 31,
       trust: "high",
-      videoNum: 136,
+      videoNum: 463,
       topCountries: ["PH", "FR", "ID", "MY", "TR"],
     },
     {
@@ -53,6 +53,13 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 905,
       topCountries: ["MX", "US", "EC", "PE", "GT"],
+    },
+    {
+      topic: "study trip packing essentials",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 565,
+      topCountries: ["JP", "ID", "KH", "MY"],
     },
     {
       topic: "quick guide to summer camp update",
@@ -81,13 +88,6 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["AU", "NZ", "ZA", "ID"],
-    },
-    {
-      topic: "nysc camp essentials i wish i packed",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CL", "CO", "AR", "PE"],
     },
   ],
   methodologyNote:

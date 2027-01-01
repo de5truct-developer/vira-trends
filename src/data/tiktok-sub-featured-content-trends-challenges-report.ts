@@ -14,24 +14,17 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
-      topic: "sir is this your car chinese man",
-      growthMultiplier: 8846,
-      trust: "high",
-      videoNum: 1800,
-      topCountries: ["US", "PH", "ID", "MY", "CA"],
-    },
-    {
       topic: "personal identity through color symbolism",
-      growthMultiplier: 7644,
+      growthMultiplier: 7641,
       trust: "high",
       videoNum: 13094,
-      topCountries: ["US", "PH", "GB", "ID", "DE"],
+      topCountries: ["US", "PH", "GB", "DE", "ID"],
     },
     {
       topic: "pretending to shower",
@@ -41,18 +34,18 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
-      topic: "TikTok trends and platform updates",
-      growthMultiplier: 2422,
-      trust: "high",
-      videoNum: 1704,
-      topCountries: ["ID", "MY", "TL", "PH"],
-    },
-    {
       topic: "original song or audio source",
       growthMultiplier: 2359,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
+      topic: "TikTok trends and platform updates",
+      growthMultiplier: 2312,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "TL", "PH"],
     },
     {
       topic: "original audio identification from quoted lyrics",
@@ -62,10 +55,17 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
+      topic: "movie dialogue memes and clips",
+      growthMultiplier: 1642,
+      trust: "high",
+      videoNum: 289,
+      topCountries: ["US", "CA", "AU", "NZ", "PG"],
+    },
+    {
       topic: "2026 TikTok trends, dances and viral songs",
       growthMultiplier: 839,
       trust: "high",
-      videoNum: 850,
+      videoNum: 903,
       topCountries: ["ID", "MY", "TL", "TW"],
     },
     {
@@ -83,17 +83,17 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "GB", "PH", "CA", "AU"],
     },
     {
-      topic: "audio originali per meme e trend",
-      growthMultiplier: 103,
+      topic: "My Celebrity Twin",
+      growthMultiplier: 97,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "PH", "CA", "AU"],
+      videoNum: 708,
+      topCountries: ["PH", "ZA", "NG", "PK", "US"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "sir is this your car chinese man",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "personal identity through color symbolism",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

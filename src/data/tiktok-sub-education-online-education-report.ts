@@ -14,10 +14,10 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "video game character jiggle physics",
@@ -65,7 +65,7 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topic: "online business follower growth tutorials",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 855,
+      videoNum: 878,
       topCountries: ["US", "ZA", "ET", "NG", "PH"],
     },
     {
@@ -76,18 +76,18 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "NG", "ET", "PH", "KE"],
     },
     {
+      topic: "YouTube channels for learning mathematics",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BD", "PK", "MM", "ZA", "MY"],
+    },
+    {
       topic: "football player presentation videos",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["BR", "CL", "ID", "MX", "MY"],
-    },
-    {
-      topic: "Thông tin mã mời trên Noti",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["VN", "EG", "JP", "KH"],
     },
   ],
   methodologyNote:

@@ -14,11 +14,18 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "travel trend ideas and inspiration",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "EG", "DZ", "IQ", "BR"],
+    },
     {
       topic: "overseas travel emotional videos",
       growthMultiplier: 1,
@@ -44,21 +51,21 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       topic: "travel trends and trip inspiration",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 495,
+      videoNum: 594,
       topCountries: ["SA", "EG", "IQ", "DZ"],
     },
     {
       topic: "travel trends and inspiration",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 353,
+      videoNum: 462,
       topCountries: ["SA", "EG", "IQ", "DZ"],
     },
     {
       topic: "travel trend inspiration",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 1615,
       topCountries: ["SA", "EG", "IQ", "DZ"],
     },
     {
@@ -72,7 +79,7 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       topic: "international video reach analytics",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 308,
       topCountries: ["BD", "SA", "AE", "MY"],
     },
     {
@@ -82,18 +89,11 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["BD", "SA", "MY", "AE"],
     },
-    {
-      topic: "landmark status and conditions in 2026",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "RU", "KZ", "BY"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "overseas travel emotional videos",
-    audience: "unknown 18-24, Bangladesh (dominant segment, snapshot at collection date)",
+    topic: "travel trend ideas and inspiration",
+    audience: "female 25-34, Saudi Arabia (dominant segment, snapshot at collection date)",
   },
 };

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const zaCountryReport: TikTokCountryReport = {
   country: "South Africa",
   countryCode: "ZA",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "raymond gta 6",
@@ -22,15 +22,6 @@ export const zaCountryReport: TikTokCountryReport = {
       growthMultiplier: 193,
       trust: "high",
       videoNum: 1027,
-      topCountries: ["US", "GB", "CA", "ZA", "AU"],
-    },
-    {
-      topic: "GTA 6 character appearances and storylines",
-      category: "ACGN",
-      subcategory: "Games",
-      growthMultiplier: 192,
-      trust: "high",
-      videoNum: 490,
       topCountries: ["US", "GB", "CA", "ZA", "AU"],
     },
     {
@@ -67,7 +58,7 @@ export const zaCountryReport: TikTokCountryReport = {
       growthMultiplier: 133,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "ZA", "PH"],
+      topCountries: ["US", "ID", "MX", "PH", "GB"],
     },
     {
       topic: "Trending videos",
@@ -75,7 +66,7 @@ export const zaCountryReport: TikTokCountryReport = {
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 124,
       trust: "high",
-      videoNum: 81597,
+      videoNum: 81681,
       topCountries: ["ZA", "PK", "NG", "GH"],
     },
     {
@@ -97,13 +88,22 @@ export const zaCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "US", "ZA", "NG"],
     },
     {
+      topic: "taco and tortilla-based meal recipes",
+      category: "Gourmet",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 84,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "ZA", "GB", "AU"],
+    },
+    {
       topic: "jeans styles and brand collections",
       category: "Fashion",
       subcategory: "Fashion Products",
       growthMultiplier: 79,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "ZA", "PH"],
+      topCountries: ["US", "ID", "MX", "PH", "GB"],
     },
   ],
   methodologyNote:

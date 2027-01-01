@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const acgnReport: TikTokReport = {
   category: "ACGN (Anime, Comics, Games & Novels)",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
       subcategory: "Games",
-      growthMultiplier: 12849,
+      growthMultiplier: 12850,
       trust: "high",
       videoNum: 7341,
       topCountries: ["US", "GB", "FR", "DE", "BR"],
@@ -26,7 +26,7 @@ export const acgnReport: TikTokReport = {
     {
       topic: "anime character resemblance comparisons",
       subcategory: "Leisure and Entertainment",
-      growthMultiplier: 4326,
+      growthMultiplier: 4325,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "FR", "PL", "IT"],
@@ -34,15 +34,15 @@ export const acgnReport: TikTokReport = {
     {
       topic: "TikTok profile graphics and design inspiration",
       subcategory: "Games",
-      growthMultiplier: 4210,
+      growthMultiplier: 4211,
       trust: "high",
-      videoNum: 1107,
+      videoNum: 1112,
       topCountries: ["RU", "KZ", "UA", "BY", "KG"],
     },
     {
       topic: "Overgeared web novel and manhwa",
       subcategory: "Animation and Comics",
-      growthMultiplier: 3953,
+      growthMultiplier: 3952,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "PH", "BR", "TH"],
@@ -77,7 +77,15 @@ export const acgnReport: TikTokReport = {
       growthMultiplier: 2290,
       trust: "high",
       videoNum: 490,
-      topCountries: ["US", "GB", "CA", "ZA", "AU"],
+      topCountries: ["US", "GB", "CA", "FR", "ZA"],
+    },
+    {
+      topic: "Franklin and Lamar scene clips",
+      subcategory: "Games",
+      growthMultiplier: 1947,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "IT", "DE", "MX"],
     },
     {
       topic: "Deadlock The Other POV content",
@@ -86,14 +94,6 @@ export const acgnReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "PL"],
-    },
-    {
-      topic: "GTA 6 comedy and humorous gameplay clips",
-      subcategory: "Games",
-      growthMultiplier: 1399,
-      trust: "high",
-      videoNum: 997,
-      topCountries: ["US", "GB", "DE", "FR", "IT"],
     },
   ],
   methodologyNote:

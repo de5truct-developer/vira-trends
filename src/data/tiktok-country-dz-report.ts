@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const dzCountryReport: TikTokCountryReport = {
   country: "Algeria",
   countryCode: "DZ",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Saudi football stadium information",
@@ -21,7 +21,7 @@ export const dzCountryReport: TikTokCountryReport = {
       subcategory: "Sports and Fitness",
       growthMultiplier: 21,
       trust: "high",
-      videoNum: 892,
+      videoNum: null,
       topCountries: ["SA", "DZ", "IQ", "MA", "LY"],
     },
     {
@@ -50,6 +50,15 @@ export const dzCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["DZ", "MA", "TN", "BR"],
+    },
+    {
+      topic: "digital product development concepts",
+      category: "Science and Technology",
+      subcategory: "Internet",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["DZ", "EG", "TH", "ID", "PH"],
     },
     {
       topic: "Nostalgic cheer decor with flowers",
@@ -94,16 +103,7 @@ export const dzCountryReport: TikTokCountryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: null,
-      topCountries: ["DZ", "IQ", "SA", "LY", "MA"],
-    },
-    {
-      topic: "مباراه ريال مدريد اليوم",
-      category: "Sports",
-      subcategory: "Physical Sports",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 2351,
-      topCountries: ["IQ", "EG", "LY", "SA", "DZ"],
+      topCountries: ["DZ", "SA", "IQ", "LY", "MA"],
     },
   ],
   methodologyNote:

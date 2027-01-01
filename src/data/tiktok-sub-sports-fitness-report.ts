@@ -14,10 +14,10 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "gym and recreation center locations",
@@ -35,10 +35,10 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "advanced core strength exercise techniques",
-      growthMultiplier: 1357,
+      growthMultiplier: 1356,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "FR", "ES", "GB", "DE"],
+      topCountries: ["US", "FR", "GB", "ES", "DE"],
     },
     {
       topic: "capped shoulder training and aesthetics",
@@ -86,7 +86,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       topic: "dead bug exercise technique",
       growthMultiplier: 249,
       trust: "high",
-      videoNum: 1276,
+      videoNum: 1277,
       topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
   ],

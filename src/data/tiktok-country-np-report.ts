@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const npCountryReport: TikTokCountryReport = {
   country: "Nepal",
   countryCode: "NP",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "trending content creation templates",
@@ -21,7 +21,7 @@ export const npCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 210,
       trust: "high",
-      videoNum: 3636,
+      videoNum: 3480,
       topCountries: ["PK", "NP", "LK", "BD", "IN"],
     },
     {
@@ -49,7 +49,7 @@ export const npCountryReport: TikTokCountryReport = {
       growthMultiplier: 14,
       trust: "high",
       videoNum: 881,
-      topCountries: ["PK", "BD", "ID", "NP"],
+      topCountries: ["PK", "BD", "MX", "ID"],
     },
     {
       topic: "step-by-step baby reel editing",

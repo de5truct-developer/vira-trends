@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const clCountryReport: TikTokCountryReport = {
   country: "Chile",
   countryCode: "CL",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "2011 fashion and clothing styles",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 60,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
+    },
     {
       topic: "solo dance routines and moves",
       category: "Dance",
@@ -46,10 +55,10 @@ export const clCountryReport: TikTokCountryReport = {
       topic: "winter holiday gift wishlist ideas",
       category: "Personal Interests and Hobbies",
       subcategory: "Other Hobbies",
-      growthMultiplier: 12,
+      growthMultiplier: 13,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CL", "AR", "CO"],
+      topCountries: ["MX", "AR", "CL", "CO"],
     },
     {
       topic: "regional Mexican accents by state",
@@ -96,20 +105,11 @@ export const clCountryReport: TikTokCountryReport = {
       videoNum: 1001,
       topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
-    {
-      topic: "Suzuki car styling and themed edits",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MX", "ES", "CL", "CO"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "solo dance routines and moves",
-    audience: "unknown 18-24, Spain (dominant segment, snapshot at collection date)",
+    topic: "2011 fashion and clothing styles",
+    audience: "unknown 18-24, Mexico (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,17 +14,24 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Oreo cookie snack trends",
-      growthMultiplier: 2296,
+      growthMultiplier: 2438,
       trust: "high",
       videoNum: 192,
-      topCountries: ["US", "GB", "DE", "PL", "NL"],
+      topCountries: ["US", "GB", "PL", "NL", "DE"],
+    },
+    {
+      topic: "dried and freeze dried fruits",
+      growthMultiplier: 278,
+      trust: "high",
+      videoNum: 827,
+      topCountries: ["US", "PH", "GB", "DE", "CA"],
     },
     {
       topic: "anime character content",
@@ -32,20 +39,6 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 955,
       topCountries: ["RU", "PH", "UA", "US", "ID"],
-    },
-    {
-      topic: "dried and freeze dried fruits",
-      growthMultiplier: 166,
-      trust: "high",
-      videoNum: 813,
-      topCountries: ["US", "PH", "GB", "DE", "CA"],
-    },
-    {
-      topic: "buying food through Facebook Marketplace",
-      growthMultiplier: 152,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "ID", "CA", "GU"],
     },
     {
       topic: "Candy themed viral meme origins",
@@ -72,7 +65,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topic: "Christmas candy gift bag ideas",
       growthMultiplier: 61,
       trust: "high",
-      videoNum: 457,
+      videoNum: 489,
       topCountries: ["US", "PH", "TT", "CA"],
     },
     {
@@ -88,6 +81,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "MX", "PH", "CA", "AU"],
+    },
+    {
+      topic: "original content from social media creators",
+      growthMultiplier: 44,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MX", "BR", "MY"],
     },
   ],
   methodologyNote:

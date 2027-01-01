@@ -14,17 +14,24 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "beginner financial trading guides",
+      growthMultiplier: 45,
+      trust: "high",
+      videoNum: 116,
+      topCountries: ["ZA", "KE", "NG", "CA", "PH"],
+    },
     {
       topic: "trading account types and setup",
       growthMultiplier: 42,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "KH", "ZA", "PH", "MM"],
+      topCountries: ["US", "ZA", "UG", "NG", "PK"],
     },
     {
       topic: "beginner trading guides, strategies and platforms",
@@ -48,6 +55,13 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "PH", "MY", "CA", "AU"],
     },
     {
+      topic: "Roth IRA retirement account",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CM", "NG", "MM", "CA"],
+    },
+    {
       topic: "beginner trading guides and tutorials",
       growthMultiplier: 2,
       trust: "high",
@@ -59,7 +73,7 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 1068,
-      topCountries: ["US", "CA", "PH", "AU", "NG"],
+      topCountries: ["US", "CA", "PH", "AU", "ZA"],
     },
     {
       topic: "trading before and after",
@@ -72,28 +86,14 @@ export const financeStockSubReport: TikTokSubcategoryReport = {
       topic: "TradingPsychology",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1545,
+      videoNum: 1553,
       topCountries: ["US", "NG", "MM", "ZA", "ID"],
-    },
-    {
-      topic: "trading and investment basics",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 774,
-      topCountries: ["PH", "NG", "PK", "ID", "ZA"],
-    },
-    {
-      topic: "trading courses and beginner mentorship",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "US", "ID", "ET", "PH"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "trading account types and setup",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "beginner financial trading guides",
+    audience: "unknown 18-24, South Africa (dominant segment, snapshot at collection date)",
   },
 };

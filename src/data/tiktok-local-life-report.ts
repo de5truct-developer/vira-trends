@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "personal gym and physique branding",
@@ -44,7 +44,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Sports and Fitness",
       growthMultiplier: 1036,
       trust: "high",
-      videoNum: null,
+      videoNum: 542,
       topCountries: ["US", "KE", "PR", "VI"],
     },
     {
@@ -68,7 +68,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Shopping",
       growthMultiplier: 974,
       trust: "high",
-      videoNum: 1190,
+      videoNum: 1191,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
@@ -76,7 +76,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Leisure and Entertainment",
       growthMultiplier: 955,
       trust: "high",
-      videoNum: 691,
+      videoNum: 712,
       topCountries: ["US", "MX", "PR", "GT"],
     },
     {
@@ -88,12 +88,12 @@ export const localLifeReport: TikTokReport = {
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
-      topic: "Corvette museum exhibits and visitor information",
-      subcategory: "Galleries and Exhibitions",
-      growthMultiplier: 617,
+      topic: "weekly retail product disappointment roundups",
+      subcategory: "Shopping",
+      growthMultiplier: 660,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "ID", "MX"],
+      topCountries: ["US", "GB", "PH", "CA", "DE"],
     },
   ],
   methodologyNote:

@@ -14,11 +14,18 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "French conversation and speaking examples",
+      growthMultiplier: 931,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ID", "MY", "SA"],
+    },
     {
       topic: "speaking people's language",
       growthMultiplier: 810,
@@ -34,6 +41,13 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "AR", "CO", "PE", "CL"],
     },
     {
+      topic: "word meanings and translation help",
+      growthMultiplier: 522,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["US", "CA", "PH", "GB", "AU"],
+    },
+    {
       topic: "Burmese language serialized movie recaps",
       growthMultiplier: 493,
       trust: "high",
@@ -41,18 +55,11 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["MM", "TH", "JP", "MY"],
     },
     {
-      topic: "French conversation and speaking examples",
-      growthMultiplier: 464,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "SA"],
-    },
-    {
       topic: "inspirational reflections on life and love",
       growthMultiplier: 334,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "AR", "PE", "ES"],
+      topCountries: ["MX", "AR", "CO", "ES", "PE"],
     },
     {
       topic: "Burmese language movie recap series",
@@ -82,18 +89,11 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["PH", "MY", "CA", "US", "GB"],
     },
-    {
-      topic: "what is covey",
-      growthMultiplier: 65,
-      trust: "high",
-      videoNum: 288,
-      topCountries: ["US", "CA", "PH", "MX", "AU"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "speaking people's language",
-    audience: "unknown 25-34, United States of America (dominant segment, snapshot at collection date)",
+    topic: "French conversation and speaking examples",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

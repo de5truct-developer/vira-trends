@@ -14,10 +14,10 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "train the algorithm with tako",
@@ -27,18 +27,18 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["ET", "AE", "CA", "IQ", "SA"],
     },
     {
+      topic: "Ben A Critic hotel review in Lumberton",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 1032,
+      topCountries: [],
+    },
+    {
       topic: "brainstorm with tako",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 19879,
       topCountries: ["PK", "ID", "SO", "LB", "LA"],
-    },
-    {
-      topic: "Stream with Tako",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: [],
     },
     {
       topic: "sports illustrated swimsuit 2026 review",
@@ -48,18 +48,25 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "BD", "MM", "SO", "LA"],
     },
     {
-      topic: "Ben A Critic hotel review in Lumberton",
+      topic: "save time with tako",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1032,
-      topCountries: ["PK", "MM"],
+      videoNum: null,
+      topCountries: [],
+    },
+    {
+      topic: "Stream with Tako",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: [],
     },
     {
       topic: "rolo picture museum",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "NP", "AE", "VN", "CA"],
+      topCountries: ["PK", "NP", "AE", "AU", "MY"],
     },
     {
       topic: "Translate with Tako",
@@ -69,13 +76,6 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "ET", "QA", "JP", "SA"],
     },
     {
-      topic: "stay relevant with tako",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 3651,
-      topCountries: ["PK", "MM", "ID", "NP"],
-    },
-    {
       topic: "amelie desai peptide review",
       growthMultiplier: 1,
       trust: "high",
@@ -83,11 +83,11 @@ export const featuredContentInternetSubReport: TikTokSubcategoryReport = {
       topCountries: ["CA", "AU", "SO", "NZ", "MX"],
     },
     {
-      topic: "emily grace barn review",
-      growthMultiplier: 0,
+      topic: "i wanna see the sunshine after the rain tutorial",
+      growthMultiplier: 1,
       trust: "high",
-      videoNum: 945,
-      topCountries: ["US", "PK"],
+      videoNum: 9844,
+      topCountries: ["BR", "MX", "AR", "CL", "PH"],
     },
   ],
   methodologyNote:

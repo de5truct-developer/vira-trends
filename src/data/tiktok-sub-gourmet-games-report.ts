@@ -14,10 +14,10 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "AI-generated fruit character story episodes",
@@ -34,6 +34,13 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "TH", "MX", "PH", "ID"],
     },
     {
+      topic: "cheese pull videos and recipes",
+      growthMultiplier: 4,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "PH", "ID", "DE"],
+    },
+    {
       topic: "FC 27 player reviews and team building",
       growthMultiplier: 3,
       trust: "high",
@@ -44,14 +51,14 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
       topic: "Free Fire player gameplay styles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1104,
+      videoNum: 1224,
       topCountries: ["ID", "KZ", "KG", "MY", "RU"],
     },
     {
       topic: "Mobile Legends streamer gameplay highlights",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 346,
+      videoNum: 646,
       topCountries: ["ID", "BR", "MY", "PH"],
     },
     {

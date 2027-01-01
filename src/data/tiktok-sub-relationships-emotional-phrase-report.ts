@@ -14,11 +14,18 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "life reflection series parts",
+      growthMultiplier: 1228,
+      trust: "high",
+      videoNum: 364,
+      topCountries: ["MX", "VE", "PE", "CO", "US"],
+    },
     {
       topic: "i am not nice",
       growthMultiplier: 434,
@@ -30,8 +37,8 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "serialized life reflection stories",
       growthMultiplier: 286,
       trust: "high",
-      videoNum: 914,
-      topCountries: ["MX", "VE", "PE", "CO", "GT"],
+      videoNum: 955,
+      topCountries: ["MX", "VE", "PE", "CO", "US"],
     },
     {
       topic: "best friend appreciation expressions",
@@ -79,21 +86,14 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "self love and personal growth motivation",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 1176,
+      videoNum: 1101,
       topCountries: ["MX", "US", "CO", "AR", "PE"],
-    },
-    {
-      topic: "it's like i'm not even here",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 642,
-      topCountries: ["MX", "BR", "ID", "PH", "PE"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "i am not nice",
-    audience: "male 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "life reflection series parts",
+    audience: "unknown 35+, United States of America (dominant segment, snapshot at collection date)",
   },
 };

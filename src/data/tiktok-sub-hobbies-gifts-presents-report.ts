@@ -14,10 +14,10 @@ export const hobbiesGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "gift basket ideas and fillers",
@@ -38,7 +38,14 @@ export const hobbiesGiftsPresentsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 26,
       trust: "high",
       videoNum: 1035,
-      topCountries: ["PH", "US", "ID", "GB", "CA"],
+      topCountries: ["PH", "US", "ID", "CA", "GB"],
+    },
+    {
+      topic: "Creative gift inspiration for special occasions",
+      growthMultiplier: 12,
+      trust: "high",
+      videoNum: 288,
+      topCountries: ["PH", "US", "ID", "CA", "AU"],
     },
     {
       topic: "DIY basket making techniques",
@@ -46,6 +53,13 @@ export const hobbiesGiftsPresentsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CA", "AU", "ZA", "AE", "MX"],
+    },
+    {
+      topic: "gift recommendations by occasion and budget",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "NG", "RU", "GN"],
     },
     {
       topic: "gift and birthday present ideas",

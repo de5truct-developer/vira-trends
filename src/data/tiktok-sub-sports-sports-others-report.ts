@@ -14,10 +14,10 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "sports themed advertisement clips",
@@ -31,7 +31,14 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: 176,
-      topCountries: ["US", "CA", "UA", "PH", "MN"],
+      topCountries: ["US", "CA", "UA", "PH", "GU"],
+    },
+    {
+      topic: "Christmas gift ideas for running enthusiasts",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "KH", "PR", "PH", "ZA"],
     },
     {
       topic: "fitness influencer early workout footage",
@@ -46,13 +53,6 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 292,
       topCountries: ["AU", "CA", "PH", "ES", "GB"],
-    },
-    {
-      topic: "Christmas gift ideas for running enthusiasts",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 300,
-      topCountries: ["US", "PR", "AU", "CA", "PH"],
     },
     {
       topic: "Aksi pukulan viral bernilai ratusan juta",

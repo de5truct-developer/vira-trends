@@ -14,10 +14,10 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "personal gym and physique branding",
@@ -30,7 +30,7 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topic: "Atlanta stadium and arena locations",
       growthMultiplier: 1036,
       trust: "high",
-      videoNum: null,
+      videoNum: 542,
       topCountries: ["US", "KE", "PR", "VI"],
     },
     {
@@ -55,13 +55,6 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
-      topic: "sofi stadium now",
-      growthMultiplier: 206,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "MY", "CA"],
-    },
-    {
       topic: "fitness gym profiles and facilities",
       growthMultiplier: 101,
       trust: "high",
@@ -76,6 +69,13 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GT", "MY", "CA", "ID"],
     },
     {
+      topic: "Seattle Seahawks stadium information",
+      growthMultiplier: 72,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "SA", "AU"],
+    },
+    {
       topic: "football venues and playing field landmarks",
       growthMultiplier: 70,
       trust: "high",
@@ -83,11 +83,11 @@ export const localLifeSportsAndFitnessSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "PH", "PR"],
     },
     {
-      topic: "wind and solar power systems",
+      topic: "home fitness equipment and gym setup",
       growthMultiplier: 50,
       trust: "high",
-      videoNum: 148,
-      topCountries: ["PH", "ZA", "PK", "ID"],
+      videoNum: null,
+      topCountries: ["PH", "AU", "CA", "MY", "ID"],
     },
   ],
   methodologyNote:

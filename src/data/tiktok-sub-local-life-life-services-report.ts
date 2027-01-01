@@ -14,10 +14,10 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "lip makeup inspiration and care",
@@ -34,6 +34,13 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "IE", "AU", "DE"],
     },
     {
+      topic: "flattering haircut and styling inspiration",
+      growthMultiplier: 81,
+      trust: "high",
+      videoNum: 831,
+      topCountries: ["NP", "PH", "MX", "GH"],
+    },
+    {
       topic: "photoshoot concepts and inspiration",
       growthMultiplier: 39,
       trust: "high",
@@ -41,11 +48,25 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "NL", "SE", "DE"],
     },
     {
+      topic: "celebrity reality show format explained",
+      growthMultiplier: 38,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "GT", "PE", "EC"],
+    },
+    {
       topic: "Residential property listings and home designs",
       growthMultiplier: 26,
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "TL", "TW"],
+    },
+    {
+      topic: "residential property locations and details",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "BR", "ID", "MX", "MY"],
     },
     {
       topic: "BeautyCamp",
@@ -67,27 +88,6 @@ export const localLifeLifeServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["SA", "YE", "EG", "AE"],
-    },
-    {
-      topic: "trendy haircut styles and techniques",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PL", "GB", "DE", "ZA"],
-    },
-    {
-      topic: "haircut salons and barbershops",
-      growthMultiplier: 7,
-      trust: "high",
-      videoNum: 221,
-      topCountries: ["PH", "ID", "PK", "LK"],
-    },
-    {
-      topic: "beautymaxxing tips and guidance",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "CA", "GB"],
     },
   ],
   methodologyNote:

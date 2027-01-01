@@ -14,10 +14,10 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "mexico dangeous",
@@ -31,13 +31,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "BR", "ID"],
+      topCountries: ["US", "CA", "BR", "ID", "AU"],
     },
     {
       topic: "Caribbean people",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1157,
+      videoNum: 1159,
       topCountries: ["US", "CA", "TT", "JM", "SR"],
     },
     {
@@ -69,6 +69,13 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       topCountries: ["SS", "UG", "SD", "CA"],
     },
     {
+      topic: "Sudanese ethnic groups and cultural traditions",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["KE", "UG", "ZA", "AU"],
+    },
+    {
       topic: "Mexican coastal regions and local culture",
       growthMultiplier: 1,
       trust: "high",
@@ -81,13 +88,6 @@ export const scienceFactsAnthropologyKnowledgeSubReport: TikTokSubcategoryReport
       trust: "high",
       videoNum: 85056,
       topCountries: ["US", "AU", "CA", "KE", "NG"],
-    },
-    {
-      topic: "South Sudanese people and culture",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 751,
-      topCountries: ["AU", "KE", "CA", "NG", "ZA"],
     },
   ],
   methodologyNote:

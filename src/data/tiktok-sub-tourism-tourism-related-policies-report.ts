@@ -14,10 +14,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "visa approval status and signs",
@@ -45,7 +45,7 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 17,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "CA", "AU", "AE", "MM"],
+      topCountries: ["US", "PH", "CA", "AU", "AE"],
     },
     {
       topic: "international visa options from Nepal",

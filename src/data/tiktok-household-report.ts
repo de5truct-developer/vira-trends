@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const householdReport: TikTokReport = {
   category: "Household",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "television types and features",
@@ -21,7 +21,7 @@ export const householdReport: TikTokReport = {
       growthMultiplier: 6006,
       trust: "high",
       videoNum: 156,
-      topCountries: ["US", "BR", "PH", "FR", "GB"],
+      topCountries: ["US", "PH", "BR", "ZA", "MX"],
     },
     {
       topic: "cozy room decor inspiration",
@@ -37,15 +37,15 @@ export const householdReport: TikTokReport = {
       growthMultiplier: 4671,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "BR", "FR", "GB"],
+      topCountries: ["US", "PH", "BR", "ZA", "MX"],
     },
     {
       topic: "gaming chairs used by Chinese streamers",
       subcategory: "Home Life",
-      growthMultiplier: 3360,
+      growthMultiplier: 3361,
       trust: "high",
       videoNum: 555,
-      topCountries: ["US", "GB", "DE", "NL", "PL"],
+      topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
     {
       topic: "swimming pool attractions and viral clips",
@@ -69,7 +69,7 @@ export const householdReport: TikTokReport = {
       growthMultiplier: 1689,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "NL", "PL"],
+      topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
     {
       topic: "cleansing and skin brightening soap reviews",
@@ -80,6 +80,14 @@ export const householdReport: TikTokReport = {
       topCountries: ["US", "PH", "MY", "ID", "CA"],
     },
     {
+      topic: "window curtain product options",
+      subcategory: "House Decoration",
+      growthMultiplier: 1413,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "MY", "MX"],
+    },
+    {
       topic: "faux plant decor",
       subcategory: "House Decoration",
       growthMultiplier: 897,
@@ -87,19 +95,11 @@ export const householdReport: TikTokReport = {
       videoNum: 902,
       topCountries: ["US", "PH", "MY", "NG", "SG"],
     },
-    {
-      topic: "gris xxl full bed",
-      subcategory: "Home Life",
-      growthMultiplier: 769,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PK", "US", "ZA", "BD"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "television types and features",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const healthcareReport: TikTokReport = {
   category: "Healthcare",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "what is tms therapy",
@@ -24,12 +24,12 @@ export const healthcareReport: TikTokReport = {
       topCountries: ["US", "CA", "ZA", "AU", "PH"],
     },
     {
-      topic: "coffin birth medical explanation",
+      topic: "The Strongest Battlegrounds movement mechanics",
       subcategory: "Modern Medicine",
-      growthMultiplier: 377,
+      growthMultiplier: 466,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "PH", "CA", "GB"],
+      topCountries: ["US", "DE", "GB", "SE", "NL"],
     },
     {
       topic: "Postmortem fetal extrusion explained",
@@ -37,7 +37,15 @@ export const healthcareReport: TikTokReport = {
       growthMultiplier: 377,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "PH", "AU", "CA"],
+      topCountries: ["US", "ZA", "AU", "PH", "GB"],
+    },
+    {
+      topic: "coffin birth medical explanation",
+      subcategory: "Modern Medicine",
+      growthMultiplier: 377,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "GB", "PH", "CA"],
     },
     {
       topic: "coffin birth phenomenon explanations",
@@ -45,7 +53,7 @@ export const healthcareReport: TikTokReport = {
       growthMultiplier: 375,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "AU", "PH", "CA"],
+      topCountries: ["US", "ZA", "AU", "PH", "GB"],
     },
     {
       topic: "coffin birth medical phenomenon",
@@ -53,7 +61,7 @@ export const healthcareReport: TikTokReport = {
       growthMultiplier: 375,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "AU", "PH", "CA"],
+      topCountries: ["US", "ZA", "AU", "PH", "GB"],
     },
     {
       topic: "postmortem coffin birth explanation",
@@ -61,7 +69,7 @@ export const healthcareReport: TikTokReport = {
       growthMultiplier: 375,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "AU", "PH", "CA"],
+      topCountries: ["US", "ZA", "AU", "PH", "GB"],
     },
     {
       topic: "abbreviation and acronym meaning explanations",
@@ -86,14 +94,6 @@ export const healthcareReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "ZA"],
-    },
-    {
-      topic: "common ADHD behavior patterns",
-      subcategory: "Modern Medicine",
-      growthMultiplier: 191,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "SE", "PH"],
     },
   ],
   methodologyNote:

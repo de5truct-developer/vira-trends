@@ -14,10 +14,10 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Christmas advent calendars and holiday inspiration",
@@ -31,7 +31,7 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "US", "CA", "AU", "IL"],
+      topCountries: ["GB", "US", "AU", "CA", "IL"],
     },
     {
       topic: "Christmas decoration stores and shopping",

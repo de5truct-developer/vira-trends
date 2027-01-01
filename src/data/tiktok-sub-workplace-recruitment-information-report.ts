@@ -14,10 +14,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "data industry job opportunities",
@@ -46,6 +46,13 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: 116,
       topCountries: ["JP", "AU", "PH", "TH", "ID"],
+    },
+    {
+      topic: "Porsche salaries by job role",
+      growthMultiplier: 45,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "PH", "GB"],
     },
     {
       topic: "theme park ticket installment plans",
@@ -81,13 +88,6 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "JP", "EG"],
-    },
-    {
-      topic: "How to get a job ",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 892,
-      topCountries: ["US", "AU", "CA", "ZA", "PH"],
     },
   ],
   methodologyNote:

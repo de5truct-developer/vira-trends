@@ -14,11 +14,18 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-30",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "WhyDidThisHaveToHappen",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "PR"],
+    },
     {
       topic: "MoneyMoneyMoney",
       growthMultiplier: 8,
@@ -30,7 +37,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topic: "LifeIsGreat",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1003,
+      videoNum: 1026,
       topCountries: ["US", "ID", "PH", "ZA"],
     },
     {
@@ -52,7 +59,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 140,
-      topCountries: ["JP", "US", "BR", "ID", "PH"],
+      topCountries: ["US", "JP", "BR", "ID", "PH"],
     },
     {
       topic: "PrettyGirlie",
@@ -65,8 +72,8 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       topic: "It’s Christmas time",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1134,
-      topCountries: ["US", "CA", "AU", "IL", "UG"],
+      videoNum: 1141,
+      topCountries: ["US", "CA", "AU", "IL"],
     },
     {
       topic: "princeton grip the original",
@@ -82,18 +89,11 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       videoNum: 529,
       topCountries: ["ID", "TH", "MY", "PH", "VN"],
     },
-    {
-      topic: "RockInRoll",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 781,
-      topCountries: ["BR", "PH", "ID", "US", "TR"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "MoneyMoneyMoney",
-    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "WhyDidThisHaveToHappen",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

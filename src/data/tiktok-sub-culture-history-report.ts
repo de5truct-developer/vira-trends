@@ -14,10 +14,10 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "lucia in real life",
@@ -31,14 +31,7 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       growthMultiplier: 111,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MY", "PH", "DE"],
-    },
-    {
-      topic: "mythological hero identity reveal scenes",
-      growthMultiplier: 95,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "MY", "AU"],
+      topCountries: ["US", "PH", "ID", "MY"],
     },
     {
       topic: "1000 days until war",
@@ -46,6 +39,20 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 140,
       topCountries: ["US", "GB", "AU", "PH", "MP"],
+    },
+    {
+      topic: "rekaman nyata tikbalang",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "MY", "CA", "ID"],
+    },
+    {
+      topic: "JFK assassination motorcade footage",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 1084,
+      topCountries: ["US", "AU", "CW", "BB", "PW"],
     },
     {
       topic: "london british part to 2 3 4 4568 next",
@@ -69,11 +76,11 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "CW", "BB", "PW"],
     },
     {
-      topic: "JFK assassination motorcade footage",
+      topic: "horror and thriller movie recommendations",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1084,
-      topCountries: ["US", "AU", "CW", "BB", "PW"],
+      videoNum: null,
+      topCountries: ["ID", "US", "PH", "ZA", "BR"],
     },
     {
       topic: "custodes",
@@ -81,13 +88,6 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 471,
       topCountries: ["MX", "US", "VN", "PH", "MY"],
-    },
-    {
-      topic: "1890s",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 499,
-      topCountries: ["GB", "PH", "CA", "AU", "TH"],
     },
   ],
   methodologyNote:

@@ -10,17 +10,17 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const danceReport: TikTokReport = {
   category: "Dance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "partner dance routines and choreography",
       subcategory: "Professional Dance",
       growthMultiplier: 2272,
       trust: "high",
-      videoNum: null,
+      videoNum: 168,
       topCountries: ["ES", "MX", "AR", "CO", "CL"],
     },
     {
@@ -42,7 +42,7 @@ export const danceReport: TikTokReport = {
     {
       topic: "Trending TikTok choreography tutorials for 2026",
       subcategory: "Dance Trend",
-      growthMultiplier: 1299,
+      growthMultiplier: 1300,
       trust: "high",
       videoNum: 184,
       topCountries: ["BR", "MZ", "AO", "CV"],
@@ -64,6 +64,14 @@ export const danceReport: TikTokReport = {
       topCountries: ["US", "BR", "CA", "MX", "AU"],
     },
     {
+      topic: "viral hand gesture dance choreography",
+      subcategory: "Dance Trend",
+      growthMultiplier: 891,
+      trust: "high",
+      videoNum: 421,
+      topCountries: ["US", "PH", "CA", "MM"],
+    },
+    {
       topic: "freestyle rap performance tutorials",
       subcategory: "Dance Tutorial",
       growthMultiplier: 883,
@@ -72,12 +80,12 @@ export const danceReport: TikTokReport = {
       topCountries: ["US", "MX", "PE", "AR", "IT"],
     },
     {
-      topic: "viral hand gesture dance choreography",
+      topic: "TikTok love trends and challenges",
       subcategory: "Dance Trend",
-      growthMultiplier: 882,
+      growthMultiplier: 670,
       trust: "high",
-      videoNum: 421,
-      topCountries: ["US", "PH", "MM", "CA"],
+      videoNum: 474,
+      topCountries: ["ET", "US", "EG", "PK"],
     },
     {
       topic: "salsa dancing steps and turns",
@@ -86,14 +94,6 @@ export const danceReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["CO", "PE", "MX", "EC", "VE"],
-    },
-    {
-      topic: "Tutorials for trending TikTok dances",
-      subcategory: "Dance Tutorial",
-      growthMultiplier: 593,
-      trust: "high",
-      videoNum: 1016,
-      topCountries: ["US", "ZA", "KE", "PH"],
     },
   ],
   methodologyNote:

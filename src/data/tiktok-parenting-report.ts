@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "understanding infant communication and language development",
@@ -29,7 +29,7 @@ export const parentingReport: TikTokReport = {
       growthMultiplier: 516,
       trust: "high",
       videoNum: 451,
-      topCountries: ["US", "MX", "PH", "BR", "CA"],
+      topCountries: ["US", "MX", "PH", "BR", "ID"],
     },
     {
       topic: "Christmas content and products for kids",
@@ -37,7 +37,7 @@ export const parentingReport: TikTokReport = {
       growthMultiplier: 157,
       trust: "high",
       videoNum: 987,
-      topCountries: ["US", "MX", "PH", "BR", "CA"],
+      topCountries: ["US", "MX", "PH", "BR", "ID"],
     },
     {
       topic: "baby term meanings and definitions",
@@ -48,20 +48,20 @@ export const parentingReport: TikTokReport = {
       topCountries: ["US", "GB", "ZA", "PH", "CA"],
     },
     {
-      topic: "children\\'s entertainer videos and viral memes",
-      subcategory: "Child Education",
-      growthMultiplier: 23,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "DE", "PH"],
-    },
-    {
       topic: "easy feeding finds for parents",
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 23,
       trust: "high",
       videoNum: 322,
       topCountries: ["US", "PK", "PH", "ZA"],
+    },
+    {
+      topic: "children\\'s entertainer videos and viral memes",
+      subcategory: "Child Education",
+      growthMultiplier: 22,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "parent conflict stories and discussions",
@@ -72,20 +72,20 @@ export const parentingReport: TikTokReport = {
       topCountries: ["US", "GB", "PL", "IT", "DE"],
     },
     {
-      topic: "when i think about having babies",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 14,
-      trust: "high",
-      videoNum: 782,
-      topCountries: ["US", "GB", "AU", "CA", "BR"],
-    },
-    {
       topic: "ms rachel issue",
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 13,
       trust: "high",
       videoNum: 370,
       topCountries: ["PH", "AE", "SA", "CA", "TW"],
+    },
+    {
+      topic: "when i think about having babies",
+      subcategory: "Maternal and Infant Care",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 782,
+      topCountries: ["US", "GB", "AU", "CA", "BR"],
     },
     {
       topic: "Toddler christmas gift ideas",

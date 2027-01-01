@@ -14,10 +14,10 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "DIY project tutorial parts",
@@ -35,10 +35,17 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "chocolate themed slime creations",
-      growthMultiplier: 366,
+      growthMultiplier: 380,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA", "MY"],
+      topCountries: ["US", "GB", "PH", "CA", "AU"],
+    },
+    {
+      topic: "DIY craft and handmade ideas",
+      growthMultiplier: 305,
+      trust: "high",
+      videoNum: 1048,
+      topCountries: ["MX", "AR", "CL", "CO"],
     },
     {
       topic: "multipart DIY project tutorials",
@@ -46,13 +53,6 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 673,
       topCountries: ["US", "PK", "BD", "ID"],
-    },
-    {
-      topic: "DIY craft and handmade ideas",
-      growthMultiplier: 264,
-      trust: "high",
-      videoNum: 1048,
-      topCountries: ["MX", "AR", "CL", "CO"],
     },
     {
       topic: "scrapbook making tutorials and tips",

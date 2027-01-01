@@ -14,17 +14,17 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Hunger Games character information",
-      growthMultiplier: 2235,
+      growthMultiplier: 3661,
       trust: "high",
       videoNum: 148,
-      topCountries: ["US", "GB", "PH", "MX", "FR"],
+      topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
       topic: "jasons voice actor",
@@ -52,7 +52,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 586,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "IT", "DE"],
+      topCountries: ["US", "PH", "GB", "DE", "IT"],
     },
     {
       topic: "Family conflicts during Thanksgiving celebrations",
@@ -65,14 +65,14 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "wellie hunger games",
       growthMultiplier: 113,
       trust: "high",
-      videoNum: 1072,
+      videoNum: 1075,
       topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
       topic: "woodbine hunger games",
       growthMultiplier: 106,
       trust: "high",
-      videoNum: 1086,
+      videoNum: 1295,
       topCountries: ["US", "BR", "GB", "DE", "CA"],
     },
     {

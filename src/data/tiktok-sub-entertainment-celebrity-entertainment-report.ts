@@ -14,10 +14,10 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "savannah chrisley and jason galanis",
@@ -30,7 +30,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       topic: "hailey bieber interview",
       growthMultiplier: 797,
       trust: "high",
-      videoNum: 17234,
+      videoNum: 17427,
       topCountries: ["US", "PH", "CA", "AU", "MX"],
     },
     {
@@ -87,7 +87,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       growthMultiplier: 52,
       trust: "high",
       videoNum: 675,
-      topCountries: ["US", "GB", "DE", "MX", "FR"],
+      topCountries: ["US", "GB", "FR", "MX", "DE"],
     },
   ],
   methodologyNote:

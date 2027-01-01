@@ -14,14 +14,14 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Chicago area parks and visitor attractions",
-      growthMultiplier: 885,
+      growthMultiplier: 887,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "CA", "CO"],
@@ -58,7 +58,7 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topic: "Scenic travel places that feel unreal",
       growthMultiplier: 160,
       trust: "high",
-      videoNum: 374,
+      videoNum: 409,
       topCountries: ["NZ", "AU", "ZA", "US"],
     },
     {
@@ -73,7 +73,7 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 113,
       trust: "high",
       videoNum: 807,
-      topCountries: ["US", "MX", "CA", "PH", "AU"],
+      topCountries: ["US", "MX", "CA", "PH", "GB"],
     },
     {
       topic: "Budget birthday getaway ideas",

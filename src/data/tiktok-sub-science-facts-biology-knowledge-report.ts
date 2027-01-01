@@ -14,14 +14,14 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "pigeon nursery rhyme videos",
-      growthMultiplier: 3147,
+      growthMultiplier: 3146,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "BR", "ID", "MX"],
@@ -52,7 +52,7 @@ export const scienceFactsBiologyKnowledgeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 153,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ZA", "MX", "CA"],
+      topCountries: ["US", "PH", "ZA", "CA", "MX"],
     },
     {
       topic: "Shark eyes",

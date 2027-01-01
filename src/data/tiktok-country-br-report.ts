@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "katie and claire",
@@ -67,7 +67,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 224,
       trust: "high",
       videoNum: 370,
-      topCountries: ["BR", "PY", "BO", "AR", "MZ"],
+      topCountries: ["BR", "PY", "US", "BO", "MZ"],
     },
     {
       topic: "returning to school stories",
@@ -84,7 +84,7 @@ export const brCountryReport: TikTokCountryReport = {
       subcategory: "Campus Life",
       growthMultiplier: 167,
       trust: "high",
-      videoNum: 358,
+      videoNum: 393,
       topCountries: ["US", "BR", "FR", "DE", "PH"],
     },
     {
@@ -94,7 +94,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 131,
       trust: "high",
       videoNum: 987,
-      topCountries: ["US", "MX", "PH", "BR", "CA"],
+      topCountries: ["US", "MX", "PH", "BR", "ID"],
     },
     {
       topic: "Brazilian viral dance challenge songs",

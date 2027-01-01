@@ -14,11 +14,18 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "understanding and checking personal credit ratings",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "CA", "NG", "PH"],
+    },
     {
       topic: "Credit score",
       growthMultiplier: 1,
@@ -55,17 +62,17 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "MX", "CA", "NG"],
     },
     {
-      topic: "self employment work loans",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1102,
-      topCountries: ["SA", "EG", "MY", "US"],
-    },
-    {
       topic: "self employment business loans",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1121,
+      topCountries: ["SA", "EG", "MY", "US"],
+    },
+    {
+      topic: "self employment work loans",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1102,
       topCountries: ["SA", "EG", "MY", "US"],
     },
     {
@@ -82,18 +89,11 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
       videoNum: 1110,
       topCountries: ["SA", "EG", "MY", "US"],
     },
-    {
-      topic: "copterbank popularity",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "MM", "TH", "MY"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Credit score",
+    topic: "understanding and checking personal credit ratings",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

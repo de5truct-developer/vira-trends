@@ -14,10 +14,10 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "urban exploration of deserted locations",
@@ -73,7 +73,7 @@ export const featuredContentLifeSnapshotsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 30,
       trust: "high",
       videoNum: 1128,
-      topCountries: ["GB", "US", "PL", "RO", "DE"],
+      topCountries: ["GB", "US", "PL", "DE", "RO"],
     },
     {
       topic: "creator lifestyle vlog videos",

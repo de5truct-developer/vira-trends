@@ -14,24 +14,24 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
-    {
-      topic: "comedy film hotel settings and scenes",
-      growthMultiplier: 4965,
-      trust: "high",
-      videoNum: 156,
-      topCountries: ["US"],
-    },
     {
       topic: "family-friendly beach resort stays",
       growthMultiplier: 2725,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "MY", "SA"],
+    },
+    {
+      topic: "selena resort hotel video",
+      growthMultiplier: 2116,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "AU", "NZ", "MX", "PH"],
     },
     {
       topic: "family-friendly beach resort accommodations",
@@ -44,15 +44,22 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topic: "hotel and villa accommodation",
       growthMultiplier: 1699,
       trust: "high",
-      videoNum: 233,
-      topCountries: ["US", "ID", "CA", "SA", "GB"],
+      videoNum: 296,
+      topCountries: ["US", "ID", "SA", "CA", "AU"],
     },
     {
       topic: "hotel stays in Solo city",
       growthMultiplier: 1699,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "CA", "GB", "SA"],
+      topCountries: ["US", "ID", "SA", "CA", "AU"],
+    },
+    {
+      topic: "comedy film hotel settings and scenes",
+      growthMultiplier: 1545,
+      trust: "high",
+      videoNum: 156,
+      topCountries: ["US", "MX"],
     },
     {
       topic: "hotel listings and accommodation reviews",
@@ -62,17 +69,10 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "ID", "BR", "IL"],
     },
     {
-      topic: "Hotel recommendations and distinctive accommodation",
-      growthMultiplier: 1141,
-      trust: "high",
-      videoNum: 261,
-      topCountries: ["US", "PH", "AL", "RU", "AE"],
-    },
-    {
       topic: "Caribe and Caravelle beach resorts",
       growthMultiplier: 1052,
       trust: "high",
-      videoNum: 13106,
+      videoNum: null,
       topCountries: ["US", "MM", "KH", "SA", "PK"],
     },
     {
@@ -93,7 +93,7 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "comedy film hotel settings and scenes",
+    topic: "family-friendly beach resort stays",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

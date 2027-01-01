@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const frCountryReport: TikTokCountryReport = {
   country: "France",
   countryCode: "FR",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "fortnite 2",
@@ -61,6 +61,15 @@ export const frCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "ID", "US", "MY", "FR"],
     },
     {
+      topic: "smart camera alerts that matter",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MY", "US", "FR"],
+    },
+    {
       topic: "easy grammar that improves fluency fast",
       category: "Education",
       subcategory: "Language Learning",
@@ -88,22 +97,13 @@ export const frCountryReport: TikTokCountryReport = {
       topCountries: ["ID", "MY", "PK", "FR", "ZA"],
     },
     {
-      topic: "school return routines and experiences",
+      topic: "school return experiences and preparations",
       category: "Sports",
       subcategory: "Physical Sports",
-      growthMultiplier: 10,
+      growthMultiplier: 12,
       trust: "high",
-      videoNum: null,
+      videoNum: 132,
       topCountries: ["US", "BR", "FR", "PH", "DE"],
-    },
-    {
-      topic: "ampert hunger games",
-      category: "Entertainment",
-      subcategory: "Films and TVs",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: 879,
-      topCountries: ["US", "GB", "PH", "MX", "FR"],
     },
   ],
   methodologyNote:

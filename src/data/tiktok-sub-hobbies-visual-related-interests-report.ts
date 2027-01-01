@@ -14,10 +14,10 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Canon compact camera models and sample photos",
@@ -25,6 +25,13 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 140,
       topCountries: ["PH", "ID", "GB", "US", "MY"],
+    },
+    {
+      topic: "digital cameras and retro photography apps",
+      growthMultiplier: 266,
+      trust: "high",
+      videoNum: 172,
+      topCountries: ["US", "PH", "GB", "DE", "ES"],
     },
     {
       topic: "tutorial efek video cinematic",
@@ -62,32 +69,25 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "MY", "KE"],
     },
     {
+      topic: "results of behind the scenes video",
+      growthMultiplier: 58,
+      trust: "high",
+      videoNum: 728,
+      topCountries: ["US", "BE", "DE", "PH", "NL"],
+    },
+    {
+      topic: "banner design photos and ideas",
+      growthMultiplier: 54,
+      trust: "high",
+      videoNum: 770,
+      topCountries: ["MX", "CO", "AR", "BR", "VE"],
+    },
+    {
       topic: "film book keeep",
       growthMultiplier: 53,
       trust: "high",
       videoNum: 693,
       topCountries: ["ID", "MY", "SA", "TW"],
-    },
-    {
-      topic: "Vortex 300 motorcycle reviews",
-      growthMultiplier: 41,
-      trust: "high",
-      videoNum: 531,
-      topCountries: ["MX", "CO", "GT", "EC", "PE"],
-    },
-    {
-      topic: "bamboo canon",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MY", "KH", "MM", "GB"],
-    },
-    {
-      topic: "How to pose better in mirror selfies",
-      growthMultiplier: 18,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "AU", "ZA"],
     },
   ],
   methodologyNote:

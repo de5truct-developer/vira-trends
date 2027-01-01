@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const khCountryReport: TikTokCountryReport = {
   country: "Cambodia",
   countryCode: "KH",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "work life and job identity",
@@ -21,7 +21,7 @@ export const khCountryReport: TikTokCountryReport = {
       subcategory: "Other-Workplace",
       growthMultiplier: 73,
       trust: "high",
-      videoNum: 841,
+      videoNum: 875,
       topCountries: ["KH", "DE", "VN", "TR", "GB"],
     },
     {
@@ -97,12 +97,12 @@ export const khCountryReport: TikTokCountryReport = {
       topCountries: ["KH", "DE", "VN", "GB", "ID"],
     },
     {
-      topic: "konten rutinitas dan pengalaman kerja",
+      topic: "job type and career fit",
       category: "Workplace",
       subcategory: "Other-Workplace",
       growthMultiplier: 73,
       trust: "high",
-      videoNum: null,
+      videoNum: 1197,
       topCountries: ["KH", "DE", "VN", "GB", "ID"],
     },
   ],

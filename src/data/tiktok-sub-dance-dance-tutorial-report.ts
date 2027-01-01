@@ -14,10 +14,10 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "freestyle rap performance tutorials",
@@ -30,7 +30,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       topic: "Tutorials for trending TikTok dances",
       growthMultiplier: 593,
       trust: "high",
-      videoNum: 1016,
+      videoNum: 992,
       topCountries: ["US", "ZA", "KE", "PH"],
     },
     {
@@ -87,7 +87,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 61,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "GB", "JM", "CA", "AU"],
+      topCountries: ["ZA", "US", "GB", "JM", "CA"],
     },
   ],
   methodologyNote:

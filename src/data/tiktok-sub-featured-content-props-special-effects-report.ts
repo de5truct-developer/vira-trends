@@ -14,14 +14,14 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "finding celebrity and character lookalikes",
-      growthMultiplier: 32806,
+      growthMultiplier: 32822,
       trust: "high",
       videoNum: 1133,
       topCountries: ["US", "PH", "ZA", "NG", "KE"],
@@ -30,7 +30,7 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topic: "anime look-alike filters and comparisons",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 515,
+      videoNum: 536,
       topCountries: ["US", "PH", "ID", "DE", "BR"],
     },
     {
@@ -44,7 +44,7 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       topic: "finding anime characters matching personal traits",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 2705,
+      videoNum: 4543,
       topCountries: ["US", "PH", "ID", "DE", "BR"],
     },
     {
@@ -73,7 +73,7 @@ export const featuredContentPropsSpecialEffectsSubReport: TikTokSubcategoryRepor
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ID", "MY", "GB"],
+      topCountries: ["US", "PH", "ID", "MY", "CA"],
     },
     {
       topic: "your voice to type filtro",

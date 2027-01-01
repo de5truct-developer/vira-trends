@@ -14,10 +14,10 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
@@ -51,7 +51,7 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topic: "santa tell me dance choreography",
       growthMultiplier: 47,
       trust: "high",
-      videoNum: 429,
+      videoNum: 521,
       topCountries: ["PH", "US", "ID", "CA", "TH"],
     },
     {
@@ -83,11 +83,11 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MX", "AR"],
     },
     {
-      topic: "viral music and dance performances",
-      growthMultiplier: 35,
+      topic: "popular song dance routines and trends",
+      growthMultiplier: 37,
       trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "BW", "LS", "ZW"],
+      videoNum: 558,
+      topCountries: ["PH", "US", "MX", "BR", "PE"],
     },
   ],
   methodologyNote:

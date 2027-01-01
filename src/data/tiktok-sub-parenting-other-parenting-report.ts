@@ -14,10 +14,10 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "personal morning routine videos",
@@ -53,6 +53,13 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 827,
       topCountries: ["VN", "GB", "PH", "ID", "CA"],
+    },
+    {
+      topic: "abc song alphabet toys",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 326,
+      topCountries: ["PH", "ID", "MY", "US"],
     },
     {
       topic: "Kids music",

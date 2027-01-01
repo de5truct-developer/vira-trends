@@ -14,10 +14,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "education connections",
@@ -35,10 +35,10 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "exam results reaction moments",
-      growthMultiplier: 895,
+      growthMultiplier: 535,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "NG", "PK"],
+      topCountries: ["US", "PR", "NG", "GU"],
     },
     {
       topic: "YouTube video discovery and viewing",
@@ -65,7 +65,7 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topic: "homework motivation and encouragement",
       growthMultiplier: 43,
       trust: "high",
-      videoNum: 945,
+      videoNum: 942,
       topCountries: ["GB", "CA", "MX", "MN", "IE"],
     },
     {

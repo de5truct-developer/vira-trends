@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const itCountryReport: TikTokCountryReport = {
   country: "Italy",
   countryCode: "IT",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "gta 6 night club",
@@ -39,7 +39,7 @@ export const itCountryReport: TikTokCountryReport = {
       subcategory: "Games",
       growthMultiplier: 16,
       trust: "high",
-      videoNum: 2788,
+      videoNum: 3203,
       topCountries: ["US", "GB", "FR", "DE", "IT"],
     },
     {
@@ -48,7 +48,7 @@ export const itCountryReport: TikTokCountryReport = {
       subcategory: "Art related Interests",
       growthMultiplier: 12,
       trust: "high",
-      videoNum: null,
+      videoNum: 817,
       topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
     {
@@ -75,7 +75,7 @@ export const itCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Tutorials",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: null,
+      videoNum: 720,
       topCountries: ["US", "GB", "DE", "IT", "PL"],
     },
     {
@@ -85,7 +85,7 @@ export const itCountryReport: TikTokCountryReport = {
       growthMultiplier: 8,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "DE", "GB", "IT", "FR"],
+      topCountries: ["US", "GB", "DE", "IT", "FR"],
     },
     {
       topic: "poster-style dresses for women",
@@ -94,7 +94,7 @@ export const itCountryReport: TikTokCountryReport = {
       growthMultiplier: 5,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "VN", "DE", "GB", "IT"],
+      topCountries: ["US", "VN", "GB", "DE", "ZA"],
     },
     {
       topic: "imagining oneself as a model",
@@ -103,7 +103,7 @@ export const itCountryReport: TikTokCountryReport = {
       growthMultiplier: 5,
       trust: "high",
       videoNum: 846,
-      topCountries: ["US", "DE", "GB", "IT", "PL"],
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
   ],
   methodologyNote:

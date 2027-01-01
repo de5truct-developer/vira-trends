@@ -14,17 +14,17 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "sales career salaries across industries",
       growthMultiplier: 23,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ZA", "CA", "MX"],
+      topCountries: ["US", "ZA", "CA", "AU"],
     },
     {
       topic: "client billing templates for gift cards",
@@ -58,7 +58,7 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topic: "United States economic indicators",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: 919,
+      videoNum: null,
       topCountries: ["US", "CA", "ID", "PH", "VN"],
     },
     {

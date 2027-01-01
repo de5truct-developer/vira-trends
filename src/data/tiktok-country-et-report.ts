@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const etCountryReport: TikTokCountryReport = {
   country: "Ethiopia",
   countryCode: "ET",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "simple ways to make your home safer",
@@ -66,7 +66,7 @@ export const etCountryReport: TikTokCountryReport = {
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 15286,
+      videoNum: 19484,
       topCountries: ["NG", "ID", "ET", "US"],
     },
     {
@@ -102,7 +102,7 @@ export const etCountryReport: TikTokCountryReport = {
       subcategory: "Internet",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 187828,
+      videoNum: 182350,
       topCountries: ["ET", "NP", "CD", "CI", "PK"],
     },
   ],

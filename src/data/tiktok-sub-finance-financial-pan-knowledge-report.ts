@@ -14,17 +14,24 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "home purchase and construction budgets",
       growthMultiplier: 196,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "ZA", "US", "GB", "CA"],
+      topCountries: ["GB", "PH", "US", "ZA", "DE"],
+    },
+    {
+      topic: "affiliate marketing beginner guides 2026",
+      growthMultiplier: 72,
+      trust: "high",
+      videoNum: 1048,
+      topCountries: ["NG", "GH", "KE", "SL", "UG"],
     },
     {
       topic: "beginner personal finance education",
@@ -37,8 +44,15 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "property investment and housing insurance",
       growthMultiplier: 23,
       trust: "high",
-      videoNum: 5152,
+      videoNum: 5156,
       topCountries: ["US", "AU", "MY", "ZA", "PH"],
+    },
+    {
+      topic: "Side business ideas for additional income",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: 790,
+      topCountries: ["US", "PH", "MX", "MY", "VN"],
     },
     {
       topic: "UAE residential properties and investment opportunities",
@@ -75,25 +89,11 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["AR", "CA", "AU", "PH", "BR"],
     },
-    {
-      topic: "accounting audit practices",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA", "MY"],
-    },
-    {
-      topic: "online income opportunities for beginners",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: 582,
-      topCountries: ["MX", "ET", "PE", "CO", "AR"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "home purchase and construction budgets",
-    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

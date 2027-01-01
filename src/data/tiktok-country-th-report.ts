@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-29",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
+    {
+      topic: "Windows System32 path formatting",
+      category: "Science and Technology",
+      subcategory: "Software",
+      growthMultiplier: 190,
+      trust: "high",
+      videoNum: 277,
+      topCountries: ["PH", "US", "TH", "BR", "ID"],
+    },
     {
       topic: "travel packing and bag essentials",
       category: "Tourism",
@@ -23,6 +32,15 @@ export const thCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 360,
       topCountries: ["JP", "ID", "PH", "TH", "MY"],
+    },
+    {
+      topic: "full length pillows for sleep support",
+      category: "Household",
+      subcategory: "Home Life",
+      growthMultiplier: 74,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["UA", "RU", "US", "TH", "PH"],
     },
     {
       topic: "animal and internet meme content",
@@ -87,29 +105,11 @@ export const thCountryReport: TikTokCountryReport = {
       videoNum: 760,
       topCountries: ["ID", "TH", "MY", "PH", "MM"],
     },
-    {
-      topic: "no make up vs make up",
-      category: "Fashion",
-      subcategory: "Fashion Tutorials",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: 777,
-      topCountries: ["PH", "ID", "VN", "TH", "US"],
-    },
-    {
-      topic: "Girls' school life and student activities",
-      category: "Education",
-      subcategory: "School Education",
-      growthMultiplier: 12,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["TH", "LA", "MM", "KR"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "travel packing and bag essentials",
-    audience: "female 18-24, Japan (dominant segment, snapshot at collection date)",
+    topic: "Windows System32 path formatting",
+    audience: "unknown 25-34, Philippines (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const hobbiesFashionProductsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "ring styles and class rings",
@@ -25,6 +25,27 @@ export const hobbiesFashionProductsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 535,
       topCountries: ["PH", "MM", "MY", "CA", "AU"],
+    },
+    {
+      topic: "thoughtful and attractive gift ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "AU", "CA", "ID"],
+    },
+    {
+      topic: "makeup bag packing essentials",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["VN", "ID", "BR", "MY", "PH"],
+    },
+    {
+      topic: "tips for packing a bag",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 766,
+      topCountries: ["ID", "MY", "CA", "AU", "VN"],
     },
     {
       topic: "Mexican food and cultural items",

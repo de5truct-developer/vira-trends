@@ -14,10 +14,10 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "fish and aquatic species identification",
@@ -66,7 +66,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 488,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PH", "ID", "CA"],
+      topCountries: ["US", "PH", "GB", "ID", "MY"],
     },
     {
       topic: "JapaneseCat",

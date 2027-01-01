@@ -14,17 +14,17 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "significado y concepto de verity",
       growthMultiplier: 6422,
       trust: "high",
       videoNum: 405,
-      topCountries: ["US", "PH", "BR", "MX", "VN"],
+      topCountries: ["US", "BR", "PH", "MX", "ID"],
     },
     {
       topic: "the mafia boss unexpected bride",
@@ -55,6 +55,13 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topCountries: ["RU", "BR", "VN", "SA", "TH"],
     },
     {
+      topic: "book recommendations and reader reviews",
+      growthMultiplier: 39,
+      trust: "high",
+      videoNum: 687,
+      topCountries: ["PH", "US", "MY", "CA", "ID"],
+    },
+    {
       topic: "the wife he lost became his regret",
       growthMultiplier: 31,
       trust: "high",
@@ -81,13 +88,6 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 559,
       topCountries: ["BR", "PT", "AO", "MZ", "US"],
-    },
-    {
-      topic: "aphrodite percy jackson",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: 509,
-      topCountries: ["US", "PH", "GB", "BR", "CA"],
     },
   ],
   methodologyNote:

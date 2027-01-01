@@ -14,16 +14,16 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
-  windowStart: "2026-10-31",
+  computedAt: "2026-12-31T12:18:50Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "brother identities and sibling relationships",
-      growthMultiplier: 2877,
+      growthMultiplier: 2876,
       trust: "high",
-      videoNum: 986,
+      videoNum: 1060,
       topCountries: ["US", "GB", "PH", "NP", "ID"],
     },
     {
@@ -55,6 +55,13 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       topCountries: ["US", "PH", "GB", "ID", "MY"],
     },
     {
+      topic: "basketball with bf",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 104,
+      topCountries: ["PH", "ID", "CA", "AU", "MM"],
+    },
+    {
       topic: "chloe walsh and her husband",
       growthMultiplier: 2,
       trust: "high",
@@ -66,7 +73,7 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "ZW", "PH", "AU"],
+      topCountries: ["US", "GB", "CA", "PH", "AU"],
     },
     {
       topic: "motivational content and life encouragement",
@@ -80,14 +87,7 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       growthMultiplier: 2,
       trust: "high",
       videoNum: 802,
-      topCountries: ["CA", "US", "AU", "SA", "MX"],
-    },
-    {
-      topic: "moment of happiness",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1121,
-      topCountries: ["SA", "ID", "VN", "TH", "US"],
+      topCountries: ["CA", "AU", "MX", "SA", "ZA"],
     },
   ],
   methodologyNote:

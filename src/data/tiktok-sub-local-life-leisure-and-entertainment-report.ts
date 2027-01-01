@@ -14,10 +14,10 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "influencer swimming pool stunt videos",
@@ -37,7 +37,7 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topic: "cybertruck mansion vip",
       growthMultiplier: 955,
       trust: "high",
-      videoNum: 691,
+      videoNum: 712,
       topCountries: ["US", "MX", "PR", "GT"],
     },
     {
@@ -55,11 +55,25 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["US"],
     },
     {
-      topic: "musical road attractions and experiences",
-      growthMultiplier: 227,
+      topic: "Erewhon Thanksgiving menu and catering",
+      growthMultiplier: 381,
       trust: "high",
-      videoNum: 822,
-      topCountries: ["PH", "US", "MY", "CA", "AU"],
+      videoNum: 535,
+      topCountries: ["US", "CA", "AU", "GB", "SA"],
+    },
+    {
+      topic: "Erewhon’s Thanksgiving food offerings",
+      growthMultiplier: 378,
+      trust: "high",
+      videoNum: 603,
+      topCountries: ["US", "CA", "AU", "GB", "SA"],
+    },
+    {
+      topic: "musical road attractions and experiences",
+      growthMultiplier: 269,
+      trust: "high",
+      videoNum: 881,
+      topCountries: ["US", "PH", "MY", "CA", "ID"],
     },
     {
       topic: "wildlife park visitor information",
@@ -70,24 +84,10 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "Prague nightlife venue information",
-      growthMultiplier: 205,
+      growthMultiplier: 206,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "IT", "ES", "DE"],
-    },
-    {
-      topic: "erewhon thanksgiving",
-      growthMultiplier: 205,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "GB", "SA"],
-    },
-    {
-      topic: "luxury bathrooms and jacuzzi villas",
-      growthMultiplier: 203,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "EC", "GT"],
+      topCountries: ["US", "GB", "IT", "DE", "ES"],
     },
   ],
   methodologyNote:

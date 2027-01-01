@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const mediaAccountsReport: TikTokReport = {
   category: "Media Accounts",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "thegrimlover",
@@ -48,6 +48,14 @@ export const mediaAccountsReport: TikTokReport = {
       topCountries: ["NG", "GH", "ZA", "CA"],
     },
     {
+      topic: "TeamSpirit",
+      subcategory: "Personal Media Accounts",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 856,
+      topCountries: ["RU", "US", "KZ", "BY", "VN"],
+    },
+    {
       topic: "almaficoast",
       subcategory: "Personal Media Accounts",
       growthMultiplier: 2,
@@ -64,6 +72,14 @@ export const mediaAccountsReport: TikTokReport = {
       topCountries: ["DZ", "ZA", "ZW", "EG"],
     },
     {
+      topic: "FinancialAudit",
+      subcategory: "Personal Media Accounts",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 906,
+      topCountries: ["US", "GB", "CA", "AU", "DE"],
+    },
+    {
       topic: "flamepoint",
       subcategory: "Personal Media Accounts",
       growthMultiplier: 2,
@@ -76,24 +92,8 @@ export const mediaAccountsReport: TikTokReport = {
       subcategory: "Personal Media Accounts",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 748,
+      videoNum: 770,
       topCountries: ["CO", "VE", "MX", "DO", "CL"],
-    },
-    {
-      topic: "Heart2Hearts",
-      subcategory: "Personal Media Accounts",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 45786,
-      topCountries: ["ID", "VN", "JP", "MY"],
-    },
-    {
-      topic: "MissAttitude",
-      subcategory: "Personal Media Accounts",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 650,
-      topCountries: ["PK", "TT", "GY", "KE"],
     },
   ],
   methodologyNote:

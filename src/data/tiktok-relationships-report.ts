@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -26,10 +26,18 @@ export const relationshipsReport: TikTokReport = {
     {
       topic: "brother identities and sibling relationships",
       subcategory: "Other Relationship Contents",
-      growthMultiplier: 2877,
+      growthMultiplier: 2876,
       trust: "high",
-      videoNum: 986,
+      videoNum: 1060,
       topCountries: ["US", "GB", "PH", "NP", "ID"],
+    },
+    {
+      topic: "life reflection series parts",
+      subcategory: "Emotional Phrase",
+      growthMultiplier: 1228,
+      trust: "high",
+      videoNum: 364,
+      topCountries: ["MX", "VE", "PE", "CO", "US"],
     },
     {
       topic: "i am not nice",
@@ -40,20 +48,20 @@ export const relationshipsReport: TikTokReport = {
       topCountries: ["ID", "GB", "MY", "SA", "NL"],
     },
     {
-      topic: "alter ego identity and fandom edits",
-      subcategory: "Psychology",
-      growthMultiplier: 313,
-      trust: "high",
-      videoNum: 948,
-      topCountries: ["US", "BR", "ID", "PH", "MX"],
-    },
-    {
       topic: "serialized life reflection stories",
       subcategory: "Emotional Phrase",
       growthMultiplier: 286,
       trust: "high",
-      videoNum: 914,
-      topCountries: ["MX", "VE", "PE", "CO", "GT"],
+      videoNum: 955,
+      topCountries: ["MX", "VE", "PE", "CO", "US"],
+    },
+    {
+      topic: "alter ego identity and fandom edits",
+      subcategory: "Psychology",
+      growthMultiplier: 268,
+      trust: "high",
+      videoNum: 952,
+      topCountries: ["US", "BR", "ID", "MX", "PH"],
     },
     {
       topic: "family conflicts during Thanksgiving gatherings",
@@ -62,6 +70,14 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 364,
       topCountries: ["US", "GB", "CA", "AU", "PH"],
+    },
+    {
+      topic: "Birthday gift ideas for partners and friends",
+      subcategory: "Gifts/Presents",
+      growthMultiplier: 230,
+      trust: "high",
+      videoNum: 748,
+      topCountries: ["US", "GB", "PH", "CA", "DE"],
     },
     {
       topic: "best friend appreciation expressions",
@@ -78,22 +94,6 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ID", "TH"],
-    },
-    {
-      topic: "boyfriend gift ideas and inspiration",
-      subcategory: "Gifts/Presents",
-      growthMultiplier: 54,
-      trust: "high",
-      videoNum: 494,
-      topCountries: ["PH", "US", "NG", "NP", "CA"],
-    },
-    {
-      topic: "always complaining",
-      subcategory: "Psychology",
-      growthMultiplier: 48,
-      trust: "high",
-      videoNum: 603,
-      topCountries: ["SO", "KE", "ET", "US", "ZA"],
     },
   ],
   methodologyNote:

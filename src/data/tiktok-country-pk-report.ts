@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const pkCountryReport: TikTokCountryReport = {
   country: "Pakistan",
   countryCode: "PK",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "trending content creation templates",
@@ -21,7 +21,7 @@ export const pkCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 277,
       trust: "high",
-      videoNum: 3636,
+      videoNum: 3480,
       topCountries: ["PK", "NP", "LK", "BD", "IN"],
     },
     {
@@ -52,13 +52,22 @@ export const pkCountryReport: TikTokCountryReport = {
       topCountries: ["PK", "AE", "SA", "PH"],
     },
     {
+      topic: "yousif vs waheed pk match",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 87,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "NP", "AE", "GB", "SA"],
+    },
+    {
       topic: "video funny video funny video funny video funny video funny video",
       category: "TikTok's Featured Content",
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 85,
       trust: "high",
       videoNum: 881,
-      topCountries: ["PK", "BD", "ID", "NP"],
+      topCountries: ["PK", "BD", "MX", "ID"],
     },
     {
       topic: "capcut edits for viral filter looks",
@@ -95,15 +104,6 @@ export const pkCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "PK", "ID", "NP"],
-    },
-    {
-      topic: "practical shampoo tips for soft hair",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 54,
-      trust: "high",
-      videoNum: 422,
-      topCountries: ["PK", "NP", "BD", "ET"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "soap squishy videos and products",
@@ -27,17 +27,17 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
-      topic: "soaked soap squishy",
-      growthMultiplier: 3057,
-      trust: "high",
-      videoNum: 1130,
-      topCountries: ["US", "GB", "PH", "DE", "CA"],
-    },
-    {
       topic: "crunchy soap squishies and squeezing videos",
       growthMultiplier: 3057,
       trust: "high",
       videoNum: 449,
+      topCountries: ["US", "GB", "DE", "PH", "PL"],
+    },
+    {
+      topic: "soaked soap squishy",
+      growthMultiplier: 3057,
+      trust: "high",
+      videoNum: 1130,
       topCountries: ["US", "GB", "PH", "DE", "CA"],
     },
     {
@@ -46,6 +46,13 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "ID", "MY"],
+    },
+    {
+      topic: "fashion and character doll brands",
+      growthMultiplier: 1098,
+      trust: "high",
+      videoNum: 140,
+      topCountries: ["IR", "MX", "PH", "ID", "BR"],
     },
     {
       topic: "clay cracking slime tutorials",
@@ -73,21 +80,14 @@ export const hobbiesToysSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 559,
       trust: "high",
       videoNum: 759,
-      topCountries: ["US", "PH", "ID", "CA", "AU"],
+      topCountries: ["US", "PH", "ID", "CA", "MY"],
     },
     {
       topic: "Christmas advent calendars and seasonal gifts",
-      growthMultiplier: 541,
+      growthMultiplier: 540,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "GB", "PH", "MX"],
-    },
-    {
-      topic: "character dolls and doll collections",
-      growthMultiplier: 338,
-      trust: "high",
-      videoNum: 449,
-      topCountries: ["US", "ID", "PH", "GB", "MY"],
+      topCountries: ["US", "ID", "GB", "PH", "DE"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ugCountryReport: TikTokCountryReport = {
   country: "Uganda",
   countryCode: "UG",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "creator analytics for viral growth",
@@ -30,7 +30,7 @@ export const ugCountryReport: TikTokCountryReport = {
       subcategory: "Board and Chess/Card Games",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: null,
+      videoNum: 348,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
     {
@@ -66,7 +66,7 @@ export const ugCountryReport: TikTokCountryReport = {
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 1329028,
+      videoNum: 1269674,
       topCountries: ["TR", "ID", "MM", "UG"],
     },
     {
@@ -79,12 +79,21 @@ export const ugCountryReport: TikTokCountryReport = {
       topCountries: ["ZA", "JM", "UG", "GH"],
     },
     {
+      topic: "fyp_viral_tiktok_foryoupageシ_video_",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: 119112,
+      topCountries: ["BD", "ET", "UG", "MM"],
+    },
+    {
       topic: "CapCut Try This Template",
       category: "Science and Technology",
       subcategory: "Software",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 115467,
+      videoNum: 113102,
       topCountries: ["NG", "KE", "UG", "GH"],
     },
     {
@@ -94,15 +103,6 @@ export const ugCountryReport: TikTokCountryReport = {
       growthMultiplier: 5,
       trust: "high",
       videoNum: 300,
-      topCountries: ["NG", "KE", "UG", "GH"],
-    },
-    {
-      topic: "Mobile photo edits that look pro",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 5,
-      trust: "high",
-      videoNum: null,
       topCountries: ["NG", "KE", "UG", "GH"],
     },
   ],

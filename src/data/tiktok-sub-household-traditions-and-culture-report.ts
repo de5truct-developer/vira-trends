@@ -14,16 +14,16 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "Christmas decoration trends and ideas",
       growthMultiplier: 414,
       trust: "high",
-      videoNum: 1327,
+      videoNum: 1371,
       topCountries: ["US", "PH", "MX", "CA", "AU"],
     },
     {
@@ -41,6 +41,13 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "NZ", "PR"],
     },
     {
+      topic: "creative indoor Christmas decoration ideas",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: [],
+    },
+    {
       topic: "nostalgic Christmas decorating inspiration",
       growthMultiplier: 3,
       trust: "high",
@@ -48,17 +55,24 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
+      topic: "American Christmas decorating ideas",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "NG", "AU"],
+    },
+    {
       topic: "Christmas gift and stocking stuffer shopping",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "AU", "PH"],
+      topCountries: ["US", "CA", "AU", "NZ", "PH"],
     },
     {
       topic: "Christmas stocking stuffer gift ideas",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 785,
+      videoNum: 802,
       topCountries: ["US", "CA", "AU", "GB", "NZ"],
     },
     {
@@ -69,25 +83,11 @@ export const householdTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "MX", "PH", "CA"],
     },
     {
-      topic: "funny christmas decorations",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 481,
-      topCountries: ["US", "PH", "AU", "CA"],
-    },
-    {
       topic: "Christmas homeware and festive decorating inspiration",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "MX", "CA", "LK"],
-    },
-    {
-      topic: "whimsical Christmas tree decorating ideas",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "DE", "AU", "CA", "PH"],
     },
   ],
   methodologyNote:

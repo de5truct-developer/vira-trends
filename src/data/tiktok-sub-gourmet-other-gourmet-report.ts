@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "reaction videos to popular songs",
@@ -76,18 +76,18 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "ID", "BR"],
     },
     {
+      topic: "chef profiles and cooking content",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "UG", "ZA", "ZM"],
+    },
+    {
       topic: "james calling out food brand",
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "ZA", "BO", "AE"],
-    },
-    {
-      topic: "scandinavian chocolate toon space drama reel short",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "EG", "MA"],
     },
   ],
   methodologyNote:

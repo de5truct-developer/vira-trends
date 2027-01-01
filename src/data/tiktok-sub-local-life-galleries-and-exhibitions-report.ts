@@ -14,18 +14,11 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
-    {
-      topic: "Corvette museum exhibits and visitor information",
-      growthMultiplier: 617,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "ID", "MX"],
-    },
     {
       topic: "glass architecture and interior installations",
       growthMultiplier: 472,
@@ -55,13 +48,6 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       topCountries: ["US", "PR", "PH", "GU"],
     },
     {
-      topic: "themed museum exhibits and visitor experiences",
-      growthMultiplier: 72,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "PH", "SA", "CA"],
-    },
-    {
       topic: "Museums and cultural attractions to visit",
       growthMultiplier: 71,
       trust: "high",
@@ -73,7 +59,7 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       growthMultiplier: 35,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "AS", "MP", "MN"],
+      topCountries: ["US", "PR", "RU", "MP", "AS"],
     },
     {
       topic: "horror and paranormal museum attractions",
@@ -89,11 +75,25 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       videoNum: null,
       topCountries: ["US", "PH", "GB", "ID", "CA"],
     },
+    {
+      topic: "Museum collections and art exhibitions",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: 180,
+      topCountries: ["MX", "AR", "ID", "CL", "CO"],
+    },
+    {
+      topic: "edinburgh mural hunger games",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "PL", "IE", "DE", "FR"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "Corvette museum exhibits and visitor information",
+    topic: "glass architecture and interior installations",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

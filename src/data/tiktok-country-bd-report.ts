@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const bdCountryReport: TikTokCountryReport = {
   country: "Bangladesh",
   countryCode: "BD",
-  computedAt: "2026-12-22T12:23:25Z",
+  computedAt: "2026-12-31T12:18:50Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2026-12-31",
+  updatedAt: "2027-01-01",
   topics: [
     {
       topic: "capcut edits for viral filter looks",
@@ -48,7 +48,7 @@ export const bdCountryReport: TikTokCountryReport = {
       subcategory: "Dance Tutorial",
       growthMultiplier: 25,
       trust: "high",
-      videoNum: 4772,
+      videoNum: 4650,
       topCountries: ["ID", "PK", "BD", "IQ"],
     },
     {
@@ -57,7 +57,7 @@ export const bdCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 20,
       trust: "high",
-      videoNum: 3636,
+      videoNum: 3480,
       topCountries: ["PK", "NP", "LK", "BD", "IN"],
     },
     {
@@ -68,6 +68,15 @@ export const bdCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["BD", "PK", "IQ", "EG", "SA"],
+    },
+    {
+      topic: "2014 prime player",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: 253,
+      topCountries: ["BD", "SO", "ZA", "MY"],
     },
     {
       topic: "TIG welding methods and equipment",
@@ -93,16 +102,7 @@ export const bdCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 10,
       trust: "high",
-      videoNum: 631,
-      topCountries: ["KR", "ZA", "PK", "DE", "BD"],
-    },
-    {
-      topic: "fitness goals with body positivity",
-      category: "Sports",
-      subcategory: "Fitness",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 578,
+      videoNum: 681,
       topCountries: ["KR", "ZA", "PK", "DE", "BD"],
     },
   ],
