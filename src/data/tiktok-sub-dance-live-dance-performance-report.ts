@@ -14,10 +14,10 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "pop-up live music performances",
@@ -86,7 +86,7 @@ export const danceLiveDancePerformanceSubReport: TikTokSubcategoryReport = {
       topic: "babymonster summer performance vibe",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 802,
+      videoNum: 838,
       topCountries: ["ID", "TH", "VN", "MY"],
     },
   ],

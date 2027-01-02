@@ -14,10 +14,10 @@ export const householdInternetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "cute illustrated profile picture ideas",
@@ -46,6 +46,13 @@ export const householdInternetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "GB", "BD", "MM"],
+    },
+    {
+      topic: "Amazon Christmas gift and stocking ideas",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "MX", "JM", "HN"],
     },
     {
       topic: "creator home tour videos",

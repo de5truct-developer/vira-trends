@@ -14,10 +14,10 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "TikTok banner setup tutorials",
@@ -83,11 +83,11 @@ export const scienceTechnologySoftwareSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AR", "MX", "ID", "PH"],
     },
     {
-      topic: "where to watch shows and films",
-      growthMultiplier: 2450,
+      topic: "CapCut template usage and photo edits",
+      growthMultiplier: 2695,
       trust: "high",
-      videoNum: 599,
-      topCountries: ["US", "MX", "ES", "VE"],
+      videoNum: 802,
+      topCountries: ["US", "KE", "UG", "ZA", "NG"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const keCountryReport: TikTokCountryReport = {
   country: "Kenya",
   countryCode: "KE",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "imara mall christmas decorations",
@@ -67,7 +67,7 @@ export const keCountryReport: TikTokCountryReport = {
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "FR", "KE"],
+      topCountries: ["FR", "MX", "ZA", "DE"],
     },
     {
       topic: "football photo-to-video concept",
@@ -85,7 +85,7 @@ export const keCountryReport: TikTokCountryReport = {
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "FR", "US", "KE"],
+      topCountries: ["FR", "MX", "ZA", "DE"],
     },
     {
       topic: "continue to part 3 of the story reviews",

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const productionAndManufacturingReport: TikTokReport = {
   category: "Production and Manufacturing",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "worst termite inspection",
@@ -60,7 +60,7 @@ export const productionAndManufacturingReport: TikTokReport = {
       subcategory: "Agriculture",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 8072,
+      videoNum: 8101,
       topCountries: ["PH", "ZA", "MY", "US", "NG"],
     },
     {
@@ -80,20 +80,20 @@ export const productionAndManufacturingReport: TikTokReport = {
       topCountries: ["US", "NG", "ZA", "PH", "JM"],
     },
     {
-      topic: "stockfish",
-      subcategory: "Fishing Industry",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 8408,
-      topCountries: ["VN", "PH", "ID", "BR", "GB"],
-    },
-    {
       topic: "Packaging ideas for growing brands",
       subcategory: "Production and Manufacturing - Others",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 397,
       topCountries: ["US", "ID", "BR", "VN"],
+    },
+    {
+      topic: "stockfish",
+      subcategory: "Fishing Industry",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 8408,
+      topCountries: ["PH", "ID", "VN", "BR", "GB"],
     },
   ],
   methodologyNote:

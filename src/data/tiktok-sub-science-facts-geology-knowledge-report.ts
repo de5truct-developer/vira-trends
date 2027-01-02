@@ -14,10 +14,10 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "aerated water swimming tests",
@@ -35,7 +35,7 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "imágenes reales de olas gigantes",
-      growthMultiplier: 133,
+      growthMultiplier: 116,
       trust: "high",
       videoNum: 607,
       topCountries: ["US", "PH", "CA", "AU", "ZA"],
@@ -70,10 +70,10 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "pacific ocean at night",
-      growthMultiplier: 15,
+      growthMultiplier: 14,
       trust: "high",
       videoNum: 696,
-      topCountries: ["PL", "DE", "PH", "FR", "RO"],
+      topCountries: ["PL", "DE", "IT", "FR", "PH"],
     },
     {
       topic: "breast-down poultry roasting techniques",
@@ -87,7 +87,7 @@ export const scienceFactsGeologyKnowledgeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 10,
       trust: "high",
       videoNum: 100,
-      topCountries: ["PH", "AU", "CA", "MY", "SA"],
+      topCountries: ["PH", "AU", "CA", "MY", "SG"],
     },
   ],
   methodologyNote:

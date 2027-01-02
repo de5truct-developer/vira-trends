@@ -14,17 +14,17 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "education connections",
       growthMultiplier: 2377,
       trust: "high",
       videoNum: 574,
-      topCountries: ["US", "CA", "PR", "AU", "PH"],
+      topCountries: ["US", "CA", "PH", "AU", "BR"],
     },
     {
       topic: "education career and job guidance",
@@ -39,6 +39,13 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "NG", "GU"],
+    },
+    {
+      topic: "study motiviation",
+      growthMultiplier: 248,
+      trust: "high",
+      videoNum: 1005,
+      topCountries: ["US", "SG", "EG", "MN", "AU"],
     },
     {
       topic: "YouTube video discovery and viewing",
@@ -69,31 +76,24 @@ export const educationEducationOthersSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "CA", "MX", "MN", "IE"],
     },
     {
+      topic: "building a tiny language model",
+      growthMultiplier: 40,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "NP", "BD", "ET"],
+    },
+    {
       topic: "strong study motivation content",
       growthMultiplier: 36,
       trust: "high",
       videoNum: null,
       topCountries: ["IQ", "EG", "DZ", "SA"],
     },
-    {
-      topic: "TV series episode watch order",
-      growthMultiplier: 31,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ZA", "KE", "NG", "PH"],
-    },
-    {
-      topic: "At-home abdominal training routines",
-      growthMultiplier: 27,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["EG", "SA", "LY", "AE"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "education connections",
-    audience: "unspecified audience, United States of America (dominant segment, snapshot at collection date)",
+    audience: "not enough audience data for this topic",
   },
 };

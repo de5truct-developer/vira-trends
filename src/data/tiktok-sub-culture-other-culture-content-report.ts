@@ -14,17 +14,17 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "home and personal fragrance application methods",
       growthMultiplier: 17,
       trust: "high",
-      videoNum: 1041,
-      topCountries: ["GB", "CA", "AU", "PH", "ZA"],
+      videoNum: null,
+      topCountries: ["GB", "CA", "AU", "PH", "NZ"],
     },
     {
       topic: "يبجي الولد وشكاك ذيالي",
@@ -55,11 +55,18 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "ID", "ZA", "CA"],
     },
     {
+      topic: "recognizing spiritual eye abilities and influences",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "ZA", "AU"],
+    },
+    {
       topic: "can santa see in the dark",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 354,
-      topCountries: ["US", "CA", "GB", "AU", "DE"],
+      topCountries: ["US", "GB", "CA", "DE", "AU"],
     },
     {
       topic: "stories of supernatural encounters",
@@ -81,13 +88,6 @@ export const cultureOtherCultureContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 904,
       topCountries: ["SA", "IQ", "YE", "EG", "KW"],
-    },
-    {
-      topic: "poetry about loyalty and faithfulness",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 471,
-      topCountries: ["YE", "SA", "IQ", "EG"],
     },
   ],
   methodologyNote:

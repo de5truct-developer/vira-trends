@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const saCountryReport: TikTokCountryReport = {
   country: "Saudi Arabia",
   countryCode: "SA",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "chairs used by Chinese livestreamers",
@@ -22,7 +22,7 @@ export const saCountryReport: TikTokCountryReport = {
       growthMultiplier: 130,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "AU", "SA"],
+      topCountries: ["PH", "US", "CA", "AU", "ZA"],
     },
     {
       topic: "TheSubstitute",
@@ -31,7 +31,16 @@ export const saCountryReport: TikTokCountryReport = {
       growthMultiplier: 84,
       trust: "high",
       videoNum: 848,
-      topCountries: ["ID", "MY", "VN", "SA", "PH"],
+      topCountries: ["ID", "VN", "MY", "SA", "PH"],
+    },
+    {
+      topic: "two under one roof",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 67,
+      trust: "high",
+      videoNum: 192,
+      topCountries: ["ID", "SA", "PH", "VN", "EG"],
     },
     {
       topic: "swords weapons and blade designs",
@@ -50,6 +59,15 @@ export const saCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["SA", "KW", "AE", "IQ"],
+    },
+    {
+      topic: "travel journeys and trip inspiration",
+      category: "Tourism",
+      subcategory: "Administrative Division",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "EG", "IQ", "DZ"],
     },
     {
       topic: "cities in saudi arabia",
@@ -87,29 +105,11 @@ export const saCountryReport: TikTokCountryReport = {
       videoNum: 308,
       topCountries: ["US", "PH", "GB", "CA", "ZA"],
     },
-    {
-      topic: "us couple videos",
-      category: "Relationship and Psychology",
-      subcategory: "Relationship Knowledge",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: 1109,
-      topCountries: ["SA", "IQ", "PK", "MX", "BR"],
-    },
-    {
-      topic: "JAX District Riyadh visitor information",
-      category: "Local Life",
-      subcategory: "Shopping",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["SA", "KW", "AE", "IQ"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "chairs used by Chinese livestreamers",
-    audience: "male 18-24, Canada (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

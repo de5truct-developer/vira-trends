@@ -14,10 +14,10 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -28,7 +28,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "jasons voice actor",
-      growthMultiplier: 1670,
+      growthMultiplier: 1697,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
@@ -38,7 +38,7 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 903,
       trust: "high",
       videoNum: 678,
-      topCountries: ["US", "BR", "GB", "PH", "MX"],
+      topCountries: ["US", "BR", "GB", "PH", "ID"],
     },
     {
       topic: "nona hunger games",
@@ -72,22 +72,22 @@ export const entertainmentFilmsAndTvsSubReport: TikTokSubcategoryReport = {
       topic: "woodbine hunger games",
       growthMultiplier: 106,
       trust: "high",
-      videoNum: 1295,
-      topCountries: ["US", "BR", "GB", "DE", "CA"],
+      videoNum: 1337,
+      topCountries: ["US", "BR", "GB", "DE", "PH"],
+    },
+    {
+      topic: "TheMelodyOfLove",
+      growthMultiplier: 59,
+      trust: "high",
+      videoNum: 760,
+      topCountries: ["ID", "TH", "MY", "PH", "MM"],
     },
     {
       topic: "TheSubstitute",
       growthMultiplier: 53,
       trust: "high",
       videoNum: 848,
-      topCountries: ["ID", "MY", "VN", "SA", "PH"],
-    },
-    {
-      topic: "The body ",
-      growthMultiplier: 39,
-      trust: "high",
-      videoNum: 1182,
-      topCountries: ["US", "GB", "DE", "FR", "CA"],
+      topCountries: ["ID", "VN", "MY", "SA", "PH"],
     },
   ],
   methodologyNote:

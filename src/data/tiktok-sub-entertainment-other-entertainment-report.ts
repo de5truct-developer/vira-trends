@@ -14,10 +14,10 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "nfr2026",
@@ -55,6 +55,13 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "PH", "GB", "CA", "AU"],
     },
     {
+      topic: "mini groups to audition",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 810,
+      topCountries: ["US", "PH", "MY", "CA", "AU"],
+    },
+    {
       topic: "entertainmentnews",
       growthMultiplier: 1,
       trust: "high",
@@ -76,18 +83,11 @@ export const entertainmentOtherEntertainmentSubReport: TikTokSubcategoryReport =
       topCountries: ["ID", "MY", "VN", "PH", "KH"],
     },
     {
-      topic: "magic repo man revenge",
-      growthMultiplier: 0,
+      topic: "2017 intro",
+      growthMultiplier: 1,
       trust: "high",
-      videoNum: 1106,
-      topCountries: ["US", "PH", "ID", "MY", "BR"],
-    },
-    {
-      topic: "YG Entertainment salary and pay",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "MY", "ID", "SG", "NP"],
+      videoNum: 533,
+      topCountries: ["PH", "ID", "BR", "MY", "VN"],
     },
   ],
   methodologyNote:

@@ -14,14 +14,14 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "sports themed advertisement clips",
-      growthMultiplier: 108,
+      growthMultiplier: 275,
       trust: "high",
       videoNum: 553,
       topCountries: ["US", "CA", "AU", "NZ", "ZA"],
@@ -37,7 +37,7 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       topic: "Christmas gift ideas for running enthusiasts",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: null,
+      videoNum: 237,
       topCountries: ["US", "KH", "PR", "PH", "ZA"],
     },
     {
@@ -52,7 +52,7 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 5,
       trust: "high",
       videoNum: 292,
-      topCountries: ["AU", "CA", "PH", "ES", "GB"],
+      topCountries: ["US", "PR", "KH", "CA", "PH"],
     },
     {
       topic: "Aksi pukulan viral bernilai ratusan juta",
@@ -66,14 +66,21 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: 229,
-      topCountries: ["US", "PR", "AU", "CA", "PH"],
+      topCountries: ["US", "PR", "KH", "CA", "ZA"],
+    },
+    {
+      topic: "motivation for athletes in a slump",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ZA", "NG", "KE", "AU"],
     },
     {
       topic: "What I pack for a long game day",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "IT", "FR"],
+      topCountries: ["US", "PH", "GB", "FR", "IT"],
     },
     {
       topic: "The Crew 2024 content",
@@ -82,18 +89,11 @@ export const sportsSportsOthersSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["MM", "IQ", "ID", "BD"],
     },
-    {
-      topic: "Marlon gym videos and appearances",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 152,
-      topCountries: ["US", "ID", "GB", "PH", "BR"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "sports themed advertisement clips",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

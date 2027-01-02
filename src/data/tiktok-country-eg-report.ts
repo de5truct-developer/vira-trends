@@ -10,16 +10,25 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const egCountryReport: TikTokCountryReport = {
   country: "Egypt",
   countryCode: "EG",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "two under one roof",
+      category: "Household",
+      subcategory: "House Decoration",
+      growthMultiplier: 112,
+      trust: "high",
+      videoNum: 192,
+      topCountries: ["ID", "SA", "PH", "VN", "EG"],
+    },
     {
       topic: "learning techniques using simplified explanations",
       category: "Education",
       subcategory: "Education - Others",
-      growthMultiplier: 66,
+      growthMultiplier: 62,
       trust: "high",
       videoNum: null,
       topCountries: ["VN", "IQ", "EG", "SA"],
@@ -96,20 +105,11 @@ export const egCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["US", "EG", "VN", "SA", "IQ"],
     },
-    {
-      topic: "iOS update releases, features, and installation",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: 1025,
-      topCountries: ["SA", "PK", "EG", "PH", "IQ"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "learning techniques using simplified explanations",
-    audience: "unknown 25-34, Iraq (dominant segment, snapshot at collection date)",
+    topic: "two under one roof",
+    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

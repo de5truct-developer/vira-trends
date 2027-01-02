@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const thCountryReport: TikTokCountryReport = {
   country: "Thailand",
   countryCode: "TH",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-30",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Windows System32 path formatting",
@@ -41,6 +41,15 @@ export const thCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["UA", "RU", "US", "TH", "PH"],
+    },
+    {
+      topic: "energetic walking audio trends",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 42,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["TH", "LA", "EG", "ID"],
     },
     {
       topic: "animal and internet meme content",
@@ -76,7 +85,16 @@ export const thCountryReport: TikTokCountryReport = {
       growthMultiplier: 24,
       trust: "high",
       videoNum: 1165,
-      topCountries: ["VN", "ID", "TH", "KH", "BR"],
+      topCountries: ["VN", "ID", "TH", "KH", "MM"],
+    },
+    {
+      topic: "TheMelodyOfLove",
+      category: "Entertainment",
+      subcategory: "Films and TVs",
+      growthMultiplier: 21,
+      trust: "high",
+      videoNum: 760,
+      topCountries: ["ID", "TH", "MY", "PH", "MM"],
     },
     {
       topic: "frightening experiences at music festivals",
@@ -86,24 +104,6 @@ export const thCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["TH", "LA", "EG", "KR"],
-    },
-    {
-      topic: "K-Pop Random Dance Challenge",
-      category: "Dance",
-      subcategory: "Uncategorized",
-      growthMultiplier: 16,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["TH", "ID", "PH", "BR"],
-    },
-    {
-      topic: "TheMelodyOfLove",
-      category: "Entertainment",
-      subcategory: "Films and TVs",
-      growthMultiplier: 15,
-      trust: "high",
-      videoNum: 760,
-      topCountries: ["ID", "TH", "MY", "PH", "MM"],
     },
   ],
   methodologyNote:

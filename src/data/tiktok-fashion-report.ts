@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fashionReport: TikTokReport = {
   category: "Fashion",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "beginner friendly everyday hairstyling tutorials",
@@ -32,12 +32,12 @@ export const fashionReport: TikTokReport = {
       topCountries: ["US", "PH", "GB", "CA", "DE"],
     },
     {
-      topic: "jacket and outerwear brands",
+      topic: "the north face ad tent",
       subcategory: "Fashion Products",
-      growthMultiplier: 5972,
+      growthMultiplier: 5321,
       trust: "high",
-      videoNum: 910,
-      topCountries: ["GB", "IT", "PL", "US", "NL"],
+      videoNum: 413,
+      topCountries: ["US", "CA", "PH", "AU", "GB"],
     },
     {
       topic: "women\\'s hats and caps styles",
@@ -72,6 +72,14 @@ export const fashionReport: TikTokReport = {
       topCountries: ["VN", "JP", "KR", "TW", "MY"],
     },
     {
+      topic: "choosing haircuts that suit individual features",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 3075,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DE", "PH", "GB", "PL"],
+    },
+    {
       topic: "fashion sneaker brands and styles",
       subcategory: "Fashion Products",
       growthMultiplier: 2813,
@@ -82,18 +90,10 @@ export const fashionReport: TikTokReport = {
     {
       topic: "jeans styles brands and fits",
       subcategory: "Fashion Products",
-      growthMultiplier: 2734,
+      growthMultiplier: 2735,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "ZA", "PH"],
-    },
-    {
-      topic: "flared jeans styles and outfit ideas",
-      subcategory: "Fashion Tutorials",
-      growthMultiplier: 2727,
-      trust: "high",
-      videoNum: 100,
-      topCountries: ["DE", "PH", "US", "IT", "ES"],
+      topCountries: ["US", "ID", "MX", "GB", "PH"],
     },
   ],
   methodologyNote:

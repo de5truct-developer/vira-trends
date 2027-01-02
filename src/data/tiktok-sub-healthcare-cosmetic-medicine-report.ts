@@ -14,10 +14,10 @@ export const healthcareCosmeticMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "chess streamer laser eyes reaction memes",
@@ -41,11 +41,18 @@ export const healthcareCosmeticMedicineSubReport: TikTokSubcategoryReport = {
       topCountries: ["BR", "ID", "MX", "VN", "DZ"],
     },
     {
+      topic: "My post-op recovery routine",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 184,
+      topCountries: ["BD", "MM", "BR", "ID"],
+    },
+    {
       topic: "chin tucks",
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1020,
-      topCountries: ["TR", "US", "GB", "VN", "DE"],
+      topCountries: ["US", "TR", "GB", "VN", "DE"],
     },
     {
       topic: "julie chrisley facelift",

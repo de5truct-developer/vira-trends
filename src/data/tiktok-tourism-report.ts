@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const tourismReport: TikTokReport = {
   category: "Tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-31",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "climbing on steep alpine terrain",
@@ -24,6 +24,14 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "PH", "GB", "MY", "ID"],
     },
     {
+      topic: "family-friendly beach resort stays",
+      subcategory: "Tourism Service",
+      growthMultiplier: 3882,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "SG"],
+    },
+    {
       topic: "Chicago parks and visitor attractions",
       subcategory: "Tourism Sites",
       growthMultiplier: 3106,
@@ -32,12 +40,12 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "CA", "MX", "NG"],
     },
     {
-      topic: "family-friendly beach resort stays",
+      topic: "family-friendly beach resort accommodations",
       subcategory: "Tourism Service",
-      growthMultiplier: 2725,
+      growthMultiplier: 2825,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MY", "SA"],
+      topCountries: ["US", "TH", "AU", "ZA", "SG"],
     },
     {
       topic: "selena resort hotel video",
@@ -46,14 +54,6 @@ export const tourismReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "NZ", "MX", "PH"],
-    },
-    {
-      topic: "family-friendly beach resort accommodations",
-      subcategory: "Tourism Service",
-      growthMultiplier: 1913,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TH", "PR", "AU", "GU"],
     },
     {
       topic: "notable bridges around the world",
@@ -88,12 +88,12 @@ export const tourismReport: TikTokReport = {
       topCountries: ["US", "MX"],
     },
     {
-      topic: "hotel listings and accommodation reviews",
+      topic: "Mont Saint-Michel room accommodations",
       subcategory: "Tourism Service",
-      growthMultiplier: 1203,
+      growthMultiplier: 1397,
       trust: "high",
-      videoNum: 518,
-      topCountries: ["US", "ID", "BR", "IL"],
+      videoNum: null,
+      topCountries: ["US", "ID", "SA", "CA", "AE"],
     },
   ],
   methodologyNote:

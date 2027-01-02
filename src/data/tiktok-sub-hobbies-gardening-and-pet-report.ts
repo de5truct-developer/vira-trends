@@ -14,10 +14,10 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "fish and aquatic species identification",
@@ -37,7 +37,7 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       topic: "singing chihuahua",
       growthMultiplier: 675,
       trust: "high",
-      videoNum: 548,
+      videoNum: 647,
       topCountries: ["US", "GB", "ZA", "CA", "PH"],
     },
     {
@@ -46,13 +46,6 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "GU", "VI"],
-    },
-    {
-      topic: "Feline vocalizations for drawing cats closer",
-      growthMultiplier: 613,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA"],
     },
     {
       topic: "Puma Speedcat styles and shopping",
@@ -79,15 +72,22 @@ export const hobbiesGardeningAndPetSubReport: TikTokSubcategoryReport = {
       topic: "aquarium setups and aquatic displays",
       growthMultiplier: 395,
       trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "PH", "MY", "GB", "US"],
+      videoNum: 188,
+      topCountries: ["ID", "PH", "MY", "US", "GB"],
     },
     {
       topic: "Puma Speedcat styles and variants",
       growthMultiplier: 198,
       trust: "high",
       videoNum: null,
-      topCountries: ["ZA", "ID", "US", "PH"],
+      topCountries: ["ID", "US", "PH", "ZA"],
+    },
+    {
+      topic: "Puma Speedcat shoe models and prices",
+      growthMultiplier: 184,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "US", "PH", "ZA"],
     },
   ],
   methodologyNote:

@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const pkCountryReport: TikTokCountryReport = {
   country: "Pakistan",
   countryCode: "PK",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "Vertu phone models and reviews",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 344,
+      trust: "high",
+      videoNum: 875,
+      topCountries: ["ID", "MY", "US", "PK", "GB"],
+    },
     {
       topic: "trending content creation templates",
       category: "Science and Technology",
@@ -85,7 +94,7 @@ export const pkCountryReport: TikTokCountryReport = {
       growthMultiplier: 67,
       trust: "high",
       videoNum: 241,
-      topCountries: ["UG", "PK", "NG", "NP", "ID"],
+      topCountries: ["PK", "UG", "NG", "NP", "ID"],
     },
     {
       topic: "chess insights content creation trends",
@@ -96,20 +105,11 @@ export const pkCountryReport: TikTokCountryReport = {
       videoNum: 346,
       topCountries: ["PK", "NP", "ET", "UG", "SA"],
     },
-    {
-      topic: "extra large sofa bed designs",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 57,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "PK", "ID", "NP"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "trending content creation templates",
-    audience: "male 25-34, Pakistan (dominant segment, snapshot at collection date)",
+    topic: "Vertu phone models and reviews",
+    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

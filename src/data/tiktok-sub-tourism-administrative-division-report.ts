@@ -14,10 +14,10 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Chicago parks and nearby attractions",
@@ -55,18 +55,18 @@ export const tourismAdministrativeDivisionSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "FR", "DE", "PH", "BE"],
     },
     {
-      topic: "world travel inspiration and planning",
-      growthMultiplier: 510,
-      trust: "high",
-      videoNum: 284,
-      topCountries: ["ID", "PH", "GB", "DE", "NL"],
-    },
-    {
       topic: "Lapland travel and tourism",
       growthMultiplier: 451,
       trust: "high",
       videoNum: 1285,
       topCountries: ["US", "GB", "AU", "NL", "DE"],
+    },
+    {
+      topic: "world travel inspiration and planning",
+      growthMultiplier: 392,
+      trust: "high",
+      videoNum: 284,
+      topCountries: ["ID", "PH", "GB", "DE", "NL"],
     },
     {
       topic: "Bogor local food and snacks",

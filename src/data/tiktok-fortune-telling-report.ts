@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const fortuneTellingReport: TikTokReport = {
   category: "Fortune telling",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "ColorOfTheYear2027",
@@ -61,7 +61,7 @@ export const fortuneTellingReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 27158,
-      topCountries: ["US", "TZ", "ID", "MX"],
+      topCountries: ["TZ", "ID", "MX", "PH"],
     },
     {
       topic: "VirgoZodiac",

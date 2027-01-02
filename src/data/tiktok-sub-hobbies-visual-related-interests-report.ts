@@ -14,17 +14,17 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Canon compact camera models and sample photos",
-      growthMultiplier: 971,
+      growthMultiplier: 990,
       trust: "high",
       videoNum: 140,
-      topCountries: ["PH", "ID", "GB", "US", "MY"],
+      topCountries: ["PH", "ID", "GB", "MY", "US"],
     },
     {
       topic: "digital cameras and retro photography apps",
@@ -45,7 +45,7 @@ export const hobbiesVisualRelatedInterestsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 131,
       trust: "high",
       videoNum: 365,
-      topCountries: ["PH", "ID", "VN", "MY", "GB"],
+      topCountries: ["PH", "ID", "VN", "GB", "MY"],
     },
     {
       topic: "animated photo effects and creation",

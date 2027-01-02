@@ -14,10 +14,10 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "my creepypasta",
@@ -52,7 +52,7 @@ export const acgnFictionWebArticlesLightNovelsSubReport: TikTokSubcategoryReport
       growthMultiplier: 1,
       trust: "high",
       videoNum: 636,
-      topCountries: ["GB", "DE", "SE", "IE", "NL"],
+      topCountries: ["GB", "DE", "IE", "SE", "NL"],
     },
     {
       topic: "mafia romance drama episode lists and reviews",

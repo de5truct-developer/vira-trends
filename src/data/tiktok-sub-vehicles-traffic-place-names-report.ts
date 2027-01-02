@@ -14,10 +14,10 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Norse Atlantic airline information",
@@ -39,6 +39,20 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "PE", "VE"],
+    },
+    {
+      topic: "No Straight Roads fan characters",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "AU", "CA"],
+    },
+    {
+      topic: "classic psychedelic rock music",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "CA", "AU", "MX", "BR"],
     },
     {
       topic: "Indonesian smoked beef restaurant locations",
@@ -74,20 +88,6 @@ export const vehiclesTrafficPlaceNamesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PH", "GB", "AU"],
-    },
-    {
-      topic: "TrafficStop",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 292,
-      topCountries: ["US", "CA", "SA", "VN", "MX"],
-    },
-    {
-      topic: "global airlines",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 823,
-      topCountries: ["GB", "US", "DE", "PH", "ID"],
     },
   ],
   methodologyNote:

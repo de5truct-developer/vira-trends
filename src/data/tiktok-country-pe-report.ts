@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const peCountryReport: TikTokCountryReport = {
   country: "Peru",
   countryCode: "PE",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
-    {
-      topic: "monogram wallet and handbag styles",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 64,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PE", "MX", "ES", "CO"],
-    },
     {
       topic: "real estate content in Spanish",
       category: "Household",
@@ -31,16 +22,16 @@ export const peCountryReport: TikTokCountryReport = {
       growthMultiplier: 59,
       trust: "high",
       videoNum: null,
-      topCountries: ["VE", "PE", "MX", "CO", "ES"],
+      topCountries: ["VE", "PE", "MX", "ES", "CO"],
     },
     {
       topic: "my man type",
       category: "Relationship and Psychology",
       subcategory: "Relationship Knowledge",
-      growthMultiplier: 52,
+      growthMultiplier: 59,
       trust: "high",
       videoNum: 1060,
-      topCountries: ["MX", "PE", "AR", "BR", "CO"],
+      topCountries: ["MX", "BR", "PE", "AR", "CO"],
     },
     {
       topic: "bachata dance learning and practice",
@@ -49,7 +40,16 @@ export const peCountryReport: TikTokCountryReport = {
       growthMultiplier: 41,
       trust: "high",
       videoNum: null,
-      topCountries: ["CO", "PE", "MX", "HN", "GT"],
+      topCountries: ["CO", "PE", "HN", "GT", "MX"],
+    },
+    {
+      topic: "pink toned hair color inspiration",
+      category: "Gourmet",
+      subcategory: "Food FMCG",
+      growthMultiplier: 40,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
     },
     {
       topic: "Christmas season phrases and captions",
@@ -109,7 +109,7 @@ export const peCountryReport: TikTokCountryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "monogram wallet and handbag styles",
-    audience: "female 18-24, Peru (dominant segment, snapshot at collection date)",
+    topic: "real estate content in Spanish",
+    audience: "unknown 35+, Venezuela (dominant segment, snapshot at collection date)",
   },
 };

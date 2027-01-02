@@ -14,10 +14,10 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Barbie cosplay and costume ideas",
@@ -25,6 +25,13 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 785,
       topCountries: ["PH", "ID", "MX", "BR"],
+    },
+    {
+      topic: "anime cosplay costume ideas",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "PH", "TH"],
     },
     {
       topic: "cosplay characters",
@@ -67,13 +74,6 @@ export const acgnAcgnPeripheralsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "MY", "PH", "MX"],
-    },
-    {
-      topic: "anime cosplay costume ideas",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TH", "ID", "PH"],
     },
     {
       topic: "Cosplay tiktok",

@@ -14,17 +14,17 @@ export const educationEducationSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "back to school routines and hauls",
       growthMultiplier: 500,
       trust: "high",
       videoNum: null,
-      topCountries: ["NG", "UG", "GH", "KE"],
+      topCountries: ["UG", "NG", "GH", "KE"],
     },
     {
       topic: "clothing styles and textile differences",

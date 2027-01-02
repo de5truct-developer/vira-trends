@@ -14,10 +14,10 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Celebrity nightgown fashion",
@@ -48,10 +48,17 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "DE", "ES", "SE"],
     },
     {
+      topic: "audrey hepburn lashes",
+      growthMultiplier: 172,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "ES", "CO", "AR", "CL"],
+    },
+    {
       topic: "2026 fashion and media trends",
       growthMultiplier: 162,
       trust: "high",
-      videoNum: 610,
+      videoNum: 780,
       topCountries: ["VN", "TR", "BR", "US"],
     },
     {
@@ -76,18 +83,11 @@ export const fashionFashionNewsSubReport: TikTokSubcategoryReport = {
       topCountries: ["MM", "PH", "VN", "TH", "KH"],
     },
     {
-      topic: "2020 jamie grey jumpsuit",
-      growthMultiplier: 32,
+      topic: "rockstar and glam rock outfit inspiration",
+      growthMultiplier: 45,
       trust: "high",
-      videoNum: 1012,
-      topCountries: ["US", "GB", "CA", "AU", "NZ"],
-    },
-    {
-      topic: "women's fashion trends and clothing styles",
-      growthMultiplier: 27,
-      trust: "high",
-      videoNum: 445,
-      topCountries: ["US", "GB", "CA", "PH", "PL"],
+      videoNum: null,
+      topCountries: ["US", "GB", "DE", "CA", "IT"],
     },
   ],
   methodologyNote:

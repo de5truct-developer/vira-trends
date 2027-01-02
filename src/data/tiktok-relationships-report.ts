@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const relationshipsReport: TikTokReport = {
   category: "Relationship and Psychology",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "husband and wife part 1 and 2",
@@ -28,7 +28,7 @@ export const relationshipsReport: TikTokReport = {
       subcategory: "Other Relationship Contents",
       growthMultiplier: 2876,
       trust: "high",
-      videoNum: 1060,
+      videoNum: 1051,
       topCountries: ["US", "GB", "PH", "NP", "ID"],
     },
     {
@@ -40,12 +40,20 @@ export const relationshipsReport: TikTokReport = {
       topCountries: ["MX", "VE", "PE", "CO", "US"],
     },
     {
+      topic: "fictional character archetypes and lists",
+      subcategory: "Psychology",
+      growthMultiplier: 499,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "DE", "PL", "FR", "BR"],
+    },
+    {
       topic: "i am not nice",
       subcategory: "Emotional Phrase",
       growthMultiplier: 434,
       trust: "high",
       videoNum: 662,
-      topCountries: ["ID", "GB", "MY", "SA", "NL"],
+      topCountries: ["ID", "GB", "MY", "SA", "VN"],
     },
     {
       topic: "serialized life reflection stories",
@@ -76,7 +84,7 @@ export const relationshipsReport: TikTokReport = {
       subcategory: "Gifts/Presents",
       growthMultiplier: 230,
       trust: "high",
-      videoNum: 748,
+      videoNum: 751,
       topCountries: ["US", "GB", "PH", "CA", "DE"],
     },
     {
@@ -86,14 +94,6 @@ export const relationshipsReport: TikTokReport = {
       trust: "high",
       videoNum: 348,
       topCountries: ["MX", "PE", "CO", "AR", "EC"],
-    },
-    {
-      topic: "gift exchange ideas for gatherings",
-      subcategory: "Gifts/Presents",
-      growthMultiplier: 56,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ID", "TH"],
     },
   ],
   methodologyNote:

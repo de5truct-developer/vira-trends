@@ -14,10 +14,10 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "school excursion packing checklists",
@@ -30,7 +30,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topic: "Scout activity and chant ideas",
       growthMultiplier: 31,
       trust: "high",
-      videoNum: 463,
+      videoNum: 389,
       topCountries: ["PH", "FR", "ID", "MY", "TR"],
     },
     {
@@ -58,7 +58,7 @@ export const educationOffCampusTrainingSubReport: TikTokSubcategoryReport = {
       topic: "study trip packing essentials",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 565,
+      videoNum: 550,
       topCountries: ["JP", "ID", "KH", "MY"],
     },
     {

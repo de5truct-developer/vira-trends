@@ -14,10 +14,10 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "AI tools and interactions in job interviews",
@@ -86,7 +86,7 @@ export const workplaceWorkplaceSkillsSubReport: TikTokSubcategoryReport = {
       topic: "presentation slide editing tutorials",
       growthMultiplier: 43,
       trust: "high",
-      videoNum: 908,
+      videoNum: 906,
       topCountries: ["ID", "PH", "MY", "VN", "US"],
     },
   ],

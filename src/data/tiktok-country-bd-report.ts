@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const bdCountryReport: TikTokCountryReport = {
   country: "Bangladesh",
   countryCode: "BD",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "capcut edits for viral filter looks",
@@ -25,12 +25,30 @@ export const bdCountryReport: TikTokCountryReport = {
       topCountries: ["ID", "PH", "BD", "PK", "MY"],
     },
     {
+      topic: "Armenia country information",
+      category: "Tourism",
+      subcategory: "Administrative Division",
+      growthMultiplier: 46,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "BD", "NP", "AE", "QA"],
+    },
+    {
+      topic: "my names signature",
+      category: "Personal Interests and Hobbies",
+      subcategory: "Art related Interests",
+      growthMultiplier: 30,
+      trust: "high",
+      videoNum: 446,
+      topCountries: ["PK", "NP", "BD", "AE"],
+    },
+    {
       topic: "content creator growth and content ideas 2026",
       category: "Science and Technology",
       subcategory: "Internet",
       growthMultiplier: 29,
       trust: "high",
-      videoNum: null,
+      videoNum: 1017,
       topCountries: ["ID", "PK", "PH", "BD", "NP"],
     },
     {
@@ -48,7 +66,7 @@ export const bdCountryReport: TikTokCountryReport = {
       subcategory: "Dance Tutorial",
       growthMultiplier: 25,
       trust: "high",
-      videoNum: 4650,
+      videoNum: 4645,
       topCountries: ["ID", "PK", "BD", "IQ"],
     },
     {
@@ -87,29 +105,11 @@ export const bdCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["US", "BD", "PH", "ID"],
     },
-    {
-      topic: "5KChallenge",
-      category: "Sports",
-      subcategory: "Fitness",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 40356,
-      topCountries: ["ET", "NG", "BD", "ZA"],
-    },
-    {
-      topic: "how apps turn content into sales",
-      category: "Science and Technology",
-      subcategory: "Software",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: 681,
-      topCountries: ["KR", "ZA", "PK", "DE", "BD"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "capcut edits for viral filter looks",
-    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    audience: "unknown 25-34, Philippines (dominant segment, snapshot at collection date)",
   },
 };

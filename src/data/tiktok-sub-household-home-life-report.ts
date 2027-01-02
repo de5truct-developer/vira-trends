@@ -14,10 +14,10 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-30",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "television types and features",
@@ -39,6 +39,20 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 555,
       topCountries: ["US", "GB", "DE", "PH", "NL"],
+    },
+    {
+      topic: "pretending to shower",
+      growthMultiplier: 2809,
+      trust: "high",
+      videoNum: 3901,
+      topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
+      topic: "air conditioning preferences and comfort",
+      growthMultiplier: 1786,
+      trust: "high",
+      videoNum: 168,
+      topCountries: ["US", "PH", "GB", "ID", "CA"],
     },
     {
       topic: "streaming and gaming chair styles",
@@ -66,7 +80,7 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 606,
       trust: "high",
       videoNum: 136,
-      topCountries: ["US", "GB", "DE", "SE", "NL"],
+      topCountries: ["US", "GB", "SE", "DE", "NL"],
     },
     {
       topic: "soap product reviews and evaluations",
@@ -74,20 +88,6 @@ export const householdHomeLifeSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "SA", "PH", "CA", "AE"],
-    },
-    {
-      topic: "stress cleaning and anxious cleaning behavior",
-      growthMultiplier: 567,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "ZA", "AU", "CA"],
-    },
-    {
-      topic: "boneless couch reviews and buying options",
-      growthMultiplier: 531,
-      trust: "high",
-      videoNum: 909,
-      topCountries: ["US", "PH", "CA", "ZA", "MX"],
     },
   ],
   methodologyNote:

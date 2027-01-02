@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const cultureReport: TikTokReport = {
   category: "Culture",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "significado y concepto de verity",
@@ -28,7 +28,7 @@ export const cultureReport: TikTokReport = {
       subcategory: "Traditions and Culture",
       growthMultiplier: 5423,
       trust: "high",
-      videoNum: null,
+      videoNum: 921,
       topCountries: ["US", "PR", "GB", "DE", "CA"],
     },
     {
@@ -74,10 +74,10 @@ export const cultureReport: TikTokReport = {
     {
       topic: "Christmas gift and shopping ideas",
       subcategory: "Traditions and Culture",
-      growthMultiplier: 127,
+      growthMultiplier: 177,
       trust: "high",
       videoNum: 718,
-      topCountries: ["US", "GB", "AU", "CA", "PH"],
+      topCountries: ["US", "GB", "CA", "AU", "NL"],
     },
     {
       topic: "Japanese kappa folklore and mythology",

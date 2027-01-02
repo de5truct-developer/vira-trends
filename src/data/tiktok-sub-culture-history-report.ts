@@ -14,10 +14,10 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "lucia in real life",
@@ -55,6 +55,13 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "AU", "CW", "BB", "PW"],
     },
     {
+      topic: "jfk car video 1963",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 1127,
+      topCountries: ["US", "AU", "CW", "LA", "PW"],
+    },
+    {
       topic: "london british part to 2 3 4 4568 next",
       growthMultiplier: 2,
       trust: "high",
@@ -62,32 +69,25 @@ export const cultureHistorySubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "NP", "BD", "AE"],
     },
     {
+      topic: "famous historical signature examples",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 435,
+      topCountries: ["AU", "CA", "GB", "IE", "NZ"],
+    },
+    {
+      topic: "historical signature styles and examples",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["AU", "CA", "GB", "IE", "NZ"],
+    },
+    {
       topic: "The war",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
       topCountries: ["TR", "GB", "BD", "IQ", "KR"],
-    },
-    {
-      topic: "jfk car video 1963",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1127,
-      topCountries: ["US", "AU", "CW", "BB", "PW"],
-    },
-    {
-      topic: "horror and thriller movie recommendations",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "US", "PH", "ZA", "BR"],
-    },
-    {
-      topic: "custodes",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 471,
-      topCountries: ["MX", "US", "VN", "PH", "MY"],
     },
   ],
   methodologyNote:

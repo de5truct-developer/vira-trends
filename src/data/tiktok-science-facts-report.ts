@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const scienceFactsReport: TikTokReport = {
   category: "Science Knowledge",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "aerated water swimming tests",
@@ -30,6 +30,14 @@ export const scienceFactsReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "PH", "KW", "MA"],
+    },
+    {
+      topic: "adult animated comedy scenes",
+      subcategory: "Science Knowledge - Others",
+      growthMultiplier: 5367,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "PH", "CA", "AU"],
     },
     {
       topic: "pigeon nursery rhyme videos",
@@ -56,14 +64,6 @@ export const scienceFactsReport: TikTokReport = {
       topCountries: ["US", "PH", "GB", "MX", "BR"],
     },
     {
-      topic: "adult animated comedy scenes",
-      subcategory: "Science Knowledge - Others",
-      growthMultiplier: 1383,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA", "AU"],
-    },
-    {
       topic: "apple tree growing and identification",
       subcategory: "Biology Knowledge",
       growthMultiplier: 754,
@@ -77,15 +77,15 @@ export const scienceFactsReport: TikTokReport = {
       growthMultiplier: 744,
       trust: "high",
       videoNum: 966,
-      topCountries: ["US", "PH", "GB", "ID", "MY"],
+      topCountries: ["US", "PH", "ID", "GB", "MY"],
     },
     {
       topic: "Snow and Tigris relationship and actions",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 687,
+      growthMultiplier: 686,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "NL", "CA"],
+      topCountries: ["US", "GB", "DE", "CA", "NL"],
     },
     {
       topic: "dingo animal definition and meaning",

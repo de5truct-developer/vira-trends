@@ -14,10 +14,10 @@ export const hobbiesTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Advent calendar shopping and unboxing inspiration",
@@ -34,13 +34,6 @@ export const hobbiesTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "CA", "ZA"],
     },
     {
-      topic: "humorous Christmas gift ideas",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: 172,
-      topCountries: ["US", "GB", "PH", "CA", "AU"],
-    },
-    {
       topic: "Christmas angel decorations and DIY crafts",
       growthMultiplier: 3,
       trust: "high",
@@ -52,7 +45,7 @@ export const hobbiesTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "AU", "CA", "LK"],
+      topCountries: ["US", "GB", "AU", "PH", "CA"],
     },
     {
       topic: "Christmas gifts and festive treats",
@@ -60,6 +53,13 @@ export const hobbiesTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "BR", "AU", "CA", "GB"],
+    },
+    {
+      topic: "Christmas celebration ideas with friends",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "AU", "BW", "US"],
     },
     {
       topic: "homemade Christmas treats and decorations",

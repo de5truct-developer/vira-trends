@@ -14,10 +14,10 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Music",
   parentSlug: "music",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "WhyDidThisHaveToHappen",
@@ -28,10 +28,10 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "MoneyMoneyMoney",
-      growthMultiplier: 8,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: 1226,
-      topCountries: ["ID", "VN", "PH", "TH", "MY"],
+      topCountries: ["ID", "PH", "VN", "MY", "TH"],
     },
     {
       topic: "LifeIsGreat",
@@ -45,7 +45,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 160,
-      topCountries: ["ID", "JP", "BR", "PH", "MY"],
+      topCountries: ["JP", "ID", "BR", "PH", "MY"],
     },
     {
       topic: "hereforyou",
@@ -53,6 +53,13 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1809,
       topCountries: ["ID", "US", "NL", "JP"],
+    },
+    {
+      topic: "WhatGoesAroundComesAround",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 369,
+      topCountries: ["US", "BR", "MX", "TH", "PE"],
     },
     {
       topic: "betterinstereo",
@@ -80,14 +87,7 @@ export const musicSinglesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "BR", "ID", "MX"],
-    },
-    {
-      topic: "LoveInTheFastLane",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 529,
-      topCountries: ["ID", "TH", "MY", "PH", "VN"],
+      topCountries: ["US", "PH", "BR", "ID", "CA"],
     },
   ],
   methodologyNote:

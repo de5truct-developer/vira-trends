@@ -14,10 +14,10 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Trending TikTok choreography tutorials for 2026",
@@ -41,6 +41,13 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "CA", "MM"],
     },
     {
+      topic: "Toc Toc viral dance tutorials",
+      growthMultiplier: 716,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "PH", "GB", "MX"],
+    },
+    {
       topic: "TikTok love trends and challenges",
       growthMultiplier: 670,
       trust: "high",
@@ -48,11 +55,11 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["ET", "US", "EG", "PK"],
     },
     {
-      topic: "Toc Toc viral dance tutorials",
-      growthMultiplier: 511,
+      topic: "70s outfit style inspiration",
+      growthMultiplier: 537,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "PH", "GB", "DE"],
+      videoNum: 482,
+      topCountries: ["US", "MX", "ES", "GT", "CO"],
     },
     {
       topic: "Dance 2026 Trend",
@@ -69,13 +76,6 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "AR", "PE", "CO", "EC"],
     },
     {
-      topic: "70s outfit style inspiration",
-      growthMultiplier: 416,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "US", "ES", "GT", "CO"],
-    },
-    {
       topic: "Bby Wow dance trend tutorials",
       growthMultiplier: 415,
       trust: "high",
@@ -83,10 +83,10 @@ export const danceDanceTrendSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "US", "MY", "BR"],
     },
     {
-      topic: "Jeep Renegade 2020 information",
+      topic: "compact SUV information and recalls",
       growthMultiplier: 381,
       trust: "high",
-      videoNum: 417,
+      videoNum: 457,
       topCountries: ["US", "BR", "MX", "AU", "CA"],
     },
   ],

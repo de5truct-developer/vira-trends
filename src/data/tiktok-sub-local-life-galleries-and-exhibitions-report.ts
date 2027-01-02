@@ -14,17 +14,17 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "glass architecture and interior installations",
       growthMultiplier: 472,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "PL", "PH"],
+      topCountries: ["US", "GB", "DE", "PH", "PL"],
     },
     {
       topic: "British Museum visitor information",
@@ -35,17 +35,10 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "iceland dihmuseum",
-      growthMultiplier: 123,
+      growthMultiplier: 95,
       trust: "high",
       videoNum: 136,
       topCountries: ["US", "PH", "ID", "MY", "AU"],
-    },
-    {
-      topic: "early humans museum",
-      growthMultiplier: 82,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "PH", "GU"],
     },
     {
       topic: "Museums and cultural attractions to visit",
@@ -73,7 +66,7 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
       growthMultiplier: 18,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "ID", "CA"],
+      topCountries: ["US", "PH", "GB", "CA", "ID"],
     },
     {
       topic: "Museum collections and art exhibitions",
@@ -84,6 +77,13 @@ export const localLifeGalleriesAndExhibitionsSubReport: TikTokSubcategoryReport 
     },
     {
       topic: "edinburgh mural hunger games",
+      growthMultiplier: 13,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "PL", "IE", "DE", "FR"],
+    },
+    {
+      topic: "Hunger Games street art in Edinburgh",
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,

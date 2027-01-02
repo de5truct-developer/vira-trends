@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mxCountryReport: TikTokCountryReport = {
   country: "Mexico",
   countryCode: "MX",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Christmas books and advent calendars",
@@ -39,7 +39,7 @@ export const mxCountryReport: TikTokCountryReport = {
       subcategory: "Transport Equipment",
       growthMultiplier: 590,
       trust: "high",
-      videoNum: 361,
+      videoNum: 414,
       topCountries: ["US", "MX", "ES", "CL", "AR"],
     },
     {
@@ -50,6 +50,15 @@ export const mxCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "US", "GT", "PE", "CO"],
+    },
+    {
+      topic: "boxing matches and fighter techniques",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 515,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "CO", "PE", "AR", "EC"],
     },
     {
       topic: "digital and paper sticker creation tutorials",
@@ -67,7 +76,7 @@ export const mxCountryReport: TikTokCountryReport = {
       growthMultiplier: 436,
       trust: "high",
       videoNum: 312,
-      topCountries: ["MX", "AR", "PE", "PH", "CO"],
+      topCountries: ["MX", "AR", "PE", "CO"],
     },
     {
       topic: "2011 fashion and clothing styles",
@@ -79,6 +88,15 @@ export const mxCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "CO", "PE", "CL"],
     },
     {
+      topic: "Buldak flavors and product varieties",
+      category: "Gourmet",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 354,
+      trust: "high",
+      videoNum: 1026,
+      topCountries: ["US", "MX", "PH", "FR", "DE"],
+    },
+    {
       topic: "sticker banner editing tutorials",
       category: "Personal Interests and Hobbies",
       subcategory: "Software",
@@ -86,24 +104,6 @@ export const mxCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 237,
       topCountries: ["PH", "US", "MX", "ID", "MY"],
-    },
-    {
-      topic: "Christmas gift bags and packaging",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 245,
-      trust: "high",
-      videoNum: 316,
-      topCountries: ["US", "MX", "GB", "PH", "MY"],
-    },
-    {
-      topic: "Christmas content and products for kids",
-      category: "Nursing and Parenting",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 242,
-      trust: "high",
-      videoNum: 987,
-      topCountries: ["US", "MX", "PH", "BR", "ID"],
     },
   ],
   methodologyNote:

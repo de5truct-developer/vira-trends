@@ -14,10 +14,10 @@ export const productionAndManufacturingProductionAndManufacturingOthersSubReport
   parentCategory: "Production and Manufacturing",
   parentSlug: "production-and-manufacturing",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "worst termite inspection",
@@ -59,7 +59,7 @@ export const productionAndManufacturingProductionAndManufacturingOthersSubReport
       growthMultiplier: 1,
       trust: "high",
       videoNum: 213,
-      topCountries: ["MX", "AR", "PE", "CO", "US"],
+      topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
     {
       topic: "how products move through production",

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const clCountryReport: TikTokCountryReport = {
   country: "Chile",
   countryCode: "CL",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "2011 fashion and clothing styles",
@@ -28,7 +28,7 @@ export const clCountryReport: TikTokCountryReport = {
       topic: "solo dance routines and moves",
       category: "Dance",
       subcategory: "Dance Trend",
-      growthMultiplier: 31,
+      growthMultiplier: 23,
       trust: "high",
       videoNum: null,
       topCountries: ["ES", "VN", "MX", "AR", "CL"],
@@ -49,7 +49,7 @@ export const clCountryReport: TikTokCountryReport = {
       growthMultiplier: 16,
       trust: "high",
       videoNum: 719,
-      topCountries: ["MX", "AR", "CO", "EC", "CL"],
+      topCountries: ["MX", "AR", "CO", "CL", "EC"],
     },
     {
       topic: "winter holiday gift wishlist ideas",
@@ -79,6 +79,15 @@ export const clCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "AR", "PE", "CO", "CL"],
     },
     {
+      topic: "Manchester United player content",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 840,
+      topCountries: ["MX", "PE", "CO", "AR", "CL"],
+    },
+    {
       topic: "doki doki plus",
       category: "ACGN",
       subcategory: "Games",
@@ -95,15 +104,6 @@ export const clCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "PE", "GT", "CL", "CO"],
-    },
-    {
-      topic: "Vehicle brand representation in open-world games",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 1001,
-      topCountries: ["US", "MX", "ES", "CL", "CO"],
     },
   ],
   methodologyNote:

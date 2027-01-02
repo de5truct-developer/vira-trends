@@ -14,17 +14,17 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Christmas advent calendars and holiday inspiration",
       growthMultiplier: 70,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "GB", "PH", "ZA"],
+      topCountries: ["US", "ID", "PH", "ZA", "GB"],
     },
     {
       topic: "Christmas markets and holiday travel",
@@ -48,11 +48,18 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
       topCountries: ["GB", "US", "CA", "PH", "ID"],
     },
     {
+      topic: "Christmas celebration ideas and essentials",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "PR", "TT"],
+    },
+    {
       topic: "18th birthday party planning ideas",
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "ID", "JP"],
+      topCountries: ["US", "PH", "ID", "PR"],
     },
     {
       topic: "Christmas decorations and festive tree displays",
@@ -73,6 +80,6 @@ export const tourismTraditionsAndCultureSubReport: TikTokSubcategoryReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "Christmas advent calendars and holiday inspiration",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "female 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

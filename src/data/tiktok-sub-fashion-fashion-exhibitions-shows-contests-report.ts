@@ -14,10 +14,10 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "SemiCasualShow",
@@ -80,13 +80,13 @@ export const fashionFashionExhibitionsShowsContestsSubReport: TikTokSubcategoryR
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1213,
-      topCountries: ["US", "VN", "JP", "SA", "ID"],
+      topCountries: ["US", "VN", "JP", "SA", "PH"],
     },
     {
       topic: "modeling photoshoot",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 1018,
+      videoNum: 1013,
       topCountries: ["ID", "PH", "US", "ZA", "CA"],
     },
   ],

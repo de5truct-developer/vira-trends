@@ -14,17 +14,17 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
-      topic: "social media streak flame customization trends",
-      growthMultiplier: 23398,
+      topic: "pizza en Roma y reseñas de pizzerías",
+      growthMultiplier: 1339,
       trust: "high",
-      videoNum: 915,
-      topCountries: ["ID", "MY", "TL", "TW", "BN"],
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "AU", "PH"],
     },
     {
       topic: "restaurants and dining places",
@@ -93,7 +93,7 @@ export const gourmetOfflineCateringSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "social media streak flame customization trends",
-    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "pizza en Roma y reseñas de pizzerías",
+    audience: "male 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const educationReport: TikTokReport = {
   category: "Education",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-29",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "elementary schools and classroom activities",
@@ -24,12 +24,20 @@ export const educationReport: TikTokReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
+      topic: "Técnicas y equipamiento para jugar baloncesto",
+      subcategory: "Campus Life",
+      growthMultiplier: 4208,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "MX", "KY"],
+    },
+    {
       topic: "education connections",
       subcategory: "Education - Others",
       growthMultiplier: 2377,
       trust: "high",
       videoNum: 574,
-      topCountries: ["US", "CA", "PR", "AU", "PH"],
+      topCountries: ["US", "CA", "PH", "AU", "BR"],
     },
     {
       topic: "education career and job guidance",
@@ -38,6 +46,14 @@ export const educationReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "AU", "PH", "ID"],
+    },
+    {
+      topic: "Sandy elementary school information",
+      subcategory: "School Education",
+      growthMultiplier: 1603,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
     {
       topic: "elementary school information and classrooms",
@@ -72,28 +88,12 @@ export const educationReport: TikTokReport = {
       topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
-      topic: "speaking people\\'s language",
-      subcategory: "Language Learning",
-      growthMultiplier: 810,
-      trust: "high",
-      videoNum: 650,
-      topCountries: ["US", "ID", "MY", "PH", "ZA"],
-    },
-    {
-      topic: "high school point of view videos",
-      subcategory: "Campus Life",
-      growthMultiplier: 718,
+      topic: "elementary school information and background",
+      subcategory: "School Education",
+      growthMultiplier: 859,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "DE", "SE", "NL"],
-    },
-    {
-      topic: "Spanish learning through songs",
-      subcategory: "Language Learning",
-      growthMultiplier: 702,
-      trust: "high",
-      videoNum: 112,
-      topCountries: ["MX", "AR", "CO", "PE", "CL"],
+      topCountries: ["US", "GB", "AU", "CA", "PH"],
     },
   ],
   methodologyNote:

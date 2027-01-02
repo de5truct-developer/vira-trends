@@ -14,10 +14,10 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-29",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Overgeared web novel and manhwa",
@@ -44,8 +44,8 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       topic: "Disney baby character generator",
       growthMultiplier: 771,
       trust: "high",
-      videoNum: 792,
-      topCountries: ["ID", "PH", "US", "MX"],
+      videoNum: 825,
+      topCountries: ["ID", "PH", "US", "BR"],
     },
     {
       topic: "Solo Leveling character scenes and pairings",
@@ -56,7 +56,7 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "Sonic franchise movies and trailers",
-      growthMultiplier: 251,
+      growthMultiplier: 292,
       trust: "high",
       videoNum: 491,
       topCountries: ["US", "GB", "MX", "MY", "FR"],
@@ -67,6 +67,13 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1034,
       topCountries: ["VN", "US", "BR", "FR", "GB"],
+    },
+    {
+      topic: "fictional character analysis and introductions",
+      growthMultiplier: 134,
+      trust: "high",
+      videoNum: 813,
+      topCountries: ["BR", "MX", "VN", "TH", "RU"],
     },
     {
       topic: "anime character crying reaction memes",
@@ -81,13 +88,6 @@ export const acgnAnimationAndComicsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1094,
       topCountries: ["US", "PH", "GB", "ID", "DE"],
-    },
-    {
-      topic: "Rocky y Rock enfrentamientos y resultados",
-      growthMultiplier: 111,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "VN", "MX", "IE"],
     },
   ],
   methodologyNote:

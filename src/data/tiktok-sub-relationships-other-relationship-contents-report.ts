@@ -14,16 +14,16 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "brother identities and sibling relationships",
       growthMultiplier: 2876,
       trust: "high",
-      videoNum: 1060,
+      videoNum: 1051,
       topCountries: ["US", "GB", "PH", "NP", "ID"],
     },
     {
@@ -31,7 +31,7 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       growthMultiplier: 13,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "CA", "PH", "VN"],
+      topCountries: ["US", "AU", "PH", "CA", "VN"],
     },
     {
       topic: "james new girlfriend",
@@ -80,7 +80,7 @@ export const relationshipsOtherRelationshipContentsSubReport: TikTokSubcategoryR
       growthMultiplier: 2,
       trust: "high",
       videoNum: 811,
-      topCountries: ["US", "ZA", "CA", "AU", "TT"],
+      topCountries: ["US", "ZA", "CA", "AU", "JM"],
     },
     {
       topic: "Mums flowers",

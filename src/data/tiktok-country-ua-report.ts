@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const uaCountryReport: TikTokCountryReport = {
   country: "Ukraine",
   countryCode: "UA",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "C://windows/system32",
@@ -85,7 +85,7 @@ export const uaCountryReport: TikTokCountryReport = {
       growthMultiplier: 8,
       trust: "high",
       videoNum: 1076,
-      topCountries: ["RU", "UA", "BY", "KZ", "US"],
+      topCountries: ["RU", "UA", "BY", "KZ", "DE"],
     },
     {
       topic: "financial literacy and investing fundamentals",

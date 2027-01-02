@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const npCountryReport: TikTokCountryReport = {
   country: "Nepal",
   countryCode: "NP",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "trending content creation templates",
@@ -23,6 +23,15 @@ export const npCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 3480,
       topCountries: ["PK", "NP", "LK", "BD", "IN"],
+    },
+    {
+      topic: "content creator guidance and creator insights",
+      category: "TikTok's Featured Content",
+      subcategory: "Others TikTok and Video Contents",
+      growthMultiplier: 70,
+      trust: "high",
+      videoNum: 1084,
+      topCountries: ["PK", "ET", "NP", "NG"],
     },
     {
       topic: "bailo practice",
@@ -39,7 +48,7 @@ export const npCountryReport: TikTokCountryReport = {
       subcategory: "Internet",
       growthMultiplier: 18,
       trust: "high",
-      videoNum: null,
+      videoNum: 1017,
       topCountries: ["ID", "PK", "PH", "BD", "NP"],
     },
     {
@@ -95,15 +104,6 @@ export const npCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["NP", "JP", "BT", "AU"],
-    },
-    {
-      topic: "international visa options from Nepal",
-      category: "Tourism",
-      subcategory: "Tourism Related Policies",
-      growthMultiplier: 11,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["NP", "IN", "JP", "AE"],
     },
   ],
   methodologyNote:

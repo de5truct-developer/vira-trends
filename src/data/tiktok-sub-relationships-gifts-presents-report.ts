@@ -14,24 +14,17 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Birthday gift ideas for partners and friends",
       growthMultiplier: 230,
       trust: "high",
-      videoNum: 748,
+      videoNum: 751,
       topCountries: ["US", "GB", "PH", "CA", "DE"],
-    },
-    {
-      topic: "gift exchange ideas for gatherings",
-      growthMultiplier: 56,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "US", "ID", "TH"],
     },
     {
       topic: "boyfriend gift ideas and inspiration",
@@ -80,7 +73,7 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 20,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "AU", "NP", "ZA", "CA"],
+      topCountries: ["US", "NP", "AU", "CA", "ZA"],
     },
     {
       topic: "anniversary gift ideas for romantic partners",
@@ -88,6 +81,13 @@ export const relationshipsGiftsPresentsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 168,
       topCountries: ["PH", "PK", "NP", "MY", "US"],
+    },
+    {
+      topic: "themed holiday gift exchange ideas",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PE", "EC", "MX", "VE", "CL"],
     },
   ],
   methodologyNote:

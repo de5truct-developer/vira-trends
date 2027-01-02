@@ -14,10 +14,10 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "family conflicts during Thanksgiving gatherings",
@@ -58,7 +58,7 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       topic: "recognizing and managing romantic attraction",
       growthMultiplier: 19,
       trust: "high",
-      videoNum: 328,
+      videoNum: 156,
       topCountries: ["MX", "AR", "CO", "VE", "PE"],
     },
     {
@@ -80,7 +80,7 @@ export const relationshipsRelationshipKnowledgeSubReport: TikTokSubcategoryRepor
       growthMultiplier: 9,
       trust: "high",
       videoNum: 1060,
-      topCountries: ["MX", "PE", "AR", "BR", "CO"],
+      topCountries: ["MX", "BR", "PE", "AR", "CO"],
     },
     {
       topic: "us couple videos",

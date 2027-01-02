@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const hobbiesReport: TikTokReport = {
   category: "Personal Interests and Hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "banner background design inspiration",
@@ -50,10 +50,10 @@ export const hobbiesReport: TikTokReport = {
     {
       topic: "soap squishy videos and products",
       subcategory: "Toys",
-      growthMultiplier: 3058,
+      growthMultiplier: 3059,
       trust: "high",
       videoNum: 836,
-      topCountries: ["US", "GB", "PH", "DE", "CA"],
+      topCountries: ["US", "GB", "DE", "PH", "PL"],
     },
     {
       topic: "crunchy soap squishies and squeezing videos",
@@ -69,7 +69,7 @@ export const hobbiesReport: TikTokReport = {
       growthMultiplier: 3057,
       trust: "high",
       videoNum: 1130,
-      topCountries: ["US", "GB", "PH", "DE", "CA"],
+      topCountries: ["US", "GB", "DE", "PH", "PL"],
     },
     {
       topic: "color combination ideas and palettes",
@@ -100,6 +100,6 @@ export const hobbiesReport: TikTokReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "banner background design inspiration",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

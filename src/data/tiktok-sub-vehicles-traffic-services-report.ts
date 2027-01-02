@@ -14,10 +14,10 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "passenger experiences of storm induced turbulence",
@@ -31,7 +31,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 203,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "US", "CO", "GT", "EC"],
+      topCountries: ["MX", "US", "GT", "CO", "EC"],
     },
     {
       topic: "severe turbulence",
@@ -73,7 +73,7 @@ export const vehiclesTrafficServicesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 13,
       trust: "high",
       videoNum: 603,
-      topCountries: ["US", "CA", "PH", "ZA", "ID"],
+      topCountries: ["US", "CA", "PH", "ZA", "AU"],
     },
     {
       topic: "fantasy depictions of cars in space",

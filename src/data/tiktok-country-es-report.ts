@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const esCountryReport: TikTokCountryReport = {
   country: "Spain",
   countryCode: "ES",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "tacon gt6",
@@ -97,13 +97,13 @@ export const esCountryReport: TikTokCountryReport = {
       topCountries: ["MY", "US", "ES", "GB", "MX"],
     },
     {
-      topic: "dragon flags",
+      topic: "dragon symbols on national flags",
       category: "Sports",
       subcategory: "Fitness",
       growthMultiplier: 8,
       trust: "high",
-      videoNum: 8909,
-      topCountries: ["US", "FR", "GB", "ES", "PL"],
+      videoNum: null,
+      topCountries: ["US", "FR", "GB", "PL", "ES"],
     },
   ],
   methodologyNote:

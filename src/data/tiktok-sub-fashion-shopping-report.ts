@@ -14,10 +14,10 @@ export const fashionShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "luxury designer fashion and accessories",
@@ -52,7 +52,7 @@ export const fashionShoppingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 458,
-      topCountries: ["US", "QA", "AU", "ZA", "SG"],
+      topCountries: ["US", "QA", "AU", "ZA"],
     },
     {
       topic: "Amazon shopping haul videos",

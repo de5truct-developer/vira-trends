@@ -10,27 +10,11 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const localLifeReport: TikTokReport = {
   category: "Local Life",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
-    {
-      topic: "personal gym and physique branding",
-      subcategory: "Sports and Fitness",
-      growthMultiplier: 2069,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "AR", "CO", "CL"],
-    },
-    {
-      topic: "Taylor Swift Kansas City appearances",
-      subcategory: "Offline Performance",
-      growthMultiplier: 1970,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "PH", "BR"],
-    },
     {
       topic: "influencer swimming pool stunt videos",
       subcategory: "Leisure and Entertainment",
@@ -38,6 +22,14 @@ export const localLifeReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["PH", "US", "ZA", "NG"],
+    },
+    {
+      topic: "Taylor Swift Kansas City appearances",
+      subcategory: "Offline Performance",
+      growthMultiplier: 1120,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "PH", "ZA"],
     },
     {
       topic: "Atlanta stadium and arena locations",
@@ -60,15 +52,7 @@ export const localLifeReport: TikTokReport = {
       subcategory: "Shopping",
       growthMultiplier: 975,
       trust: "high",
-      videoNum: 265,
-      topCountries: ["US", "GB", "DE", "NL", "SE"],
-    },
-    {
-      topic: "luxury bodegas and upscale convenience stores",
-      subcategory: "Shopping",
-      growthMultiplier: 974,
-      trust: "high",
-      videoNum: 1191,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "NL", "SE"],
     },
     {
@@ -88,6 +72,14 @@ export const localLifeReport: TikTokReport = {
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
+      topic: "residential property locations and addresses",
+      subcategory: "Life Services",
+      growthMultiplier: 673,
+      trust: "high",
+      videoNum: 172,
+      topCountries: ["US", "ZA", "NG", "GB"],
+    },
+    {
       topic: "weekly retail product disappointment roundups",
       subcategory: "Shopping",
       growthMultiplier: 660,
@@ -95,11 +87,19 @@ export const localLifeReport: TikTokReport = {
       videoNum: null,
       topCountries: ["US", "GB", "PH", "CA", "DE"],
     },
+    {
+      topic: "luxury bodegas and upscale convenience stores",
+      subcategory: "Shopping",
+      growthMultiplier: 595,
+      trust: "high",
+      videoNum: 1191,
+      topCountries: ["US", "GB", "DE", "NL", "SE"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "personal gym and physique branding",
-    audience: "female 18-24, Mexico (dominant segment, snapshot at collection date)",
+    topic: "influencer swimming pool stunt videos",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

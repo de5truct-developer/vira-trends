@@ -14,10 +14,10 @@ export const householdShoppingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Furniture and home improvement store shopping",
@@ -38,7 +38,14 @@ export const householdShoppingSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "GB", "CA", "ID"],
+      topCountries: ["PH", "US", "GB", "CA", "MX"],
+    },
+    {
+      topic: "Home furniture shopping guides and recommendations",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ZA", "AU", "ID", "PK"],
     },
     {
       topic: "Money-saving tips for buying groceries",
@@ -46,6 +53,13 @@ export const householdShoppingSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 156,
       topCountries: ["US", "CA", "AU", "PH", "ZA"],
+    },
+    {
+      topic: "winter gift basket ideas at Target",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "MX", "BD", "VE", "LB"],
     },
     {
       topic: "wardrobe storage styles and options",

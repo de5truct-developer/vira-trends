@@ -14,10 +14,10 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "relaxing ASMR sounds and videos",
@@ -32,6 +32,13 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 300,
       topCountries: ["GB", "US", "DE", "PL", "IT"],
+    },
+    {
+      topic: "ASMR’s",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 16677,
+      topCountries: ["US", "ID", "AU", "SA"],
     },
     {
       topic: "PackingASMR",
@@ -81,13 +88,6 @@ export const featuredContentAsmrSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 978,
       topCountries: ["US", "ID", "ZA", "PK"],
-    },
-    {
-      topic: "Asmr bubble",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1014,
-      topCountries: ["US", "ID", "CA", "MY", "AU"],
     },
   ],
   methodologyNote:

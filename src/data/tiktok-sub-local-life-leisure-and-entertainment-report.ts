@@ -14,10 +14,10 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "influencer swimming pool stunt videos",
@@ -48,8 +48,15 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       topCountries: ["VE", "CO", "MX", "EC"],
     },
     {
+      topic: "New York City park visitor guides",
+      growthMultiplier: 511,
+      trust: "high",
+      videoNum: 501,
+      topCountries: ["US", "CA", "AU", "ID", "PH"],
+    },
+    {
       topic: "Italian caves and underground attractions",
-      growthMultiplier: 454,
+      growthMultiplier: 424,
       trust: "high",
       videoNum: null,
       topCountries: ["US"],
@@ -74,13 +81,6 @@ export const localLifeLeisureAndEntertainmentSubReport: TikTokSubcategoryReport 
       trust: "high",
       videoNum: 881,
       topCountries: ["US", "PH", "MY", "CA", "ID"],
-    },
-    {
-      topic: "wildlife park visitor information",
-      growthMultiplier: 211,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "CA", "AU", "NP"],
     },
     {
       topic: "Prague nightlife venue information",

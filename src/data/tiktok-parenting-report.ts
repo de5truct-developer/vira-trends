@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const parentingReport: TikTokReport = {
   category: "Nursing and Parenting",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "understanding infant communication and language development",
@@ -21,7 +21,7 @@ export const parentingReport: TikTokReport = {
       growthMultiplier: 1445,
       trust: "high",
       videoNum: 378,
-      topCountries: ["PK", "BD", "PH", "NP", "ET"],
+      topCountries: ["PK", "BD", "PH", "NP"],
     },
     {
       topic: "Christmas activities and advent for kids",
@@ -69,7 +69,7 @@ export const parentingReport: TikTokReport = {
       growthMultiplier: 19,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "GB", "PL", "IT", "DE"],
+      topCountries: ["US", "GB", "PL", "DE", "PH"],
     },
     {
       topic: "ms rachel issue",
@@ -80,20 +80,20 @@ export const parentingReport: TikTokReport = {
       topCountries: ["PH", "AE", "SA", "CA", "TW"],
     },
     {
+      topic: "baby shower gift box ideas",
+      subcategory: "Maternal and Infant Care",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: 304,
+      topCountries: ["US", "PK", "ZA", "AU", "MY"],
+    },
+    {
       topic: "when i think about having babies",
       subcategory: "Maternal and Infant Care",
       growthMultiplier: 6,
       trust: "high",
       videoNum: 782,
       topCountries: ["US", "GB", "AU", "CA", "BR"],
-    },
-    {
-      topic: "Toddler christmas gift ideas",
-      subcategory: "Maternal and Infant Care",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 966,
-      topCountries: ["CA", "AU", "ZA", "PH"],
     },
   ],
   methodologyNote:

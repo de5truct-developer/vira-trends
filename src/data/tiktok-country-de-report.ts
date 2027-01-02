@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const deCountryReport: TikTokCountryReport = {
   country: "Germany",
   countryCode: "DE",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "shorts for petite body sizes",
@@ -30,7 +30,7 @@ export const deCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 104,
       trust: "high",
-      videoNum: 7198,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "PL"],
     },
     {
@@ -73,7 +73,7 @@ export const deCountryReport: TikTokCountryReport = {
       topic: "dingo animal definition and meaning",
       category: "Science Knowledge",
       subcategory: "Biology Knowledge",
-      growthMultiplier: 27,
+      growthMultiplier: 40,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "GB", "ZA", "DE"],

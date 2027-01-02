@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const brCountryReport: TikTokCountryReport = {
   country: "Brazil",
   countryCode: "BR",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "katie and claire",
@@ -22,7 +22,7 @@ export const brCountryReport: TikTokCountryReport = {
       growthMultiplier: 478,
       trust: "high",
       videoNum: 678,
-      topCountries: ["US", "BR", "GB", "PH", "MX"],
+      topCountries: ["US", "BR", "GB", "PH", "ID"],
     },
     {
       topic: "pusheen calendar",
@@ -70,15 +70,6 @@ export const brCountryReport: TikTokCountryReport = {
       topCountries: ["BR", "PY", "US", "BO", "MZ"],
     },
     {
-      topic: "returning to school stories",
-      category: "Education",
-      subcategory: "Campus Life",
-      growthMultiplier: 167,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "BR", "FR", "DE", "PH"],
-    },
-    {
       topic: "resuming school life after breaks",
       category: "Education",
       subcategory: "Campus Life",
@@ -86,6 +77,15 @@ export const brCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 393,
       topCountries: ["US", "BR", "FR", "DE", "PH"],
+    },
+    {
+      topic: "returning to school stories",
+      category: "Education",
+      subcategory: "Campus Life",
+      growthMultiplier: 167,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "FR", "PH", "DE"],
     },
     {
       topic: "Christmas content and products for kids",

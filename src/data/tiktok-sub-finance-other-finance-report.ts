@@ -14,10 +14,10 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "winning product selection for ecommerce",
@@ -37,7 +37,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "Accessory business ideas and product sourcing",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 2869,
+      videoNum: 136,
       topCountries: ["IQ", "PH", "TN", "ID"],
     },
     {
@@ -51,7 +51,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "small business advertising",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 8041,
+      videoNum: 8035,
       topCountries: ["ZA", "US", "NG", "BW", "UG"],
     },
     {
@@ -79,7 +79,7 @@ export const financeOtherFinanceSubReport: TikTokSubcategoryReport = {
       topic: "support my small business",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 155984,
+      videoNum: 155861,
       topCountries: ["ZA", "JM", "US", "NG", "KE"],
     },
     {

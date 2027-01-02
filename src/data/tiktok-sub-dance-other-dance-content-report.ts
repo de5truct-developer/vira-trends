@@ -14,10 +14,10 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "dancing with stars couples",
@@ -25,6 +25,13 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1024,
       topCountries: ["US", "CA", "GU", "BR", "IL"],
+    },
+    {
+      topic: "entertainer dance performances and clips",
+      growthMultiplier: 445,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CO", "CL", "VE", "PE", "MX"],
     },
     {
       topic: "woman dancing video clips",
@@ -41,13 +48,6 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "PE", "CO", "AR", "VE"],
     },
     {
-      topic: "videos of people dancing",
-      growthMultiplier: 103,
-      trust: "high",
-      videoNum: 1216,
-      topCountries: ["MX", "CO", "GT", "AR", "PE"],
-    },
-    {
       topic: "lucia and jason dancing",
       growthMultiplier: 101,
       trust: "high",
@@ -55,10 +55,17 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "BR", "MX", "CA", "ZA"],
     },
     {
+      topic: "videos of people dancing",
+      growthMultiplier: 92,
+      trust: "high",
+      videoNum: 1216,
+      topCountries: ["MX", "CO", "PE", "VE", "GT"],
+    },
+    {
       topic: "Videos de creadoras de contenido bailando",
       growthMultiplier: 81,
       trust: "high",
-      videoNum: null,
+      videoNum: 297,
       topCountries: ["MX", "CO", "PE", "EC", "US"],
     },
     {
@@ -73,7 +80,7 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 44,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "PH", "MX", "VN", "BR"],
+      topCountries: ["ID", "PH", "MX", "US", "VN"],
     },
     {
       topic: "dance video tutorials and compilations",
@@ -81,13 +88,6 @@ export const danceOtherDanceContentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["VE", "CO", "MX", "AR", "EC"],
-    },
-    {
-      topic: "social media personality dance clips",
-      growthMultiplier: 32,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CO", "PE", "VE", "MX"],
     },
   ],
   methodologyNote:

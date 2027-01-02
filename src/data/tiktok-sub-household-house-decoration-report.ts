@@ -14,18 +14,11 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Household",
   parentSlug: "household",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
-    {
-      topic: "cozy room decor inspiration",
-      growthMultiplier: 5183,
-      trust: "high",
-      videoNum: 727,
-      topCountries: ["US", "PR", "PH", "CA", "AU"],
-    },
     {
       topic: "swimming pool attractions and viral clips",
       growthMultiplier: 2808,
@@ -56,10 +49,10 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "romantic bedroom styling for couples",
-      growthMultiplier: 569,
+      growthMultiplier: 541,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "BD", "NP", "ZA", "SO"],
+      topCountries: ["PK", "BD", "NP", "ZA"],
     },
     {
       topic: "lighting products and light effects",
@@ -83,6 +76,13 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PR", "MX", "CA", "PH"],
     },
     {
+      topic: "two under one roof",
+      growthMultiplier: 346,
+      trust: "high",
+      videoNum: 192,
+      topCountries: ["ID", "SA", "PH", "VN", "EG"],
+    },
+    {
       topic: "IKEA kitchen design and accessories",
       growthMultiplier: 309,
       trust: "high",
@@ -93,7 +93,7 @@ export const householdHouseDecorationSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "cozy room decor inspiration",
-    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "swimming pool attractions and viral clips",
+    audience: "unknown 18-24, Philippines (dominant segment, snapshot at collection date)",
   },
 };

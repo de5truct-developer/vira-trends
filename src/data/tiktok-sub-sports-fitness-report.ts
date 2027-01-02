@@ -14,24 +14,17 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "gym and recreation center locations",
-      growthMultiplier: 5089,
+      growthMultiplier: 5088,
       trust: "high",
       videoNum: 700,
       topCountries: ["FR", "GB", "DE", "IT", "PL"],
-    },
-    {
-      topic: "HYROX training and competition preparation",
-      growthMultiplier: 2032,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "DE", "GB", "PL", "AT"],
     },
     {
       topic: "advanced core strength exercise techniques",
@@ -59,7 +52,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 769,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "IT", "PL", "NG", "PH"],
+      topCountries: ["US", "PH", "IT", "PL", "NG"],
     },
     {
       topic: "james harrison diamond gym i did",
@@ -73,7 +66,7 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 578,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "IT", "PL", "NG", "PH"],
+      topCountries: ["US", "PH", "IT", "PL", "NG"],
     },
     {
       topic: "Spider Curls At Home",
@@ -88,6 +81,13 @@ export const sportsFitnessSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 1277,
       topCountries: ["US", "GB", "DE", "PH", "NL"],
+    },
+    {
+      topic: "gym exercise form and variations",
+      growthMultiplier: 220,
+      trust: "high",
+      videoNum: 1019,
+      topCountries: ["US", "DE", "GB", "PL", "AU"],
     },
   ],
   methodologyNote:

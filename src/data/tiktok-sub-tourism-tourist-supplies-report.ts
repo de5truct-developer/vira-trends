@@ -14,10 +14,10 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "camping chairs and folding seats",
@@ -31,7 +31,7 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 25,
       trust: "high",
       videoNum: null,
-      topCountries: ["MM", "US", "ZA", "AU"],
+      topCountries: ["MM", "US", "AU", "ZA", "PH"],
     },
     {
       topic: "stand-up paddle board product information",
@@ -58,8 +58,8 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topic: "upuan for camping",
       growthMultiplier: 11,
       trust: "high",
-      videoNum: 297,
-      topCountries: ["PH", "ID", "ZA", "JP", "TH"],
+      videoNum: 441,
+      topCountries: ["PH", "ID", "JP", "ZA", "TH"],
     },
     {
       topic: "travel neck pillow features and comfort",
@@ -76,18 +76,18 @@ export const tourismTouristSuppliesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ZA", "CA", "AU"],
     },
     {
+      topic: "winter clothing and packing essentials",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "SG", "PH", "AU"],
+    },
+    {
       topic: "campervan living and interior tours",
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PH", "MX", "BR"],
-    },
-    {
-      topic: "camping gear and camper options",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ID", "VN", "TH", "PH"],
     },
   ],
   methodologyNote:

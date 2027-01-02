@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const societyReport: TikTokReport = {
   category: "Society",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "HurricaneSeason",
@@ -29,7 +29,7 @@ export const societyReport: TikTokReport = {
       growthMultiplier: 7,
       trust: "high",
       videoNum: 1114,
-      topCountries: ["ID", "MY", "GB", "PH"],
+      topCountries: ["ID", "MY", "PH", "GB"],
     },
     {
       topic: "deconstruction",
@@ -61,7 +61,7 @@ export const societyReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1047,
-      topCountries: ["GB", "ID", "PH", "CA", "ZA"],
+      topCountries: ["GB", "ID", "PH", "MY", "ZA"],
     },
     {
       topic: "femmelesbian",
@@ -77,7 +77,7 @@ export const societyReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 1405,
-      topCountries: ["ID", "US", "NG", "PH"],
+      topCountries: ["ID", "PH", "NG", "GB"],
     },
     {
       topic: "LakeLanier",

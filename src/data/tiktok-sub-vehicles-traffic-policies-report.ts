@@ -14,10 +14,10 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "car buying and financing scams",
@@ -52,7 +52,7 @@ export const vehiclesTrafficPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: null,
-      topCountries: ["SA", "VE", "MX", "CO", "IQ"],
+      topCountries: ["US", "SA", "PH", "VE", "MX"],
     },
     {
       topic: "who pays the price of fuel hikes",

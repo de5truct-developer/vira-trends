@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const danceReport: TikTokReport = {
   category: "Dance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "partner dance routines and choreography",
@@ -34,10 +34,10 @@ export const danceReport: TikTokReport = {
     {
       topic: "Judas dance choreography tutorial",
       subcategory: "Pop Dance",
-      growthMultiplier: 1308,
+      growthMultiplier: 1307,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PL", "PH", "ID", "BR"],
+      topCountries: ["US", "PL", "PH", "GB", "ID"],
     },
     {
       topic: "Trending TikTok choreography tutorials for 2026",
@@ -80,20 +80,20 @@ export const danceReport: TikTokReport = {
       topCountries: ["US", "MX", "PE", "AR", "IT"],
     },
     {
+      topic: "Toc Toc viral dance tutorials",
+      subcategory: "Dance Trend",
+      growthMultiplier: 716,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "BR", "PH", "GB", "MX"],
+    },
+    {
       topic: "TikTok love trends and challenges",
       subcategory: "Dance Trend",
       growthMultiplier: 670,
       trust: "high",
       videoNum: 474,
       topCountries: ["ET", "US", "EG", "PK"],
-    },
-    {
-      topic: "salsa dancing steps and turns",
-      subcategory: "Professional Dance",
-      growthMultiplier: 596,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CO", "PE", "MX", "EC", "VE"],
     },
   ],
   methodologyNote:

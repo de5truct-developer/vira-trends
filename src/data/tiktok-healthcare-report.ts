@@ -10,18 +10,26 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const healthcareReport: TikTokReport = {
   category: "Healthcare",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "what is tms therapy",
       subcategory: "Modern Medicine",
-      growthMultiplier: 753,
+      growthMultiplier: 793,
       trust: "high",
       videoNum: 611,
-      topCountries: ["US", "CA", "ZA", "AU", "PH"],
+      topCountries: ["US", "CA", "ZA", "AU", "GB"],
+    },
+    {
+      topic: "what is a dry robe",
+      subcategory: "Pan-health",
+      growthMultiplier: 527,
+      trust: "high",
+      videoNum: 401,
+      topCountries: ["US", "CA", "AU", "GB"],
     },
     {
       topic: "The Strongest Battlegrounds movement mechanics",
@@ -30,6 +38,14 @@ export const healthcareReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "SE", "NL"],
+    },
+    {
+      topic: "what is a coffin birth",
+      subcategory: "Modern Medicine",
+      growthMultiplier: 377,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "AU", "PH", "GB"],
     },
     {
       topic: "Postmortem fetal extrusion explained",
@@ -78,22 +94,6 @@ export const healthcareReport: TikTokReport = {
       trust: "high",
       videoNum: 536,
       topCountries: ["US", "DE", "GB", "PL", "PH"],
-    },
-    {
-      topic: "what is a dry robe",
-      subcategory: "Pan-health",
-      growthMultiplier: 266,
-      trust: "high",
-      videoNum: 401,
-      topCountries: ["US", "CA", "AU", "GB"],
-    },
-    {
-      topic: "negative personality trait meanings",
-      subcategory: "Modern Medicine",
-      growthMultiplier: 244,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "GB", "AU", "ZA"],
     },
   ],
   methodologyNote:

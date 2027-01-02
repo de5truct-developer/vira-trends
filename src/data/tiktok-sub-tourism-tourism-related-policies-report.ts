@@ -14,10 +14,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "visa approval status and signs",
@@ -52,7 +52,7 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 10,
       trust: "high",
       videoNum: null,
-      topCountries: ["NP", "IN", "JP", "AE"],
+      topCountries: ["NP", "JP", "IN", "AE"],
     },
     {
       topic: "Tunisian passport",
@@ -63,10 +63,10 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "student visa tips for beginners",
-      growthMultiplier: 7,
+      growthMultiplier: 6,
       trust: "high",
       videoNum: 358,
-      topCountries: ["US", "AU", "CA", "ZA", "GB"],
+      topCountries: ["AU", "ZA", "GB", "CA", "MX"],
     },
     {
       topic: "international dating trend explanations",
@@ -87,7 +87,7 @@ export const tourismTourismRelatedPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "MY", "PH", "DE", "US"],
+      topCountries: ["GB", "MY", "PH", "US", "DE"],
     },
   ],
   methodologyNote:

@@ -14,11 +14,18 @@ export const hobbiesFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "2026 hair dye color trends",
+      growthMultiplier: 744,
+      trust: "high",
+      videoNum: 1049,
+      topCountries: ["US", "DZ", "LY", "SA"],
+    },
     {
       topic: "New Year holiday decoration ideas",
       growthMultiplier: 7,
@@ -32,6 +39,13 @@ export const hobbiesFashionTutorialsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["JP", "PH", "KH", "ID"],
+    },
+    {
+      topic: "DIY makeup bags and organizers",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["AU", "CA", "PH", "NZ", "MX"],
     },
     {
       topic: "DIY paper craft project tutorials",
@@ -65,7 +79,7 @@ export const hobbiesFashionTutorialsSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "New Year holiday decoration ideas",
-    audience: "unknown 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "2026 hair dye color trends",
+    audience: "unspecified audience, United States of America (dominant segment, snapshot at collection date)",
   },
 };

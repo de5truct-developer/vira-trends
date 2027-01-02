@@ -14,10 +14,10 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "folk dance performances and traditions",
@@ -31,14 +31,14 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 145,
       trust: "high",
       videoNum: null,
-      topCountries: [],
+      topCountries: ["US", "PR"],
     },
     {
       topic: "flamenco dance poses and choreography",
-      growthMultiplier: 119,
+      growthMultiplier: 112,
       trust: "high",
       videoNum: 289,
-      topCountries: ["MX", "CL", "AR", "PE", "ES"],
+      topCountries: ["MX", "CL", "PE", "AR", "CO"],
     },
     {
       topic: "Harlem Shake dance performances and origins",
@@ -48,18 +48,18 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MY", "JP", "KH"],
     },
     {
-      topic: "traditional Andean dance step tutorials",
-      growthMultiplier: 61,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "US", "PE", "GT", "EC"],
-    },
-    {
       topic: "cultural dance performances and tutorials",
       growthMultiplier: 60,
       trust: "high",
-      videoNum: 414,
+      videoNum: null,
       topCountries: ["PH", "SN", "IT", "CI", "FR"],
+    },
+    {
+      topic: "traditional Andean dance step tutorials",
+      growthMultiplier: 49,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "US", "PE", "GT", "EC"],
     },
     {
       topic: "Mark and Whitney Samba content",
@@ -67,6 +67,13 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "IE", "CA", "AU"],
+    },
+    {
+      topic: "African masquerade dance meanings and traditions",
+      growthMultiplier: 44,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "PE", "AR", "CO", "BR"],
     },
     {
       topic: "Latin American towns and local attractions",
@@ -81,13 +88,6 @@ export const danceOtherDanceStyleSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 445,
       topCountries: ["KE", "NG", "ZA", "SO"],
-    },
-    {
-      topic: "this generation dance hawaii",
-      growthMultiplier: 33,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PR", "GU", "AS"],
     },
   ],
   methodologyNote:

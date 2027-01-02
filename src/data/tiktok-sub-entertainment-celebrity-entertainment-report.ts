@@ -14,17 +14,17 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
   parentCategory: "Entertainment",
   parentSlug: "entertainment",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "savannah chrisley and jason galanis",
       growthMultiplier: 1005,
       trust: "high",
       videoNum: 539,
-      topCountries: ["US", "CA", "AU", "ZA", "NZ"],
+      topCountries: ["US", "CA", "AU", "NZ", "ZA"],
     },
     {
       topic: "hailey bieber interview",
@@ -45,7 +45,7 @@ export const entertainmentCelebrityEntertainmentSubReport: TikTokSubcategoryRepo
       growthMultiplier: 400,
       trust: "high",
       videoNum: 507,
-      topCountries: ["US", "CA", "PH", "SA", "ID"],
+      topCountries: ["US", "CA", "PH", "ID", "SA"],
     },
     {
       topic: "nora in real life",

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const itCountryReport: TikTokCountryReport = {
   country: "Italy",
   countryCode: "IT",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "gta 6 night club",
@@ -31,7 +31,7 @@ export const itCountryReport: TikTokCountryReport = {
       growthMultiplier: 24,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "DE", "PL", "IT", "NL"],
+      topCountries: ["GB", "DE", "IT", "PL", "NL"],
     },
     {
       topic: "gta 6 online",
@@ -39,7 +39,7 @@ export const itCountryReport: TikTokCountryReport = {
       subcategory: "Games",
       growthMultiplier: 16,
       trust: "high",
-      videoNum: 3203,
+      videoNum: 3234,
       topCountries: ["US", "GB", "FR", "DE", "IT"],
     },
     {
@@ -61,15 +61,6 @@ export const itCountryReport: TikTokCountryReport = {
       topCountries: ["RO", "US", "IT", "DE", "MD"],
     },
     {
-      topic: "Dyson hair styling and household devices",
-      category: "Household",
-      subcategory: "Home Life",
-      growthMultiplier: 10,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["FR", "DE", "IT", "TR", "MX"],
-    },
-    {
       topic: "613 and .13 hair color shades",
       category: "Fashion",
       subcategory: "Fashion Tutorials",
@@ -77,6 +68,15 @@ export const itCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 720,
       topCountries: ["US", "GB", "DE", "IT", "PL"],
+    },
+    {
+      topic: "Dyson hair styling and household devices",
+      category: "Household",
+      subcategory: "Home Life",
+      growthMultiplier: 8,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["FR", "IT", "DE", "MX", "TR"],
     },
     {
       topic: "color combination and styling ideas",

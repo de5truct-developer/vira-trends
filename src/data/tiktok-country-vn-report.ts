@@ -10,11 +10,20 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const vnCountryReport: TikTokCountryReport = {
   country: "Vietnam",
   countryCode: "VN",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "ColorOS 17 features and comparisons",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 137,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["ID", "TH", "VN", "MY", "TR"],
+    },
     {
       topic: "JoJo stands and character abilities",
       category: "ACGN",
@@ -49,7 +58,7 @@ export const vnCountryReport: TikTokCountryReport = {
       growthMultiplier: 85,
       trust: "high",
       videoNum: 1165,
-      topCountries: ["VN", "ID", "TH", "KH", "BR"],
+      topCountries: ["VN", "ID", "TH", "KH", "MM"],
     },
     {
       topic: "new product launches and arrivals",
@@ -76,7 +85,7 @@ export const vnCountryReport: TikTokCountryReport = {
       growthMultiplier: 40,
       trust: "high",
       videoNum: 848,
-      topCountries: ["ID", "MY", "VN", "SA", "PH"],
+      topCountries: ["ID", "VN", "MY", "SA", "PH"],
     },
     {
       topic: "VinFast Wild pickup specifications",
@@ -96,20 +105,11 @@ export const vnCountryReport: TikTokCountryReport = {
       videoNum: 551,
       topCountries: ["VN", "JP", "KH", "EG"],
     },
-    {
-      topic: "Career aspirations and ideal job discovery",
-      category: "Workplace",
-      subcategory: "Working Industry Market",
-      growthMultiplier: 27,
-      trust: "high",
-      videoNum: 4404,
-      topCountries: ["PH", "US", "VN", "MX", "ID"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "JoJo stands and character abilities",
-    audience: "unknown 18-24, Vietnam (dominant segment, snapshot at collection date)",
+    topic: "ColorOS 17 features and comparisons",
+    audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

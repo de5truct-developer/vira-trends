@@ -14,10 +14,10 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "pet themed social media trends",
@@ -35,10 +35,10 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "paper folding exponential growth",
-      growthMultiplier: 9,
+      growthMultiplier: 8,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "US", "BR", "CA", "GB"],
+      topCountries: ["US", "PH", "CA", "BR", "GB"],
     },
     {
       topic: "cat meme clips and formats",
@@ -79,8 +79,8 @@ export const hobbiesTrendsChallengesSubReport: TikTokSubcategoryReport = {
       topic: "Christmas gift and wish list ideas",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 700,
-      topCountries: ["US", "TH", "MY", "PH", "ID"],
+      videoNum: 705,
+      topCountries: ["US", "TH", "MY", "ID", "PH"],
     },
     {
       topic: "family Christmas celebration ideas and traditions",

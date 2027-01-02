@@ -10,23 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const gourmetReport: TikTokReport = {
   category: "Gourmet",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
-    {
-      topic: "social media streak flame customization trends",
-      subcategory: "Offline Catering",
-      growthMultiplier: 23398,
-      trust: "high",
-      videoNum: 915,
-      topCountries: ["ID", "MY", "TL", "TW", "BN"],
-    },
     {
       topic: "flaming steak social media trend",
       subcategory: "Food Tutorials",
-      growthMultiplier: 7309,
+      growthMultiplier: 7310,
       trust: "high",
       videoNum: 557,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
@@ -34,7 +26,7 @@ export const gourmetReport: TikTokReport = {
     {
       topic: "romantic steak text trend",
       subcategory: "Food Tutorials",
-      growthMultiplier: 7298,
+      growthMultiplier: 7299,
       trust: "high",
       videoNum: 783,
       topCountries: ["ID", "MY", "TL", "TW", "BN"],
@@ -93,13 +85,21 @@ export const gourmetReport: TikTokReport = {
       growthMultiplier: 1735,
       trust: "high",
       videoNum: null,
-      topCountries: ["BD", "PK", "NG", "GB"],
+      topCountries: ["PK", "BD", "NG", "NP"],
+    },
+    {
+      topic: "cheesy pasta recipes and variations",
+      subcategory: "Food Tutorials",
+      growthMultiplier: 1544,
+      trust: "high",
+      videoNum: 112,
+      topCountries: ["US", "CA", "ZA", "AU", "PH"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "social media streak flame customization trends",
+    topic: "flaming steak social media trend",
     audience: "unknown 18-24, Indonesia (dominant segment, snapshot at collection date)",
   },
 };

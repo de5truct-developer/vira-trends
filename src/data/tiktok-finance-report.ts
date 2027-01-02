@@ -10,19 +10,11 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const financeReport: TikTokReport = {
   category: "Finance and Economics",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
-    {
-      topic: "online money making methods",
-      subcategory: "Internet",
-      growthMultiplier: 272,
-      trust: "high",
-      videoNum: 984,
-      topCountries: ["US", "GB", "DE", "RO", "GR"],
-    },
     {
       topic: "home purchase and construction budgets",
       subcategory: "Financial Pan Knowledge",
@@ -44,7 +36,7 @@ export const financeReport: TikTokReport = {
       subcategory: "Financial Pan Knowledge",
       growthMultiplier: 72,
       trust: "high",
-      videoNum: 1048,
+      videoNum: null,
       topCountries: ["NG", "GH", "KE", "SL", "UG"],
     },
     {
@@ -95,11 +87,19 @@ export const financeReport: TikTokReport = {
       videoNum: 5156,
       topCountries: ["US", "AU", "MY", "ZA", "PH"],
     },
+    {
+      topic: "Side business ideas for additional income",
+      subcategory: "Financial Pan Knowledge",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: 797,
+      topCountries: ["US", "PH", "MX", "MY", "VN"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "online money making methods",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "home purchase and construction budgets",
+    audience: "unknown 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

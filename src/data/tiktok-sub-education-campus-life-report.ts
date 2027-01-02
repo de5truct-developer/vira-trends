@@ -14,11 +14,18 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "Técnicas y equipamiento para jugar baloncesto",
+      growthMultiplier: 4208,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "CA", "AU", "MX", "KY"],
+    },
     {
       topic: "school friendships and shared experiences",
       growthMultiplier: 992,
@@ -41,13 +48,6 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "AU", "RS", "PH"],
     },
     {
-      topic: "Student life and imagery in France",
-      growthMultiplier: 674,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "AU", "RS", "SO"],
-    },
-    {
       topic: "college and university graduation events",
       growthMultiplier: 204,
       trust: "high",
@@ -66,14 +66,14 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 125,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "FR", "DE", "PH"],
+      topCountries: ["US", "BR", "FR", "PH", "DE"],
     },
     {
       topic: "Ideas de transiciones para videos de graduación",
       growthMultiplier: 111,
       trust: "high",
       videoNum: null,
-      topCountries: ["AR", "CO", "PE", "CL", "NI"],
+      topCountries: ["AR", "CO", "PE", "CL", "PY"],
     },
     {
       topic: "graduation video transition tutorials",
@@ -93,7 +93,7 @@ export const educationCampusLifeSubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "school friendships and shared experiences",
+    topic: "Técnicas y equipamiento para jugar baloncesto",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

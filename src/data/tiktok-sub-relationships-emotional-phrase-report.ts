@@ -14,10 +14,10 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "life reflection series parts",
@@ -31,7 +31,7 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 434,
       trust: "high",
       videoNum: 662,
-      topCountries: ["ID", "GB", "MY", "SA", "NL"],
+      topCountries: ["ID", "GB", "MY", "SA", "VN"],
     },
     {
       topic: "serialized life reflection stories",
@@ -58,7 +58,7 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "Positive Thinking Motivation",
       growthMultiplier: 13,
       trust: "high",
-      videoNum: 7587,
+      videoNum: 7662,
       topCountries: ["US", "NP", "TR", "MX", "ID"],
     },
     {
@@ -86,7 +86,7 @@ export const relationshipsEmotionalPhraseSubReport: TikTokSubcategoryReport = {
       topic: "self love and personal growth motivation",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 1101,
+      videoNum: 1128,
       topCountries: ["MX", "US", "CO", "AR", "PE"],
     },
   ],

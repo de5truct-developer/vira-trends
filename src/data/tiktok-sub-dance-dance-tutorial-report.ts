@@ -14,10 +14,10 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "freestyle rap performance tutorials",
@@ -31,14 +31,14 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 593,
       trust: "high",
       videoNum: 992,
-      topCountries: ["US", "ZA", "KE", "PH"],
+      topCountries: ["US", "GB", "DE", "ZA"],
     },
     {
       topic: "step by step pop choreography tutorials",
       growthMultiplier: 571,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "TR", "BR", "US", "ID"],
+      topCountries: ["PH", "TR", "BR", "ID", "PL"],
     },
     {
       topic: "viral dance tutorial steps",
@@ -52,7 +52,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 246,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "TR", "BR", "US", "ID"],
+      topCountries: ["PH", "TR", "BR", "ID", "PL"],
     },
     {
       topic: "Football player signature dance tutorials",
@@ -73,7 +73,7 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 68,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "BR", "PH", "NG"],
+      topCountries: ["BR", "PH", "NG", "KE"],
     },
     {
       topic: "it's a damn cold night tutorial",
@@ -94,6 +94,6 @@ export const danceDanceTutorialSubReport: TikTokSubcategoryReport = {
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "freestyle rap performance tutorials",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "male 18-24, Argentina (dominant segment, snapshot at collection date)",
   },
 };

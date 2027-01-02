@@ -14,17 +14,17 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
-      topic: "jacket and outerwear brands",
-      growthMultiplier: 5972,
+      topic: "the north face ad tent",
+      growthMultiplier: 5321,
       trust: "high",
-      videoNum: 910,
-      topCountries: ["GB", "IT", "PL", "US", "NL"],
+      videoNum: 413,
+      topCountries: ["US", "CA", "PH", "AU", "GB"],
     },
     {
       topic: "women's hats and caps styles",
@@ -56,10 +56,10 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "jeans styles brands and fits",
-      growthMultiplier: 2734,
+      growthMultiplier: 2735,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "MX", "ZA", "PH"],
+      topCountries: ["US", "ID", "MX", "GB", "PH"],
     },
     {
       topic: "intimate body piercing information",
@@ -69,15 +69,8 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "CA", "GB", "FR", "AU"],
     },
     {
-      topic: "the north face ad tent",
-      growthMultiplier: 2117,
-      trust: "high",
-      videoNum: 413,
-      topCountries: ["US", "CA", "PH", "AU", "GB"],
-    },
-    {
       topic: "Essence makeup products and shades",
-      growthMultiplier: 1495,
+      growthMultiplier: 1494,
       trust: "high",
       videoNum: 767,
       topCountries: ["DE", "IT", "FR", "PL", "ES"],
@@ -89,11 +82,18 @@ export const fashionFashionProductsSubReport: TikTokSubcategoryReport = {
       videoNum: 316,
       topCountries: ["ID", "MY", "PH", "TR", "TH"],
     },
+    {
+      topic: "Bathing and skin-brightening soap evaluations",
+      growthMultiplier: 1052,
+      trust: "high",
+      videoNum: 696,
+      topCountries: ["US", "PH", "MY", "ID", "CA"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "jacket and outerwear brands",
-    audience: "female 18-24, Italy (dominant segment, snapshot at collection date)",
+    topic: "the north face ad tent",
+    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

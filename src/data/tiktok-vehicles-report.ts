@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const vehiclesReport: TikTokReport = {
   category: "Vehicles & Transportation",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Looksmaxxing physique and attractiveness ratings",
@@ -66,7 +66,7 @@ export const vehiclesReport: TikTokReport = {
     {
       topic: "BMW M3 and M340i models",
       subcategory: "Transport Equipment",
-      growthMultiplier: 4382,
+      growthMultiplier: 4383,
       trust: "high",
       videoNum: 733,
       topCountries: ["US", "PL", "DE", "FR", "ES"],
@@ -80,20 +80,20 @@ export const vehiclesReport: TikTokReport = {
       topCountries: ["US", "PH", "ID", "MY"],
     },
     {
-      topic: "honda element crash test",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 3624,
-      trust: "high",
-      videoNum: 261,
-      topCountries: ["US", "CA", "MX", "ZA", "CR"],
-    },
-    {
       topic: "storm chasing vehicle showcases and unlocks",
       subcategory: "Transport Equipment",
       growthMultiplier: 3041,
       trust: "high",
       videoNum: 945,
       topCountries: ["US", "PH", "ID", "MY"],
+    },
+    {
+      topic: "personal color palette matching",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 2603,
+      trust: "high",
+      videoNum: 136,
+      topCountries: ["US", "DE", "GB", "IT", "FR"],
     },
   ],
   methodologyNote:

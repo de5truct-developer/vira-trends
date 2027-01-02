@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const trCountryReport: TikTokCountryReport = {
   country: "Turkey",
   countryCode: "TR",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "8 k effect",
@@ -40,7 +40,7 @@ export const trCountryReport: TikTokCountryReport = {
       growthMultiplier: 157,
       trust: "high",
       videoNum: 1078,
-      topCountries: ["TR", "ID", "PH", "US", "BR"],
+      topCountries: ["TR", "ID", "US", "PH"],
     },
     {
       topic: "Adventure park activities to try",
@@ -70,13 +70,13 @@ export const trCountryReport: TikTokCountryReport = {
       topCountries: ["TR", "PK", "AZ", "PH"],
     },
     {
-      topic: "Homemade spicy sauce for street food",
-      category: "Gourmet",
-      subcategory: "Food Tutorials",
-      growthMultiplier: 25,
+      topic: "socialism concepts and explanations",
+      category: "Education",
+      subcategory: "Education - Others",
+      growthMultiplier: 26,
       trust: "high",
       videoNum: null,
-      topCountries: ["TR", "PL", "DE", "FR", "GB"],
+      topCountries: ["US", "GB", "AU", "CA", "TR"],
     },
     {
       topic: "Budget decor from unexpected items",

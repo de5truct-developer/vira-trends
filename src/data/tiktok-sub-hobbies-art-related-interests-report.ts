@@ -14,10 +14,10 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "color palette combinations and inspiration",
@@ -66,7 +66,7 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 927,
       trust: "high",
       videoNum: 297,
-      topCountries: ["BR", "US", "PH", "ID", "MX"],
+      topCountries: ["BR", "PH", "US", "ID", "MX"],
     },
     {
       topic: "color combination ideas and matching guides",
@@ -76,18 +76,18 @@ export const hobbiesArtRelatedInterestsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "PH", "ID"],
     },
     {
-      topic: "grease pencil",
-      growthMultiplier: 336,
-      trust: "high",
-      videoNum: 196,
-      topCountries: ["US", "GB", "PH", "CA", "PL"],
-    },
-    {
-      topic: "Bridgerton cast fan art drawings",
-      growthMultiplier: 264,
+      topic: "speedpaint art creation videos",
+      growthMultiplier: 549,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PR", "CA", "PH", "GU"],
+      topCountries: ["ID", "BR", "PH", "TH", "MX"],
+    },
+    {
+      topic: "personal signature designs by initial",
+      growthMultiplier: 441,
+      trust: "high",
+      videoNum: 330,
+      topCountries: ["MX", "ES", "AR", "CO"],
     },
   ],
   methodologyNote:

@@ -14,10 +14,10 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Xbox console models and specifications",
@@ -55,6 +55,13 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "ID", "GB", "CA"],
     },
     {
+      topic: "ColorOS 17 features and comparisons",
+      growthMultiplier: 647,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["ID", "TH", "VN", "MY", "TR"],
+    },
+    {
       topic: "2026 smartphone recommendations and comparisons",
       growthMultiplier: 509,
       trust: "high",
@@ -73,7 +80,7 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 333,
       trust: "high",
       videoNum: 473,
-      topCountries: ["VN", "MX", "PH", "TH", "MY"],
+      topCountries: ["VN", "MX", "PH", "MY", "TH"],
     },
     {
       topic: "audio speaker products",
@@ -81,13 +88,6 @@ export const scienceTechnologyDigitalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 461,
       topCountries: ["PH", "ID", "MY", "GB", "US"],
-    },
-    {
-      topic: "gaming PCs and laptops",
-      growthMultiplier: 189,
-      trust: "high",
-      videoNum: 519,
-      topCountries: ["US", "PH", "MM", "MY", "DE"],
     },
   ],
   methodologyNote:

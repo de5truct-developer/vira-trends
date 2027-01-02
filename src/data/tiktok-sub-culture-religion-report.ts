@@ -14,16 +14,16 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Christian TikTok content and trends",
       growthMultiplier: 55,
       trust: "high",
-      videoNum: 3299,
+      videoNum: 3347,
       topCountries: ["US", "NG", "ZA", "PK"],
     },
     {
@@ -79,7 +79,7 @@ export const cultureReligionSubReport: TikTokSubcategoryReport = {
       topic: "daily prayers and devotions",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: null,
+      videoNum: 749,
       topCountries: ["ZA", "PH", "NG", "UG", "GH"],
     },
     {

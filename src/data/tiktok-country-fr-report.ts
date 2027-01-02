@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const frCountryReport: TikTokCountryReport = {
   country: "France",
   countryCode: "FR",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "fortnite 2",
@@ -52,15 +52,6 @@ export const frCountryReport: TikTokCountryReport = {
       topCountries: ["US", "DE", "FR", "GB", "IT"],
     },
     {
-      topic: "How to pick party audio gear",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 19,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["PH", "ID", "US", "MY", "FR"],
-    },
-    {
       topic: "smart camera alerts that matter",
       category: "Science and Technology",
       subcategory: "Digital",
@@ -79,6 +70,15 @@ export const frCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "ID", "MY", "US", "FR"],
     },
     {
+      topic: "How to pick party audio gear",
+      category: "Science and Technology",
+      subcategory: "Digital",
+      growthMultiplier: 19,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "MY", "US", "FR"],
+    },
+    {
       topic: "best night vision camera features",
       category: "Science and Technology",
       subcategory: "Digital",
@@ -94,7 +94,7 @@ export const frCountryReport: TikTokCountryReport = {
       growthMultiplier: 18,
       trust: "high",
       videoNum: 410,
-      topCountries: ["ID", "MY", "PK", "FR", "ZA"],
+      topCountries: ["MY", "ID", "PK", "FR", "ZA"],
     },
     {
       topic: "school return experiences and preparations",

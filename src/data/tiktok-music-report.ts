@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const musicReport: TikTokReport = {
   category: "Music",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "WhyDidThisHaveToHappen",
@@ -26,17 +26,17 @@ export const musicReport: TikTokReport = {
     {
       topic: "MoneyMoneyMoney",
       subcategory: "Singles",
-      growthMultiplier: 8,
+      growthMultiplier: 7,
       trust: "high",
       videoNum: 1226,
-      topCountries: ["ID", "VN", "PH", "TH", "MY"],
+      topCountries: ["ID", "PH", "VN", "MY", "TH"],
     },
     {
       topic: "ChristmasMusic",
       subcategory: "Music Recommendations",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1109,
+      videoNum: 1148,
       topCountries: ["US", "GB", "ZA", "ID"],
     },
     {
@@ -45,7 +45,7 @@ export const musicReport: TikTokReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 131085,
-      topCountries: ["MM", "ID", "BR", "US"],
+      topCountries: ["ID", "MM", "BR", "ET"],
     },
     {
       topic: "LifeIsGreat",
@@ -60,7 +60,7 @@ export const musicReport: TikTokReport = {
       subcategory: "Music Recommendations",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 1139,
+      videoNum: 1154,
       topCountries: ["US", "JP", "GB", "PH"],
     },
     {
@@ -69,7 +69,7 @@ export const musicReport: TikTokReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 160,
-      topCountries: ["ID", "JP", "BR", "PH", "MY"],
+      topCountries: ["JP", "ID", "BR", "PH", "MY"],
     },
     {
       topic: "hereforyou",
@@ -84,16 +84,16 @@ export const musicReport: TikTokReport = {
       subcategory: "Music Recommendations",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 9792,
+      videoNum: 10159,
       topCountries: ["NG", "US", "ZA", "GH"],
     },
     {
-      topic: "betterinstereo",
+      topic: "WhatGoesAroundComesAround",
       subcategory: "Singles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 140,
-      topCountries: ["US", "JP", "BR", "ID", "PH"],
+      videoNum: 369,
+      topCountries: ["US", "BR", "MX", "TH", "PE"],
     },
   ],
   methodologyNote:

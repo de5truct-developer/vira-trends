@@ -14,10 +14,10 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "personal identity through color symbolism",
@@ -27,11 +27,11 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
       topCountries: ["US", "PH", "GB", "DE", "ID"],
     },
     {
-      topic: "pretending to shower",
-      growthMultiplier: 2809,
+      topic: "TikTok lookalike finder",
+      growthMultiplier: 2682,
       trust: "high",
-      videoNum: 3755,
-      topCountries: ["US", "GB", "CA", "DE", "AU"],
+      videoNum: 301,
+      topCountries: ["PK", "PH", "BD", "NP"],
     },
     {
       topic: "original song or audio source",
@@ -84,10 +84,10 @@ export const featuredContentTrendsChallengesSubReport: TikTokSubcategoryReport =
     },
     {
       topic: "My Celebrity Twin",
-      growthMultiplier: 97,
+      growthMultiplier: 136,
       trust: "high",
       videoNum: 708,
-      topCountries: ["PH", "ZA", "NG", "PK", "US"],
+      topCountries: ["PH", "ZA", "PK", "NG", "US"],
     },
   ],
   methodologyNote:

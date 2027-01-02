@@ -14,10 +14,10 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "partner dance routines and choreography",
@@ -34,6 +34,13 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["CO", "PE", "MX", "EC", "VE"],
     },
     {
+      topic: "dance routine tutorials and performances",
+      growthMultiplier: 197,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "FR", "DE", "PH", "ID"],
+    },
+    {
       topic: "walnut wood polishing and finish",
       growthMultiplier: 160,
       trust: "high",
@@ -41,17 +48,10 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "MY", "AU", "CA"],
     },
     {
-      topic: "dance routine tutorials and performances",
-      growthMultiplier: 148,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "FR", "DE", "PH", "ID"],
-    },
-    {
       topic: "Nutcracker themed collectibles and costumes",
       growthMultiplier: 138,
       trust: "high",
-      videoNum: null,
+      videoNum: 615,
       topCountries: ["US", "PH", "ID", "GB", "MM"],
     },
     {
@@ -66,7 +66,7 @@ export const danceProfessionalDanceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 35,
       trust: "high",
       videoNum: null,
-      topCountries: ["CO", "PE", "MX", "HN", "GT"],
+      topCountries: ["CO", "PE", "HN", "GT", "MX"],
     },
     {
       topic: "Spanish sweets and bakery recipes",

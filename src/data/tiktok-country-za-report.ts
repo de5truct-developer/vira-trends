@@ -10,20 +10,11 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const zaCountryReport: TikTokCountryReport = {
   country: "South Africa",
   countryCode: "ZA",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
-    {
-      topic: "raymond gta 6",
-      category: "ACGN",
-      subcategory: "Games",
-      growthMultiplier: 193,
-      trust: "high",
-      videoNum: 1027,
-      topCountries: ["US", "GB", "CA", "ZA", "AU"],
-    },
     {
       topic: "dingo animal definition and meaning",
       category: "Science Knowledge",
@@ -61,6 +52,15 @@ export const zaCountryReport: TikTokCountryReport = {
       topCountries: ["US", "ID", "MX", "PH", "GB"],
     },
     {
+      topic: "My Celebrity Twin",
+      category: "TikTok's Featured Content",
+      subcategory: "Trends/Challenges",
+      growthMultiplier: 130,
+      trust: "high",
+      videoNum: 708,
+      topCountries: ["PH", "ZA", "PK", "NG", "US"],
+    },
+    {
       topic: "Trending videos",
       category: "TikTok's Featured Content",
       subcategory: "Others TikTok and Video Contents",
@@ -76,7 +76,7 @@ export const zaCountryReport: TikTokCountryReport = {
       growthMultiplier: 106,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "ID", "GB", "PH", "ZA"],
+      topCountries: ["US", "ID", "GB", "PH", "MY"],
     },
     {
       topic: "influencer swimming pool stunt videos",
@@ -88,6 +88,15 @@ export const zaCountryReport: TikTokCountryReport = {
       topCountries: ["PH", "US", "ZA", "NG"],
     },
     {
+      topic: "musiala retired",
+      category: "Sports",
+      subcategory: "Physical Sports",
+      growthMultiplier: 88,
+      trust: "high",
+      videoNum: 825,
+      topCountries: ["ZA", "GB", "MY", "NG", "DE"],
+    },
+    {
       topic: "taco and tortilla-based meal recipes",
       category: "Gourmet",
       subcategory: "Food Tutorials",
@@ -96,20 +105,11 @@ export const zaCountryReport: TikTokCountryReport = {
       videoNum: null,
       topCountries: ["US", "CA", "ZA", "GB", "AU"],
     },
-    {
-      topic: "jeans styles and brand collections",
-      category: "Fashion",
-      subcategory: "Fashion Products",
-      growthMultiplier: 79,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "MX", "PH", "GB"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "raymond gta 6",
+    topic: "dingo animal definition and meaning",
     audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

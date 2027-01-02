@@ -14,10 +14,10 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "sticker banner editing tutorials",
@@ -39,6 +39,13 @@ export const hobbiesSoftwareSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 353,
       topCountries: ["US", "PH", "MX", "CA"],
+    },
+    {
+      topic: "Christmas card designs and DIY ideas",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "KR", "TH", "PH", "ID"],
     },
     {
       topic: "custom sticker and banner creation tutorials",

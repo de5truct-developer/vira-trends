@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const mmCountryReport: TikTokCountryReport = {
   country: "Myanmar",
   countryCode: "MM",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Burmese language serialized movie recaps",
@@ -32,6 +32,15 @@ export const mmCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MM", "TH", "JP", "MY"],
+    },
+    {
+      topic: "photo background images",
+      category: "Science and Technology",
+      subcategory: "Web Recources Download",
+      growthMultiplier: 100,
+      trust: "high",
+      videoNum: 736,
+      topCountries: ["MM", "TH", "JP", "BD", "MY"],
     },
     {
       topic: "social media banner image inspiration",
@@ -58,7 +67,7 @@ export const mmCountryReport: TikTokCountryReport = {
       growthMultiplier: 62,
       trust: "high",
       videoNum: 2927,
-      topCountries: ["MM", "TH", "JP", "MY", "ID"],
+      topCountries: ["MM", "TH", "JP", "MY", "SG"],
     },
     {
       topic: "homemade fishing equipment and bait preparation",
@@ -88,22 +97,13 @@ export const mmCountryReport: TikTokCountryReport = {
       topCountries: ["US", "ES", "GB", "DE", "PH"],
     },
     {
-      topic: "speaker cleaner sound'",
-      category: "Science and Technology",
-      subcategory: "Digital",
-      growthMultiplier: 24,
+      topic: "TheMelodyOfLove",
+      category: "Entertainment",
+      subcategory: "Films and TVs",
+      growthMultiplier: 31,
       trust: "high",
-      videoNum: 160,
-      topCountries: ["PK", "ET", "ML", "MM"],
-    },
-    {
-      topic: "banner background",
-      category: "Science and Technology",
-      subcategory: "Web Recources Download",
-      growthMultiplier: 17,
-      trust: "high",
-      videoNum: 887,
-      topCountries: ["PH", "MM", "ID", "PK", "ZA"],
+      videoNum: 760,
+      topCountries: ["ID", "TH", "MY", "PH", "MM"],
     },
   ],
   methodologyNote:

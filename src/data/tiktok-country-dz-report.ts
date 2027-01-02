@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const dzCountryReport: TikTokCountryReport = {
   country: "Algeria",
   countryCode: "DZ",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Saudi football stadium information",
@@ -22,7 +22,7 @@ export const dzCountryReport: TikTokCountryReport = {
       growthMultiplier: 21,
       trust: "high",
       videoNum: null,
-      topCountries: ["SA", "DZ", "IQ", "MA", "LY"],
+      topCountries: ["SA", "DZ", "IQ", "YE", "LY"],
     },
     {
       topic: "Kitchen Aid",
@@ -61,6 +61,15 @@ export const dzCountryReport: TikTokCountryReport = {
       topCountries: ["DZ", "EG", "TH", "ID", "PH"],
     },
     {
+      topic: "Cute shirt cutting fashion hacks",
+      category: "Fashion",
+      subcategory: "Fashion Tutorials",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "PH", "MY", "DZ"],
+    },
+    {
       topic: "Nostalgic cheer decor with flowers",
       category: "Personal Interests and Hobbies",
       subcategory: "Other Hobbies",
@@ -95,15 +104,6 @@ export const dzCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 413,
       topCountries: ["EG", "SA", "IQ", "DZ"],
-    },
-    {
-      topic: "2026 Nissan vehicles and models",
-      category: "Vehicles & Transportation",
-      subcategory: "Transport Equipment",
-      growthMultiplier: 4,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["DZ", "SA", "IQ", "LY", "MA"],
     },
   ],
   methodologyNote:

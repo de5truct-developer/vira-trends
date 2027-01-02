@@ -14,10 +14,10 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "dietary sources of fiber",
@@ -80,7 +80,7 @@ export const gourmetFoodScienceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: 564,
-      topCountries: ["US", "PH", "MY", "ID", "ZA"],
+      topCountries: ["US", "PH", "ID", "MY", "ZA"],
     },
     {
       topic: "golden milk benefits",

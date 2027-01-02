@@ -14,17 +14,17 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
   parentCategory: "Healthcare",
   parentSlug: "healthcare",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "what is tms therapy",
-      growthMultiplier: 753,
+      growthMultiplier: 793,
       trust: "high",
       videoNum: 611,
-      topCountries: ["US", "CA", "ZA", "AU", "PH"],
+      topCountries: ["US", "CA", "ZA", "AU", "GB"],
     },
     {
       topic: "The Strongest Battlegrounds movement mechanics",
@@ -32,6 +32,13 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "DE", "GB", "SE", "NL"],
+    },
+    {
+      topic: "what is a coffin birth",
+      growthMultiplier: 377,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ZA", "AU", "PH", "GB"],
     },
     {
       topic: "Postmortem fetal extrusion explained",
@@ -81,13 +88,6 @@ export const healthcareModernMedicineSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "GB", "AU", "ZA"],
-    },
-    {
-      topic: "common ADHD behavior patterns",
-      growthMultiplier: 191,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PH", "SE"],
     },
   ],
   methodologyNote:

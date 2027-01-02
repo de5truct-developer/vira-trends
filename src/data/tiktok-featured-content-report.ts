@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const featuredContentReport: TikTokReport = {
   category: "Featured Content",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "finding celebrity and character lookalikes",
@@ -56,12 +56,12 @@ export const featuredContentReport: TikTokReport = {
       topCountries: ["US", "MX", "GB", "DE", "CA"],
     },
     {
-      topic: "pretending to shower",
+      topic: "TikTok lookalike finder",
       subcategory: "Trends/Challenges",
-      growthMultiplier: 2809,
+      growthMultiplier: 2682,
       trust: "high",
-      videoNum: 3755,
-      topCountries: ["US", "GB", "CA", "DE", "AU"],
+      videoNum: 301,
+      topCountries: ["PK", "PH", "BD", "NP"],
     },
     {
       topic: "original song or audio source",

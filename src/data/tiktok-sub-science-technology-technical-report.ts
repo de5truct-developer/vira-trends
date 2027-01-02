@@ -14,10 +14,10 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science and Technology",
   parentSlug: "science-technology",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "AI portrait generation in traditional clothing",
@@ -52,7 +52,7 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 8,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "PE", "BR", "CL"],
+      topCountries: ["US", "MX", "PE", "BR"],
     },
     {
       topic: "real diamond light test",
@@ -60,6 +60,13 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ZA", "PH", "CA", "NG"],
+    },
+    {
+      topic: "characters without fingerprints",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "GB", "DE", "CA", "AU"],
     },
     {
       topic: "innovative tech gadgets and product discovery",
@@ -81,13 +88,6 @@ export const scienceTechnologyTechnicalSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "TH", "VN", "MY", "PH"],
-    },
-    {
-      topic: "simple solar panel maintenance tips",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 209,
-      topCountries: ["PH", "PK", "MY", "CA"],
     },
   ],
   methodologyNote:

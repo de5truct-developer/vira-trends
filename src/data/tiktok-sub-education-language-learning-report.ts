@@ -14,10 +14,10 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-29",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "French conversation and speaking examples",
@@ -41,13 +41,6 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["MX", "AR", "CO", "PE", "CL"],
     },
     {
-      topic: "word meanings and translation help",
-      growthMultiplier: 522,
-      trust: "high",
-      videoNum: 148,
-      topCountries: ["US", "CA", "PH", "GB", "AU"],
-    },
-    {
       topic: "Burmese language serialized movie recaps",
       growthMultiplier: 493,
       trust: "high",
@@ -69,25 +62,32 @@ export const educationLanguageLearningSubReport: TikTokSubcategoryReport = {
       topCountries: ["MM", "TH", "JP", "MY"],
     },
     {
+      topic: "word meanings and translation help",
+      growthMultiplier: 306,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["US", "CA", "GB", "PH", "AU"],
+    },
+    {
       topic: "sign language alphabet hand signs",
       growthMultiplier: 266,
       trust: "high",
       videoNum: 300,
-      topCountries: ["US", "PH", "CA", "ID", "MY"],
-    },
-    {
-      topic: "definitions of unfamiliar medical conditions",
-      growthMultiplier: 252,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "CA", "CO", "AU", "PH"],
+      topCountries: ["US", "PH", "CA", "ZA", "ID"],
     },
     {
       topic: "Mayadere character archetype explained",
       growthMultiplier: 232,
       trust: "high",
       videoNum: null,
-      topCountries: ["PH", "MY", "CA", "US", "GB"],
+      topCountries: ["PH", "MY", "CA", "GB", "US"],
+    },
+    {
+      topic: "daily vocabulary word meanings",
+      growthMultiplier: 225,
+      trust: "high",
+      videoNum: 998,
+      topCountries: ["ZA", "BW", "NA", "ZW"],
     },
   ],
   methodologyNote:

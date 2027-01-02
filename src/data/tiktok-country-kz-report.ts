@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const kzCountryReport: TikTokCountryReport = {
   country: "Kazakhstan",
   countryCode: "KZ",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-28",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "rate your face",
@@ -70,6 +70,15 @@ export const kzCountryReport: TikTokCountryReport = {
       topCountries: ["RU", "KZ", "UA", "BY"],
     },
     {
+      topic: "Medical reactions to Rock Paper Food Challenge",
+      category: "Healthcare",
+      subcategory: "Other Healthcare Content",
+      growthMultiplier: 7,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "KZ", "BD", "NG"],
+    },
+    {
       topic: "women's clothing design photo inspiration",
       category: "Personal Interests and Hobbies",
       subcategory: "Software",
@@ -95,15 +104,6 @@ export const kzCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 156,
       topCountries: ["BY", "RU", "KZ", "UA"],
-    },
-    {
-      topic: "valley view mall",
-      category: "Local Life",
-      subcategory: "Shopping",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 914,
-      topCountries: ["US", "RU", "BY", "UA", "DE"],
     },
   ],
   methodologyNote:

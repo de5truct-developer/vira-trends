@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const entertainmentReport: TikTokReport = {
   category: "Entertainment",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Hunger Games character information",
@@ -26,7 +26,7 @@ export const entertainmentReport: TikTokReport = {
     {
       topic: "jasons voice actor",
       subcategory: "Films and TVs",
-      growthMultiplier: 1670,
+      growthMultiplier: 1697,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "CA", "PH", "AU"],
@@ -37,7 +37,7 @@ export const entertainmentReport: TikTokReport = {
       growthMultiplier: 1005,
       trust: "high",
       videoNum: 539,
-      topCountries: ["US", "CA", "AU", "ZA", "NZ"],
+      topCountries: ["US", "CA", "AU", "NZ", "ZA"],
     },
     {
       topic: "katie and claire",
@@ -45,7 +45,7 @@ export const entertainmentReport: TikTokReport = {
       growthMultiplier: 903,
       trust: "high",
       videoNum: 678,
-      topCountries: ["US", "BR", "GB", "PH", "MX"],
+      topCountries: ["US", "BR", "GB", "PH", "ID"],
     },
     {
       topic: "hailey bieber interview",
@@ -85,7 +85,7 @@ export const entertainmentReport: TikTokReport = {
       growthMultiplier: 400,
       trust: "high",
       videoNum: 507,
-      topCountries: ["US", "CA", "PH", "SA", "ID"],
+      topCountries: ["US", "CA", "PH", "ID", "SA"],
     },
     {
       topic: "nora in real life",

@@ -14,10 +14,10 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "home purchase and construction budgets",
@@ -30,7 +30,7 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "affiliate marketing beginner guides 2026",
       growthMultiplier: 72,
       trust: "high",
-      videoNum: 1048,
+      videoNum: null,
       topCountries: ["NG", "GH", "KE", "SL", "UG"],
     },
     {
@@ -51,7 +51,7 @@ export const financeFinancialPanKnowledgeSubReport: TikTokSubcategoryReport = {
       topic: "Side business ideas for additional income",
       growthMultiplier: 20,
       trust: "high",
-      videoNum: 790,
+      videoNum: 797,
       topCountries: ["US", "PH", "MX", "MY", "VN"],
     },
     {

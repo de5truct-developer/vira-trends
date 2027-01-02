@@ -14,11 +14,18 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "foretoken",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["BR", "MX", "RU", "ID", "KZ"],
+    },
     {
       topic: "live bitcoin trading",
       growthMultiplier: 2,
@@ -30,7 +37,7 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       topic: "crypto updates",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 4144,
+      videoNum: 4117,
       topCountries: ["US", "ZA", "PK", "NG", "ID"],
     },
     {
@@ -79,21 +86,14 @@ export const financeDigitalCurrencySubReport: TikTokSubcategoryReport = {
       topic: "xrp coin",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 14193,
+      videoNum: 13289,
       topCountries: ["TR", "NG", "US", "PK", "BD"],
-    },
-    {
-      topic: "building automated trading bots",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "UG", "KE", "NG", "US"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "live bitcoin trading",
-    audience: "male 25-34, Indonesia (dominant segment, snapshot at collection date)",
+    topic: "foretoken",
+    audience: "unknown 18-24, Brazil (dominant segment, snapshot at collection date)",
   },
 };

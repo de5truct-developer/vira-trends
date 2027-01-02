@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const jpCountryReport: TikTokCountryReport = {
   country: "Japan",
   countryCode: "JP",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "study session content",
@@ -67,7 +67,7 @@ export const jpCountryReport: TikTokCountryReport = {
       growthMultiplier: 12,
       trust: "high",
       videoNum: 116,
-      topCountries: ["JP", "AU", "PH", "TH", "ID"],
+      topCountries: ["JP", "PH", "AU", "TH", "ID"],
     },
     {
       topic: "cowmakeup",
@@ -85,7 +85,7 @@ export const jpCountryReport: TikTokCountryReport = {
       growthMultiplier: 9,
       trust: "high",
       videoNum: 667,
-      topCountries: ["VN", "JP", "KR", "EG"],
+      topCountries: ["VN", "JP", "KR", "TW"],
     },
     {
       topic: "boyfriend gift ideas across budgets and occasions",
@@ -103,7 +103,7 @@ export const jpCountryReport: TikTokCountryReport = {
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
-      topCountries: ["JP", "CA", "MY", "CN"],
+      topCountries: ["JP", "SG", "TH", "CA"],
     },
   ],
   methodologyNote:

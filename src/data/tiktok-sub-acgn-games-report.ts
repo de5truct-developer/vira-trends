@@ -14,10 +14,10 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "ACGN (Anime, Comics, Games & Novels)",
   parentSlug: "acgn",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -35,7 +35,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "gta 6 funny moment",
-      growthMultiplier: 2421,
+      growthMultiplier: 2547,
       trust: "high",
       videoNum: 721,
       topCountries: ["US", "PH", "ID", "MX", "MY"],
@@ -45,7 +45,7 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2304,
       trust: "high",
       videoNum: 1027,
-      topCountries: ["US", "GB", "CA", "ZA", "AU"],
+      topCountries: ["US", "GB", "CA", "FR", "ZA"],
     },
     {
       topic: "GTA 6 character appearances and storylines",
@@ -72,8 +72,15 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       topic: "G T A 6",
       growthMultiplier: 1349,
       trust: "high",
-      videoNum: 4501,
-      topCountries: ["US", "MX", "EG", "RU", "ZA"],
+      videoNum: 5692,
+      topCountries: ["MX", "US", "EG", "RU", "ZA"],
+    },
+    {
+      topic: "Among Us game content",
+      growthMultiplier: 1203,
+      trust: "high",
+      videoNum: 633,
+      topCountries: ["MX", "BR", "PH", "AR"],
     },
     {
       topic: "streamer scream clips",
@@ -81,13 +88,6 @@ export const acgnGamesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "PR", "PH"],
-    },
-    {
-      topic: "john wick gta 6",
-      growthMultiplier: 429,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "FR", "MX", "DE"],
     },
   ],
   methodologyNote:

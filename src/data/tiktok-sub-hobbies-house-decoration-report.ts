@@ -14,16 +14,16 @@ export const hobbiesHouseDecorationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Christmas decoration and DIY ideas",
       growthMultiplier: 27,
       trust: "high",
-      videoNum: 233,
+      videoNum: null,
       topCountries: ["US", "PH", "GB", "CA"],
     },
     {

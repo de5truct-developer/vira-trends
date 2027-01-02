@@ -14,10 +14,10 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
   parentCategory: "Education",
   parentSlug: "education",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "video game character jiggle physics",
@@ -31,7 +31,7 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 4,
       trust: "high",
       videoNum: 2325,
-      topCountries: ["ZA", "US", "KE", "NG", "PH"],
+      topCountries: ["ZA", "US", "NG", "PH", "KE"],
     },
     {
       topic: "wordlist",
@@ -55,18 +55,18 @@ export const educationOnlineEducationSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "NG", "ET", "PH", "CA"],
     },
     {
-      topic: "virtual academic support and lessons",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 409,
-      topCountries: ["ZA", "NG", "ET", "PH", "CA"],
-    },
-    {
       topic: "online business follower growth tutorials",
       growthMultiplier: 2,
       trust: "high",
       videoNum: 878,
       topCountries: ["US", "ZA", "ET", "NG", "PH"],
+    },
+    {
+      topic: "virtual academic support and lessons",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 409,
+      topCountries: ["ZA", "NG", "ET", "PH", "CA"],
     },
     {
       topic: "Online tutoring services and enrollment",

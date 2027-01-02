@@ -14,10 +14,10 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-29",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "travel trend ideas and inspiration",
@@ -30,7 +30,7 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       topic: "overseas travel emotional videos",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: null,
+      videoNum: 364,
       topCountries: ["BD", "SA", "MY", "AE"],
     },
     {
@@ -39,6 +39,13 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 8271,
       topCountries: ["ID", "US", "MY", "PH", "AU"],
+    },
+    {
+      topic: "Ford Expedition models and features",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 873,
+      topCountries: ["ID", "BR", "PH", "VN", "SA"],
     },
     {
       topic: "يعد برج المملكه واحد من ابرز المعالم المعماريه كلام نسخ",
@@ -81,13 +88,6 @@ export const tourismOtherTourismSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 308,
       topCountries: ["BD", "SA", "AE", "MY"],
-    },
-    {
-      topic: "tracking international reach of uploaded videos",
-      growthMultiplier: 0,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["BD", "SA", "MY", "AE"],
     },
   ],
   methodologyNote:

@@ -14,17 +14,17 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Dance",
   parentSlug: "dance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Judas dance choreography tutorial",
-      growthMultiplier: 1308,
+      growthMultiplier: 1307,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PL", "PH", "ID", "BR"],
+      topCountries: ["US", "PL", "PH", "GB", "ID"],
     },
     {
       topic: "K-pop idol ballet performances",
@@ -51,15 +51,8 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topic: "santa tell me dance choreography",
       growthMultiplier: 47,
       trust: "high",
-      videoNum: 521,
+      videoNum: 429,
       topCountries: ["PH", "US", "ID", "CA", "TH"],
-    },
-    {
-      topic: "group dance choreography ideas",
-      growthMultiplier: 46,
-      trust: "high",
-      videoNum: 711,
-      topCountries: ["US", "MM", "PH", "ID"],
     },
     {
       topic: "A2O Lite Neon Choreography",
@@ -76,24 +69,31 @@ export const dancePopDanceSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "US", "AU", "CA"],
     },
     {
-      topic: "Viral TikTok dance trends and choreography",
-      growthMultiplier: 40,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "MX", "AR"],
-    },
-    {
       topic: "popular song dance routines and trends",
       growthMultiplier: 37,
       trust: "high",
       videoNum: 558,
       topCountries: ["PH", "US", "MX", "BR", "PE"],
     },
+    {
+      topic: "viral music and dance performances",
+      growthMultiplier: 35,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ZA", "BW", "LS", "ZW"],
+    },
+    {
+      topic: "Celebrity-inspired viral dance trends",
+      growthMultiplier: 35,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "ID", "US", "MY", "ZA"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "Judas dance choreography tutorial",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "unknown 18-24, Poland (dominant segment, snapshot at collection date)",
   },
 };

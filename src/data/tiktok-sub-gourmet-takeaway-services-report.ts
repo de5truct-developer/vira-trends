@@ -14,10 +14,10 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "delivery services and merchant guidance",
@@ -32,6 +32,13 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "GT", "PE", "EC", "CO"],
+    },
+    {
+      topic: "buying food through Facebook",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "TH", "US", "VN"],
     },
     {
       topic: "Trying indian delivery for the first time",
@@ -53,6 +60,13 @@ export const gourmetTakeawayServicesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 553,
       topCountries: ["PH", "SG", "MY", "CA", "AU"],
+    },
+    {
+      topic: "online food ordering and selling",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "NG", "GH", "ZA", "PK"],
     },
   ],
   methodologyNote:

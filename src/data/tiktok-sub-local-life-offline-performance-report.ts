@@ -14,17 +14,17 @@ export const localLifeOfflinePerformanceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Local Life",
   parentSlug: "local-life",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Taylor Swift Kansas City appearances",
-      growthMultiplier: 1970,
+      growthMultiplier: 1120,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "CA", "PH", "BR"],
+      topCountries: ["US", "CA", "PH", "ZA"],
     },
     {
       topic: "concert tour transition video trends",

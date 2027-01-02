@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const veCountryReport: TikTokCountryReport = {
   country: "Venezuela",
   countryCode: "VE",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-30",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "football players' family origins and heritage",
@@ -52,6 +52,15 @@ export const veCountryReport: TikTokCountryReport = {
       topCountries: ["US", "AR", "MX", "VE"],
     },
     {
+      topic: "entertainer dance performances and clips",
+      category: "Dance",
+      subcategory: "Other Dance Content",
+      growthMultiplier: 48,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CO", "CL", "VE", "PE", "MX"],
+    },
+    {
       topic: "Toyota 2013",
       category: "Vehicles & Transportation",
       subcategory: "Transport Equipment",
@@ -76,25 +85,7 @@ export const veCountryReport: TikTokCountryReport = {
       growthMultiplier: 24,
       trust: "high",
       videoNum: null,
-      topCountries: ["VE", "PE", "MX", "CO", "ES"],
-    },
-    {
-      topic: "Contexto del baile viral del demonio africano",
-      category: "Dance",
-      subcategory: "Other Dance Style",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "PE", "CO", "AR", "VE"],
-    },
-    {
-      topic: "Miami area secondary school information",
-      category: "Education",
-      subcategory: "School Education",
-      growthMultiplier: 22,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "VE", "CO", "IL", "ID"],
+      topCountries: ["VE", "PE", "MX", "ES", "CO"],
     },
     {
       topic: "Christian sermon ideas and evangelism",
@@ -104,6 +95,15 @@ export const veCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 1132,
       topCountries: ["GT", "VE", "CO", "PE"],
+    },
+    {
+      topic: "precious metal recovery from spark plugs",
+      category: "Vehicles & Transportation",
+      subcategory: "Transport Equipment",
+      growthMultiplier: 20,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "EC", "VE", "PE", "CO"],
     },
   ],
   methodologyNote:

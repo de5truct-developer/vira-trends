@@ -14,10 +14,10 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
   parentCategory: "Culture",
   parentSlug: "culture",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "significado y concepto de verity",
@@ -45,7 +45,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 48,
       trust: "high",
       videoNum: 481,
-      topCountries: ["US", "MX", "PR", "AU", "CA"],
+      topCountries: ["US", "PR", "AU", "MX", "CA"],
     },
     {
       topic: "euphoria novel",
@@ -58,7 +58,7 @@ export const cultureSeriousLiteratureSubReport: TikTokSubcategoryReport = {
       topic: "book recommendations and reader reviews",
       growthMultiplier: 39,
       trust: "high",
-      videoNum: 687,
+      videoNum: 567,
       topCountries: ["PH", "US", "MY", "CA", "ID"],
     },
     {

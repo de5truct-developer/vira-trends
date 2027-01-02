@@ -14,10 +14,10 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "i never ran from the din",
@@ -28,16 +28,16 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
     },
     {
       topic: "l'm home alone and i'm scared",
-      growthMultiplier: 1186,
+      growthMultiplier: 608,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID"],
+      topCountries: ["US", "PH", "ID", "MY"],
     },
     {
       topic: "study motivation and inspirational quotes",
       growthMultiplier: 578,
       trust: "high",
-      videoNum: 1147,
+      videoNum: 1159,
       topCountries: ["US", "MY", "PR", "SG"],
     },
     {
@@ -65,14 +65,14 @@ export const featuredContentStoriesPostingCaptionsSubReport: TikTokSubcategoryRe
       topic: "relatablerepost",
       growthMultiplier: 41,
       trust: "high",
-      videoNum: 5992,
+      videoNum: 6091,
       topCountries: ["ID", "PH", "MY", "CA", "AU"],
     },
     {
       topic: "foryourpageシ゚viral",
       growthMultiplier: 31,
       trust: "high",
-      videoNum: 28056,
+      videoNum: 31474,
       topCountries: ["UG", "MM", "ID", "BR"],
     },
     {

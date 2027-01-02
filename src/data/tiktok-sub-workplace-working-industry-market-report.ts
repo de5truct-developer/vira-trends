@@ -14,10 +14,10 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "dream job discovery and ideas",
@@ -52,7 +52,7 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 199,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "US", "PE", "CO"],
+      topCountries: ["MX", "PE", "CO", "EC"],
     },
     {
       topic: "job titles and role definitions",
@@ -62,18 +62,18 @@ export const workplaceWorkingIndustryMarketSubReport: TikTokSubcategoryReport = 
       topCountries: ["US", "CA", "GB", "AU", "PH"],
     },
     {
-      topic: "future career and dream job",
-      growthMultiplier: 137,
-      trust: "high",
-      videoNum: 501,
-      topCountries: ["PH", "NG", "GB", "ZA", "MY"],
-    },
-    {
       topic: "seaman and merchant marine careers",
       growthMultiplier: 109,
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "CA", "PH", "MY"],
+    },
+    {
+      topic: "actuary career information",
+      growthMultiplier: 105,
+      trust: "high",
+      videoNum: 120,
+      topCountries: ["US", "PH", "CA", "GB", "AU"],
     },
     {
       topic: "Remote and freelance job opportunities in 2026",

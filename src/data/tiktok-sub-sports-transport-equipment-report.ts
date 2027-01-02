@@ -14,10 +14,10 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Sports",
   parentSlug: "sports",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Carlos Prates fight match coverage",
@@ -60,6 +60,13 @@ export const sportsTransportEquipmentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ID", "TL", "MY", "KR"],
+    },
+    {
+      topic: "Player signature football boot designs",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 421,
+      topCountries: ["ID", "VN", "MX", "MY", "FR"],
     },
     {
       topic: "skyscraper tuned mass damper engineering",

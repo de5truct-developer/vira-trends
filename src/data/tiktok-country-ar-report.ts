@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const arCountryReport: TikTokCountryReport = {
   country: "Argentina",
   countryCode: "AR",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "easy audio care for your phone",
@@ -25,6 +25,15 @@ export const arCountryReport: TikTokCountryReport = {
       topCountries: ["US", "AR", "MX", "VE"],
     },
     {
+      topic: "pink toned hair color inspiration",
+      category: "Gourmet",
+      subcategory: "Food FMCG",
+      growthMultiplier: 159,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["MX", "AR", "CO", "PE", "CL"],
+    },
+    {
       topic: "2011 fashion and clothing styles",
       category: "Fashion",
       subcategory: "Fashion Tutorials",
@@ -32,15 +41,6 @@ export const arCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "AR", "CO", "PE", "CL"],
-    },
-    {
-      topic: "pink toned hair color inspiration",
-      category: "Gourmet",
-      subcategory: "Food FMCG",
-      growthMultiplier: 98,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "AR", "CO", "PE", "US"],
     },
     {
       topic: "free preview",
@@ -103,13 +103,13 @@ export const arCountryReport: TikTokCountryReport = {
       growthMultiplier: 43,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "CL", "AR", "PE"],
+      topCountries: ["MX", "CO", "PE", "CL", "AR"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this country's own search-demand series (not global demand). Mixes every category — for a single-category view across all countries, see the niche reports instead. Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "easy audio care for your phone",
-    audience: "unknown 25-34, Mexico (dominant segment, snapshot at collection date)",
+    audience: "unknown 25-34, Others (dominant segment, snapshot at collection date)",
   },
 };

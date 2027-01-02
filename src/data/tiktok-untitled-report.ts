@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const untitledReport: TikTokReport = {
   category: "",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "facebook marketplace finds",
@@ -46,14 +46,6 @@ export const untitledReport: TikTokReport = {
       trust: "high",
       videoNum: 744,
       topCountries: ["PH", "ID", "SA", "BR", "MY"],
-    },
-    {
-      topic: "Skin tips",
-      subcategory: "Uncategorized",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 3355,
-      topCountries: ["US", "ZA", "CA", "AU", "PH"],
     },
     {
       topic: "manifesting methods that work quickly",
@@ -94,6 +86,14 @@ export const untitledReport: TikTokReport = {
       trust: "high",
       videoNum: 974,
       topCountries: ["PH", "CA", "AU", "ZA", "MY"],
+    },
+    {
+      topic: "magnesium foods",
+      subcategory: "Uncategorized",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 1156,
+      topCountries: ["PH", "ET", "US", "PK", "NP"],
     },
   ],
   methodologyNote:

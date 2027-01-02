@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ruCountryReport: TikTokCountryReport = {
   country: "Russia",
   countryCode: "RU",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "explaining diamond dresser use",
@@ -40,16 +40,16 @@ export const ruCountryReport: TikTokCountryReport = {
       growthMultiplier: 94,
       trust: "high",
       videoNum: 910,
-      topCountries: ["US", "PH", "MX", "CA", "RU"],
+      topCountries: ["US", "MX", "PH", "ID"],
     },
     {
       topic: "anime character content",
       category: "Gourmet",
       subcategory: "Food FMCG",
-      growthMultiplier: 53,
+      growthMultiplier: 52,
       trust: "high",
       videoNum: 955,
-      topCountries: ["RU", "PH", "UA", "US", "ID"],
+      topCountries: ["US", "RU", "PH", "UA", "ID"],
     },
     {
       topic: "rate your face",

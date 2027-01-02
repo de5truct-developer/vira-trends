@@ -14,10 +14,10 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
   parentCategory: "Vehicles & Transportation",
   parentSlug: "vehicles",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Looksmaxxing physique and attractiveness ratings",
@@ -56,7 +56,7 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
     },
     {
       topic: "BMW M3 and M340i models",
-      growthMultiplier: 4382,
+      growthMultiplier: 4383,
       trust: "high",
       videoNum: 733,
       topCountries: ["US", "PL", "DE", "FR", "ES"],
@@ -67,13 +67,6 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PH", "ID", "MY"],
-    },
-    {
-      topic: "honda element crash test",
-      growthMultiplier: 3624,
-      trust: "high",
-      videoNum: 261,
-      topCountries: ["US", "CA", "MX", "ZA", "CR"],
     },
     {
       topic: "storm chasing vehicle showcases and unlocks",
@@ -88,6 +81,13 @@ export const vehiclesTransportEquipmentSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 136,
       topCountries: ["US", "DE", "GB", "IT", "FR"],
+    },
+    {
+      topic: "off-road SUV driving videos",
+      growthMultiplier: 1978,
+      trust: "high",
+      videoNum: 112,
+      topCountries: ["US", "PH", "PR", "MY"],
     },
   ],
   methodologyNote:

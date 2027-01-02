@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const acgnReport: TikTokReport = {
   category: "ACGN (Anime, Comics, Games & Novels)",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "GTA 6 release, editions, and preorder details",
@@ -58,7 +58,7 @@ export const acgnReport: TikTokReport = {
     {
       topic: "gta 6 funny moment",
       subcategory: "Games",
-      growthMultiplier: 2421,
+      growthMultiplier: 2547,
       trust: "high",
       videoNum: 721,
       topCountries: ["US", "PH", "ID", "MX", "MY"],
@@ -69,7 +69,7 @@ export const acgnReport: TikTokReport = {
       growthMultiplier: 2304,
       trust: "high",
       videoNum: 1027,
-      topCountries: ["US", "GB", "CA", "ZA", "AU"],
+      topCountries: ["US", "GB", "CA", "FR", "ZA"],
     },
     {
       topic: "GTA 6 character appearances and storylines",

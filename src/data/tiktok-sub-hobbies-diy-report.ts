@@ -14,11 +14,18 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "step by step DIY project tutorials",
+      growthMultiplier: 895,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PK", "BD", "ID"],
+    },
     {
       topic: "DIY project tutorial parts",
       growthMultiplier: 895,
@@ -27,11 +34,11 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PK", "BD", "ID"],
     },
     {
-      topic: "step by step DIY project tutorials",
-      growthMultiplier: 895,
+      topic: "bread paper packaging and paper squishy crafts",
+      growthMultiplier: 621,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PK", "BD", "ID"],
+      videoNum: 405,
+      topCountries: ["US", "CA", "ID", "AU", "PH"],
     },
     {
       topic: "chocolate themed slime creations",
@@ -62,13 +69,6 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "ID", "US", "MY"],
     },
     {
-      topic: "food shaped paper squishy crafts",
-      growthMultiplier: 169,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["ZA", "US", "PH", "NP"],
-    },
-    {
       topic: "step-by-step DIY craft projects",
       growthMultiplier: 168,
       trust: "high",
@@ -93,7 +93,7 @@ export const hobbiesDiySubReport: TikTokSubcategoryReport = {
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "DIY project tutorial parts",
+    topic: "step by step DIY project tutorials",
     audience: "unknown 35+, United States of America (dominant segment, snapshot at collection date)",
   },
 };

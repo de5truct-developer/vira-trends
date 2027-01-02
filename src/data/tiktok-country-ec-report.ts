@@ -10,16 +10,16 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ecCountryReport: TikTokCountryReport = {
   country: "Ecuador",
   countryCode: "EC",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "viewing TikTok likes and liked video history",
       category: "Science and Technology",
       subcategory: "Software",
-      growthMultiplier: 100,
+      growthMultiplier: 84,
       trust: "high",
       videoNum: 1004,
       topCountries: ["CO", "MX", "VE", "PE", "EC"],
@@ -40,7 +40,7 @@ export const ecCountryReport: TikTokCountryReport = {
       growthMultiplier: 15,
       trust: "high",
       videoNum: 719,
-      topCountries: ["MX", "AR", "CO", "EC", "CL"],
+      topCountries: ["MX", "AR", "CO", "CL", "EC"],
     },
     {
       topic: "cara lavada miss grand all stars",

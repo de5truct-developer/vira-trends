@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const gtCountryReport: TikTokCountryReport = {
   country: "Guatemala",
   countryCode: "GT",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "La Llorona sightings and folklore",
@@ -25,6 +25,24 @@ export const gtCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "US", "GT", "PE", "CO"],
     },
     {
+      topic: "Sneaker styles and athletic footwear options",
+      category: "Fashion",
+      subcategory: "Fashion Products",
+      growthMultiplier: 35,
+      trust: "high",
+      videoNum: 148,
+      topCountries: ["MX", "GT", "CO", "VE", "PE"],
+    },
+    {
+      topic: "bachata dance learning and practice",
+      category: "Dance",
+      subcategory: "Professional Dance",
+      growthMultiplier: 35,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["CO", "PE", "HN", "GT", "MX"],
+    },
+    {
       topic: "athletic sneaker identification and styles",
       category: "Fashion",
       subcategory: "Fashion Products",
@@ -32,15 +50,6 @@ export const gtCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "GT", "ES"],
-    },
-    {
-      topic: "bachata dance learning and practice",
-      category: "Dance",
-      subcategory: "Professional Dance",
-      growthMultiplier: 28,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CO", "PE", "MX", "HN", "GT"],
     },
     {
       topic: "basic photography tips and techniques",
@@ -59,15 +68,6 @@ export const gtCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["MX", "CO", "PE", "GT", "EC"],
-    },
-    {
-      topic: "Memorable entrances of performers and fictional characters",
-      category: "Local Life",
-      subcategory: "Offline Performance",
-      growthMultiplier: 13,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "CO", "GT", "EC", "PE"],
     },
     {
       topic: "Christian sermon ideas and evangelism",
@@ -97,13 +97,13 @@ export const gtCountryReport: TikTokCountryReport = {
       topCountries: ["MX", "PE", "CO", "EC", "GT"],
     },
     {
-      topic: "Du lịch đầu năm tại Việt Nam",
-      category: "ACGN",
-      subcategory: "Games",
-      growthMultiplier: 8,
+      topic: "Memorable entrances of performers and fictional characters",
+      category: "Local Life",
+      subcategory: "Offline Performance",
+      growthMultiplier: 9,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "GT", "PE", "AR"],
+      topCountries: ["MX", "CO", "GT", "EC", "PE"],
     },
   ],
   methodologyNote:

@@ -14,11 +14,18 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
   parentCategory: "Relationship and Psychology",
   parentSlug: "relationships",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "fictional character archetypes and lists",
+      growthMultiplier: 499,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["GB", "DE", "PL", "FR", "BR"],
+    },
     {
       topic: "alter ego identity and fandom edits",
       growthMultiplier: 268,
@@ -79,21 +86,14 @@ export const relationshipsPsychologySubReport: TikTokSubcategoryReport = {
       topic: "positive mindset affirmations",
       growthMultiplier: 6,
       trust: "high",
-      videoNum: 12394,
+      videoNum: 13049,
       topCountries: ["PH", "US", "GB", "PL", "DE"],
-    },
-    {
-      topic: "urge to replase",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: 467,
-      topCountries: ["US", "GB", "PH", "AU", "CA"],
     },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "alter ego identity and fandom edits",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "fictional character archetypes and lists",
+    audience: "female 18-24, United Kingdom (dominant segment, snapshot at collection date)",
   },
 };

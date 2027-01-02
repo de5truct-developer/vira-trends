@@ -14,10 +14,10 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
   parentCategory: "Nursing and Parenting",
   parentSlug: "parenting",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "personal morning routine videos",
@@ -76,10 +76,17 @@ export const parentingOtherParentingSubReport: TikTokSubcategoryReport = {
       topCountries: ["EG", "IQ", "SA", "DZ"],
     },
     {
+      topic: "Children's Day celebrations and gift ideas",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["SA", "DZ", "EG", "LY"],
+    },
+    {
       topic: "funky kid original",
       growthMultiplier: 0,
       trust: "high",
-      videoNum: 1910,
+      videoNum: 1916,
       topCountries: ["US", "PH", "CA", "AU", "ID"],
     },
   ],

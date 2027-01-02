@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const ugCountryReport: TikTokCountryReport = {
   country: "Uganda",
   countryCode: "UG",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "creator analytics for viral growth",
@@ -22,7 +22,7 @@ export const ugCountryReport: TikTokCountryReport = {
       growthMultiplier: 89,
       trust: "high",
       videoNum: 241,
-      topCountries: ["UG", "PK", "NG", "NP", "ID"],
+      topCountries: ["PK", "UG", "NG", "NP", "ID"],
     },
     {
       topic: "chess content creation ideas",
@@ -84,7 +84,7 @@ export const ugCountryReport: TikTokCountryReport = {
       subcategory: "Others TikTok and Video Contents",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 119112,
+      videoNum: 119529,
       topCountries: ["BD", "ET", "UG", "MM"],
     },
     {
@@ -93,7 +93,7 @@ export const ugCountryReport: TikTokCountryReport = {
       subcategory: "Software",
       growthMultiplier: 5,
       trust: "high",
-      videoNum: 113102,
+      videoNum: 112988,
       topCountries: ["NG", "KE", "UG", "GH"],
     },
     {

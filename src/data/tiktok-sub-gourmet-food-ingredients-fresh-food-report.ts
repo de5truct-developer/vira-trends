@@ -14,10 +14,10 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "oversized steak meals and challenges",
@@ -73,7 +73,7 @@ export const gourmetFoodIngredientsFreshFoodSubReport: TikTokSubcategoryReport =
       growthMultiplier: 19,
       trust: "high",
       videoNum: 245,
-      topCountries: ["US", "PH", "CA", "MY", "AU"],
+      topCountries: ["US", "PH", "CA", "MY", "GB"],
     },
     {
       topic: "Fried egg incident",

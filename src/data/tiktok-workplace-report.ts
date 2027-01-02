@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const workplaceReport: TikTokReport = {
   category: "Workplace",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "dream job aspirations",
@@ -40,20 +40,20 @@ export const workplaceReport: TikTokReport = {
       topCountries: ["PK", "BD", "LK", "ZA"],
     },
     {
-      topic: "creator career development programs",
-      subcategory: "Special Work Types",
-      growthMultiplier: 1144,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "PH", "GB", "CA", "JM"],
-    },
-    {
       topic: "content creator career development programs",
       subcategory: "Special Work Types",
-      growthMultiplier: 1098,
+      growthMultiplier: 1085,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "GB", "JM", "CA"],
+      topCountries: ["US", "PH", "GB", "CA", "ZA"],
+    },
+    {
+      topic: "creator career development programs",
+      subcategory: "Special Work Types",
+      growthMultiplier: 1017,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "CA", "ZA"],
     },
     {
       topic: "career aspirations and ideal occupations",
@@ -69,7 +69,7 @@ export const workplaceReport: TikTokReport = {
       growthMultiplier: 563,
       trust: "high",
       videoNum: null,
-      topCountries: ["GB", "VN", "DE", "PH", "NL"],
+      topCountries: ["GB", "VN", "DE", "PH", "CA"],
     },
     {
       topic: "discovering ideal careers and dream jobs",
@@ -85,7 +85,7 @@ export const workplaceReport: TikTokReport = {
       growthMultiplier: 440,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "CL", "AR", "PE"],
+      topCountries: ["MX", "CO", "PE", "CL", "AR"],
     },
     {
       topic: "data industry job opportunities",

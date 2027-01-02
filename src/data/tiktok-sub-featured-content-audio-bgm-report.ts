@@ -14,10 +14,10 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
   parentCategory: "Featured Content",
   parentSlug: "featured-content",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "sleep inducing ASMR sounds and tingles",
@@ -38,7 +38,7 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 2,
       trust: "high",
       videoNum: 2405,
-      topCountries: ["NG", "KE", "PK", "TZ", "ZA"],
+      topCountries: ["NG", "KE", "TZ", "ZA", "UG"],
     },
     {
       topic: "sipika cleaner sound",
@@ -46,6 +46,13 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["TZ", "UG", "NG", "AZ"],
+    },
+    {
+      topic: "papoi original",
+      growthMultiplier: 2,
+      trust: "high",
+      videoNum: 184,
+      topCountries: ["MX", "US", "AR", "PE"],
     },
     {
       topic: "mischievous sound",
@@ -81,13 +88,6 @@ export const featuredContentAudioBgmSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 195367,
       topCountries: ["US", "NG", "PH", "KE", "ZA"],
-    },
-    {
-      topic: "audios rock",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 954,
-      topCountries: ["US", "MX", "AR", "CO", "PE"],
     },
   ],
   methodologyNote:

@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const plCountryReport: TikTokCountryReport = {
   country: "Poland",
   countryCode: "PL",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Cozy winter decor haul ideas",
@@ -66,7 +66,7 @@ export const plCountryReport: TikTokCountryReport = {
       subcategory: "Fashion Products",
       growthMultiplier: 66,
       trust: "high",
-      videoNum: 7198,
+      videoNum: null,
       topCountries: ["US", "GB", "DE", "PH", "PL"],
     },
     {

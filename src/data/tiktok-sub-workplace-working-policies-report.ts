@@ -14,10 +14,10 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "sales career salaries across industries",
@@ -58,7 +58,7 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       topic: "United States economic indicators",
       growthMultiplier: 4,
       trust: "high",
-      videoNum: null,
+      videoNum: 916,
       topCountries: ["US", "CA", "ID", "PH", "VN"],
     },
     {
@@ -66,7 +66,7 @@ export const workplaceWorkingPoliciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["PK", "GH", "NG", "ZW"],
+      topCountries: ["PK", "GH", "NG", "US", "ZW"],
     },
     {
       topic: "customer rights when items disappoint",

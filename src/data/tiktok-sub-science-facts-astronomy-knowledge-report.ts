@@ -14,10 +14,10 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "the jupiter incident",
@@ -31,14 +31,14 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       growthMultiplier: 744,
       trust: "high",
       videoNum: 966,
-      topCountries: ["US", "PH", "GB", "ID", "MY"],
+      topCountries: ["US", "PH", "ID", "GB", "MY"],
     },
     {
       topic: "2011 Jupiter incident",
       growthMultiplier: 185,
       trust: "high",
       videoNum: 1199,
-      topCountries: ["US", "PH", "ID", "CA"],
+      topCountries: ["US", "PH", "ID", "GB"],
     },
     {
       topic: "2011 jupiter incident real",
@@ -46,6 +46,20 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 559,
       topCountries: ["PH", "GB", "PL", "IT", "DE"],
+    },
+    {
+      topic: "dangerous fictional worlds to inhabit",
+      growthMultiplier: 14,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "CA", "MY", "AU", "ID"],
+    },
+    {
+      topic: "fictional crises across parallel universes",
+      growthMultiplier: 5,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "GB", "ID", "CA"],
     },
     {
       topic: "jupiter incident original",
@@ -58,7 +72,7 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       topic: "observing celestial objects and sky phenomena",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: null,
+      videoNum: 922,
       topCountries: ["MM", "TH", "JP", "MY"],
     },
     {
@@ -74,20 +88,6 @@ export const scienceFactsAstronomyKnowledgeSubReport: TikTokSubcategoryReport = 
       trust: "high",
       videoNum: 373,
       topCountries: ["PH", "CA", "ID", "MY", "AU"],
-    },
-    {
-      topic: "future vision and trend forecasting",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["CI", "US", "VN", "BF"],
-    },
-    {
-      topic: "Terraforming Mars",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["MX", "AR", "CL", "PE", "CO"],
     },
   ],
   methodologyNote:

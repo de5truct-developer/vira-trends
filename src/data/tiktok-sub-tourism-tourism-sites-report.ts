@@ -14,10 +14,10 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "climbing on steep alpine terrain",
@@ -39,6 +39,13 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 100,
       topCountries: ["US", "DE", "GB", "PT", "RO"],
+    },
+    {
+      topic: "mummy characters movies and costumes",
+      growthMultiplier: 1293,
+      trust: "high",
+      videoNum: 898,
+      topCountries: ["US", "MX", "BR", "AR", "PH"],
     },
     {
       topic: "bridge landmarks and structures",
@@ -67,13 +74,6 @@ export const tourismTourismSitesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 156,
       topCountries: ["US", "ID", "PH", "MX", "CA"],
-    },
-    {
-      topic: "london christmas tree 2026",
-      growthMultiplier: 674,
-      trust: "high",
-      videoNum: 433,
-      topCountries: ["US", "GB", "PL", "LT", "RO"],
     },
     {
       topic: "Comparación de parques y castillos Disney",

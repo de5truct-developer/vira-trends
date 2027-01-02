@@ -14,10 +14,10 @@ export const hobbiesGiftsPresentsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Personal Interests and Hobbies",
   parentSlug: "hobbies",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "gift basket ideas and fillers",
@@ -31,7 +31,7 @@ export const hobbiesGiftsPresentsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 46,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MY", "ID", "MX"],
+      topCountries: ["PH", "US", "MY", "ID", "NP"],
     },
     {
       topic: "small gift ideas for occasions",
@@ -66,7 +66,7 @@ export const hobbiesGiftsPresentsSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: null,
-      topCountries: ["ID", "US", "CA", "UA"],
+      topCountries: ["ID", "US", "CA", "AU"],
     },
   ],
   methodologyNote:

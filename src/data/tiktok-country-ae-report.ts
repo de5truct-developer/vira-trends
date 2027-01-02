@@ -10,10 +10,10 @@ import type { TikTokCountryReport } from "./tiktok-country-report-types";
 export const aeCountryReport: TikTokCountryReport = {
   country: "United Arab Emirates",
   countryCode: "AE",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "healthy meal plan for the whole day",
@@ -32,6 +32,15 @@ export const aeCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 750,
       topCountries: ["PK", "GB", "SA", "AE"],
+    },
+    {
+      topic: "Armenia country information",
+      category: "Tourism",
+      subcategory: "Administrative Division",
+      growthMultiplier: 10,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PK", "BD", "NP", "AE", "QA"],
     },
     {
       topic: "what to pack for a valley tour",
@@ -58,7 +67,7 @@ export const aeCountryReport: TikTokCountryReport = {
       growthMultiplier: 3,
       trust: "high",
       videoNum: null,
-      topCountries: ["SA", "AE", "US", "PH", "ZA"],
+      topCountries: ["SA", "AE", "PH", "ZA", "MY"],
     },
     {
       topic: "face makeup product reviews and shades",
@@ -68,6 +77,15 @@ export const aeCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["AE", "NG", "US", "SA", "AU"],
+    },
+    {
+      topic: "Asif Aziz London hotel claims",
+      category: "Tourism",
+      subcategory: "Tourism Service",
+      growthMultiplier: 3,
+      trust: "high",
+      videoNum: 4089,
+      topCountries: ["PK", "NP", "BD", "AE"],
     },
     {
       topic: "وش تطلب إذا نفسك بشاورما",
@@ -86,24 +104,6 @@ export const aeCountryReport: TikTokCountryReport = {
       trust: "high",
       videoNum: 289,
       topCountries: ["SA", "IQ", "AE", "KW"],
-    },
-    {
-      topic: "Moroccan hammam rituals and spa treatments",
-      category: "Tourism",
-      subcategory: "Administrative Division",
-      growthMultiplier: 3,
-      trust: "high",
-      videoNum: 358,
-      topCountries: ["US", "AE", "GB", "CA", "AU"],
-    },
-    {
-      topic: "moroccan hammam experience",
-      category: "Local Life",
-      subcategory: "Leisure and Entertainment",
-      growthMultiplier: 2,
-      trust: "high",
-      videoNum: 334,
-      topCountries: ["GB", "US", "NL", "AE", "DE"],
     },
   ],
   methodologyNote:

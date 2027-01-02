@@ -14,17 +14,17 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-28",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "ATM internal structure and components",
       growthMultiplier: 440,
       trust: "high",
       videoNum: null,
-      topCountries: ["MX", "CO", "CL", "AR", "PE"],
+      topCountries: ["MX", "CO", "PE", "CL", "AR"],
     },
     {
       topic: "friday vibes at work",
@@ -45,7 +45,7 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 20,
       trust: "high",
       videoNum: 168,
-      topCountries: ["US", "PH", "ZA", "AU"],
+      topCountries: ["PH", "ZA", "AU", "CA"],
     },
     {
       topic: "fuel stations and self service options",
@@ -53,6 +53,13 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "ID", "RO", "BR", "PH"],
+    },
+    {
+      topic: "Professional wedding objection services explained",
+      growthMultiplier: 16,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "GB", "CA", "PH", "DE"],
     },
     {
       topic: "WhatABossWants",
@@ -74,13 +81,6 @@ export const workplaceOtherWorkplaceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 3374,
       topCountries: ["KE", "NG", "VN", "ID", "UG"],
-    },
-    {
-      topic: "Professional wedding objection services explained",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "GB", "CA", "PH", "DE"],
     },
     {
       topic: "what is sideshift",

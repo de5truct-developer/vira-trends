@@ -14,10 +14,10 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "reaction videos to popular songs",
@@ -55,13 +55,6 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "BD", "IQ", "PK"],
     },
     {
-      topic: "wealth and class themed social media trends",
-      growthMultiplier: 9,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "SA", "PH", "CA", "AE"],
-    },
-    {
       topic: "funa a nestle",
       growthMultiplier: 7,
       trust: "high",
@@ -76,18 +69,25 @@ export const gourmetOtherGourmetSubReport: TikTokSubcategoryReport = {
       topCountries: ["PH", "MY", "ID", "BR"],
     },
     {
-      topic: "chef profiles and cooking content",
-      growthMultiplier: 6,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "UG", "ZA", "ZM"],
-    },
-    {
       topic: "james calling out food brand",
       growthMultiplier: 6,
       trust: "high",
       videoNum: null,
       topCountries: ["NG", "ZA", "BO", "AE"],
+    },
+    {
+      topic: "scandinavian chocolate toon space drama reel short",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["PH", "US", "EG", "MA"],
+    },
+    {
+      topic: "Giveaway ideas to boost food business",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: 316,
+      topCountries: ["US", "PK", "PH", "ZA", "BD"],
     },
   ],
   methodologyNote:

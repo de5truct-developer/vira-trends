@@ -14,10 +14,10 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
   parentCategory: "Fashion",
   parentSlug: "fashion",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "beginner friendly everyday hairstyling tutorials",
@@ -34,11 +34,18 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "PH", "GB", "CA", "DE"],
     },
     {
+      topic: "choosing haircuts that suit individual features",
+      growthMultiplier: 3075,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "DE", "PH", "GB", "PL"],
+    },
+    {
       topic: "flared jeans styles and outfit ideas",
-      growthMultiplier: 2727,
+      growthMultiplier: 2726,
       trust: "high",
       videoNum: 100,
-      topCountries: ["DE", "PH", "US", "IT", "ES"],
+      topCountries: ["DE", "PH", "IT", "ES", "PL"],
     },
     {
       topic: "modest campus outfit ideas",
@@ -81,13 +88,6 @@ export const fashionFashionTutorialsSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "GB", "DE", "PH"],
-    },
-    {
-      topic: "nail shapes and shaping guide",
-      growthMultiplier: 1229,
-      trust: "high",
-      videoNum: 2409,
-      topCountries: ["US", "ZA", "GB", "CA"],
     },
   ],
   methodologyNote:

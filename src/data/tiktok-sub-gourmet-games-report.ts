@@ -14,10 +14,10 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "AI-generated fruit character story episodes",
@@ -30,7 +30,7 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
       topic: "Twisted Wonderland character content",
       growthMultiplier: 9,
       trust: "high",
-      videoNum: 148,
+      videoNum: null,
       topCountries: ["BR", "TH", "MX", "PH", "ID"],
     },
     {
@@ -51,14 +51,14 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
       topic: "Free Fire player gameplay styles",
       growthMultiplier: 2,
       trust: "high",
-      videoNum: 1224,
+      videoNum: null,
       topCountries: ["ID", "KZ", "KG", "MY", "RU"],
     },
     {
       topic: "Mobile Legends streamer gameplay highlights",
       growthMultiplier: 1,
       trust: "high",
-      videoNum: 646,
+      videoNum: 652,
       topCountries: ["ID", "BR", "MY", "PH"],
     },
     {
@@ -74,6 +74,13 @@ export const gourmetGamesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["ES", "US", "PH", "MX", "CA"],
+    },
+    {
+      topic: "Steal an Egg gameplay and account trading",
+      growthMultiplier: 0,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["ID", "MY", "EG", "CO", "KH"],
     },
   ],
   methodologyNote:

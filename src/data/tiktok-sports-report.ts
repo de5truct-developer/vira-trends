@@ -10,15 +10,15 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const sportsReport: TikTokReport = {
   category: "Sports",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "gym and recreation center locations",
       subcategory: "Fitness",
-      growthMultiplier: 5089,
+      growthMultiplier: 5088,
       trust: "high",
       videoNum: 700,
       topCountries: ["FR", "GB", "DE", "IT", "PL"],
@@ -26,7 +26,7 @@ export const sportsReport: TikTokReport = {
     {
       topic: "TikTok profile banner setup and customization",
       subcategory: "Physical Sports",
-      growthMultiplier: 3465,
+      growthMultiplier: 4205,
       trust: "high",
       videoNum: 951,
       topCountries: ["US", "GB", "ES", "PL", "IT"],
@@ -56,22 +56,6 @@ export const sportsReport: TikTokReport = {
       topCountries: ["FR", "NL", "GB", "BE", "SE"],
     },
     {
-      topic: "HYROX training and competition preparation",
-      subcategory: "Fitness",
-      growthMultiplier: 2032,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "DE", "GB", "PL", "AT"],
-    },
-    {
-      topic: "goal based money saving challenges",
-      subcategory: "Other Finance",
-      growthMultiplier: 2025,
-      trust: "high",
-      videoNum: 1204,
-      topCountries: ["PK", "ET", "BD", "PH", "NG"],
-    },
-    {
       topic: "advanced core strength exercise techniques",
       subcategory: "Fitness",
       growthMultiplier: 1356,
@@ -86,6 +70,22 @@ export const sportsReport: TikTokReport = {
       trust: "high",
       videoNum: 759,
       topCountries: ["US", "BR", "ID", "GB", "FR"],
+    },
+    {
+      topic: "volleyball shorts and spandex",
+      subcategory: "Physical Sports",
+      growthMultiplier: 1187,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
+    },
+    {
+      topic: "volleyball shorts sizing and fit",
+      subcategory: "Physical Sports",
+      growthMultiplier: 1158,
+      trust: "high",
+      videoNum: 826,
+      topCountries: ["US", "PH", "CA", "AU", "GB"],
     },
     {
       topic: "Celebrity fashion brand campaign appearances",

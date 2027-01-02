@@ -14,10 +14,10 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
   parentCategory: "Gourmet",
   parentSlug: "gourmet",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Oreo cookie snack trends",
@@ -38,7 +38,7 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 228,
       trust: "high",
       videoNum: 955,
-      topCountries: ["RU", "PH", "UA", "US", "ID"],
+      topCountries: ["US", "RU", "PH", "UA", "ID"],
     },
     {
       topic: "Candy themed viral meme origins",
@@ -46,6 +46,13 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 783,
       topCountries: ["GB", "PL", "DE", "MX"],
+    },
+    {
+      topic: "Christmas candy gift bag ideas",
+      growthMultiplier: 75,
+      trust: "high",
+      videoNum: 489,
+      topCountries: ["US", "PH", "MX", "AU"],
     },
     {
       topic: "Haymitch marshmallow scene",
@@ -62,25 +69,18 @@ export const gourmetFoodFmcgSubReport: TikTokSubcategoryReport = {
       topCountries: ["ID", "MY", "KE", "US", "PH"],
     },
     {
-      topic: "Christmas candy gift bag ideas",
-      growthMultiplier: 61,
-      trust: "high",
-      videoNum: 489,
-      topCountries: ["US", "PH", "TT", "CA"],
-    },
-    {
       topic: "horror character and actor comparisons",
       growthMultiplier: 49,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "PH", "CA", "AU"],
+      topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
       topic: "horror character casting and portrayals",
       growthMultiplier: 49,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "MX", "PH", "CA", "AU"],
+      topCountries: ["US", "GB", "PH", "MX", "CA"],
     },
     {
       topic: "original content from social media creators",

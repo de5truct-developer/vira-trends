@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const militaryReport: TikTokReport = {
   category: "Military",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "militarymen",
@@ -37,7 +37,7 @@ export const militaryReport: TikTokReport = {
       growthMultiplier: 1,
       trust: "high",
       videoNum: 241,
-      topCountries: ["US", "PH", "CA", "MY", "ID"],
+      topCountries: ["PH", "CA", "ID", "MY", "TH"],
     },
     {
       topic: "MilitarySchool",

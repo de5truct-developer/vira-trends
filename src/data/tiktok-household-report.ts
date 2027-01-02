@@ -10,10 +10,10 @@ import type { TikTokReport } from "./tiktok-report-types";
 export const householdReport: TikTokReport = {
   category: "Household",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
-  windowStart: "2026-10-29",
+  computedAt: "2027-01-01T12:21:31Z",
+  windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "television types and features",
@@ -22,14 +22,6 @@ export const householdReport: TikTokReport = {
       trust: "high",
       videoNum: 156,
       topCountries: ["US", "PH", "BR", "ZA", "MX"],
-    },
-    {
-      topic: "cozy room decor inspiration",
-      subcategory: "House Decoration",
-      growthMultiplier: 5183,
-      trust: "high",
-      videoNum: 727,
-      topCountries: ["US", "PR", "PH", "CA", "AU"],
     },
     {
       topic: "television brands and products",
@@ -48,6 +40,14 @@ export const householdReport: TikTokReport = {
       topCountries: ["US", "GB", "DE", "PH", "NL"],
     },
     {
+      topic: "pretending to shower",
+      subcategory: "Home Life",
+      growthMultiplier: 2809,
+      trust: "high",
+      videoNum: 3901,
+      topCountries: ["US", "GB", "CA", "DE", "AU"],
+    },
+    {
       topic: "swimming pool attractions and viral clips",
       subcategory: "House Decoration",
       growthMultiplier: 2808,
@@ -62,6 +62,14 @@ export const householdReport: TikTokReport = {
       trust: "high",
       videoNum: 1492,
       topCountries: ["US", "DE", "GB", "ZA", "FR"],
+    },
+    {
+      topic: "air conditioning preferences and comfort",
+      subcategory: "Home Life",
+      growthMultiplier: 1786,
+      trust: "high",
+      videoNum: 168,
+      topCountries: ["US", "PH", "GB", "ID", "CA"],
     },
     {
       topic: "streaming and gaming chair styles",
@@ -86,14 +94,6 @@ export const householdReport: TikTokReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "CA", "PH", "MY", "MX"],
-    },
-    {
-      topic: "faux plant decor",
-      subcategory: "House Decoration",
-      growthMultiplier: 897,
-      trust: "high",
-      videoNum: 902,
-      topCountries: ["US", "PH", "MY", "NG", "SG"],
     },
   ],
   methodologyNote:

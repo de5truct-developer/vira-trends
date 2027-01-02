@@ -14,11 +14,25 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
   parentCategory: "Finance and Economics",
   parentSlug: "finance",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
+    {
+      topic: "credit card options and features",
+      growthMultiplier: 6,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "CA", "MY", "PH"],
+    },
+    {
+      topic: "car financing and loan options",
+      growthMultiplier: 1,
+      trust: "high",
+      videoNum: 382,
+      topCountries: ["MY", "ID", "JM", "CA", "PH"],
+    },
     {
       topic: "understanding and checking personal credit ratings",
       growthMultiplier: 1,
@@ -75,25 +89,11 @@ export const financeBankSubReport: TikTokSubcategoryReport = {
       videoNum: 1102,
       topCountries: ["SA", "EG", "MY", "US"],
     },
-    {
-      topic: "self employment loan options",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1144,
-      topCountries: ["SA", "EG", "MY", "US"],
-    },
-    {
-      topic: "self-employment business loans",
-      growthMultiplier: 1,
-      trust: "high",
-      videoNum: 1110,
-      topCountries: ["SA", "EG", "MY", "US"],
-    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
-    topic: "understanding and checking personal credit ratings",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    topic: "credit card options and features",
+    audience: "male 18-24, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,17 +14,24 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-30",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "family-friendly beach resort stays",
-      growthMultiplier: 2725,
+      growthMultiplier: 3882,
       trust: "high",
       videoNum: null,
-      topCountries: ["US", "PH", "MY", "SA"],
+      topCountries: ["US", "PH", "MY", "SG"],
+    },
+    {
+      topic: "family-friendly beach resort accommodations",
+      growthMultiplier: 2825,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "TH", "AU", "ZA", "SG"],
     },
     {
       topic: "selena resort hotel video",
@@ -32,13 +39,6 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "AU", "NZ", "MX", "PH"],
-    },
-    {
-      topic: "family-friendly beach resort accommodations",
-      growthMultiplier: 1913,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "TH", "PR", "AU", "GU"],
     },
     {
       topic: "hotel and villa accommodation",
@@ -62,25 +62,18 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX"],
     },
     {
+      topic: "Mont Saint-Michel room accommodations",
+      growthMultiplier: 1397,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "ID", "SA", "CA", "AE"],
+    },
+    {
       topic: "hotel listings and accommodation reviews",
       growthMultiplier: 1203,
       trust: "high",
       videoNum: 518,
       topCountries: ["US", "ID", "BR", "IL"],
-    },
-    {
-      topic: "Caribe and Caravelle beach resorts",
-      growthMultiplier: 1052,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "MM", "KH", "SA", "PK"],
-    },
-    {
-      topic: "Mont Saint-Michel room accommodations",
-      growthMultiplier: 816,
-      trust: "high",
-      videoNum: null,
-      topCountries: ["US", "ID", "VN", "PH", "TH"],
     },
     {
       topic: "240 room hotel",
@@ -89,11 +82,18 @@ export const tourismTourismServiceSubReport: TikTokSubcategoryReport = {
       videoNum: null,
       topCountries: ["US", "PH", "MY", "CA", "AU"],
     },
+    {
+      topic: "South Korea hotel listings",
+      growthMultiplier: 678,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US", "PH", "MY", "ID", "TH"],
+    },
   ],
   methodologyNote:
     "TikTok Creative Center data, collected by Vira's own account via Creative Search Insights, filtered to this one subcategory within its parent niche (TikTok's own two-level category taxonomy). Growth = 7/14/21-day median vs. prior period, shown only when trust is medium or high. Video count as reported by TikTok; \"not reported\" (video_num=0) means TikTok did not report a count for that topic, not zero competition. Updated daily.",
   highlightTopic: {
     topic: "family-friendly beach resort stays",
-    audience: "female 18-24, United States of America (dominant segment, snapshot at collection date)",
+    audience: "unspecified audience, United States of America (dominant segment, snapshot at collection date)",
   },
 };

@@ -14,10 +14,10 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
   parentCategory: "Workplace",
   parentSlug: "workplace",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "data industry job opportunities",
@@ -45,7 +45,7 @@ export const workplaceRecruitmentInformationSubReport: TikTokSubcategoryReport =
       growthMultiplier: 75,
       trust: "high",
       videoNum: 116,
-      topCountries: ["JP", "AU", "PH", "TH", "ID"],
+      topCountries: ["JP", "PH", "AU", "TH", "ID"],
     },
     {
       topic: "Porsche salaries by job role",

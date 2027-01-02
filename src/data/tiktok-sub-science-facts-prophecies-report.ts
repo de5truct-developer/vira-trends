@@ -14,10 +14,10 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
   parentCategory: "Science Knowledge",
   parentSlug: "science-facts",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "predictions for life in 2030",
@@ -31,14 +31,14 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       growthMultiplier: 42,
       trust: "high",
       videoNum: 798,
-      topCountries: ["US", "TH", "BR", "MX", "PH"],
+      topCountries: ["US", "TH", "BR", "MY", "PH"],
     },
     {
       topic: "Predictions for life in the 2030s",
-      growthMultiplier: 27,
+      growthMultiplier: 24,
       trust: "high",
       videoNum: 285,
-      topCountries: ["DE", "PH", "GB", "RO", "US"],
+      topCountries: ["DE", "PH", "US", "RO", "GB"],
     },
     {
       topic: "predictions and expectations for 2028",
@@ -46,6 +46,13 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: 533,
       topCountries: ["ZA", "NG", "GH", "US"],
+    },
+    {
+      topic: "Predictions of when Earth will end",
+      growthMultiplier: 15,
+      trust: "high",
+      videoNum: 670,
+      topCountries: ["PH", "US", "MY", "NG", "CA"],
     },
     {
       topic: "predictions for life in future decades",
@@ -62,13 +69,6 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["PL", "UA", "ZA", "GB"],
     },
     {
-      topic: "Predictions of when Earth will end",
-      growthMultiplier: 8,
-      trust: "high",
-      videoNum: 670,
-      topCountries: ["PH", "US", "MY", "CA", "NG"],
-    },
-    {
       topic: "predictions and speculation for 2028",
       growthMultiplier: 4,
       trust: "high",
@@ -83,11 +83,11 @@ export const scienceFactsPropheciesSubReport: TikTokSubcategoryReport = {
       topCountries: ["ZA", "US", "PH", "MW"],
     },
     {
-      topic: "December 2026 date anticipation posts",
+      topic: "2027 coming",
       growthMultiplier: 3,
       trust: "high",
-      videoNum: 326,
-      topCountries: ["US", "ZA", "PH", "NG"],
+      videoNum: 108,
+      topCountries: ["BD", "PK", "PH", "MY", "ID"],
     },
   ],
   methodologyNote:

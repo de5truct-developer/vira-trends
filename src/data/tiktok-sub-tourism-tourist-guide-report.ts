@@ -14,10 +14,10 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
   parentCategory: "Tourism",
   parentSlug: "tourism",
   region: "global",
-  computedAt: "2026-12-31T12:18:50Z",
+  computedAt: "2027-01-01T12:21:31Z",
   windowStart: "2026-10-31",
   windowEnd: "2026-12-11",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   topics: [
     {
       topic: "Chicago area parks and visitor attractions",
@@ -25,13 +25,6 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       trust: "high",
       videoNum: null,
       topCountries: ["US", "PR", "CA", "CO"],
-    },
-    {
-      topic: "birthday trip ideas in november",
-      growthMultiplier: 231,
-      trust: "high",
-      videoNum: 192,
-      topCountries: ["US", "PR", "GU", "VI"],
     },
     {
       topic: "scenic travel destinations and beautiful viewpoints",
@@ -55,6 +48,13 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["PK", "AE", "SA", "MY"],
     },
     {
+      topic: "Michigan couples getaway ideas",
+      growthMultiplier: 168,
+      trust: "high",
+      videoNum: null,
+      topCountries: ["US"],
+    },
+    {
       topic: "Scenic travel places that feel unreal",
       growthMultiplier: 160,
       trust: "high",
@@ -62,11 +62,11 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["NZ", "AU", "ZA", "US"],
     },
     {
-      topic: "Michigan couples getaway ideas",
-      growthMultiplier: 135,
+      topic: "birthday trip ideas in november",
+      growthMultiplier: 160,
       trust: "high",
-      videoNum: null,
-      topCountries: ["US"],
+      videoNum: 192,
+      topCountries: ["US", "PR", "GU", "VI"],
     },
     {
       topic: "Las Vegas activities and attractions",
@@ -76,18 +76,18 @@ export const tourismTouristGuideSubReport: TikTokSubcategoryReport = {
       topCountries: ["US", "MX", "CA", "PH", "GB"],
     },
     {
-      topic: "Budget birthday getaway ideas",
-      growthMultiplier: 91,
+      topic: "New Year holiday travel ideas",
+      growthMultiplier: 89,
       trust: "high",
       videoNum: null,
-      topCountries: ["NG", "ZA", "GH", "KE"],
+      topCountries: ["US", "TH", "CA", "PH"],
     },
     {
-      topic: "New Year holiday travel ideas",
-      growthMultiplier: 74,
+      topic: "Budapest travel in December",
+      growthMultiplier: 60,
       trust: "high",
-      videoNum: null,
-      topCountries: ["TH", "CA", "PH", "MX", "SV"],
+      videoNum: 184,
+      topCountries: ["FR", "GB", "HU", "IL", "AL"],
     },
   ],
   methodologyNote:
